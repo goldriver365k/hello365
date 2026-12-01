@@ -1,0 +1,14 @@
+-- Schedule the dispatcher every 5 minutes with pg_cron + pg_net (Supabase Cron).
+-- Replace <PROJECT_REF> and <CRON_SECRET> and run once in the SQL editor. Do NOT commit real values.
+create extension if not exists pg_cron;
+create extension if not exists pg_net;
+select cron.schedule(
+  'hc365-dispatch-deliveries',
+  '*/5 * * * *',
+  $$ select net.http_post(
+       url := 'https://<PROJECT_REF>.supabase.co/functions/v1/dispatch-deliveries',
+       headers := jsonb_build_object('Authorization', 'Bearer <CRON_SECRET>', 'Content-Type', 'application/json'),
+       body := '{}'::jsonb) $$
+);
+-- Delivery logs retention (90 days)
+select cron.schedule('hc365-prune-history', '17 3 * * *', $$ delete from public.delivery_history where sent_at < now() - interval '90 days' $$);

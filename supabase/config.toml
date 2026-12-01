@@ -1,0 +1,23 @@
+# Supabase CLI config (minimal). Run `supabase link --project-ref <ref>` then `supabase db push`.
+project_id = "hello365"
+
+[auth]
+site_url = "https://hellocard365.com"
+additional_redirect_urls = ["http://localhost:5173", "http://localhost:4173"]
+enable_signup = true
+
+[auth.email]
+enable_signup = true
+enable_confirmations = true
+
+[functions.dispatch-deliveries]
+verify_jwt = false   # protected by CRON_SECRET instead
+
+[functions.recipient-consent]
+verify_jwt = false   # public consent links
+
+[functions.payment-webhook]
+verify_jwt = false   # protected by provider signature
+
+[functions.delete-account]
+verify_jwt = true
