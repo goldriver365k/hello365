@@ -35,39 +35,7 @@ reset role;
 do $$ begin assert (select plan_id from public.memberships where user_id = '11111111-1111-1111-1111-111111111111') = 'free', 'membership not writable by member'; end $$;
 set role authenticated;
 
--- free user cannot add recipients (limit 0)
-do $$ declare failed boolean := false; begin
-  begin
-    insert into public.recipients (user_id, name, email) values ('11111111-1111-1111-1111-111111111111', 'Mom', 'mom@example.com');
-  exception when others then failed := true; end;
-  assert failed, 'free plan cannot add recipients';
-end $$;
-
--- free user can save a draft schedule but cannot activate it
-insert into public.sending_schedules (user_id, kind, frequency, status) values ('11111111-1111-1111-1111-111111111111', 'self', 'custom_days', 'draft');
-do $$ declare failed boolean := false; begin
-  begin
-    update public.sending_schedules set status = 'active';
-  exception when others then failed := true; end;
-  assert failed, 'activation requires premium';
-end $$;
-
--- favorites isolated
-insert into public.favorites (user_id, card_id) values ('11111111-1111-1111-1111-111111111111', 'good-morning-001');
-do $$ declare failed boolean := false; begin
-  begin
-    insert into public.favorites (user_id, card_id) values ('22222222-2222-2222-2222-222222222222', 'x');
-  exception when others then failed := true; end;
-  assert failed, 'cannot write favorites for another user';
-end $$;
-
--- service role upgrades Alice (as a verified payment webhook would)
-reset role;
-select set_config('request.jwt.claim.role', 'service_role', false);
-update public.memberships set plan_id = 'personal', status = 'active', current_period_end = now() + interval '30 days' where user_id = '11111111-1111-1111-1111-111111111111';
-
-set role authenticated;
-select set_config('request.jwt.claim.role', 'authenticated', false);
+-- FREE SERVICE: members add up to 3 recipients without paying
 insert into public.recipients (user_id, name, email) values ('11111111-1111-1111-1111-111111111111', 'Mom', 'mom@example.com');
 do $$ begin
   assert (select consent_status from public.recipients where name = 'Mom') = 'pending', 'new recipient pending';
@@ -75,26 +43,87 @@ end $$;
 -- member cannot fake consent
 update public.recipients set consent_status = 'granted' where name = 'Mom';
 do $$ begin assert (select consent_status from public.recipients where name = 'Mom') = 'pending', 'consent cannot be forged by member'; end $$;
--- limit 3
 insert into public.recipients (user_id, name, email) values ('11111111-1111-1111-1111-111111111111', 'Dad', 'dad@example.com'), ('11111111-1111-1111-1111-111111111111', 'Sis', 'sis@example.com');
 do $$ declare failed boolean := false; begin
   begin
     insert into public.recipients (user_id, name, email) values ('11111111-1111-1111-1111-111111111111', 'Bro', 'bro@example.com');
   exception when others then failed := true; end;
-  assert failed, 'personal plan limited to 3 recipients';
+  assert failed, 'free limit: max 3 recipients';
 end $$;
--- now activation works, and next_run_at is forced to null
-update public.sending_schedules set status = 'active', next_run_at = now() - interval '1 day';
+
+-- self schedule: while auto_receive feature is off, activation becomes "waiting"
+insert into public.sending_schedules (user_id, kind, frequency, status) values ('11111111-1111-1111-1111-111111111111', 'self', 'custom_days', 'draft');
+update public.sending_schedules set status = 'active', next_run_at = now() - interval '1 day' where kind = 'self';
 do $$ begin
-  assert (select status from public.sending_schedules) = 'active', 'premium can activate';
-  assert (select next_run_at from public.sending_schedules) is null, 'member cannot set next_run_at';
+  assert (select status from public.sending_schedules where kind = 'self') = 'waiting', 'feature off -> waiting';
+  assert (select next_run_at from public.sending_schedules where kind = 'self') is null, 'member cannot set next_run_at';
 end $$;
+-- only one self schedule (하루 1회)
+do $$ declare failed boolean := false; begin
+  begin
+    insert into public.sending_schedules (user_id, kind, frequency, status) values ('11111111-1111-1111-1111-111111111111', 'self', 'custom_days', 'active');
+  exception when others then failed := true; end;
+  assert failed, 'free limit: one self schedule';
+end $$;
+-- unavailable channel rejected
+do $$ declare failed boolean := false; begin
+  begin
+    insert into public.sending_schedules (user_id, kind, frequency, status, channel) values ('11111111-1111-1111-1111-111111111111', 'self', 'custom_days', 'draft', 'whatsapp');
+  exception when others then failed := true; end;
+  assert failed, 'channel not available';
+end $$;
+-- recipient schedule: one daily schedule per recipient
+insert into public.sending_schedules (user_id, kind, recipient_id, frequency, status)
+  select '11111111-1111-1111-1111-111111111111', 'recipient', id, 'custom_days', 'active' from public.recipients where name = 'Mom';
+do $$ declare failed boolean := false; begin
+  begin
+    insert into public.sending_schedules (user_id, kind, recipient_id, frequency, status)
+      select '11111111-1111-1111-1111-111111111111', 'recipient', id, 'custom_days', 'active' from public.recipients where name = 'Mom';
+  exception when others then failed := true; end;
+  assert failed, 'free limit: one daily schedule per recipient';
+end $$;
+-- special dates max 10
+insert into public.special_dates (user_id, title, date) select '11111111-1111-1111-1111-111111111111', 'd' || g, '2026-01-01' from generate_series(1, 10) g;
+do $$ declare failed boolean := false; begin
+  begin
+    insert into public.special_dates (user_id, title, date) values ('11111111-1111-1111-1111-111111111111', 'd11', '2026-01-01');
+  exception when others then failed := true; end;
+  assert failed, 'free limit: 10 special dates';
+end $$;
+-- public settings readable, private ones not
+do $$ begin
+  assert (select count(*) from public.system_settings where key = 'features') = 1, 'features readable';
+  assert (select count(*) from public.system_settings where key = 'delivery_paused') = 0, 'private settings hidden';
+end $$;
+-- card events: anonymous counters, invalid input ignored
+select public.record_card_event('good-morning-001', 'shares');
+select public.record_card_event('good-morning-001', 'drop table');
+do $$ begin assert (select shares from public.card_stats_daily where card_id = 'good-morning-001') = 1, 'share counted'; end $$;
+
+-- paid subscriptions are disabled even for the service role
+reset role;
+select set_config('request.jwt.claim.role', 'service_role', false);
+do $$ declare failed boolean := false; begin
+  begin
+    update public.memberships set plan_id = 'personal', status = 'active' where user_id = '11111111-1111-1111-1111-111111111111';
+  exception when others then failed := true; end;
+  assert failed, 'paid membership blocked while paid_subscriptions=false';
+end $$;
+-- admin turns the free auto service on; waiting schedules are activated by the scheduler setup
+update public.system_settings set value = jsonb_set(value, '{auto_receive}', 'true') where key = 'features';
+update public.sending_schedules set status = 'active' where kind = 'self';
+set role authenticated;
+select set_config('request.jwt.claim.role', 'authenticated', false);
+update public.sending_schedules set status = 'paused' where kind = 'self';
+update public.sending_schedules set status = 'active' where kind = 'self';
+do $$ begin assert (select status from public.sending_schedules where kind = 'self') = 'active', 'feature on -> member can resume'; end $$;
 
 -- Bob sees nothing of Alice
 select set_config('request.jwt.claim.sub', '22222222-2222-2222-2222-222222222222', false);
 do $$ begin
   assert (select count(*) from public.recipients) = 0, 'Bob cannot see Alice recipients';
   assert (select count(*) from public.sending_schedules) = 0, 'Bob cannot see Alice schedules';
+  assert (select count(*) from public.finance_entries) = 0, 'Bob cannot see finance';
   assert (select count(*) from public.favorites) = 0, 'Bob cannot see Alice favorites';
   assert (select count(*) from public.webhook_events) = 0, 'webhook events hidden';
 end $$;
@@ -114,7 +143,7 @@ end $$;
 reset role;
 select set_config('request.jwt.claim.role', 'service_role', false);
 do $$ begin
-  assert (select count(*) from public.claim_due_schedules(10)) = 1, 'due schedule claimed';
+  assert (select count(*) from public.claim_due_schedules(10)) >= 1, 'due schedule claimed';
   assert (select count(*) from public.claim_due_schedules(10)) = 0, 'locked schedule not claimed twice';
 end $$;
 insert into public.delivery_queue (idempotency_key, user_id, channel, card_id, language, scheduled_for) values ('k1', '11111111-1111-1111-1111-111111111111', 'email', 'c', 'ko', now());

@@ -7,6 +7,9 @@
  *  - applies a NORMALIZED event shape. When a provider is chosen (e.g. Stripe, PortOne, Toss Payments, Paddle),
  *    replace verifySignature() and normalize() with that provider's official verification and payload mapping.
  * Payments stay in test mode (is_test = true) until system_settings.payments_live = true.
+ * FREE SERVICE PHASE: paid subscriptions are DISABLED. This function refuses all requests unless
+ * system_settings.features.payments = true (admin-approved), and the DB trigger memberships_block_paid
+ * independently rejects any paid plan while features.paid_subscriptions = false.
  */
 import { adminClient, env, json } from '../_shared/env.ts';
 
@@ -40,6 +43,8 @@ Deno.serve(async (req) => {
   const secret = env('PAYMENT_WEBHOOK_SECRET');
   if (!provider || !secret) return json({ error: 'payments not configured' }, 503);
   if (req.method !== 'POST') return json({ error: 'method' }, 405);
+  const { data: features } = await adminClient().from('system_settings').select('value').eq('key', 'features').maybeSingle();
+  if (features?.value?.payments !== true) return json({ error: 'payments disabled' }, 503);
 
   const raw = await req.text();
   const valid = await verifySignature(raw, req.headers.get('x-signature'), secret);
