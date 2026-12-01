@@ -56,6 +56,10 @@ export function HomePage() {
             <CardCanvas card={today} lang={lang} eager size={720} alt={`${text.title} — ${text.body}`} />
           </Link>
           <div className="grid grid-cols-2 gap-3">
+            <div className="col-span-2 space-y-1">
+              <p className="text-[22px] font-bold text-sun-dark">{new Date().toLocaleDateString(lang, { month: 'long', day: 'numeric', weekday: 'long' })}</p>
+              <p className="text-lg">{t.today.lead}</p>
+            </div>
             <Link to={path(`card/${today.id}/`)} className="col-span-2 flex min-h-[68px] items-center justify-center rounded-2xl bg-free text-btn font-bold text-white hover:bg-free-dark">
               📤 {t.today.send}
             </Link>
@@ -92,7 +96,7 @@ export function HomePage() {
 
       <section aria-labelledby="cat-title">
         <h2 id="cat-title" className="mb-4 text-[28px] font-bold">{t.categories.title}</h2>
-        <ul className="grid grid-cols-3 gap-3 sm:grid-cols-5" role="list">
+        <ul className="grid grid-cols-3 gap-3 sm:grid-cols-4 lg:grid-cols-6" role="list">
           {CATEGORIES.map((c) => (
             <li key={c.id}>
               <Link to={path(`${c.id}/`)} className="flex min-h-[104px] flex-col items-center justify-center gap-1 rounded-2xl bg-white p-2 text-center shadow-card hover:bg-sun-light">

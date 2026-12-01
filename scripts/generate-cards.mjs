@@ -212,7 +212,7 @@ const PALETTES = {
   watercolor: [['#FDF2E9', '#F8C8A8', '#A8D8EA'], ['#F4F1FF', '#C7B8F5', '#F9C6D3'], ['#EFFAF4', '#A8E6CF', '#FFD3B6']],
   sea: [['#D8F1FF', '#7FC8F8', '#2E86C1']],
   leaves: [['#FFF4E0', '#F2A65A', '#C0392B'], ['#EAF7E5', '#8BC34A', '#4C8C2B']],
-  simple: [['#FFFCF5', '#E9A23B', '#B9761A'], ['#F7F7F7', '#9AA5B1', '#3E4C59']],
+  simple: [['#FFFCF5', '#E9A23B', '#B9761A'], ['#FFF8F0', '#D8B48A', '#8B5E3C']],
   hearts: [['#FFE8EE', '#FF8FAB', '#E63E6D']],
   golden: [['#FFF6DC', '#F2C14E', '#B8860B'], ['#2B2116', '#E9A23B', '#FFD27A']],
   animal: [['#FFF5E6', '#F4B183', '#8B5E3C'], ['#EAF6FF', '#9CC9EE', '#5B4636']],

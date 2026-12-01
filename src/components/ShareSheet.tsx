@@ -40,7 +40,7 @@ export function ShareSheet({ card, edits }: { card: GreetingCard; edits: CardEdi
           {busy === 'device' ? t.share.preparing : t.today.send}
         </button>
       )}
-      <ul className="grid grid-cols-3 gap-3 sm:grid-cols-5" role="list">
+      <ul className="grid grid-cols-3 gap-3 sm:grid-cols-4 md:grid-cols-3 lg:grid-cols-4" role="list">
         {order.filter((c) => !(fileShare && c === 'device')).map((ch) => {
           const st = CHANNEL_STYLE[ch];
           return (
@@ -55,7 +55,7 @@ export function ShareSheet({ card, edits }: { card: GreetingCard; edits: CardEdi
                 <span aria-hidden="true" className="flex h-12 w-12 items-center justify-center rounded-full text-[24px] font-black" style={{ background: st.bg, color: st.fg }}>
                   {busy === ch ? '…' : st.glyph}
                 </span>
-                <span className="leading-tight text-center">{t.share[ch]}</span>
+                <span className="whitespace-nowrap text-center leading-tight">{t.share[ch]}</span>
               </button>
             </li>
           );

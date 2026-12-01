@@ -33,6 +33,12 @@ function Header() {
     <header className="sticky top-0 z-40 border-b border-sun-light bg-cream/95 backdrop-blur">
       <div className="mx-auto flex max-w-5xl items-center justify-between gap-2 px-4 py-2">
         <Link to={path()} aria-label="HelloCard365 home" className="min-h-touch flex items-center"><Logo compact /></Link>
+        <nav aria-label="main" className="hidden items-center gap-1 lg:flex">
+          {[['', t.nav.home], ['cards/', t.nav.all], ['favorites/', t.nav.favorites], ['guide/', t.nav.guide]].map(([to, l]) => (
+            <NavLink key={to} to={path(to)} end={to === ''}
+              className={({ isActive }) => `flex min-h-touch items-center rounded-xl px-3 text-lg font-semibold ${isActive ? 'bg-sun-light text-sun-dark' : 'hover:bg-white'}`}>{l}</NavLink>
+          ))}
+        </nav>
         <div className="flex items-center gap-2">
           <label className="sr-only" htmlFor="lang-select">{t.nav.language}</label>
           <select id="lang-select" value={lang} onChange={(e) => switchLang(e.target.value)}
@@ -85,7 +91,7 @@ function BottomNav() {
     { to: path('my/'), label: t.nav.my, icon: '👤' },
   ];
   return (
-    <nav aria-label="bottom" className="fixed inset-x-0 bottom-0 z-40 border-t border-sun-light bg-white pb-[env(safe-area-inset-bottom)]">
+    <nav aria-label="bottom" className="fixed inset-x-0 bottom-0 z-40 border-t border-sun-light bg-white pb-[env(safe-area-inset-bottom)] lg:hidden">
       <ul className="mx-auto grid max-w-5xl grid-cols-4">
         {items.map((it) => (
           <li key={it.to}>
@@ -108,7 +114,7 @@ function Footer() {
     ['terms/', t.footer.terms], ['copyright/', t.footer.copyright],
   ];
   return (
-    <footer className="mt-12 border-t border-sun-light bg-sun-light/40 pb-28 pt-8">
+    <footer className="mt-12 border-t border-sun-light bg-sun-light/40 pb-28 pt-8 lg:pb-10">
       <div className="mx-auto max-w-5xl space-y-4 px-4">
         <AdSlot slot="footer" className="mt-0" />
         <Logo />

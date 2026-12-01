@@ -383,11 +383,21 @@ export function drawArt(ctx: Ctx, theme: ArtTheme, palette: string[], seed: numb
         const x = r() * S, y = r() * S, rad = 120 + r() * 260;
         const g = ctx.createRadialGradient(x, y, 0, x, y, rad);
         const col = i % 2 ? c2 : c3;
-        g.addColorStop(0, alpha(col, 0.35));
+        g.addColorStop(0, alpha(col, 0.5));
         g.addColorStop(1, alpha(col, 0));
         ctx.fillStyle = g;
         ctx.fillRect(x - rad, y - rad, rad * 2, rad * 2);
       }
+      // painted leaves & petals along the edges so the card never looks empty
+      for (let i = 0; i < 14; i++) {
+        const side = i % 4;
+        const t = r() * S;
+        const x = side === 0 ? t : side === 1 ? S - r() * 160 : side === 2 ? t : r() * 160;
+        const y = side === 0 ? r() * 160 : side === 1 ? t : side === 2 ? S - r() * 160 : t;
+        if (i % 3 === 0) flower(ctx, x, y, 50 + r() * 40, alpha(c3, 0.8), alpha('#FFFFFF', 0.9), r() * 3, 5);
+        else leafShape(ctx, x, y, 36 + r() * 30, r() * 6, alpha(i % 2 ? c2 : '#7FB77E', 0.75));
+      }
+      for (let i = 0; i < 10; i++) sparkle(ctx, r() * S, r() * S, 8 + r() * 12, alpha('#FFFFFF', 0.85));
       break;
     }
     case 'sea': {
@@ -420,8 +430,15 @@ export function drawArt(ctx: Ctx, theme: ArtTheme, palette: string[], seed: numb
       break;
     }
     case 'simple': {
-      ctx.fillStyle = c1;
-      ctx.fillRect(0, 0, S, S);
+      vGrad(ctx, [c1, '#FFFFFF', alpha(c2, 0.15)]);
+      // soft corner bouquets so the elegant frame doesn't look empty
+      for (const [cx, cy] of [[110, 110], [S - 110, S - 110]] as const) {
+        for (let i = 0; i < 5; i++) {
+          const a = r() * Math.PI * 2, d = r() * 70;
+          leafShape(ctx, cx + Math.cos(a) * (d + 40), cy + Math.sin(a) * (d + 40), 30, r() * 6, alpha('#7FB77E', 0.6));
+          flower(ctx, cx + Math.cos(a) * d, cy + Math.sin(a) * d, 30 + r() * 18, alpha(c2, 0.55), c3, r() * 3, 6);
+        }
+      }
       ctx.strokeStyle = c2;
       ctx.lineWidth = 6;
       ctx.strokeRect(60, 60, S - 120, S - 120);

@@ -4,7 +4,7 @@ insert into public.categories (id, icon, sort_order, names, seo) values ('good-m
   on conflict (id) do update set icon = excluded.icon, sort_order = excluded.sort_order, names = excluded.names, seo = excluded.seo;
 insert into public.categories (id, icon, sort_order, names, seo) values ('good-day', '☀️', 2, '{"ko":"좋은 하루","en":"Good Day"}'::jsonb, '{"ko":{"title":"좋은 하루 인사 · 무료 좋은 하루 이미지","description":"좋은 하루 되세요! 가족과 친구에게 보내는 무료 좋은 하루 인사 이미지와 인사말."},"en":{"title":"Have a Good Day Images — Free Daily Wishes","description":"Free \"have a good day\" cards and daily wishes to share in one tap."}}'::jsonb)
   on conflict (id) do update set icon = excluded.icon, sort_order = excluded.sort_order, names = excluded.names, seo = excluded.seo;
-insert into public.categories (id, icon, sort_order, names, seo) values ('health', '💪', 3, '{"ko":"건강 기원","en":"Health"}'::jsonb, '{"ko":{"title":"건강 인사말 · 건강 기원 인사카드","description":"부모님과 지인께 보내는 따뜻한 건강 인사말과 건강 기원 이미지 무료 모음."},"en":{"title":"Stay Healthy Wishes — Health Greeting Cards","description":"Free get-well and stay-healthy greeting cards to share with family and friends."}}'::jsonb)
+insert into public.categories (id, icon, sort_order, names, seo) values ('health', '🌿', 3, '{"ko":"건강 기원","en":"Health"}'::jsonb, '{"ko":{"title":"건강 인사말 · 건강 기원 인사카드","description":"부모님과 지인께 보내는 따뜻한 건강 인사말과 건강 기원 이미지 무료 모음."},"en":{"title":"Stay Healthy Wishes — Health Greeting Cards","description":"Free get-well and stay-healthy greeting cards to share with family and friends."}}'::jsonb)
   on conflict (id) do update set icon = excluded.icon, sort_order = excluded.sort_order, names = excluded.names, seo = excluded.seo;
 insert into public.categories (id, icon, sort_order, names, seo) values ('happiness', '😊', 4, '{"ko":"행복 기원","en":"Happiness"}'::jsonb, '{"ko":{"title":"행복 인사말 · 행복한 하루 인사 이미지","description":"행복한 하루를 기원하는 인사말과 이미지를 무료로 보내 보세요."},"en":{"title":"Happy Day Images — Happiness Greeting Cards","description":"Free happy day images and wishes to brighten someone''s day."}}'::jsonb)
   on conflict (id) do update set icon = excluded.icon, sort_order = excluded.sort_order, names = excluded.names, seo = excluded.seo;
@@ -16,7 +16,7 @@ insert into public.categories (id, icon, sort_order, names, seo) values ('love',
   on conflict (id) do update set icon = excluded.icon, sort_order = excluded.sort_order, names = excluded.names, seo = excluded.seo;
 insert into public.categories (id, icon, sort_order, names, seo) values ('friendship', '🤝', 8, '{"ko":"우정","en":"Friendship"}'::jsonb, '{"ko":{"title":"우정 인사말 · 친구에게 보내는 인사카드","description":"친구에게 보내는 무료 우정 인사카드와 고마워 친구 이미지."},"en":{"title":"Friendship Cards — Free Messages for Friends","description":"Free friendship greeting cards to thank and cheer your friends."}}'::jsonb)
   on conflict (id) do update set icon = excluded.icon, sort_order = excluded.sort_order, names = excluded.names, seo = excluded.seo;
-insert into public.categories (id, icon, sort_order, names, seo) values ('cheer', '💪', 9, '{"ko":"응원","en":"Cheer Up"}'::jsonb, '{"ko":{"title":"응원 메시지 · 힘내세요 이미지 무료","description":"힘내세요! 응원과 격려를 전하는 무료 인사카드."},"en":{"title":"Cheer Up Cards — Free Encouragement Messages","description":"Free you-can-do-it and encouragement cards."}}'::jsonb)
+insert into public.categories (id, icon, sort_order, names, seo) values ('cheer', '📣', 9, '{"ko":"응원","en":"Cheer Up"}'::jsonb, '{"ko":{"title":"응원 메시지 · 힘내세요 이미지 무료","description":"힘내세요! 응원과 격려를 전하는 무료 인사카드."},"en":{"title":"Cheer Up Cards — Free Encouragement Messages","description":"Free you-can-do-it and encouragement cards."}}'::jsonb)
   on conflict (id) do update set icon = excluded.icon, sort_order = excluded.sort_order, names = excluded.names, seo = excluded.seo;
 insert into public.categories (id, icon, sort_order, names, seo) values ('comfort', '🤗', 10, '{"ko":"위로","en":"Comfort"}'::jsonb, '{"ko":{"title":"위로의 말 · 위로 인사카드","description":"힘든 분께 따뜻한 위로를 전하는 무료 인사카드."},"en":{"title":"Comfort & Sympathy Cards — Free Messages","description":"Free thinking-of-you and comfort cards for hard days."}}'::jsonb)
   on conflict (id) do update set icon = excluded.icon, sort_order = excluded.sort_order, names = excluded.names, seo = excluded.seo;
@@ -385,7 +385,7 @@ insert into public.card_translations (card_id, language, title, body) values ('h
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
   values ('health-009', 'background', null, 'procedural:sunrise', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('health-010', 'health', '{"theme":"simple","palette":["#F7F7F7","#9AA5B1","#3E4C59"],"seed":316760}'::jsonb, '{"font":"jua","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"bottom","panel":true}'::jsonb, false, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('health-010', 'health', '{"theme":"simple","palette":["#FFF8F0","#D8B48A","#8B5E3C"],"seed":316760}'::jsonb, '{"font":"jua","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"bottom","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('health-010', 'ko', '무병장수하세요', '오래오래 건강하게 함께해요.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
@@ -538,7 +538,7 @@ insert into public.card_translations (card_id, language, title, body) values ('t
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
   values ('thanks-001', 'background', null, 'procedural:flowers', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('thanks-002', 'thanks', '{"theme":"simple","palette":["#F7F7F7","#9AA5B1","#3E4C59"],"seed":451383}'::jsonb, '{"font":"nanum-pen","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"bottom","panel":true}'::jsonb, true, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('thanks-002', 'thanks', '{"theme":"simple","palette":["#FFF8F0","#D8B48A","#8B5E3C"],"seed":451383}'::jsonb, '{"font":"nanum-pen","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"bottom","panel":true}'::jsonb, true, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('thanks-002', 'ko', '고맙습니다', '당신 덕분에 오늘도 행복합니다.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
@@ -574,7 +574,7 @@ insert into public.card_translations (card_id, language, title, body) values ('t
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
   values ('thanks-005', 'background', null, 'procedural:flowers', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('thanks-006', 'thanks', '{"theme":"simple","palette":["#F7F7F7","#9AA5B1","#3E4C59"],"seed":483059}'::jsonb, '{"font":"noto-serif","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('thanks-006', 'thanks', '{"theme":"simple","palette":["#FFF8F0","#D8B48A","#8B5E3C"],"seed":483059}'::jsonb, '{"font":"noto-serif","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('thanks-006', 'ko', '감사합니다', '오늘 하루도 감사한 일들로 가득하길.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
@@ -610,7 +610,7 @@ insert into public.card_translations (card_id, language, title, body) values ('t
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
   values ('thanks-009', 'background', null, 'procedural:flowers', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('thanks-010', 'thanks', '{"theme":"simple","palette":["#F7F7F7","#9AA5B1","#3E4C59"],"seed":514735}'::jsonb, '{"font":"jua","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"top","panel":true}'::jsonb, false, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('thanks-010', 'thanks', '{"theme":"simple","palette":["#FFF8F0","#D8B48A","#8B5E3C"],"seed":514735}'::jsonb, '{"font":"jua","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"top","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('thanks-010', 'ko', '감사한 하루', '감사하는 마음이 행복을 부릅니다.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;

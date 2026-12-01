@@ -133,6 +133,8 @@ test('senior readability: body ≥18px and primary buttons ≥48px tall', async 
   const heights = await page.locator('main a, main button').evaluateAll((els) =>
     els.filter((e) => (e as HTMLElement).offsetParent).map((e) => e.getBoundingClientRect().height));
   expect(Math.min(...heights)).toBeGreaterThanOrEqual(44);
-  const nav = await page.locator('nav[aria-label=bottom] a').first().boundingBox();
+  // Phones/tablets use the bottom bar; wide desktops use header links instead.
+  const bottom = page.locator('nav[aria-label=bottom] a').first();
+  const nav = (await bottom.isVisible()) ? await bottom.boundingBox() : await page.locator('nav[aria-label=main] a').first().boundingBox();
   expect(nav!.height).toBeGreaterThanOrEqual(48);
 });
