@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { font-size: 18px; -webkit-text-size-adjust: 100%; }
+  body { @apply bg-cream text-ink antialiased; font-family: 'Noto Sans KR', 'Noto Sans', system-ui, sans-serif; }
+  button, a, select, input, textarea { touch-action: manipulation; }
+  :focus-visible { outline: 3px solid #B9761A; outline-offset: 2px; }
+}
