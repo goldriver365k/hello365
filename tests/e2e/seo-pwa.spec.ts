@@ -1,0 +1,27 @@
+import { expect, test } from '@playwright/test';
+
+test('pre-rendered category HTML is readable without JavaScript', async ({ request }) => {
+  const html = await (await request.get('/ko/good-morning/')).text();
+  expect(html).toContain('<title>좋은 아침 인사 이미지');
+  expect(html).toContain('rel="canonical" href="https://hellocard365.com/ko/good-morning/"');
+  expect(html).toContain('hreflang="en" href="https://hellocard365.com/en/good-morning/"');
+  expect(html).toContain('application/ld+json');
+  expect(html).toContain('오늘도 건강하고 행복한 하루 보내세요.');
+});
+
+test('sitemap and robots', async ({ request }) => {
+  const sm = await (await request.get('/sitemap.xml')).text();
+  expect((sm.match(/<loc>/g) ?? []).length).toBe(236);
+  expect(sm).not.toContain('/admin');
+  const robots = await (await request.get('/robots.txt')).text();
+  expect(robots).toContain('Disallow: /admin');
+  expect(robots).toContain('Sitemap: https://hellocard365.com/sitemap.xml');
+});
+
+test('PWA manifest and service worker', async ({ page, request }) => {
+  const m = await (await request.get('/manifest.webmanifest')).json();
+  expect(m.name).toBe('HelloCard365');
+  expect(m.icons.length).toBeGreaterThanOrEqual(3);
+  await page.goto('/ko/');
+  await expect.poll(() => page.evaluate(async () => !!(await navigator.serviceWorker.getRegistration())), { timeout: 15_000 }).toBe(true);
+});

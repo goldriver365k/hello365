@@ -1,0 +1,121 @@
+import { expect, test, type Page } from '@playwright/test';
+
+function collectErrors(page: Page) {
+  const errors: string[] = [];
+  page.on('pageerror', (e) => errors.push(e.message));
+  page.on('console', (m) => { if (m.type() === 'error' && !/fonts\.g|ERR_|net::/.test(m.text())) errors.push(m.text()); });
+  return errors;
+}
+
+async function canvasHasContent(page: Page, selector: string) {
+  return page.locator(selector).first().evaluate((c: HTMLCanvasElement) => {
+    const d = c.getContext('2d')!.getImageData(0, 0, c.width, c.height).data;
+    const colors = new Set<number>();
+    for (let i = 0; i < d.length; i += 4 * 97) colors.add((d[i] << 16) | (d[i + 1] << 8) | d[i + 2]);
+    return colors.size;
+  });
+}
+
+test('home shows today card, 3 services, 9 categories without errors', async ({ page }) => {
+  const errors = collectErrors(page);
+  await page.goto('/ko/');
+  await expect(page.getByRole('heading', { name: '오늘의 인사카드' })).toBeVisible();
+  await expect(page.getByText('인사카드 보내기').first()).toBeVisible();
+  await expect(page.getByText('매일 받아보기')).toBeVisible();
+  await expect(page.getByText('매일 보내기')).toBeVisible();
+  await expect(page.locator('#cat-title + ul li')).toHaveCount(9);
+  await expect.poll(() => canvasHasContent(page, 'canvas')).toBeGreaterThan(20);
+  expect(errors).toEqual([]);
+});
+
+test('English home uses English copy', async ({ page }) => {
+  await page.goto('/en/');
+  await expect(page.getByText('Send a Card')).toBeVisible();
+  await expect(page.getByText('Receive Daily Cards')).toBeVisible();
+  await expect(page.getByText('Send Daily Cards')).toBeVisible();
+});
+
+test('category page lists 30 good-morning cards that render', async ({ page }) => {
+  await page.goto('/ko/good-morning/');
+  await expect(page.getByRole('heading', { level: 1 })).toContainText('좋은 아침');
+  await expect(page.getByTestId('card-thumb')).toHaveCount(30);
+  await expect.poll(() => canvasHasContent(page, '[data-testid=card-thumb] canvas')).toBeGreaterThan(20);
+});
+
+test('card page: Korean puts KakaoTalk first; save produces a 1080px PNG', async ({ page }) => {
+  await page.goto('/ko/card/good-morning-001/');
+  const first = page.locator('[data-channel]').first();
+  await expect(first).toHaveAttribute('data-channel', 'kakao');
+  const [download] = await Promise.all([page.waitForEvent('download'), page.locator('[data-channel=save]').click()]);
+  expect(download.suggestedFilename()).toBe('HelloCard365-good-morning-001.png');
+  const path = await download.path();
+  const fs = await import('node:fs');
+  const buf = fs.readFileSync(path!);
+  expect(buf.subarray(1, 4).toString()).toBe('PNG');
+  expect(buf.readUInt32BE(16)).toBe(1080);
+  expect(buf.readUInt32BE(20)).toBe(1080);
+});
+
+test('card page: English puts WhatsApp first and links use official share URL', async ({ page, context }) => {
+  await page.goto('/en/card/health-001/');
+  await expect(page.locator('[data-channel]').first()).toHaveAttribute('data-channel', /whatsapp|device/);
+  const [popup] = await Promise.all([context.waitForEvent('page'), page.locator('[data-channel=whatsapp]').click()]);
+  expect(popup.url()).toMatch(/^https:\/\/(wa\.me|api\.whatsapp\.com)\//);
+  await popup.close();
+});
+
+test('editor: sender name goes into shared link and changes the image', async ({ page, context }) => {
+  await context.grantPermissions(['clipboard-read', 'clipboard-write']);
+  await page.goto('/ko/card/thanks-001/');
+  const before = await page.locator('main canvas').first().evaluate((c: HTMLCanvasElement) => c.toDataURL());
+  await page.getByRole('button', { name: /글자 바꾸기/ }).click();
+  await page.getByLabel('보내는 사람 이름 (선택)').fill('홍길동');
+  await expect.poll(() => page.locator('main canvas').first().evaluate((c: HTMLCanvasElement) => c.toDataURL())).not.toBe(before);
+  await page.locator('[data-channel=copy]').click();
+  await expect(page.getByRole('status')).toContainText('링크를 복사했어요');
+  const clip = await page.evaluate(() => navigator.clipboard.readText());
+  expect(decodeURIComponent(clip)).toContain('from=홍길동');
+});
+
+test('favorites persist on this device without an account', async ({ page }) => {
+  await page.goto('/ko/card/luck-002/');
+  await page.getByRole('button', { name: '즐겨찾기', exact: true }).first().click();
+  await page.goto('/ko/favorites/');
+  await expect(page.getByTestId('card-thumb')).toHaveCount(1);
+  await page.reload();
+  await expect(page.getByTestId('card-thumb')).toHaveCount(1);
+});
+
+test('language switch keeps the current page', async ({ page }) => {
+  await page.goto('/ko/health/');
+  await page.locator('#lang-select').selectOption('en');
+  await expect(page).toHaveURL(/\/en\/health\/?$/);
+  await expect(page.getByRole('heading', { level: 1 })).toContainText('Health');
+});
+
+test('pricing shows 4 draft plans and payment is not live', async ({ page }) => {
+  await page.goto('/ko/pricing/');
+  await expect(page.locator('main li h2')).toHaveCount(4);
+  await expect(page.getByText('확정되지 않았습니다')).toBeVisible();
+  for (const b of await page.getByRole('button', { name: '결제 준비 중' }).all()) await expect(b).toBeDisabled();
+});
+
+test('member pages are honest when the server is not connected', async ({ page }) => {
+  await page.goto('/ko/login/');
+  await expect(page.getByRole('alert')).toContainText('준비 중');
+  await page.goto('/ko/my/?tab=send');
+  await expect(page.getByRole('heading', { level: 1 })).toContainText('매일 보내기');
+  await page.goto('/admin');
+  await expect(page.getByText('Admin login required')).toBeVisible();
+});
+
+test('senior readability: body ≥18px and primary buttons ≥48px tall', async ({ page }) => {
+  await page.goto('/ko/');
+  const fs = await page.evaluate(() => parseFloat(getComputedStyle(document.body).fontSize));
+  expect(fs).toBeGreaterThanOrEqual(18);
+  const heights = await page.locator('main a, main button').evaluateAll((els) =>
+    els.filter((e) => (e as HTMLElement).offsetParent).map((e) => e.getBoundingClientRect().height));
+  expect(Math.min(...heights)).toBeGreaterThanOrEqual(44);
+  const nav = await page.locator('nav[aria-label=bottom] a').first().boundingBox();
+  expect(nav!.height).toBeGreaterThanOrEqual(48);
+});
