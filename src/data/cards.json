@@ -1,0 +1,3912 @@
+[
+ {
+  "id": "good-morning-001",
+  "category": "good-morning",
+  "art": {
+   "theme": "sunrise",
+   "palette": [
+    "#FFB36B",
+    "#FFDCA8",
+    "#FF7E5F"
+   ],
+   "seed": 7919
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "좋은 아침입니다",
+    "body": "오늘도 건강하고 행복한 하루 보내세요."
+   },
+   "en": {
+    "title": "Good Morning!",
+    "body": "Wishing you a beautiful and happy day."
+   }
+  },
+  "layout": {
+   "font": "noto-serif",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": true,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "good-morning-002",
+  "category": "good-morning",
+  "art": {
+   "theme": "coffee",
+   "palette": [
+    "#FBEBD9",
+    "#D9A97A",
+    "#6E4127"
+   ],
+   "seed": 15838
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "상쾌한 아침이에요",
+    "body": "맑은 공기처럼 기분 좋은 하루 되세요."
+   },
+   "en": {
+    "title": "Fresh Morning!",
+    "body": "May your day feel as fresh as the morning air."
+   }
+  },
+  "layout": {
+   "font": "nanum-pen",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": true,
+  "createdAt": "2026-12-03",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "good-morning-003",
+  "category": "good-morning",
+  "art": {
+   "theme": "flowers",
+   "palette": [
+    "#EEE6FF",
+    "#B79CFF",
+    "#F6A6C9"
+   ],
+   "seed": 23757
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "좋은 아침",
+    "body": "당신의 하루에 따뜻한 햇살이 가득하길 바랍니다."
+   },
+   "en": {
+    "title": "Good Morning",
+    "body": "May warm sunshine fill your whole day."
+   }
+  },
+  "layout": {
+   "font": "noto-sans",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "top",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-04",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "good-morning-004",
+  "category": "good-morning",
+  "art": {
+   "theme": "nature",
+   "palette": [
+    "#D7ECFF",
+    "#8FC1E8",
+    "#4E8C5E"
+   ],
+   "seed": 31676
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "안녕하세요, 좋은 아침!",
+    "body": "웃음이 끊이지 않는 하루 되세요."
+   },
+   "en": {
+    "title": "Hello, Good Morning!",
+    "body": "Have a day full of smiles."
+   }
+  },
+  "layout": {
+   "font": "gowun",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-05",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "good-morning-005",
+  "category": "good-morning",
+  "art": {
+   "theme": "watercolor",
+   "palette": [
+    "#F4F1FF",
+    "#C7B8F5",
+    "#F9C6D3"
+   ],
+   "seed": 39595
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "오늘도 반가운 아침",
+    "body": "소중한 당신께 따뜻한 인사를 전합니다."
+   },
+   "en": {
+    "title": "A Lovely Morning",
+    "body": "Sending warm greetings to someone special."
+   }
+  },
+  "layout": {
+   "font": "jua",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-06",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "good-morning-006",
+  "category": "good-morning",
+  "art": {
+   "theme": "sea",
+   "palette": [
+    "#D8F1FF",
+    "#7FC8F8",
+    "#2E86C1"
+   ],
+   "seed": 47514
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "기분 좋은 아침입니다",
+    "body": "좋은 일만 가득한 하루 되세요."
+   },
+   "en": {
+    "title": "Happy Morning!",
+    "body": "Wishing you nothing but good things today."
+   }
+  },
+  "layout": {
+   "font": "noto-serif",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "top",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-07",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "good-morning-007",
+  "category": "good-morning",
+  "art": {
+   "theme": "sunrise",
+   "palette": [
+    "#FFB36B",
+    "#FFDCA8",
+    "#FF7E5F"
+   ],
+   "seed": 55433
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "좋은 아침이에요",
+    "body": "커피 한 잔의 여유와 함께 힘찬 하루 시작하세요."
+   },
+   "en": {
+    "title": "Good Morning",
+    "body": "Enjoy your coffee and start the day with energy."
+   }
+  },
+  "layout": {
+   "font": "nanum-pen",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-08",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "good-morning-008",
+  "category": "good-morning",
+  "art": {
+   "theme": "coffee",
+   "palette": [
+    "#FBEBD9",
+    "#D9A97A",
+    "#6E4127"
+   ],
+   "seed": 63352
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "햇살 좋은 아침",
+    "body": "오늘 하루도 평안하고 즐겁게 보내세요."
+   },
+   "en": {
+    "title": "Sunny Morning",
+    "body": "Have a peaceful and joyful day."
+   }
+  },
+  "layout": {
+   "font": "noto-sans",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-09",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "good-morning-009",
+  "category": "good-morning",
+  "art": {
+   "theme": "flowers",
+   "palette": [
+    "#EEE6FF",
+    "#B79CFF",
+    "#F6A6C9"
+   ],
+   "seed": 71271
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "좋은 아침입니다",
+    "body": "당신의 미소가 오늘을 더 빛나게 합니다."
+   },
+   "en": {
+    "title": "Good Morning!",
+    "body": "Your smile makes today brighter."
+   }
+  },
+  "layout": {
+   "font": "gowun",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "top",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-10",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "good-morning-010",
+  "category": "good-morning",
+  "art": {
+   "theme": "nature",
+   "palette": [
+    "#D7ECFF",
+    "#8FC1E8",
+    "#4E8C5E"
+   ],
+   "seed": 79190
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "새로운 하루의 시작",
+    "body": "오늘도 멋진 하루가 기다리고 있어요."
+   },
+   "en": {
+    "title": "A New Day Begins",
+    "body": "A wonderful day is waiting for you."
+   }
+  },
+  "layout": {
+   "font": "jua",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-11",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "good-morning-011",
+  "category": "good-morning",
+  "art": {
+   "theme": "watercolor",
+   "palette": [
+    "#F4F1FF",
+    "#C7B8F5",
+    "#F9C6D3"
+   ],
+   "seed": 87109
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "좋은 아침",
+    "body": "건강 챙기시고 행복한 하루 보내세요."
+   },
+   "en": {
+    "title": "Good Morning",
+    "body": "Take care of yourself and have a happy day."
+   }
+  },
+  "layout": {
+   "font": "noto-serif",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-12",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "good-morning-012",
+  "category": "good-morning",
+  "art": {
+   "theme": "sea",
+   "palette": [
+    "#D8F1FF",
+    "#7FC8F8",
+    "#2E86C1"
+   ],
+   "seed": 95028
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "상쾌한 하루 되세요",
+    "body": "오늘 아침도 당신을 응원합니다."
+   },
+   "en": {
+    "title": "Have a Fresh Day",
+    "body": "Cheering for you this morning."
+   }
+  },
+  "layout": {
+   "font": "nanum-pen",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "top",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-13",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "good-morning-013",
+  "category": "good-morning",
+  "art": {
+   "theme": "sunrise",
+   "palette": [
+    "#FFB36B",
+    "#FFDCA8",
+    "#FF7E5F"
+   ],
+   "seed": 102947
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "좋은 아침입니다",
+    "body": "마음까지 따뜻해지는 하루 되세요."
+   },
+   "en": {
+    "title": "Good Morning!",
+    "body": "May your heart feel warm all day long."
+   }
+  },
+  "layout": {
+   "font": "noto-sans",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-14",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "good-morning-014",
+  "category": "good-morning",
+  "art": {
+   "theme": "coffee",
+   "palette": [
+    "#FBEBD9",
+    "#D9A97A",
+    "#6E4127"
+   ],
+   "seed": 110866
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "아침 인사 드립니다",
+    "body": "오늘도 감사한 마음으로 시작해요."
+   },
+   "en": {
+    "title": "Morning Greetings",
+    "body": "Let us begin today with a grateful heart."
+   }
+  },
+  "layout": {
+   "font": "gowun",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-15",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "good-morning-015",
+  "category": "good-morning",
+  "art": {
+   "theme": "flowers",
+   "palette": [
+    "#EEE6FF",
+    "#B79CFF",
+    "#F6A6C9"
+   ],
+   "seed": 118785
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "좋은 아침이에요",
+    "body": "작은 행복들이 모여 큰 기쁨이 되는 하루 되세요."
+   },
+   "en": {
+    "title": "Good Morning",
+    "body": "May small joys add up to great happiness today."
+   }
+  },
+  "layout": {
+   "font": "jua",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "top",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-16",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "good-morning-016",
+  "category": "good-morning",
+  "art": {
+   "theme": "nature",
+   "palette": [
+    "#D7ECFF",
+    "#8FC1E8",
+    "#4E8C5E"
+   ],
+   "seed": 126704
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "활기찬 아침",
+    "body": "힘차게 웃으며 오늘을 맞이해요."
+   },
+   "en": {
+    "title": "An Energetic Morning",
+    "body": "Greet the day with a big smile."
+   }
+  },
+  "layout": {
+   "font": "noto-serif",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-17",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "good-morning-017",
+  "category": "good-morning",
+  "art": {
+   "theme": "watercolor",
+   "palette": [
+    "#F4F1FF",
+    "#C7B8F5",
+    "#F9C6D3"
+   ],
+   "seed": 134623
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "좋은 아침입니다",
+    "body": "오늘 하루도 무탈하시길 바랍니다."
+   },
+   "en": {
+    "title": "Good Morning!",
+    "body": "Wishing you a safe and smooth day."
+   }
+  },
+  "layout": {
+   "font": "nanum-pen",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-18",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "good-morning-018",
+  "category": "good-morning",
+  "art": {
+   "theme": "sea",
+   "palette": [
+    "#D8F1FF",
+    "#7FC8F8",
+    "#2E86C1"
+   ],
+   "seed": 142542
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "반가운 아침 인사",
+    "body": "보고 싶은 마음 담아 인사 전합니다."
+   },
+   "en": {
+    "title": "Morning Hello",
+    "body": "Sending this greeting with warm thoughts of you."
+   }
+  },
+  "layout": {
+   "font": "noto-sans",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "top",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-19",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "good-morning-019",
+  "category": "good-morning",
+  "art": {
+   "theme": "sunrise",
+   "palette": [
+    "#FFB36B",
+    "#FFDCA8",
+    "#FF7E5F"
+   ],
+   "seed": 150461
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "좋은 아침",
+    "body": "꽃처럼 활짝 피어나는 하루 되세요."
+   },
+   "en": {
+    "title": "Good Morning",
+    "body": "May your day bloom like a flower."
+   }
+  },
+  "layout": {
+   "font": "gowun",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-20",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "good-morning-020",
+  "category": "good-morning",
+  "art": {
+   "theme": "coffee",
+   "palette": [
+    "#FBEBD9",
+    "#D9A97A",
+    "#6E4127"
+   ],
+   "seed": 158380
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "맑은 아침입니다",
+    "body": "가벼운 발걸음으로 즐거운 하루 보내세요."
+   },
+   "en": {
+    "title": "A Clear Morning",
+    "body": "Step lightly into a joyful day."
+   }
+  },
+  "layout": {
+   "font": "jua",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-21",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "good-morning-021",
+  "category": "good-morning",
+  "art": {
+   "theme": "flowers",
+   "palette": [
+    "#EEE6FF",
+    "#B79CFF",
+    "#F6A6C9"
+   ],
+   "seed": 166299
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "좋은 아침이에요",
+    "body": "오늘도 당신이 있어 참 좋습니다."
+   },
+   "en": {
+    "title": "Good Morning",
+    "body": "I am so glad to have you in my life."
+   }
+  },
+  "layout": {
+   "font": "noto-serif",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "top",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-22",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "good-morning-022",
+  "category": "good-morning",
+  "art": {
+   "theme": "nature",
+   "palette": [
+    "#D7ECFF",
+    "#8FC1E8",
+    "#4E8C5E"
+   ],
+   "seed": 174218
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "포근한 아침",
+    "body": "따뜻한 차 한 잔처럼 편안한 하루 되세요."
+   },
+   "en": {
+    "title": "A Cozy Morning",
+    "body": "Have a day as comforting as a warm cup of tea."
+   }
+  },
+  "layout": {
+   "font": "nanum-pen",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-23",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "good-morning-023",
+  "category": "good-morning",
+  "art": {
+   "theme": "watercolor",
+   "palette": [
+    "#F4F1FF",
+    "#C7B8F5",
+    "#F9C6D3"
+   ],
+   "seed": 182137
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "좋은 아침입니다",
+    "body": "건강과 행복이 늘 함께하길 바랍니다."
+   },
+   "en": {
+    "title": "Good Morning!",
+    "body": "May health and happiness always be with you."
+   }
+  },
+  "layout": {
+   "font": "noto-sans",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-24",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "good-morning-024",
+  "category": "good-morning",
+  "art": {
+   "theme": "sea",
+   "palette": [
+    "#D8F1FF",
+    "#7FC8F8",
+    "#2E86C1"
+   ],
+   "seed": 190056
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "힘내세요, 좋은 아침!",
+    "body": "오늘 하루도 잘 해내실 거예요."
+   },
+   "en": {
+    "title": "Good Morning, You Can Do It!",
+    "body": "You will do great today."
+   }
+  },
+  "layout": {
+   "font": "gowun",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "top",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-25",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "good-morning-025",
+  "category": "good-morning",
+  "art": {
+   "theme": "sunrise",
+   "palette": [
+    "#FFB36B",
+    "#FFDCA8",
+    "#FF7E5F"
+   ],
+   "seed": 197975
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "좋은 아침",
+    "body": "감사와 기쁨이 넘치는 하루 되세요."
+   },
+   "en": {
+    "title": "Good Morning",
+    "body": "Have a day overflowing with gratitude and joy."
+   }
+  },
+  "layout": {
+   "font": "jua",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-26",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "good-morning-026",
+  "category": "good-morning",
+  "art": {
+   "theme": "coffee",
+   "palette": [
+    "#FBEBD9",
+    "#D9A97A",
+    "#6E4127"
+   ],
+   "seed": 205894
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "산뜻한 아침",
+    "body": "좋은 사람들과 좋은 시간 보내세요."
+   },
+   "en": {
+    "title": "A Bright Morning",
+    "body": "Enjoy good times with good people."
+   }
+  },
+  "layout": {
+   "font": "noto-serif",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-27",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "good-morning-027",
+  "category": "good-morning",
+  "art": {
+   "theme": "flowers",
+   "palette": [
+    "#EEE6FF",
+    "#B79CFF",
+    "#F6A6C9"
+   ],
+   "seed": 213813
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "좋은 아침입니다",
+    "body": "오늘의 햇살이 당신을 환하게 비춰주길."
+   },
+   "en": {
+    "title": "Good Morning!",
+    "body": "May today's sunshine light up your way."
+   }
+  },
+  "layout": {
+   "font": "nanum-pen",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "top",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-28",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "good-morning-028",
+  "category": "good-morning",
+  "art": {
+   "theme": "nature",
+   "palette": [
+    "#D7ECFF",
+    "#8FC1E8",
+    "#4E8C5E"
+   ],
+   "seed": 221732
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "평안한 아침",
+    "body": "몸도 마음도 편안한 하루 되세요."
+   },
+   "en": {
+    "title": "A Peaceful Morning",
+    "body": "Wishing you peace of body and mind today."
+   }
+  },
+  "layout": {
+   "font": "noto-sans",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-01",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "good-morning-029",
+  "category": "good-morning",
+  "art": {
+   "theme": "watercolor",
+   "palette": [
+    "#F4F1FF",
+    "#C7B8F5",
+    "#F9C6D3"
+   ],
+   "seed": 229651
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "좋은 아침이에요",
+    "body": "행운이 함께하는 기분 좋은 하루 되세요."
+   },
+   "en": {
+    "title": "Good Morning",
+    "body": "Have a lucky and cheerful day."
+   }
+  },
+  "layout": {
+   "font": "gowun",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "good-morning-030",
+  "category": "good-morning",
+  "art": {
+   "theme": "sea",
+   "palette": [
+    "#D8F1FF",
+    "#7FC8F8",
+    "#2E86C1"
+   ],
+   "seed": 237570
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "오늘도 좋은 아침",
+    "body": "사랑하는 마음을 담아 인사합니다."
+   },
+   "en": {
+    "title": "Another Good Morning",
+    "body": "Greeting you with love today."
+   }
+  },
+  "layout": {
+   "font": "jua",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "top",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-03",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "health-001",
+  "category": "health",
+  "art": {
+   "theme": "nature",
+   "palette": [
+    "#CDEFD8",
+    "#7CC49A",
+    "#3E8E63"
+   ],
+   "seed": 245489
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "늘 건강하세요",
+    "body": "건강이 최고의 행복입니다."
+   },
+   "en": {
+    "title": "Stay Healthy",
+    "body": "Good health is the greatest happiness."
+   }
+  },
+  "layout": {
+   "font": "noto-serif",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": true,
+  "createdAt": "2026-12-04",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "health-002",
+  "category": "health",
+  "art": {
+   "theme": "leaves",
+   "palette": [
+    "#EAF7E5",
+    "#8BC34A",
+    "#4C8C2B"
+   ],
+   "seed": 253408
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "건강 기원",
+    "body": "오늘도 아프지 말고 건강하세요."
+   },
+   "en": {
+    "title": "Wishing You Health",
+    "body": "Stay well and healthy today."
+   }
+  },
+  "layout": {
+   "font": "nanum-pen",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": true,
+  "createdAt": "2026-12-05",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "health-003",
+  "category": "health",
+  "art": {
+   "theme": "watercolor",
+   "palette": [
+    "#EFFAF4",
+    "#A8E6CF",
+    "#FFD3B6"
+   ],
+   "seed": 261327
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "건강하게 지내세요",
+    "body": "몸도 마음도 튼튼한 하루 되세요."
+   },
+   "en": {
+    "title": "Be Well",
+    "body": "Strong in body, calm in mind."
+   }
+  },
+  "layout": {
+   "font": "noto-sans",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "top",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-06",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "health-004",
+  "category": "health",
+  "art": {
+   "theme": "sunrise",
+   "palette": [
+    "#FFB36B",
+    "#FFDCA8",
+    "#FF7E5F"
+   ],
+   "seed": 269246
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "건강이 제일이에요",
+    "body": "식사 잘 챙기시고 푹 쉬세요."
+   },
+   "en": {
+    "title": "Health Comes First",
+    "body": "Eat well and rest well."
+   }
+  },
+  "layout": {
+   "font": "gowun",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-07",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "health-005",
+  "category": "health",
+  "art": {
+   "theme": "simple",
+   "palette": [
+    "#FFFCF5",
+    "#E9A23B",
+    "#B9761A"
+   ],
+   "seed": 277165
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "건강을 빕니다",
+    "body": "언제나 활기차고 건강하시길."
+   },
+   "en": {
+    "title": "Wishing You Good Health",
+    "body": "May you always be lively and healthy."
+   }
+  },
+  "layout": {
+   "font": "jua",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-08",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "health-006",
+  "category": "health",
+  "art": {
+   "theme": "nature",
+   "palette": [
+    "#D7ECFF",
+    "#8FC1E8",
+    "#4E8C5E"
+   ],
+   "seed": 285084
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "오늘도 건강하게",
+    "body": "가벼운 산책으로 상쾌한 하루 보내세요."
+   },
+   "en": {
+    "title": "Healthy Today",
+    "body": "Enjoy a light walk and a refreshing day."
+   }
+  },
+  "layout": {
+   "font": "noto-serif",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "top",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-09",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "health-007",
+  "category": "health",
+  "art": {
+   "theme": "leaves",
+   "palette": [
+    "#FFF4E0",
+    "#F2A65A",
+    "#C0392B"
+   ],
+   "seed": 293003
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "건강하세요",
+    "body": "당신의 건강을 늘 기도합니다."
+   },
+   "en": {
+    "title": "Be Healthy",
+    "body": "Always praying for your good health."
+   }
+  },
+  "layout": {
+   "font": "nanum-pen",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-10",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "health-008",
+  "category": "health",
+  "art": {
+   "theme": "watercolor",
+   "palette": [
+    "#F4F1FF",
+    "#C7B8F5",
+    "#F9C6D3"
+   ],
+   "seed": 300922
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "환절기 건강 조심하세요",
+    "body": "따뜻하게 입고 감기 조심하세요."
+   },
+   "en": {
+    "title": "Take Care This Season",
+    "body": "Dress warmly and stay well."
+   }
+  },
+  "layout": {
+   "font": "noto-sans",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-11",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "health-009",
+  "category": "health",
+  "art": {
+   "theme": "sunrise",
+   "palette": [
+    "#FFC3A0",
+    "#FFAFBD",
+    "#FF8C6B"
+   ],
+   "seed": 308841
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "건강한 하루",
+    "body": "물 많이 드시고 건강 챙기세요."
+   },
+   "en": {
+    "title": "A Healthy Day",
+    "body": "Drink plenty of water and take care."
+   }
+  },
+  "layout": {
+   "font": "gowun",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "top",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-12",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "health-010",
+  "category": "health",
+  "art": {
+   "theme": "simple",
+   "palette": [
+    "#F7F7F7",
+    "#9AA5B1",
+    "#3E4C59"
+   ],
+   "seed": 316760
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "무병장수하세요",
+    "body": "오래오래 건강하게 함께해요."
+   },
+   "en": {
+    "title": "Long and Healthy Life",
+    "body": "Let us stay healthy together for many years."
+   }
+  },
+  "layout": {
+   "font": "jua",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-13",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "health-011",
+  "category": "health",
+  "art": {
+   "theme": "nature",
+   "palette": [
+    "#CDEFD8",
+    "#7CC49A",
+    "#3E8E63"
+   ],
+   "seed": 324679
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "건강 잘 챙기세요",
+    "body": "무리하지 마시고 편안한 하루 되세요."
+   },
+   "en": {
+    "title": "Take Good Care",
+    "body": "Do not overdo it — have a relaxing day."
+   }
+  },
+  "layout": {
+   "font": "noto-serif",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-14",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "health-012",
+  "category": "health",
+  "art": {
+   "theme": "leaves",
+   "palette": [
+    "#EAF7E5",
+    "#8BC34A",
+    "#4C8C2B"
+   ],
+   "seed": 332598
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "튼튼한 하루",
+    "body": "웃음이 최고의 보약입니다."
+   },
+   "en": {
+    "title": "A Strong Day",
+    "body": "Laughter is the best medicine."
+   }
+  },
+  "layout": {
+   "font": "nanum-pen",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "top",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-15",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "health-013",
+  "category": "health",
+  "art": {
+   "theme": "watercolor",
+   "palette": [
+    "#FDF2E9",
+    "#F8C8A8",
+    "#A8D8EA"
+   ],
+   "seed": 340517
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "건강을 기원합니다",
+    "body": "하루하루 더 건강해지시길."
+   },
+   "en": {
+    "title": "Wishing You Wellness",
+    "body": "May you grow healthier day by day."
+   }
+  },
+  "layout": {
+   "font": "noto-sans",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-16",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "health-014",
+  "category": "health",
+  "art": {
+   "theme": "sunrise",
+   "palette": [
+    "#F9D976",
+    "#F39F86",
+    "#E9A23B"
+   ],
+   "seed": 348436
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "몸 건강히 지내세요",
+    "body": "보고 싶은 마음 담아 건강을 빕니다."
+   },
+   "en": {
+    "title": "Stay Well",
+    "body": "Missing you and wishing you good health."
+   }
+  },
+  "layout": {
+   "font": "gowun",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-17",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "health-015",
+  "category": "health",
+  "art": {
+   "theme": "simple",
+   "palette": [
+    "#FFFCF5",
+    "#E9A23B",
+    "#B9761A"
+   ],
+   "seed": 356355
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "건강한 미소",
+    "body": "건강한 웃음이 가득한 하루 되세요."
+   },
+   "en": {
+    "title": "A Healthy Smile",
+    "body": "Have a day full of healthy laughter."
+   }
+  },
+  "layout": {
+   "font": "jua",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "top",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-18",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "happiness-001",
+  "category": "happiness",
+  "art": {
+   "theme": "flowers",
+   "palette": [
+    "#FFE4EC",
+    "#F7A8C0",
+    "#E85D8A"
+   ],
+   "seed": 364274
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "행복하세요",
+    "body": "오늘 하루 행복이 가득하길 바랍니다."
+   },
+   "en": {
+    "title": "Be Happy",
+    "body": "May your day be filled with happiness."
+   }
+  },
+  "layout": {
+   "font": "noto-serif",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": true,
+  "createdAt": "2026-12-19",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "happiness-002",
+  "category": "happiness",
+  "art": {
+   "theme": "hearts",
+   "palette": [
+    "#FFE8EE",
+    "#FF8FAB",
+    "#E63E6D"
+   ],
+   "seed": 372193
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "행복한 하루",
+    "body": "작은 일에도 웃을 수 있는 하루 되세요."
+   },
+   "en": {
+    "title": "A Happy Day",
+    "body": "Find reasons to smile in little things."
+   }
+  },
+  "layout": {
+   "font": "nanum-pen",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": true,
+  "createdAt": "2026-12-20",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "happiness-003",
+  "category": "happiness",
+  "art": {
+   "theme": "watercolor",
+   "palette": [
+    "#EFFAF4",
+    "#A8E6CF",
+    "#FFD3B6"
+   ],
+   "seed": 380112
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "늘 행복하세요",
+    "body": "당신의 행복을 진심으로 응원합니다."
+   },
+   "en": {
+    "title": "Always Be Happy",
+    "body": "Sincerely cheering for your happiness."
+   }
+  },
+  "layout": {
+   "font": "noto-sans",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "top",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-21",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "happiness-004",
+  "category": "happiness",
+  "art": {
+   "theme": "golden",
+   "palette": [
+    "#2B2116",
+    "#E9A23B",
+    "#FFD27A"
+   ],
+   "seed": 388031
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "행복 가득",
+    "body": "좋은 일들이 줄줄이 찾아오길."
+   },
+   "en": {
+    "title": "Full of Happiness",
+    "body": "May good things come your way, one after another."
+   }
+  },
+  "layout": {
+   "font": "gowun",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#FFFFFF",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-22",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "happiness-005",
+  "category": "happiness",
+  "art": {
+   "theme": "animal",
+   "palette": [
+    "#FFF5E6",
+    "#F4B183",
+    "#8B5E3C"
+   ],
+   "seed": 395950
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "기쁨 가득한 하루",
+    "body": "마음이 즐거운 하루 되세요."
+   },
+   "en": {
+    "title": "A Joyful Day",
+    "body": "Have a day that delights your heart."
+   }
+  },
+  "layout": {
+   "font": "jua",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-23",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "happiness-006",
+  "category": "happiness",
+  "art": {
+   "theme": "flowers",
+   "palette": [
+    "#EEE6FF",
+    "#B79CFF",
+    "#F6A6C9"
+   ],
+   "seed": 403869
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "행복을 전해요",
+    "body": "이 카드에 작은 행복을 담아 보냅니다."
+   },
+   "en": {
+    "title": "Sending Happiness",
+    "body": "Sending a little happiness with this card."
+   }
+  },
+  "layout": {
+   "font": "noto-serif",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "top",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-24",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "happiness-007",
+  "category": "happiness",
+  "art": {
+   "theme": "hearts",
+   "palette": [
+    "#FFE8EE",
+    "#FF8FAB",
+    "#E63E6D"
+   ],
+   "seed": 411788
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "오늘도 행복하게",
+    "body": "웃음꽃이 활짝 피는 하루 되세요."
+   },
+   "en": {
+    "title": "Happy Today",
+    "body": "May laughter bloom all day long."
+   }
+  },
+  "layout": {
+   "font": "nanum-pen",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-25",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "happiness-008",
+  "category": "happiness",
+  "art": {
+   "theme": "watercolor",
+   "palette": [
+    "#F4F1FF",
+    "#C7B8F5",
+    "#F9C6D3"
+   ],
+   "seed": 419707
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "행복한 순간들",
+    "body": "소중한 순간들을 마음껏 누리세요."
+   },
+   "en": {
+    "title": "Happy Moments",
+    "body": "Enjoy every precious moment."
+   }
+  },
+  "layout": {
+   "font": "noto-sans",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-26",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "happiness-009",
+  "category": "happiness",
+  "art": {
+   "theme": "golden",
+   "palette": [
+    "#FFF6DC",
+    "#F2C14E",
+    "#B8860B"
+   ],
+   "seed": 427626
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "행복이 함께하길",
+    "body": "당신 곁에 늘 행복이 머물길."
+   },
+   "en": {
+    "title": "Happiness Be With You",
+    "body": "May happiness always stay by your side."
+   }
+  },
+  "layout": {
+   "font": "gowun",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "top",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-27",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "happiness-010",
+  "category": "happiness",
+  "art": {
+   "theme": "animal",
+   "palette": [
+    "#EAF6FF",
+    "#9CC9EE",
+    "#5B4636"
+   ],
+   "seed": 435545
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "마음까지 행복하게",
+    "body": "따뜻한 마음이 전해지는 하루 되세요."
+   },
+   "en": {
+    "title": "Happy at Heart",
+    "body": "May warmth reach your heart today."
+   }
+  },
+  "layout": {
+   "font": "jua",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-28",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "thanks-001",
+  "category": "thanks",
+  "art": {
+   "theme": "flowers",
+   "palette": [
+    "#FFE4EC",
+    "#F7A8C0",
+    "#E85D8A"
+   ],
+   "seed": 443464
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "감사합니다",
+    "body": "늘 곁에 있어 주셔서 고맙습니다."
+   },
+   "en": {
+    "title": "Thank You",
+    "body": "Thank you for always being there."
+   }
+  },
+  "layout": {
+   "font": "noto-serif",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "top",
+   "panel": true
+  },
+  "featured": true,
+  "createdAt": "2026-12-01",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "thanks-002",
+  "category": "thanks",
+  "art": {
+   "theme": "simple",
+   "palette": [
+    "#F7F7F7",
+    "#9AA5B1",
+    "#3E4C59"
+   ],
+   "seed": 451383
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "고맙습니다",
+    "body": "당신 덕분에 오늘도 행복합니다."
+   },
+   "en": {
+    "title": "Thanks So Much",
+    "body": "Because of you, I am happy today."
+   }
+  },
+  "layout": {
+   "font": "nanum-pen",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": true,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "thanks-003",
+  "category": "thanks",
+  "art": {
+   "theme": "watercolor",
+   "palette": [
+    "#EFFAF4",
+    "#A8E6CF",
+    "#FFD3B6"
+   ],
+   "seed": 459302
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "감사한 마음",
+    "body": "베풀어 주신 사랑에 감사드립니다."
+   },
+   "en": {
+    "title": "With Gratitude",
+    "body": "Grateful for all the love you have given."
+   }
+  },
+  "layout": {
+   "font": "noto-sans",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-03",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "thanks-004",
+  "category": "thanks",
+  "art": {
+   "theme": "hearts",
+   "palette": [
+    "#FFE8EE",
+    "#FF8FAB",
+    "#E63E6D"
+   ],
+   "seed": 467221
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "진심으로 감사드려요",
+    "body": "따뜻한 마음 잊지 않겠습니다."
+   },
+   "en": {
+    "title": "Heartfelt Thanks",
+    "body": "I will never forget your kindness."
+   }
+  },
+  "layout": {
+   "font": "gowun",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "top",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-04",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "thanks-005",
+  "category": "thanks",
+  "art": {
+   "theme": "flowers",
+   "palette": [
+    "#FFF1D6",
+    "#FFC857",
+    "#F28C8C"
+   ],
+   "seed": 475140
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "언제나 고마워요",
+    "body": "함께해 주셔서 감사합니다."
+   },
+   "en": {
+    "title": "Always Grateful",
+    "body": "Thank you for being with me."
+   }
+  },
+  "layout": {
+   "font": "jua",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-05",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "thanks-006",
+  "category": "thanks",
+  "art": {
+   "theme": "simple",
+   "palette": [
+    "#F7F7F7",
+    "#9AA5B1",
+    "#3E4C59"
+   ],
+   "seed": 483059
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "감사합니다",
+    "body": "오늘 하루도 감사한 일들로 가득하길."
+   },
+   "en": {
+    "title": "Thank You",
+    "body": "May today be full of things to be thankful for."
+   }
+  },
+  "layout": {
+   "font": "noto-serif",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-06",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "thanks-007",
+  "category": "thanks",
+  "art": {
+   "theme": "watercolor",
+   "palette": [
+    "#FDF2E9",
+    "#F8C8A8",
+    "#A8D8EA"
+   ],
+   "seed": 490978
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "고마운 당신께",
+    "body": "당신은 제게 큰 선물입니다."
+   },
+   "en": {
+    "title": "To Someone Special",
+    "body": "You are a wonderful gift to me."
+   }
+  },
+  "layout": {
+   "font": "nanum-pen",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "top",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-07",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "thanks-008",
+  "category": "thanks",
+  "art": {
+   "theme": "hearts",
+   "palette": [
+    "#FFE8EE",
+    "#FF8FAB",
+    "#E63E6D"
+   ],
+   "seed": 498897
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "감사의 인사",
+    "body": "작은 마음이지만 감사를 전합니다."
+   },
+   "en": {
+    "title": "A Note of Thanks",
+    "body": "A small card with a big thank you."
+   }
+  },
+  "layout": {
+   "font": "noto-sans",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-08",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "thanks-009",
+  "category": "thanks",
+  "art": {
+   "theme": "flowers",
+   "palette": [
+    "#EEE6FF",
+    "#B79CFF",
+    "#F6A6C9"
+   ],
+   "seed": 506816
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "늘 감사해요",
+    "body": "변함없는 응원에 고맙습니다."
+   },
+   "en": {
+    "title": "Always Thankful",
+    "body": "Thank you for your constant support."
+   }
+  },
+  "layout": {
+   "font": "gowun",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-09",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "thanks-010",
+  "category": "thanks",
+  "art": {
+   "theme": "simple",
+   "palette": [
+    "#F7F7F7",
+    "#9AA5B1",
+    "#3E4C59"
+   ],
+   "seed": 514735
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "감사한 하루",
+    "body": "감사하는 마음이 행복을 부릅니다."
+   },
+   "en": {
+    "title": "A Grateful Day",
+    "body": "A grateful heart invites happiness."
+   }
+  },
+  "layout": {
+   "font": "jua",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "top",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-10",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "luck-001",
+  "category": "luck",
+  "art": {
+   "theme": "clover",
+   "palette": [
+    "#EAF8E6",
+    "#6BBF59",
+    "#2E7D32"
+   ],
+   "seed": 522654
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "행운을 빕니다",
+    "body": "오늘 좋은 소식이 찾아오길 바랍니다."
+   },
+   "en": {
+    "title": "Good Luck",
+    "body": "Hoping good news finds you today."
+   }
+  },
+  "layout": {
+   "font": "noto-serif",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": true,
+  "createdAt": "2026-12-11",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "luck-002",
+  "category": "luck",
+  "art": {
+   "theme": "golden",
+   "palette": [
+    "#2B2116",
+    "#E9A23B",
+    "#FFD27A"
+   ],
+   "seed": 530573
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "행운 가득",
+    "body": "네잎클로버처럼 행운이 함께하길."
+   },
+   "en": {
+    "title": "Full of Luck",
+    "body": "May luck be with you like a four-leaf clover."
+   }
+  },
+  "layout": {
+   "font": "nanum-pen",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#FFFFFF",
+   "position": "top",
+   "panel": true
+  },
+  "featured": true,
+  "createdAt": "2026-12-12",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "luck-003",
+  "category": "luck",
+  "art": {
+   "theme": "clover",
+   "palette": [
+    "#EAF8E6",
+    "#6BBF59",
+    "#2E7D32"
+   ],
+   "seed": 538492
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "대박 나세요",
+    "body": "하시는 일 모두 잘되길 바랍니다."
+   },
+   "en": {
+    "title": "Wishing You Success",
+    "body": "May everything you do go well."
+   }
+  },
+  "layout": {
+   "font": "noto-sans",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-13",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "luck-004",
+  "category": "luck",
+  "art": {
+   "theme": "golden",
+   "palette": [
+    "#2B2116",
+    "#E9A23B",
+    "#FFD27A"
+   ],
+   "seed": 546411
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "좋은 일만 가득",
+    "body": "복이 넘치는 하루 되세요."
+   },
+   "en": {
+    "title": "Only Good Things",
+    "body": "Have a day overflowing with blessings."
+   }
+  },
+  "layout": {
+   "font": "gowun",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#FFFFFF",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-14",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "luck-005",
+  "category": "luck",
+  "art": {
+   "theme": "sunrise",
+   "palette": [
+    "#F9D976",
+    "#F39F86",
+    "#E9A23B"
+   ],
+   "seed": 554330
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "행운의 하루",
+    "body": "뜻밖의 기쁨이 찾아오는 날 되세요."
+   },
+   "en": {
+    "title": "A Lucky Day",
+    "body": "May a happy surprise come your way."
+   }
+  },
+  "layout": {
+   "font": "jua",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "top",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-15",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "luck-006",
+  "category": "luck",
+  "art": {
+   "theme": "clover",
+   "palette": [
+    "#F3FBEF",
+    "#8ED16F",
+    "#3B8F2F"
+   ],
+   "seed": 562249
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "복 많이 받으세요",
+    "body": "건강과 행운이 늘 함께하길."
+   },
+   "en": {
+    "title": "Many Blessings",
+    "body": "May health and luck always be with you."
+   }
+  },
+  "layout": {
+   "font": "noto-serif",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-16",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "luck-007",
+  "category": "luck",
+  "art": {
+   "theme": "golden",
+   "palette": [
+    "#FFF6DC",
+    "#F2C14E",
+    "#B8860B"
+   ],
+   "seed": 570168
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "황금빛 행운",
+    "body": "반짝이는 행운이 당신께 가길."
+   },
+   "en": {
+    "title": "Golden Luck",
+    "body": "Sending sparkling luck your way."
+   }
+  },
+  "layout": {
+   "font": "nanum-pen",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-17",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "luck-008",
+  "category": "luck",
+  "art": {
+   "theme": "clover",
+   "palette": [
+    "#F3FBEF",
+    "#8ED16F",
+    "#3B8F2F"
+   ],
+   "seed": 578087
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "소원 성취하세요",
+    "body": "바라는 모든 일이 이루어지길."
+   },
+   "en": {
+    "title": "May Your Wishes Come True",
+    "body": "May all your wishes come true."
+   }
+  },
+  "layout": {
+   "font": "noto-sans",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "top",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-18",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "luck-009",
+  "category": "luck",
+  "art": {
+   "theme": "golden",
+   "palette": [
+    "#FFF6DC",
+    "#F2C14E",
+    "#B8860B"
+   ],
+   "seed": 586006
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "행운이 함께해요",
+    "body": "오늘도 좋은 기운 받으세요."
+   },
+   "en": {
+    "title": "Luck Is With You",
+    "body": "Feel the good energy today."
+   }
+  },
+  "layout": {
+   "font": "gowun",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-19",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "luck-010",
+  "category": "luck",
+  "art": {
+   "theme": "sunrise",
+   "palette": [
+    "#FFB36B",
+    "#FFDCA8",
+    "#FF7E5F"
+   ],
+   "seed": 593925
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "좋은 기운 보내요",
+    "body": "당신에게 행운의 기운을 보냅니다."
+   },
+   "en": {
+    "title": "Sending Good Vibes",
+    "body": "Sending lucky vibes to you."
+   }
+  },
+  "layout": {
+   "font": "jua",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-20",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "evening-001",
+  "category": "evening",
+  "art": {
+   "theme": "night",
+   "palette": [
+    "#0F1E3D",
+    "#24407A",
+    "#F7E27E"
+   ],
+   "seed": 601844
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "좋은 저녁입니다",
+    "body": "오늘 하루도 수고 많으셨습니다."
+   },
+   "en": {
+    "title": "Good Evening",
+    "body": "You worked hard today — well done."
+   }
+  },
+  "layout": {
+   "font": "noto-serif",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#FFFFFF",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": true,
+  "createdAt": "2026-12-21",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "evening-002",
+  "category": "evening",
+  "art": {
+   "theme": "night",
+   "palette": [
+    "#1B1035",
+    "#3E2A78",
+    "#FFD27A"
+   ],
+   "seed": 609763
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "편안한 밤 되세요",
+    "body": "포근하고 달콤한 꿈 꾸세요."
+   },
+   "en": {
+    "title": "Have a Restful Night",
+    "body": "Sweet and cozy dreams to you."
+   }
+  },
+  "layout": {
+   "font": "nanum-pen",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#FFFFFF",
+   "position": "center",
+   "panel": true
+  },
+  "featured": true,
+  "createdAt": "2026-12-22",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "evening-003",
+  "category": "evening",
+  "art": {
+   "theme": "sea",
+   "palette": [
+    "#D8F1FF",
+    "#7FC8F8",
+    "#2E86C1"
+   ],
+   "seed": 617682
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "좋은 밤",
+    "body": "오늘의 피로는 훌훌 털어버리세요."
+   },
+   "en": {
+    "title": "Good Night",
+    "body": "Let go of today's tiredness."
+   }
+  },
+  "layout": {
+   "font": "noto-sans",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "top",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-23",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "evening-004",
+  "category": "evening",
+  "art": {
+   "theme": "watercolor",
+   "palette": [
+    "#FDF2E9",
+    "#F8C8A8",
+    "#A8D8EA"
+   ],
+   "seed": 625601
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "수고하셨어요",
+    "body": "따뜻한 저녁 시간 보내세요."
+   },
+   "en": {
+    "title": "Well Done Today",
+    "body": "Enjoy a warm and relaxing evening."
+   }
+  },
+  "layout": {
+   "font": "gowun",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-24",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "evening-005",
+  "category": "evening",
+  "art": {
+   "theme": "night",
+   "palette": [
+    "#0F1E3D",
+    "#24407A",
+    "#F7E27E"
+   ],
+   "seed": 633520
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "평안한 저녁",
+    "body": "가족과 함께 행복한 저녁 되세요."
+   },
+   "en": {
+    "title": "A Peaceful Evening",
+    "body": "Have a happy evening with your family."
+   }
+  },
+  "layout": {
+   "font": "jua",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#FFFFFF",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-25",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "evening-006",
+  "category": "evening",
+  "art": {
+   "theme": "night",
+   "palette": [
+    "#1B1035",
+    "#3E2A78",
+    "#FFD27A"
+   ],
+   "seed": 641439
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "잘 자요",
+    "body": "내일도 좋은 하루가 기다려요."
+   },
+   "en": {
+    "title": "Sleep Well",
+    "body": "Another good day awaits tomorrow."
+   }
+  },
+  "layout": {
+   "font": "noto-serif",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#FFFFFF",
+   "position": "top",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-26",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "evening-007",
+  "category": "evening",
+  "art": {
+   "theme": "sea",
+   "palette": [
+    "#D8F1FF",
+    "#7FC8F8",
+    "#2E86C1"
+   ],
+   "seed": 649358
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "포근한 밤",
+    "body": "별빛처럼 반짝이는 꿈 꾸세요."
+   },
+   "en": {
+    "title": "A Cozy Night",
+    "body": "Dream dreams as bright as the stars."
+   }
+  },
+  "layout": {
+   "font": "nanum-pen",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-27",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "evening-008",
+  "category": "evening",
+  "art": {
+   "theme": "watercolor",
+   "palette": [
+    "#F4F1FF",
+    "#C7B8F5",
+    "#F9C6D3"
+   ],
+   "seed": 657277
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "좋은 저녁이에요",
+    "body": "맛있는 저녁 드시고 푹 쉬세요."
+   },
+   "en": {
+    "title": "Good Evening",
+    "body": "Enjoy a tasty dinner and rest well."
+   }
+  },
+  "layout": {
+   "font": "noto-sans",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-28",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "evening-009",
+  "category": "evening",
+  "art": {
+   "theme": "night",
+   "palette": [
+    "#0F1E3D",
+    "#24407A",
+    "#F7E27E"
+   ],
+   "seed": 665196
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "오늘도 고생 많았어요",
+    "body": "편히 쉬고 내일 또 힘내요."
+   },
+   "en": {
+    "title": "You Did Great Today",
+    "body": "Rest easy and recharge for tomorrow."
+   }
+  },
+  "layout": {
+   "font": "gowun",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#FFFFFF",
+   "position": "top",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-01",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "evening-010",
+  "category": "evening",
+  "art": {
+   "theme": "night",
+   "palette": [
+    "#1B1035",
+    "#3E2A78",
+    "#FFD27A"
+   ],
+   "seed": 673115
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "굿나잇",
+    "body": "달빛이 당신의 밤을 지켜주길."
+   },
+   "en": {
+    "title": "Good Night",
+    "body": "May the moonlight watch over your night."
+   }
+  },
+  "layout": {
+   "font": "jua",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#FFFFFF",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "birthday-001",
+  "category": "birthday",
+  "art": {
+   "theme": "cake",
+   "palette": [
+    "#FFF0F5",
+    "#FFB6C1",
+    "#8E7CC3"
+   ],
+   "seed": 681034
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "생일 축하합니다",
+    "body": "태어나 주셔서 고맙습니다. 행복한 생일 되세요!"
+   },
+   "en": {
+    "title": "Happy Birthday!",
+    "body": "Thank you for being born. Have a wonderful birthday!"
+   }
+  },
+  "layout": {
+   "font": "noto-serif",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "top",
+   "panel": true
+  },
+  "featured": true,
+  "createdAt": "2026-12-03",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "birthday-002",
+  "category": "birthday",
+  "art": {
+   "theme": "hearts",
+   "palette": [
+    "#FFE8EE",
+    "#FF8FAB",
+    "#E63E6D"
+   ],
+   "seed": 688953
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "축하해요!",
+    "body": "오늘은 세상에서 가장 특별한 날이에요."
+   },
+   "en": {
+    "title": "Congratulations!",
+    "body": "Today is the most special day in the world."
+   }
+  },
+  "layout": {
+   "font": "nanum-pen",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": true,
+  "createdAt": "2026-12-04",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "birthday-003",
+  "category": "birthday",
+  "art": {
+   "theme": "cake",
+   "palette": [
+    "#FFF0F5",
+    "#FFB6C1",
+    "#8E7CC3"
+   ],
+   "seed": 696872
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "생일 축하해요",
+    "body": "올 한 해도 건강하고 행복하세요."
+   },
+   "en": {
+    "title": "Happy Birthday",
+    "body": "Wishing you a healthy and happy year ahead."
+   }
+  },
+  "layout": {
+   "font": "noto-sans",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-05",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "birthday-004",
+  "category": "birthday",
+  "art": {
+   "theme": "golden",
+   "palette": [
+    "#2B2116",
+    "#E9A23B",
+    "#FFD27A"
+   ],
+   "seed": 704791
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "진심으로 축하드립니다",
+    "body": "기쁜 일이 가득한 날 되세요."
+   },
+   "en": {
+    "title": "Warmest Congratulations",
+    "body": "May your day be full of joy."
+   }
+  },
+  "layout": {
+   "font": "gowun",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#FFFFFF",
+   "position": "top",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-06",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "birthday-005",
+  "category": "birthday",
+  "art": {
+   "theme": "flowers",
+   "palette": [
+    "#FFF1D6",
+    "#FFC857",
+    "#F28C8C"
+   ],
+   "seed": 712710
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "행복한 생일",
+    "body": "당신의 모든 꿈이 이루어지길."
+   },
+   "en": {
+    "title": "Happy Birthday",
+    "body": "May all your dreams come true."
+   }
+  },
+  "layout": {
+   "font": "jua",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-07",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  }
+ },
+ {
+  "id": "weekday-001",
+  "category": "weekday",
+  "art": {
+   "theme": "sunrise",
+   "palette": [
+    "#FFB36B",
+    "#FFDCA8",
+    "#FF7E5F"
+   ],
+   "seed": 720629
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "행복한 월요일",
+    "body": "한 주의 시작, 힘차게 출발해요!"
+   },
+   "en": {
+    "title": "Happy Monday",
+    "body": "A fresh week — let us start strong!"
+   }
+  },
+  "layout": {
+   "font": "noto-serif",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": true,
+  "createdAt": "2026-12-08",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  },
+  "weekday": 1
+ },
+ {
+  "id": "weekday-002",
+  "category": "weekday",
+  "art": {
+   "theme": "coffee",
+   "palette": [
+    "#FBEBD9",
+    "#D9A97A",
+    "#6E4127"
+   ],
+   "seed": 728548
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "힘찬 화요일",
+    "body": "오늘도 활기차게 보내세요."
+   },
+   "en": {
+    "title": "Terrific Tuesday",
+    "body": "Have an energetic Tuesday."
+   }
+  },
+  "layout": {
+   "font": "nanum-pen",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": true,
+  "createdAt": "2026-12-09",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  },
+  "weekday": 2
+ },
+ {
+  "id": "weekday-003",
+  "category": "weekday",
+  "art": {
+   "theme": "flowers",
+   "palette": [
+    "#EEE6FF",
+    "#B79CFF",
+    "#F6A6C9"
+   ],
+   "seed": 736467
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "기분 좋은 수요일",
+    "body": "한 주의 절반, 조금만 더 힘내요."
+   },
+   "en": {
+    "title": "Wonderful Wednesday",
+    "body": "Halfway there — keep going!"
+   }
+  },
+  "layout": {
+   "font": "noto-sans",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "top",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-10",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  },
+  "weekday": 3
+ },
+ {
+  "id": "weekday-004",
+  "category": "weekday",
+  "art": {
+   "theme": "clover",
+   "palette": [
+    "#F3FBEF",
+    "#8ED16F",
+    "#3B8F2F"
+   ],
+   "seed": 744386
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "즐거운 목요일",
+    "body": "주말이 가까워지고 있어요."
+   },
+   "en": {
+    "title": "Thankful Thursday",
+    "body": "The weekend is getting closer."
+   }
+  },
+  "layout": {
+   "font": "gowun",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-11",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  },
+  "weekday": 4
+ },
+ {
+  "id": "weekday-005",
+  "category": "weekday",
+  "art": {
+   "theme": "golden",
+   "palette": [
+    "#FFF6DC",
+    "#F2C14E",
+    "#B8860B"
+   ],
+   "seed": 752305
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "신나는 금요일",
+    "body": "한 주 동안 수고 많으셨어요!"
+   },
+   "en": {
+    "title": "Happy Friday",
+    "body": "Great job this week!"
+   }
+  },
+  "layout": {
+   "font": "jua",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-12",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  },
+  "weekday": 5
+ },
+ {
+  "id": "weekday-006",
+  "category": "weekday",
+  "art": {
+   "theme": "animal",
+   "palette": [
+    "#EAF6FF",
+    "#9CC9EE",
+    "#5B4636"
+   ],
+   "seed": 760224
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "여유로운 토요일",
+    "body": "편안하고 즐거운 주말 보내세요."
+   },
+   "en": {
+    "title": "Relaxing Saturday",
+    "body": "Enjoy a relaxing weekend."
+   }
+  },
+  "layout": {
+   "font": "noto-serif",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "top",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-13",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  },
+  "weekday": 6
+ },
+ {
+  "id": "weekday-007",
+  "category": "weekday",
+  "art": {
+   "theme": "nature",
+   "palette": [
+    "#CDEFD8",
+    "#7CC49A",
+    "#3E8E63"
+   ],
+   "seed": 768143
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "행복한 일요일",
+    "body": "충전하는 일요일 되세요."
+   },
+   "en": {
+    "title": "Happy Sunday",
+    "body": "Recharge and enjoy your Sunday."
+   }
+  },
+  "layout": {
+   "font": "nanum-pen",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-14",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  },
+  "weekday": 0
+ },
+ {
+  "id": "season-001",
+  "category": "season",
+  "art": {
+   "theme": "golden",
+   "palette": [
+    "#FFF6DC",
+    "#F2C14E",
+    "#B8860B"
+   ],
+   "seed": 776062
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "새해 복 많이 받으세요",
+    "body": "새해에도 건강과 행복이 가득하길 바랍니다."
+   },
+   "en": {
+    "title": "Happy New Year",
+    "body": "Wishing you health and happiness in the new year."
+   }
+  },
+  "layout": {
+   "font": "nanum-pen",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "top",
+   "panel": true
+  },
+  "featured": true,
+  "createdAt": "2026-12-15",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  },
+  "occasion": "new-year"
+ },
+ {
+  "id": "season-002",
+  "category": "season",
+  "art": {
+   "theme": "snow",
+   "palette": [
+    "#EAF4FF",
+    "#B8D8F8",
+    "#2C5F8A"
+   ],
+   "seed": 783981
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "메리 크리스마스",
+    "body": "따뜻하고 행복한 성탄절 보내세요."
+   },
+   "en": {
+    "title": "Merry Christmas",
+    "body": "Wishing you a warm and joyful Christmas."
+   }
+  },
+  "layout": {
+   "font": "noto-sans",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": true,
+  "createdAt": "2026-12-16",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  },
+  "occasion": "christmas"
+ },
+ {
+  "id": "season-003",
+  "category": "season",
+  "art": {
+   "theme": "leaves",
+   "palette": [
+    "#FFF4E0",
+    "#F2A65A",
+    "#C0392B"
+   ],
+   "seed": 791900
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "즐거운 명절 보내세요",
+    "body": "가족과 함께 풍성하고 행복한 명절 되세요."
+   },
+   "en": {
+    "title": "Happy Holidays",
+    "body": "Enjoy a joyful holiday with your family."
+   }
+  },
+  "layout": {
+   "font": "gowun",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-17",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  },
+  "occasion": "holiday"
+ }
+]
