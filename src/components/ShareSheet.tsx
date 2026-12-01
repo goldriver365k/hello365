@@ -1,8 +1,13 @@
 import { useState } from 'react';
+import { Clapperboard, Send } from 'lucide-react';
 import { useI18n } from '../i18n/I18nProvider';
-import { CHANNEL_ORDER, canShareFiles, isIOS, kakaoConfigured, shareCard, type ShareChannel } from '../lib/share';
+import { CHANNEL_ORDER, canShareFiles, downloadFile, isIOS, kakaoConfigured, shareCard, type ShareChannel } from '../lib/share';
+import { composeCardFile, renderCard } from '../lib/compose';
+import { effectFor, recordCardVideo, videoRecordingSupported } from '../lib/effects';
+import { recordCardEvent } from '../lib/settings';
+import { track } from '../lib/analytics';
 import type { CardEdits, GreetingCard } from '../lib/types';
-import { CHANNEL_STYLE } from './Icons';
+import { ChannelIcon } from './BrandIcons';
 import { useToast } from './Toast';
 
 const LINK_ONLY: ShareChannel[] = ['whatsapp', 'facebook', 'messenger', 'telegram', 'email', 'sms'];
@@ -10,9 +15,11 @@ const LINK_ONLY: ShareChannel[] = ['whatsapp', 'facebook', 'messenger', 'telegra
 export function ShareSheet({ card, edits }: { card: GreetingCard; edits: CardEdits }) {
   const { t, lang } = useI18n();
   const toast = useToast();
-  const [busy, setBusy] = useState<ShareChannel | null>(null);
+  const [busy, setBusy] = useState<ShareChannel | 'video' | null>(null);
   const fileShare = typeof window !== 'undefined' && canShareFiles();
   const order = CHANNEL_ORDER[lang];
+  const effect = effectFor(card.art.theme, card.category);
+  const canVideo = typeof window !== 'undefined' && effect !== 'none' && videoRecordingSupported();
 
   async function onShare(ch: ShareChannel) {
     setBusy(ch);
@@ -26,41 +33,54 @@ export function ShareSheet({ card, edits }: { card: GreetingCard; edits: CardEdi
     else if (res.kind === 'shared' && LINK_ONLY.includes(ch)) toast(t.share.linkOnly);
   }
 
+  /** Animated version: records a 4-second video (where the browser supports it) — a real file, not just a web animation. */
+  async function onVideo() {
+    setBusy('video');
+    toast(t.share.videoMaking);
+    try {
+      const still = document.createElement('canvas');
+      await renderCard(still, card, lang, edits, 720);
+      const file = await recordCardVideo(still, effect, card.art.seed);
+      track('share_click', { channel: 'video', card_id: card.id, category: card.category, lang });
+      recordCardEvent(card.id, 'shares');
+      if (navigator.canShare?.({ files: [file] })) await navigator.share({ files: [file], text: t.share.message });
+      else { downloadFile(file); toast(`${t.share.videoSaved} · ${t.share.videoNote}`); }
+    } catch (e) {
+      if (!(e instanceof DOMException && e.name === 'AbortError')) {
+        downloadFile(await composeCardFile(card, lang, edits)); // fall back to the still image
+        toast(t.share.saved);
+      }
+    } finally { setBusy(null); }
+  }
+
   return (
-    <section aria-labelledby="share-title" className="rounded-3xl bg-white p-4 shadow-card">
-      <h2 id="share-title" className="mb-3 text-[24px] font-bold">{t.card.choose}</h2>
+    <section aria-labelledby="share-title" className="rounded-3xl border border-sun-light bg-white p-4 shadow-card sm:p-5">
+      <h2 id="share-title" className="mb-4 text-[24px] font-bold">{t.card.choose}</h2>
       {fileShare && (
-        <button
-          type="button"
-          onClick={() => onShare('device')}
-          disabled={!!busy}
-          className="mb-4 flex w-full min-h-[64px] items-center justify-center gap-3 rounded-2xl bg-free px-4 text-btn font-bold text-white hover:bg-free-dark disabled:opacity-60"
-        >
-          <span aria-hidden="true">📤</span>
+        <button type="button" onClick={() => onShare('device')} disabled={!!busy}
+          className="mb-4 flex w-full min-h-[64px] items-center justify-center gap-3 rounded-2xl bg-free px-4 text-btn font-bold text-white shadow-sm transition-colors hover:bg-free-dark disabled:opacity-60">
+          <Send size={26} aria-hidden="true" />
           {busy === 'device' ? t.share.preparing : t.today.send}
         </button>
       )}
       <ul className="grid grid-cols-3 gap-3 sm:grid-cols-4 md:grid-cols-3 lg:grid-cols-4" role="list">
-        {order.filter((c) => !(fileShare && c === 'device')).map((ch) => {
-          const st = CHANNEL_STYLE[ch];
-          return (
-            <li key={ch}>
-              <button
-                type="button"
-                onClick={() => onShare(ch)}
-                disabled={!!busy}
-                data-channel={ch}
-                className="flex w-full min-h-[96px] flex-col items-center justify-center gap-2 rounded-2xl border-2 border-sun-light bg-cream px-1 py-2 text-[17px] font-semibold hover:border-sun disabled:opacity-60"
-              >
-                <span aria-hidden="true" className="flex h-12 w-12 items-center justify-center rounded-full text-[24px] font-black" style={{ background: st.bg, color: st.fg }}>
-                  {busy === ch ? '…' : st.glyph}
-                </span>
-                <span className="whitespace-nowrap text-center leading-tight">{t.share[ch]}</span>
-              </button>
-            </li>
-          );
-        })}
+        {order.filter((c) => !(fileShare && c === 'device')).map((ch) => (
+          <li key={ch}>
+            <button type="button" onClick={() => onShare(ch)} disabled={!!busy} data-channel={ch}
+              className="flex w-full min-h-[104px] flex-col items-center justify-center gap-2 rounded-2xl border-2 border-sun-light bg-cream px-1 py-3 transition-colors hover:border-sun hover:bg-white disabled:opacity-60">
+              {busy === ch ? <span className="flex h-[52px] w-[52px] items-center justify-center text-2xl" aria-hidden="true">…</span> : <ChannelIcon channel={ch} />}
+              <span className="whitespace-nowrap text-center text-[18px] font-bold leading-tight">{t.share[ch]}</span>
+            </button>
+          </li>
+        ))}
       </ul>
+      {canVideo && (
+        <button type="button" onClick={onVideo} disabled={!!busy} data-channel="video"
+          className="mt-4 flex w-full min-h-[56px] items-center justify-center gap-2 rounded-2xl border-2 border-sun bg-white px-3 text-lg font-bold transition-colors hover:bg-sun-light disabled:opacity-60">
+          <Clapperboard size={24} aria-hidden="true" className="text-sun-dark" />
+          {busy === 'video' ? t.share.videoMaking : t.share.video}
+        </button>
+      )}
     </section>
   );
 }

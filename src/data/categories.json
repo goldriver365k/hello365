@@ -16,7 +16,8 @@
     "title": "Good Morning Images & Cards — Free Morning Wishes",
     "description": "Free good morning images, cards and messages you can share on WhatsApp, Facebook and Telegram in one tap."
    }
-  }
+  },
+  "emoji": "sunrise"
  },
  {
   "id": "good-day",
@@ -35,7 +36,8 @@
     "title": "Have a Good Day Images — Free Daily Wishes",
     "description": "Free \"have a good day\" cards and daily wishes to share in one tap."
    }
-  }
+  },
+  "emoji": "sun-face"
  },
  {
   "id": "health",
@@ -54,7 +56,8 @@
     "title": "Stay Healthy Wishes — Health Greeting Cards",
     "description": "Free get-well and stay-healthy greeting cards to share with family and friends."
    }
-  }
+  },
+  "emoji": "herb"
  },
  {
   "id": "happiness",
@@ -73,7 +76,8 @@
     "title": "Happy Day Images — Happiness Greeting Cards",
     "description": "Free happy day images and wishes to brighten someone's day."
    }
-  }
+  },
+  "emoji": "smile"
  },
  {
   "id": "thanks",
@@ -92,7 +96,8 @@
     "title": "Thank You Cards — Free Gratitude Greetings",
     "description": "Free thank you cards and messages to show your gratitude."
    }
-  }
+  },
+  "emoji": "folded-hands"
  },
  {
   "id": "luck",
@@ -111,7 +116,8 @@
     "title": "Good Luck Wishes — Lucky Greeting Cards",
     "description": "Free good luck cards with four-leaf clovers and golden wishes."
    }
-  }
+  },
+  "emoji": "clover"
  },
  {
   "id": "love",
@@ -130,7 +136,8 @@
     "title": "Love Greeting Cards — Free I Love You Images",
     "description": "Free love and miss-you cards to send to someone special."
    }
-  }
+  },
+  "emoji": "heart"
  },
  {
   "id": "friendship",
@@ -149,7 +156,8 @@
     "title": "Friendship Cards — Free Messages for Friends",
     "description": "Free friendship greeting cards to thank and cheer your friends."
    }
-  }
+  },
+  "emoji": "handshake"
  },
  {
   "id": "cheer",
@@ -168,7 +176,8 @@
     "title": "Cheer Up Cards — Free Encouragement Messages",
     "description": "Free you-can-do-it and encouragement cards."
    }
-  }
+  },
+  "emoji": "megaphone"
  },
  {
   "id": "comfort",
@@ -187,7 +196,8 @@
     "title": "Comfort & Sympathy Cards — Free Messages",
     "description": "Free thinking-of-you and comfort cards for hard days."
    }
-  }
+  },
+  "emoji": "hug"
  },
  {
   "id": "birthday",
@@ -206,7 +216,8 @@
     "title": "Birthday Greeting Cards — Free Happy Birthday Images",
     "description": "Free birthday greeting cards and congratulation messages."
    }
-  }
+  },
+  "emoji": "cake"
  },
  {
   "id": "celebrate",
@@ -225,7 +236,8 @@
     "title": "Congratulations Cards — Free Celebration Images",
     "description": "Free congratulation cards for weddings, anniversaries and achievements."
    }
-  }
+  },
+  "emoji": "confetti"
  },
  {
   "id": "evening",
@@ -244,7 +256,8 @@
     "title": "Good Night Images — Evening Greeting Cards",
     "description": "Free good evening and good night images to end the day warmly."
    }
-  }
+  },
+  "emoji": "moon"
  },
  {
   "id": "good-night",
@@ -263,7 +276,8 @@
     "title": "Good Night Images — Free Sweet Dreams Cards",
     "description": "Free good night images and sweet dreams wishes."
    }
-  }
+  },
+  "emoji": "night"
  },
  {
   "id": "weekday",
@@ -282,7 +296,8 @@
     "title": "Daily Greetings for Every Day of the Week",
     "description": "Happy Monday to Happy Sunday — daily wishes for each day of the week."
    }
-  }
+  },
+  "emoji": "calendar"
  },
  {
   "id": "seasons",
@@ -301,7 +316,8 @@
     "title": "Seasonal Greeting Cards — Spring to Winter",
     "description": "Free seasonal greetings for spring, summer, autumn and winter."
    }
-  }
+  },
+  "emoji": "leaf"
  },
  {
   "id": "season",
@@ -320,6 +336,7 @@
     "title": "Holiday Greeting Cards — New Year & Christmas",
     "description": "Free New Year, Christmas and holiday greeting cards."
    }
-  }
+  },
+  "emoji": "party"
  }
 ]

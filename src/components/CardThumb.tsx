@@ -14,7 +14,7 @@ export function CardThumb({ card }: { card: GreetingCard }) {
   const on = fav.has(card.id);
   return (
     <div>
-      <Link to={path(`card/${card.id}/`)} className="block rounded-2xl shadow-card focus-visible:outline focus-visible:outline-4 focus-visible:outline-sun" data-testid="card-thumb">
+      <Link to={path(`card/${card.id}/`)} className="block rounded-2xl shadow-card transition-transform duration-200 hover:-translate-y-0.5 focus-visible:outline focus-visible:outline-4 focus-visible:outline-sun-dark" data-testid="card-thumb">
         <CardCanvas card={card} lang={lang} size={400} alt={`${text.title} — ${text.body}`} />
       </Link>
       <div className="mt-1 flex items-center justify-between gap-1">
@@ -24,7 +24,7 @@ export function CardThumb({ card }: { card: GreetingCard }) {
           onClick={() => fav.toggle(card.id)}
           aria-pressed={on}
           aria-label={on ? t.today.favorited : t.today.favorite}
-          className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-white shadow"
+          className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full border border-sun-light bg-white shadow-sm transition-colors hover:border-sun"
         >
           <HeartIcon filled={on} />
         </button>

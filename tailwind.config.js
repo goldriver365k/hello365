@@ -6,10 +6,10 @@ export default {
     extend: {
       colors: {
         cream: '#FFFCF5',
-        sun: { DEFAULT: '#E9A23B', dark: '#B9761A', light: '#F5E5C8' },
+        sun: { DEFAULT: '#E9A23B', dark: '#9C6212', light: '#F5E5C8' }, // DEFAULT = brand (backgrounds, borders); dark = text & white-text buttons (WCAG AA)
         ink: '#333333',
         free: { DEFAULT: '#1F6B45', dark: '#174F33' },
-        receive: { DEFAULT: '#C98A1E', dark: '#9C6A12' },
+        receive: { DEFAULT: '#96600D', dark: '#7A4E0A' },
         send: { DEFAULT: '#2F5D8A', dark: '#234769' },
       },
       fontFamily: {

@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
+import { ArrowLeft, BarChart3, ImageIcon, Send, Settings2, Users, Wallet, type LucideIcon } from 'lucide-react';
 import { CARDS } from '../data/cards';
 import { CATEGORIES } from '../data/categories';
 import { useAuth } from '../lib/auth';
@@ -15,6 +16,7 @@ import type { FontKey, GreetingCard, Lang, TextPosition } from '../lib/types';
  * In local development without Supabase, only the content tool (no server data) is available.
  */
 type Tab = 'dashboard' | 'cards' | 'members' | 'delivery' | 'settings' | 'finance';
+const ADMIN_ICONS: Record<Tab, LucideIcon> = { dashboard: BarChart3, cards: ImageIcon, members: Users, delivery: Send, settings: Settings2, finance: Wallet };
 const box = 'rounded-3xl bg-white p-5 shadow-card';
 const field = 'mt-1 w-full rounded-xl border-2 border-sun-light bg-white px-3 py-2 text-lg';
 
@@ -31,7 +33,7 @@ export function AdminPage() {
         <h1 className="text-[28px] font-bold">HelloCard365 Admin</h1>
         <p className="text-lg">관리자 계정으로 로그인해야 합니다. (Admin login required)</p>
         {!supabase && <p className="text-lg">Supabase가 연결되지 않았습니다.</p>}
-        <Link to="/ko/login/" className="inline-flex min-h-touch items-center rounded-xl bg-sun px-6 text-lg font-bold text-white">로그인</Link>
+        <Link to="/ko/login/" className="inline-flex min-h-touch items-center rounded-xl bg-sun-dark px-6 text-lg font-bold text-white">로그인</Link>
       </div>
     );
   }
@@ -43,12 +45,12 @@ export function AdminPage() {
     <div className="mx-auto max-w-6xl space-y-5 p-4">
       <header className="flex flex-wrap items-center justify-between gap-2">
         <h1 className="text-[28px] font-extrabold">HelloCard365 Admin</h1>
-        <Link to="/ko/" className="text-lg underline">← 홈페이지</Link>
+        <Link to="/ko/" className="inline-flex min-h-touch items-center gap-2 text-lg underline"><ArrowLeft size={20} aria-hidden="true" />홈페이지</Link>
       </header>
       {devLocal && <p className="rounded-2xl border-2 border-sun bg-white p-3 text-lg">개발 모드(서버 미연결): 콘텐츠 편집 도구만 사용할 수 있습니다. 변경 사항은 JSON으로 내보내 저장소에 반영하세요.</p>}
       <nav className="flex flex-wrap gap-2">
         {tabs.map(([k, l]) => (
-          <button key={k} onClick={() => setTab(k)} className={`min-h-touch rounded-full px-4 text-lg font-semibold ${(devLocal ? 'cards' : tab) === k ? 'bg-sun text-white' : 'bg-white'}`}>{l}</button>
+          <button key={k} onClick={() => setTab(k)} className={`flex min-h-touch items-center gap-2 rounded-full border-2 px-4 text-lg font-semibold ${(devLocal ? 'cards' : tab) === k ? 'border-sun-dark bg-sun-dark text-white' : 'border-sun-light bg-white'}`}>{(() => { const I = ADMIN_ICONS[k]; return <I size={20} aria-hidden="true" />; })()}{l}</button>
         ))}
       </nav>
       {(devLocal || tab === 'cards') && <CardTool />}
@@ -166,7 +168,7 @@ function CardTool() {
       </div>
       <div className={box}>
         <div className="mb-2 flex gap-2">
-          {(['ko', 'en'] as Lang[]).map((l) => <button key={l} onClick={() => setLang(l)} className={`min-h-touch rounded-lg px-4 text-lg ${lang === l ? 'bg-sun text-white' : 'bg-cream'}`}>{l}</button>)}
+          {(['ko', 'en'] as Lang[]).map((l) => <button key={l} onClick={() => setLang(l)} className={`min-h-touch rounded-lg px-4 text-lg ${lang === l ? 'bg-sun-dark text-white' : 'bg-cream'}`}>{l}</button>)}
         </div>
         <canvas ref={ref} className="w-full rounded-xl" />
         <p className="mt-2 text-base">라이선스: {card.license.status} · {card.license.source}</p>
@@ -277,7 +279,7 @@ function Settings() {
             {FEATURE_LABELS[k]} {LOCKED.includes(k) && <span className="text-base text-ink/70">— 대표자 별도 승인·개발 전까지 잠김</span>}
           </label>
         ))}
-        <button className="mt-2 min-h-touch rounded-xl bg-sun px-5 text-lg font-bold text-white" onClick={async () => done(await saveFeatures({ ...features, paid_subscriptions: false, payments: false }))}>저장</button>
+        <button className="mt-2 min-h-touch rounded-xl bg-sun-dark px-5 text-lg font-bold text-white" onClick={async () => done(await saveFeatures({ ...features, paid_subscriptions: false, payments: false }))}>저장</button>
       </section>
       <section className={box}>
         <h2 className="text-[22px] font-bold">무료 자동 발송 이용 한도</h2>
@@ -288,7 +290,7 @@ function Settings() {
         </div>
         <p className="mt-2 text-base">채널별 일일 한도: {JSON.stringify(limits.channel_daily ?? {})}</p>
         <p className="text-base">이미 등록된 회원의 이용 조건을 줄이는 경우 회원에게 사전 안내하세요.</p>
-        <button className="mt-2 min-h-touch rounded-xl bg-sun px-5 text-lg font-bold text-white" onClick={async () => done(await saveLimits(limits))}>저장</button>
+        <button className="mt-2 min-h-touch rounded-xl bg-sun-dark px-5 text-lg font-bold text-white" onClick={async () => done(await saveLimits(limits))}>저장</button>
       </section>
       <section className={box}>
         <h2 className="text-[22px] font-bold">자동 발송 채널 공개</h2>
@@ -300,7 +302,7 @@ function Settings() {
             {c} {!SERVER_READY.includes(c) && <span className="text-base text-ink/70">— 2차 개발 (공식 승인 필요)</span>}
           </label>
         ))}
-        <button className="mt-2 min-h-touch rounded-xl bg-sun px-5 text-lg font-bold text-white" onClick={async () => {
+        <button className="mt-2 min-h-touch rounded-xl bg-sun-dark px-5 text-lg font-bold text-white" onClick={async () => {
           done(await saveChannels(channels));
           await supabase!.from('system_settings').upsert({ key: 'enabled_channels', value: channels as never });
         }}>저장</button>
@@ -313,14 +315,14 @@ function Settings() {
           </label>
         ))}
         <p className="text-base">광고는 "기능 스위치 → 광고 표시"와 Netlify의 AdSense 게시자 ID·광고 단위 ID가 모두 있어야 나타납니다.</p>
-        <button className="mt-2 min-h-touch rounded-xl bg-sun px-5 text-lg font-bold text-white" onClick={async () => done(await saveAds(ads))}>저장</button>
+        <button className="mt-2 min-h-touch rounded-xl bg-sun-dark px-5 text-lg font-bold text-white" onClick={async () => done(await saveAds(ads))}>저장</button>
       </section>
       <section className={box}>
         <h2 className="text-[22px] font-bold">공유 카드 브랜드 표시</h2>
         <label className="flex min-h-touch items-center gap-3 text-lg"><input type="checkbox" className="h-6 w-6" checked={wm.show === true} onChange={(e) => setWm({ ...wm, show: e.target.checked })} />표시</label>
         <label className="text-lg">문구<input className={field} value={String(wm.text ?? '')} maxLength={40} onChange={(e) => setWm({ ...wm, text: e.target.value })} /></label>
         <label className="text-lg">크기 {String(wm.size)}<input type="range" min={18} max={48} className="w-full" value={Number(wm.size ?? 30)} onChange={(e) => setWm({ ...wm, size: +e.target.value })} /></label>
-        <button className="mt-2 min-h-touch rounded-xl bg-sun px-5 text-lg font-bold text-white" onClick={async () => done(await saveWm(wm))}>저장</button>
+        <button className="mt-2 min-h-touch rounded-xl bg-sun-dark px-5 text-lg font-bold text-white" onClick={async () => done(await saveWm(wm))}>저장</button>
       </section>
     </div>
   );
@@ -358,7 +360,7 @@ function Finance() {
           <option value="adsense_report">AdSense 보고서</option><option value="provider_invoice">청구서</option><option value="manual">기타 확인 자료</option>
         </select>
         <input className={field} placeholder="메모" value={v.note} onChange={(e) => setV({ ...v, note: e.target.value })} />
-        <button onClick={add} className="min-h-touch rounded-xl bg-sun px-4 text-lg font-bold text-white">추가</button>
+        <button onClick={add} className="min-h-touch rounded-xl bg-sun-dark px-4 text-lg font-bold text-white">추가</button>
       </div>
       {msg && <p className="text-lg">{msg}</p>}
       <table className="w-full text-left text-base">

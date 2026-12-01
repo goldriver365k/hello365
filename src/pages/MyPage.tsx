@@ -11,6 +11,8 @@ import { copyText } from '../lib/share';
 import { matchesDate, type Frequency } from '../../supabase/functions/_shared/schedule';
 import { CardCanvas } from '../components/CardCanvas';
 import { useToast } from '../components/Toast';
+import { Emoji } from '../components/Emoji';
+import { CalendarDays, Gift, History as HistoryIcon, Send, Sun, User as UserIcon, Users, type LucideIcon } from 'lucide-react';
 
 /**
  * Free member services (수정지시서 §8–§10, §15). Everything here is free; there are no plan/payment menus.
@@ -57,24 +59,29 @@ export function MyPage() {
         {svc && <p className="text-lg"><strong>{svc.tag}</strong> · {svc.desc}</p>}
         <p className="rounded-2xl bg-white p-5 text-lg shadow-card">{supabase ? t.my.loginNeeded : t.auth.notConfigured}</p>
         <div className="flex justify-center gap-3">
-          <Link to={path('login/')} className="flex min-h-touch items-center rounded-xl bg-sun px-6 text-lg font-bold text-white">{t.nav.login}</Link>
+          <Link to={path('login/')} className="flex min-h-touch items-center rounded-xl bg-sun-dark px-6 text-lg font-bold text-white">{t.nav.login}</Link>
           <Link to={path('login/?signup=1')} className="flex min-h-touch items-center rounded-xl border-2 border-sun bg-white px-6 text-lg font-bold">{t.nav.signup}</Link>
         </div>
       </div>
     );
   }
 
-  const tabs: [Tab, string][] = [
-    ['overview', t.my.profile], ['receive', t.my.receive], ['send', t.my.send], ['recipients', t.my.recipients],
-    ['calendar', t.my.calendar], ['special', t.my.special], ['history', t.my.history],
+  const tabs: [Tab, string, LucideIcon][] = [
+    ['overview', t.my.profile, UserIcon], ['receive', t.my.receive, Sun], ['send', t.my.send, Send], ['recipients', t.my.recipients, Users],
+    ['calendar', t.my.calendar, CalendarDays], ['special', t.my.special, Gift], ['history', t.my.history, HistoryIcon],
   ];
   return (
     <div className="space-y-5">
-      <h1 className="text-[30px] font-extrabold">{t.my.title}</h1>
-      <nav role="tablist" className="flex gap-2 overflow-x-auto pb-1">
-        {tabs.map(([k, l]) => (
+      <h1 className="flex items-center gap-3 text-[30px] font-extrabold">
+        <Emoji name={tab === 'receive' ? 'sun-face' : tab === 'send' ? 'dove' : 'love-letter'} size={48} />
+        {tab === 'receive' ? t.services.receive.title : tab === 'send' ? t.services.send.title : t.my.title}
+      </h1>
+      <nav role="tablist" className="-mx-4 flex gap-2 overflow-x-auto px-4 pb-2">
+        {tabs.map(([k, l, Icon]) => (
           <button key={k} role="tab" aria-selected={tab === k} onClick={() => setParams({ tab: k })}
-            className={`min-h-touch shrink-0 rounded-full px-4 text-lg font-semibold ${tab === k ? 'bg-sun text-white' : 'bg-white'}`}>{l}</button>
+            className={`flex min-h-touch shrink-0 items-center gap-2 rounded-full border-2 px-4 text-lg font-semibold transition-colors ${tab === k ? 'border-sun-dark bg-sun-dark text-white' : 'border-sun-light bg-white hover:border-sun'}`}>
+            <Icon size={20} aria-hidden="true" />{l}
+          </button>
         ))}
       </nav>
       {tab === 'overview' && <Overview />}
@@ -271,7 +278,7 @@ function ScheduleForm({ kind }: { kind: 'self' | 'recipient' }) {
           <div className="mt-2 flex flex-wrap gap-2">
             {CATEGORIES.map((c) => (
               <button key={c.id} type="button" aria-pressed={v.categories.includes(c.id)} onClick={() => toggleCat(c.id)}
-                className={`min-h-touch rounded-xl border-2 px-3 text-lg ${v.categories.includes(c.id) ? 'border-sun bg-sun text-white' : 'border-sun-light bg-white'}`}>{c.icon} {c.name[lang]}</button>
+                className={`min-h-touch rounded-xl border-2 px-3 text-lg ${v.categories.includes(c.id) ? 'border-sun bg-sun-dark text-white' : 'border-sun-light bg-white'}`}>{c.icon} {c.name[lang]}</button>
             ))}
           </div>
         </fieldset>
@@ -290,7 +297,7 @@ function ScheduleForm({ kind }: { kind: 'self' | 'recipient' }) {
               const enabled = settings.public_channels.includes(c);
               return (
                 <button key={c} type="button" disabled={!enabled} aria-pressed={v.channel === c} onClick={() => setV({ ...v, channel: c })}
-                  className={`min-h-[56px] rounded-xl border-2 px-2 text-lg ${v.channel === c ? 'border-sun bg-sun text-white' : 'border-sun-light bg-white'} disabled:opacity-60`}>
+                  className={`min-h-[56px] rounded-xl border-2 px-2 text-lg ${v.channel === c ? 'border-sun bg-sun-dark text-white' : 'border-sun-light bg-white'} disabled:opacity-60`}>
                   {t.channels[c]}{!enabled && <span className="block text-base">({t.schedule.preparing})</span>}
                 </button>
               );
@@ -302,7 +309,7 @@ function ScheduleForm({ kind }: { kind: 'self' | 'recipient' }) {
             <input type="time" className={field} value={v.time} onChange={(e) => setV({ ...v, time: e.target.value })} step={300} />
             <span className="mt-2 flex flex-wrap gap-2">
               {['05:00', '06:00', '07:00', '08:00', '09:00'].map((h) => (
-                <button key={h} type="button" onClick={() => setV({ ...v, time: h })} className={`min-h-touch rounded-lg px-3 text-lg ${v.time === h ? 'bg-sun text-white' : 'bg-cream'}`}>{h}</button>
+                <button key={h} type="button" onClick={() => setV({ ...v, time: h })} className={`min-h-touch rounded-lg px-3 text-lg ${v.time === h ? 'bg-sun-dark text-white' : 'bg-cream'}`}>{h}</button>
               ))}
             </span>
           </label>
@@ -324,7 +331,7 @@ function ScheduleForm({ kind }: { kind: 'self' | 'recipient' }) {
           <div className="flex flex-wrap gap-2">
             {t.schedule.dayNames.map((d, i) => (
               <button key={d} type="button" aria-pressed={v.days.includes(i)} onClick={() => toggleDay(i)}
-                className={`h-12 w-12 rounded-full text-lg font-bold ${v.days.includes(i) ? 'bg-sun text-white' : 'bg-cream'}`}>{d}</button>
+                className={`h-12 w-12 rounded-full text-lg font-bold ${v.days.includes(i) ? 'bg-sun-dark text-white' : 'bg-cream'}`}>{d}</button>
             ))}
           </div>
         )}

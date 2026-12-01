@@ -6,6 +6,7 @@ import { getLocalFavorites, importLocalFavorites, useFavorites } from '../lib/fa
 import { useHead } from '../lib/head';
 import { CardGrid } from '../components/CardThumb';
 import { useToast } from '../components/Toast';
+import { Emoji } from '../components/Emoji';
 
 export function FavoritesPage() {
   const { t, lang, f } = useI18n();
@@ -18,7 +19,7 @@ export function FavoritesPage() {
 
   return (
     <div className="space-y-5">
-      <h1 className="text-[30px] font-extrabold">♡ {t.favorites.title}</h1>
+      <h1 className="flex items-center gap-3 text-[30px] font-extrabold"><Emoji name="heart" size={44} />{t.favorites.title}</h1>
       {!userId && <p className="rounded-2xl bg-sun-light/60 p-4 text-lg">{t.favorites.localNote}</p>}
       {userId && localCount > 0 && (
         <button type="button" className="min-h-touch rounded-xl bg-free px-4 text-lg font-bold text-white"

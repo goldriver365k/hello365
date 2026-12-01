@@ -1,30 +1,34 @@
 import { useEffect, useRef, useState } from 'react';
 import { renderCard } from '../lib/compose';
+import { CardEffect, effectFor } from '../lib/effects';
+import { useMotionPref } from '../lib/motionPref';
 import type { CardEdits, GreetingCard, Lang } from '../lib/types';
 
 /**
  * Renders a card to a <canvas>. Lazy: draws only when scrolled into view.
- * `size` is the internal pixel size (display size is controlled by CSS).
+ * `animated` adds a light effect layer on top (large views only), honoring the motion preference.
  */
 export function CardCanvas({
-  card, lang, edits, size = 540, eager = false, alt, className = '',
-}: { card: GreetingCard; lang: Lang; edits?: CardEdits; size?: number; eager?: boolean; alt: string; className?: string }) {
+  card, lang, edits, size = 540, eager = false, alt, className = '', animated = false,
+}: { card: GreetingCard; lang: Lang; edits?: CardEdits; size?: number; eager?: boolean; alt: string; className?: string; animated?: boolean }) {
   const ref = useRef<HTMLCanvasElement>(null);
+  const fxRef = useRef<HTMLCanvasElement>(null);
   const [visible, setVisible] = useState(eager);
+  const [onScreen, setOnScreen] = useState(eager);
+  const [motionOn] = useMotionPref();
   const editsKey = JSON.stringify(edits ?? {});
 
   useEffect(() => {
-    if (visible || !ref.current) return;
-    if (typeof IntersectionObserver === 'undefined') return setVisible(true);
+    if (!ref.current) return;
+    if (typeof IntersectionObserver === 'undefined') { setVisible(true); setOnScreen(true); return; }
     const io = new IntersectionObserver((entries) => {
-      if (entries.some((e) => e.isIntersecting)) {
-        setVisible(true);
-        io.disconnect();
-      }
+      const v = entries.some((e) => e.isIntersecting);
+      setOnScreen(v);
+      if (v) setVisible(true);
     }, { rootMargin: '300px' });
     io.observe(ref.current);
     return () => io.disconnect();
-  }, [visible]);
+  }, []);
 
   useEffect(() => {
     if (!visible || !ref.current) return;
@@ -41,14 +45,34 @@ export function CardCanvas({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [visible, card.id, lang, editsKey, size]);
 
+  const kind = effectFor(card.art.theme, card.category);
+  const runFx = animated && motionOn && onScreen && kind !== 'none';
+  useEffect(() => {
+    const c = fxRef.current;
+    if (!runFx || !c) return;
+    const px = Math.min(size, 540);
+    c.width = px; c.height = px;
+    const ctx = c.getContext('2d')!;
+    const fx = new CardEffect(kind, card.art.seed);
+    let raf = 0, last = performance.now(), acc = 0;
+    const frame = (now: number) => {
+      raf = requestAnimationFrame(frame);
+      const dt = now - last; last = now; acc += dt;
+      if (acc < 33 || document.hidden) return; // ~30 fps
+      ctx.setTransform(1, 0, 0, 1, 0, 0);
+      ctx.clearRect(0, 0, px, px);
+      ctx.setTransform(px / 1080, 0, 0, px / 1080, 0, 0);
+      fx.draw(ctx, Math.min(acc, 100));
+      acc = 0;
+    };
+    raf = requestAnimationFrame(frame);
+    return () => { cancelAnimationFrame(raf); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.clearRect(0, 0, px, px); };
+  }, [runFx, kind, card.art.seed, size]);
+
   return (
-    <canvas
-      ref={ref}
-      width={size}
-      height={size}
-      role="img"
-      aria-label={alt}
-      className={`block w-full aspect-square rounded-2xl bg-sun-light ${className}`}
-    />
+    <div className={`relative overflow-hidden rounded-2xl ${className}`}>
+      <canvas ref={ref} width={size} height={size} role="img" aria-label={alt} className="block aspect-square w-full bg-sun-light" />
+      {animated && <canvas ref={fxRef} aria-hidden="true" className="pointer-events-none absolute inset-0 h-full w-full" />}
+    </div>
   );
 }

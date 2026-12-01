@@ -15,6 +15,9 @@ import { CardGrid } from '../components/CardThumb';
 import { HeartIcon } from '../components/Icons';
 import { NotFoundPage } from './NotFoundPage';
 import { AdSlot } from '../components/AdSlot';
+import { MotionToggle } from '../components/Layout';
+import { Emoji } from '../components/Emoji';
+import { ArrowLeft, ChevronRight } from 'lucide-react';
 import { recordCardEvent } from '../lib/settings';
 
 export function CardPage() {
@@ -40,14 +43,14 @@ export function CardPage() {
 
   return (
     <div className="space-y-6">
-      <button type="button" onClick={() => (window.history.length > 1 ? nav(-1) : nav(path(`${card.category}/`)))} className="min-h-touch rounded-xl bg-white px-4 text-lg font-semibold shadow">
-        ← {t.card.back}
+      <button type="button" onClick={() => (window.history.length > 1 ? nav(-1) : nav(path(`${card.category}/`)))} className="inline-flex min-h-touch items-center gap-2 rounded-xl bg-white px-4 text-lg font-semibold shadow-sm">
+        <ArrowLeft size={22} aria-hidden="true" /> {t.card.back}
       </button>
       {/* Mobile order: card → how to send → tools. Desktop: card + tools on the left, sending on the right. */}
       <div className="grid gap-6 md:grid-cols-2 md:items-start">
         <div className="md:col-start-1 md:row-start-1">
           <h1 className="sr-only">{text.title}</h1>
-          <CardCanvas card={card} lang={lang} edits={edits} eager size={720} alt={`${text.title} — ${text.body}`} className="shadow-card" />
+          <CardCanvas card={card} lang={lang} edits={edits} eager animated size={720} alt={`${text.title} — ${text.body}`} className="shadow-[0_18px_40px_rgba(120,80,20,0.2)]" />
         </div>
         <div className="md:col-start-2 md:row-span-2 md:row-start-1 md:sticky md:top-24"><ShareSheet card={card} edits={edits} /></div>
         <div className="space-y-3 md:col-start-1 md:row-start-2">
@@ -62,6 +65,7 @@ export function CardPage() {
             </button>
           </div>
           {editing && <CardEditor card={card} edits={edits} onChange={setEdits} />}
+          <MotionToggle className="w-full justify-center" />
           {card.license.status === 'placeholder' && <p className="text-base text-ink/80">ⓘ {t.card.placeholderNote}</p>}
         </div>
       </div>
@@ -69,7 +73,7 @@ export function CardPage() {
       <section>
         <h2 className="mb-3 text-[26px] font-bold">{t.card.similar}</h2>
         <CardGrid cards={cardsInCategory(card.category).filter((c) => c.id !== card.id).slice(0, 4)} />
-        {cat && <Link to={path(`${cat.id}/`)} className="mt-4 inline-flex min-h-touch items-center rounded-xl bg-white px-4 text-lg font-semibold shadow">{cat.icon} {cat.name[lang]} →</Link>}
+        {cat && <Link to={path(`${cat.id}/`)} className="mt-4 inline-flex min-h-touch items-center gap-2 rounded-xl bg-white px-4 text-lg font-semibold shadow-sm"><Emoji name={cat.emoji} size={30} /> {cat.name[lang]} <ChevronRight size={22} aria-hidden="true" /></Link>}
       </section>
     </div>
   );

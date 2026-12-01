@@ -9,7 +9,7 @@ export function NotFoundPage() {
     <div className="py-16 text-center">
       <p className="text-[64px]" aria-hidden="true">🌤️</p>
       <h1 className="text-[28px] font-bold">{t.card.notFound}</h1>
-      <Link to={path()} className="mt-6 inline-flex min-h-touch items-center rounded-xl bg-sun px-6 text-lg font-bold text-white">{t.nav.home}</Link>
+      <Link to={path()} className="mt-6 inline-flex min-h-touch items-center rounded-xl bg-sun-dark px-6 text-lg font-bold text-white">{t.nav.home}</Link>
     </div>
   );
 }

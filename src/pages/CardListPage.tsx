@@ -5,6 +5,8 @@ import { CATEGORIES, categoryById } from '../data/categories';
 import { useHead } from '../lib/head';
 import { CardGrid } from '../components/CardThumb';
 import { AdSlot } from '../components/AdSlot';
+import { Emoji } from '../components/Emoji';
+import { LayoutGrid } from 'lucide-react';
 import { NotFoundPage } from './NotFoundPage';
 
 export function CardListPage({ all = false }: { all?: boolean }) {
@@ -22,13 +24,22 @@ export function CardListPage({ all = false }: { all?: boolean }) {
 
   return (
     <div className="space-y-6">
-      <h1 className="text-[30px] font-extrabold">{cat ? `${cat.icon} ${cat.name[lang]}` : t.nav.all}</h1>
-      <p className="text-lg">{t.card.step} · {f(t.categories.count, { n: cards.length })}</p>
-      <nav aria-label="categories" className="flex gap-2 overflow-x-auto pb-1">
-        <Link to={path('cards/')} className={`min-h-touch flex shrink-0 items-center rounded-full px-4 text-lg font-semibold ${all ? 'bg-sun text-white' : 'bg-white'}`}>{t.categories.all}</Link>
+      <header className="flex items-center gap-4 rounded-3xl bg-gradient-to-r from-sun-light/70 to-transparent p-4 sm:p-6">
+        <span className="flex h-20 w-20 shrink-0 items-center justify-center rounded-2xl bg-white shadow-sm">
+          {cat ? <Emoji name={cat.emoji} size={60} /> : <LayoutGrid size={40} aria-hidden="true" className="text-sun-dark" />}
+        </span>
+        <div>
+          <h1 className="text-[30px] font-extrabold sm:text-[34px]">{cat ? cat.name[lang] : t.nav.all}</h1>
+          <p className="text-lg">{t.card.step} · {f(t.categories.count, { n: cards.length })}</p>
+        </div>
+      </header>
+      <nav aria-label="categories" className="-mx-4 flex snap-x gap-2 overflow-x-auto px-4 pb-2">
+        <Link to={path('cards/')} aria-current={all ? 'page' : undefined}
+          className={`min-h-touch flex shrink-0 snap-start items-center rounded-full border-2 px-4 text-lg font-semibold transition-colors ${all ? 'border-sun-dark bg-sun-dark text-white' : 'border-sun-light bg-white hover:border-sun'}`}>{t.categories.all}</Link>
         {CATEGORIES.map((c) => (
-          <Link key={c.id} to={path(`${c.id}/`)} className={`min-h-touch flex shrink-0 items-center rounded-full px-4 text-lg font-semibold ${cat?.id === c.id ? 'bg-sun text-white' : 'bg-white'}`}>
-            {c.icon} {c.name[lang]}
+          <Link key={c.id} to={path(`${c.id}/`)} aria-current={cat?.id === c.id ? 'page' : undefined}
+            className={`min-h-touch flex shrink-0 snap-start items-center gap-2 rounded-full border-2 py-1 pl-2 pr-4 text-lg font-semibold transition-colors ${cat?.id === c.id ? 'border-sun-dark bg-sun-dark text-white' : 'border-sun-light bg-white hover:border-sun'}`}>
+            <Emoji name={c.emoji} size={30} /> {c.name[lang]}
           </Link>
         ))}
       </nav>

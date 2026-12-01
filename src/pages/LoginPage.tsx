@@ -5,6 +5,7 @@ import { useAuth } from '../lib/auth';
 import { useHead } from '../lib/head';
 import { supabase } from '../lib/supabase';
 import { track } from '../lib/analytics';
+import { Emoji } from '../components/Emoji';
 
 // External logins are shown only after the official provider setup is finished (flags set in Netlify env).
 const OAUTH = (['google', 'kakao', 'apple'] as const).filter((p) => import.meta.env[`VITE_AUTH_${p.toUpperCase()}`] === 'true');
@@ -51,7 +52,7 @@ export function LoginPage() {
   const field = 'mt-1 w-full rounded-xl border-2 border-sun-light bg-white px-4 py-3 text-lg focus:border-sun focus:outline-none';
   return (
     <div className="mx-auto max-w-lg space-y-5">
-      <h1 className="text-[30px] font-extrabold">{t.auth.title}</h1>
+      <h1 className="flex items-center gap-3 text-[30px] font-extrabold"><Emoji name="love-letter" size={48} />{t.auth.title}</h1>
       <p className="text-lg">{t.auth.intro}</p>
       {!supabase && <p role="alert" className="rounded-2xl border-2 border-sun bg-white p-4 text-lg font-semibold">ⓘ {t.auth.notConfigured}</p>}
       {state === 'sent' ? (
@@ -79,7 +80,7 @@ export function LoginPage() {
             </label>
           ))}
           {err && <p role="alert" className="text-lg font-semibold text-[#B3261E]">{err}</p>}
-          <button type="submit" disabled={!supabase || state === 'sending'} className="min-h-[60px] w-full rounded-2xl bg-sun text-btn font-bold text-white disabled:opacity-50">
+          <button type="submit" disabled={!supabase || state === 'sending'} className="min-h-[60px] w-full rounded-2xl bg-sun-dark text-btn font-bold text-white disabled:opacity-50">
             {state === 'sending' ? t.common.loading : t.auth.submit}
           </button>
           <p className="text-lg font-semibold text-free">✓ {t.auth.noPayment}</p>

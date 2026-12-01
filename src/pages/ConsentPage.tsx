@@ -4,6 +4,7 @@ import { useI18n } from '../i18n/I18nProvider';
 import { useHead } from '../lib/head';
 import { functionsUrl } from '../lib/supabase';
 import { useSettings } from '../lib/settings';
+import { Emoji } from '../components/Emoji';
 
 const TELEGRAM_BOT = import.meta.env.VITE_TELEGRAM_BOT_USERNAME as string | undefined;
 
@@ -40,7 +41,7 @@ export function ConsentPage() {
 
   return (
     <div className="mx-auto max-w-lg space-y-5 py-6">
-      <h1 className="text-[30px] font-extrabold">💌 {t.consent.title}</h1>
+      <h1 className="flex items-center gap-3 text-[30px] font-extrabold"><Emoji name="love-letter" size={48} />{t.consent.title}</h1>
       {state === 'loading' && <p className="text-lg">{t.common.loading}</p>}
       {state === 'invalid' && <p role="alert" className="rounded-2xl bg-white p-5 text-lg shadow-card">{t.consent.invalid}</p>}
       {(state === 'ready' || state === 'granted' || state === 'declined') && (

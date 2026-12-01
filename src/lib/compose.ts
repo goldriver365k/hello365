@@ -5,6 +5,7 @@
  */
 import { drawArt } from './cardArt';
 import type { CardEdits, FontKey, GreetingCard, Lang } from './types';
+import { cardById } from '../data/cards';
 
 export const CARD_SIZE = 1080;
 
@@ -113,9 +114,100 @@ export function salutation(lang: Lang, to?: string) {
   return lang === 'ko' ? `${to.trim()}께` : `Dear ${to.trim()},`;
 }
 
+interface TextBlock {
+  lines: { text: string; px: number; weight: number; gap: number }[];
+  width: number; // including panel padding
+  height: number;
+  color: string;
+  panel: boolean;
+  fam: (px: number, w?: number) => string;
+}
+const PAD_X = 60, PAD_Y = 46;
+
+/** Measures the greeting text block (salutation, title, message, signature) on the 1080 canvas. */
+async function measureText(card: GreetingCard, lang: Lang, edits: CardEdits): Promise<{ block: TextBlock; cy: number }> {
+  const layout = { ...card.layout, ...stripUndef(edits) };
+  const font = FONTS[layout.font as FontKey] ?? FONTS['noto-sans'];
+  const { title, body } = resolveText(card, lang, edits);
+  const sal = salutation(lang, edits.to);
+  const sig = signature(lang, edits.from);
+  await ensureFont(layout.font as FontKey, `${title}${body}${sal}${sig}`);
+
+  const m = document.createElement('canvas').getContext('2d')!;
+  const fam = (px: number, w = font.weight) => `${w} ${px}px ${font.family}`;
+  const maxW = 820;
+  const titlePx = Math.round(layout.titleSize * font.scale);
+  const bodyPx = Math.round(layout.bodySize * font.scale);
+  const smallPx = Math.round(40 * font.scale);
+  const light = Math.min(font.weight, 500);
+  m.font = fam(titlePx);
+  const titleLines = wrapText((t) => m.measureText(t).width, title, maxW);
+  m.font = fam(bodyPx, light);
+  const bodyLines = wrapText((t) => m.measureText(t).width, body, maxW);
+
+  const lines: TextBlock['lines'] = [];
+  if (sal) lines.push({ text: sal, px: smallPx, weight: light, gap: 24 });
+  titleLines.forEach((t, i) => lines.push({ text: t, px: titlePx, weight: font.weight, gap: i === titleLines.length - 1 ? 34 : 12 }));
+  bodyLines.forEach((t) => lines.push({ text: t, px: bodyPx, weight: light, gap: 14 }));
+  if (sig) {
+    lines[lines.length - 1].gap = 30;
+    lines.push({ text: sig, px: smallPx, weight: light, gap: 0 });
+  }
+  const textH = lines.reduce((h, b, i) => h + b.px * 1.15 + (i < lines.length - 1 ? b.gap : 0), 0);
+  let widest = 0;
+  for (const b of lines) { m.font = fam(b.px, b.weight); widest = Math.max(widest, m.measureText(b.text).width); }
+  const block: TextBlock = {
+    lines, fam, color: layout.color, panel: layout.panel,
+    width: Math.min(CARD_SIZE - 80, widest + PAD_X * 2), height: textH + PAD_Y * 2,
+  };
+  const cy = edits.textOffset ? edits.textOffset.y
+    : layout.position === 'top' ? 110 - PAD_Y + block.height / 2
+    : layout.position === 'bottom' ? CARD_SIZE - 140 + PAD_Y - block.height / 2
+    : CARD_SIZE / 2;
+  return { block, cy };
+}
+
+function drawTextBlock(ctx: CanvasRenderingContext2D, b: TextBlock, cx: number, cy: number) {
+  const left = cx - b.width / 2, top = cy - b.height / 2;
+  if (b.panel) {
+    ctx.save();
+    ctx.shadowColor = 'rgba(0,0,0,0.12)';
+    ctx.shadowBlur = 30;
+    roundRect(ctx, left, top, b.width, b.height, 40);
+    ctx.fillStyle = isLight(b.color) ? 'rgba(20,20,40,0.38)' : 'rgba(255,255,255,0.78)';
+    ctx.fill();
+    ctx.restore();
+  }
+  ctx.textAlign = 'center';
+  ctx.textBaseline = 'top';
+  ctx.fillStyle = b.color;
+  let y = top + PAD_Y;
+  for (const l of b.lines) {
+    ctx.font = b.fam(l.px, l.weight);
+    ctx.fillText(l.text, cx, y);
+    y += l.px * 1.15 + l.gap;
+  }
+}
+
+/** Text block as its own transparent canvas (used by the drag editor). Returns 1080-space size. */
+export async function renderTextLayer(card: GreetingCard, lang: Lang, edits: CardEdits, scale = 1) {
+  const { block, cy } = await measureText(card, lang, edits);
+  const c = document.createElement('canvas');
+  c.width = Math.ceil(block.width * scale);
+  c.height = Math.ceil(block.height * scale);
+  const ctx = c.getContext('2d')!;
+  ctx.setTransform(scale, 0, 0, scale, 0, 0);
+  drawTextBlock(ctx, block, block.width / 2, block.height / 2);
+  return { canvas: c, width: block.width, height: block.height, cx: edits.textOffset?.x ?? CARD_SIZE / 2, cy };
+}
+
+export function backgroundCard(card: GreetingCard, edits: CardEdits = {}) {
+  return (edits.bgCardId && cardById(edits.bgCardId)) || card;
+}
+
 /**
- * Draws a complete card onto `canvas` at `size`×`size`.
- * Returns once background images & fonts are ready.
+ * Draws a complete card onto `canvas` at `size`×`size`: background → stickers → text → brand mark.
+ * Options let the drag editor render the background alone.
  */
 export async function renderCard(
   canvas: HTMLCanvasElement,
@@ -123,23 +215,17 @@ export async function renderCard(
   lang: Lang,
   edits: CardEdits = {},
   size = CARD_SIZE,
-  opts: { watermark?: boolean } = {},
+  opts: { watermark?: boolean; text?: boolean; stickers?: boolean } = {},
 ) {
-  const layout = { ...card.layout, ...stripUndef(edits) };
-  const font = FONTS[layout.font as FontKey] ?? FONTS['noto-sans'];
-  const { title, body } = resolveText(card, lang, edits);
-  const sal = salutation(lang, edits.to);
-  const sig = signature(lang, edits.from);
-
-  await ensureFont(layout.font as FontKey, `${title}${body}${sal}${sig}`);
+  const bgCard = backgroundCard(card, edits);
+  const text = opts.text !== false ? await measureText(card, lang, edits) : null;
   let bg: HTMLImageElement | null = null;
-  if (card.image) {
-    try {
-      bg = await loadImage(card.image);
-    } catch {
-      bg = null; // fall back to procedural art
-    }
+  if (bgCard.image) {
+    try { bg = await loadImage(bgCard.image); } catch { bg = null; /* fall back to procedural art */ }
   }
+  const stickers = opts.stickers !== false && edits.stickers?.length
+    ? await Promise.all(edits.stickers.map(async (s) => ({ s, img: await loadImage(`/emoji/${s.name}.webp`).catch(() => null) })))
+    : [];
 
   canvas.width = size;
   canvas.height = size;
@@ -147,62 +233,10 @@ export async function renderCard(
   ctx.setTransform(size / CARD_SIZE, 0, 0, size / CARD_SIZE, 0, 0);
   ctx.clearRect(0, 0, CARD_SIZE, CARD_SIZE);
   if (bg) ctx.drawImage(bg, 0, 0, CARD_SIZE, CARD_SIZE);
-  else drawArt(ctx, card.art.theme, card.art.palette, card.art.seed);
+  else drawArt(ctx, bgCard.art.theme, bgCard.art.palette, bgCard.art.seed);
 
-  // ---- text block measurement ----
-  const maxW = 820;
-  const titlePx = Math.round(layout.titleSize * font.scale);
-  const bodyPx = Math.round(layout.bodySize * font.scale);
-  const smallPx = Math.round(40 * font.scale);
-  const fam = (px: number, w = font.weight) => `${w} ${px}px ${font.family}`;
-
-  ctx.font = fam(titlePx);
-  const titleLines = wrapText((s) => ctx.measureText(s).width, title, maxW);
-  ctx.font = fam(bodyPx, Math.min(font.weight, 500));
-  const bodyLines = wrapText((s) => ctx.measureText(s).width, body, maxW);
-
-  const blocks: { text: string; px: number; weight: number; gap: number }[] = [];
-  if (sal) blocks.push({ text: sal, px: smallPx, weight: Math.min(font.weight, 500), gap: 24 });
-  titleLines.forEach((t, i) => blocks.push({ text: t, px: titlePx, weight: font.weight, gap: i === titleLines.length - 1 ? 34 : 12 }));
-  bodyLines.forEach((t) => blocks.push({ text: t, px: bodyPx, weight: Math.min(font.weight, 500), gap: 14 }));
-  if (sig) {
-    blocks[blocks.length - 1].gap = 30;
-    blocks.push({ text: sig, px: smallPx, weight: Math.min(font.weight, 500), gap: 0 });
-  }
-  const totalH = blocks.reduce((h, b, i) => h + b.px * 1.15 + (i < blocks.length - 1 ? b.gap : 0), 0);
-
-  let top: number;
-  if (layout.position === 'top') top = 110;
-  else if (layout.position === 'bottom') top = CARD_SIZE - 140 - totalH;
-  else top = (CARD_SIZE - totalH) / 2;
-
-  const textColor = layout.color;
-  if (layout.panel) {
-    const padX = 60, padY = 46;
-    let widest = 0;
-    for (const b of blocks) {
-      ctx.font = fam(b.px, b.weight);
-      widest = Math.max(widest, ctx.measureText(b.text).width);
-    }
-    const w = Math.min(CARD_SIZE - 80, widest + padX * 2);
-    ctx.save();
-    ctx.shadowColor = 'rgba(0,0,0,0.12)';
-    ctx.shadowBlur = 30;
-    roundRect(ctx, (CARD_SIZE - w) / 2, top - padY, w, totalH + padY * 2, 40);
-    ctx.fillStyle = isLight(textColor) ? 'rgba(20,20,40,0.38)' : 'rgba(255,255,255,0.78)';
-    ctx.fill();
-    ctx.restore();
-  }
-
-  ctx.textAlign = 'center';
-  ctx.textBaseline = 'top';
-  ctx.fillStyle = textColor;
-  let y = top;
-  for (const b of blocks) {
-    ctx.font = fam(b.px, b.weight);
-    ctx.fillText(b.text, CARD_SIZE / 2, y);
-    y += b.px * 1.15 + b.gap;
-  }
+  for (const { s, img } of stickers) if (img) ctx.drawImage(img, s.x - s.size / 2, s.y - s.size / 2, s.size, s.size);
+  if (text) drawTextBlock(ctx, text.block, edits.textOffset?.x ?? CARD_SIZE / 2, text.cy);
 
   if (opts.watermark !== false && watermark.show) {
     ctx.font = `700 ${watermark.size}px "Noto Sans KR", sans-serif`;
@@ -218,7 +252,8 @@ export async function renderCard(
 }
 
 function stripUndef<T extends object>(o: T): Partial<T> {
-  return Object.fromEntries(Object.entries(o).filter(([k, v]) => v !== undefined && !['title', 'body', 'from', 'to'].includes(k))) as Partial<T>;
+  const textKeys = ['title', 'body', 'from', 'to', 'textOffset', 'stickers', 'bgCardId'];
+  return Object.fromEntries(Object.entries(o).filter(([k, v]) => v !== undefined && !textKeys.includes(k))) as Partial<T>;
 }
 
 export function canvasToBlob(canvas: HTMLCanvasElement, type = 'image/png', quality = 0.92): Promise<Blob> {

@@ -1,28 +1,31 @@
 import { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
+import { motion } from 'motion/react';
+import { ChevronRight, Download, RefreshCw, Send } from 'lucide-react';
 import { useI18n } from '../i18n/I18nProvider';
-import { CARDS } from '../data/cards';
+import { CARDS, cardById } from '../data/cards';
 import { CATEGORIES } from '../data/categories';
 import { seasonalCards, todaysCard, weekdayCards } from '../lib/daily';
 import { useHead } from '../lib/head';
 import { useAuth } from '../lib/auth';
 import { useFavorites } from '../lib/favorites';
+import { usePopularCardIds } from '../lib/popular';
 import { shareCard } from '../lib/share';
 import { CardCanvas } from '../components/CardCanvas';
-import { CardGrid } from '../components/CardThumb';
+import { CardRail } from '../components/CardRail';
+import { Emoji } from '../components/Emoji';
 import { HeartIcon } from '../components/Icons';
 import { useToast } from '../components/Toast';
 import { AdSlot } from '../components/AdSlot';
-
-type Tab = 'featured' | 'newest' | 'season' | 'weekday';
+import type { GreetingCard } from '../lib/types';
 
 export function HomePage() {
   const { t, lang, path } = useI18n();
   const { userId } = useAuth();
   const fav = useFavorites(userId);
   const toast = useToast();
+  const popularIds = usePopularCardIds();
   const [offset, setOffset] = useState(0);
-  const [tab, setTab] = useState<Tab>('featured');
   const today = useMemo(() => todaysCard(CARDS, new Date(), offset), [offset]);
   const text = today.text[lang];
 
@@ -34,63 +37,74 @@ export function HomePage() {
     lang, path: `/${lang}/`,
   });
 
-  const lists: Record<Tab, typeof CARDS> = {
-    featured: CARDS.filter((c) => c.featured).slice(0, 8),
-    newest: [...CARDS].sort((a, b) => b.createdAt.localeCompare(a.createdAt)).slice(0, 8),
-    season: seasonalCards(CARDS, new Date(), 8),
-    weekday: weekdayCards(CARDS),
-  };
+  const byIds = (ids: string[]) => ids.map((id) => cardById(id)).filter(Boolean) as GreetingCard[];
+  const rails = [
+    { id: 'featured', title: t.popular.featured, emoji: 'sparkles', cards: CARDS.filter((c) => c.featured).slice(0, 12) },
+    { id: 'popular', title: t.popular.popular, emoji: 'star', cards: byIds(popularIds) },
+    { id: 'newest', title: t.popular.newest, emoji: 'gift', cards: [...CARDS].sort((a, b) => b.createdAt.localeCompare(a.createdAt)).slice(0, 12) },
+    { id: 'season', title: t.popular.season, emoji: 'leaf', cards: seasonalCards(CARDS, new Date(), 12) },
+    { id: 'weekday', title: t.popular.weekday, emoji: 'calendar', cards: weekdayCards(CARDS) },
+    { id: 'favorites', title: t.popular.favorites, emoji: 'heart', cards: byIds(fav.ids), seeAll: path('favorites/') },
+  ];
 
   async function onSave() {
     const r = await shareCard('save', today, lang, {}, t.share.message);
     if (r.kind === 'saved') toast(t.share.saved);
   }
 
+  const services = [
+    { to: path('cards/'), s: t.services.free, emoji: 'love-letter', bg: 'bg-free hover:bg-free-dark' },
+    { to: path('my/?tab=receive'), s: t.services.receive, emoji: 'sun-face', bg: 'bg-receive hover:bg-receive-dark' },
+    { to: path('my/?tab=send'), s: t.services.send, emoji: 'dove', bg: 'bg-send hover:bg-send-dark' },
+  ];
+
   return (
-    <div className="space-y-10">
-      <section aria-labelledby="today-title">
-        <p className="mb-1 text-lg text-sun-dark font-semibold">{t.slogan}</p>
-        <h1 id="today-title" className="mb-4 text-[30px] font-extrabold">{t.today.title}</h1>
-        <div className="grid gap-5 md:grid-cols-2 md:items-center">
-          <Link to={path(`card/${today.id}/`)} className="block shadow-card rounded-2xl" aria-label={t.today.send}>
-            <CardCanvas card={today} lang={lang} eager size={720} alt={`${text.title} — ${text.body}`} />
-          </Link>
-          <div className="grid grid-cols-2 gap-3">
-            <div className="col-span-2 space-y-1">
-              <p className="text-[22px] font-bold text-sun-dark">{new Date().toLocaleDateString(lang, { month: 'long', day: 'numeric', weekday: 'long' })}</p>
-              <p className="text-lg">{t.today.lead}</p>
+    <div className="space-y-12">
+      {/* Hero: today's card is the subject — a warm morning band, the date, and one clear action */}
+      <section aria-labelledby="today-title" className="relative -mx-4 overflow-hidden px-4 pb-8 pt-4 sm:mx-0 sm:rounded-[2rem] sm:px-8 sm:pt-8"
+        style={{ background: 'radial-gradient(120% 80% at 85% 0%, #FFE2A8 0%, #FFF3DA 35%, #FFFCF5 75%)' }}>
+        <div className="grid gap-6 md:grid-cols-[1.05fr_1fr] md:items-center md:gap-10">
+          <div className="order-2 space-y-4 md:order-1">
+            <p className="text-[22px] font-bold text-sun-dark">{new Date().toLocaleDateString(lang, { month: 'long', day: 'numeric', weekday: 'long' })}</p>
+            <h1 id="today-title" className="font-['Noto_Serif_KR',serif] text-[34px] font-bold leading-tight sm:text-[42px]">{t.today.title}</h1>
+            <p className="max-w-prose text-lg sm:text-[20px]">{t.today.lead}</p>
+            <div className="grid grid-cols-2 gap-3 pt-2">
+              <Link to={path(`card/${today.id}/`)} className="col-span-2 flex min-h-[68px] items-center justify-center gap-3 rounded-2xl bg-free text-btn font-bold text-white shadow-card transition-colors hover:bg-free-dark">
+                <Send size={26} aria-hidden="true" /> {t.today.send}
+              </Link>
+              <button type="button" onClick={onSave} className="flex min-h-[60px] items-center justify-center gap-2 rounded-2xl border-2 border-free bg-white text-lg font-bold text-free transition-colors hover:bg-free/5">
+                <Download size={22} aria-hidden="true" /> {t.today.save}
+              </button>
+              <button type="button" onClick={() => setOffset((o) => o + 1)} className="flex min-h-[60px] items-center justify-center gap-2 rounded-2xl border-2 border-sun bg-white text-lg font-bold transition-colors hover:bg-sun-light">
+                <RefreshCw size={22} aria-hidden="true" /> {t.today.another}
+              </button>
+              <button type="button" onClick={() => fav.toggle(today.id)} aria-pressed={fav.has(today.id)}
+                className="col-span-2 flex min-h-[60px] items-center justify-center gap-2 rounded-2xl border-2 border-sun-light bg-white text-lg font-bold transition-colors hover:border-sun">
+                <HeartIcon filled={fav.has(today.id)} /> {fav.has(today.id) ? t.today.favorited : t.today.favorite}
+              </button>
             </div>
-            <Link to={path(`card/${today.id}/`)} className="col-span-2 flex min-h-[68px] items-center justify-center rounded-2xl bg-free text-btn font-bold text-white hover:bg-free-dark">
-              📤 {t.today.send}
-            </Link>
-            <button type="button" onClick={onSave} className="min-h-[60px] rounded-2xl border-2 border-free bg-white text-lg font-bold text-free">⬇ {t.today.save}</button>
-            <button type="button" onClick={() => setOffset((o) => o + 1)} className="min-h-[60px] rounded-2xl border-2 border-sun bg-white text-lg font-bold">🔄 {t.today.another}</button>
-            <button type="button" onClick={() => fav.toggle(today.id)} aria-pressed={fav.has(today.id)}
-              className="col-span-2 flex min-h-[60px] items-center justify-center gap-2 rounded-2xl border-2 border-sun-light bg-white text-lg font-bold">
-              <HeartIcon filled={fav.has(today.id)} /> {fav.has(today.id) ? t.today.favorited : t.today.favorite}
-            </button>
           </div>
+          <motion.div key={today.id} className="order-1 md:order-2" initial={{ opacity: 0, scale: 0.97 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 0.35, ease: 'easeOut' }}>
+            <Link to={path(`card/${today.id}/`)} className="block rounded-[1.5rem] shadow-[0_18px_40px_rgba(120,80,20,0.22)]" aria-label={t.today.send}>
+              <CardCanvas card={today} lang={lang} eager animated size={720} alt={`${text.title} — ${text.body}`} className="rounded-[1.5rem]" />
+            </Link>
+          </motion.div>
         </div>
       </section>
 
       <section aria-labelledby="svc-title">
         <h2 id="svc-title" className="mb-4 text-[28px] font-bold">{t.services.title}</h2>
         <div className="grid gap-4 md:grid-cols-3">
-          <Link to={path('cards/')} className="block rounded-3xl bg-free p-5 text-white shadow-card hover:bg-free-dark">
-            <span className="block text-btn font-extrabold">💌 {t.services.free.title}</span>
-            <span className="mt-1 block w-fit rounded-lg bg-white/25 px-2 py-0.5 text-lg font-bold">{t.services.free.tag}</span>
-            <p className="mt-2 text-lg">{t.services.free.desc}</p>
-          </Link>
-          <Link to={path('my/?tab=receive')} className="block rounded-3xl bg-receive p-5 text-white shadow-card hover:bg-receive-dark">
-            <span className="block text-btn font-extrabold">☀️ {t.services.receive.title}</span>
-            <span className="mt-1 block w-fit rounded-lg bg-white/25 px-2 py-0.5 text-lg font-bold">{t.services.receive.tag}</span>
-            <p className="mt-2 text-lg">{t.services.receive.desc}</p>
-          </Link>
-          <Link to={path('my/?tab=send')} className="block rounded-3xl bg-send p-5 text-white shadow-card hover:bg-send-dark">
-            <span className="block text-btn font-extrabold">🕊️ {t.services.send.title}</span>
-            <span className="mt-1 block w-fit rounded-lg bg-white/25 px-2 py-0.5 text-lg font-bold">{t.services.send.tag}</span>
-            <p className="mt-2 text-lg">{t.services.send.desc}</p>
-          </Link>
+          {services.map(({ to, s, emoji, bg }) => (
+            <Link key={to} to={to} className={`group flex items-start gap-4 rounded-3xl p-5 text-white shadow-card transition-colors ${bg}`}>
+              <span className="flex h-[72px] w-[72px] shrink-0 items-center justify-center rounded-2xl bg-white/90"><Emoji name={emoji} size={56} /></span>
+              <span className="min-w-0 flex-1">
+                <span className="flex items-center justify-between gap-2 text-btn font-extrabold">{s.title}<ChevronRight size={26} aria-hidden="true" className="shrink-0 transition-transform group-hover:translate-x-1" /></span>
+                <span className="mt-1 block w-fit rounded-lg bg-black/20 px-2 py-0.5 text-lg font-bold">{s.tag}</span>
+                <span className="mt-2 block text-lg">{s.desc}</span>
+              </span>
+            </Link>
+          ))}
         </div>
       </section>
 
@@ -99,8 +113,8 @@ export function HomePage() {
         <ul className="grid grid-cols-3 gap-3 sm:grid-cols-4 lg:grid-cols-6" role="list">
           {CATEGORIES.map((c) => (
             <li key={c.id}>
-              <Link to={path(`${c.id}/`)} className="flex min-h-[104px] flex-col items-center justify-center gap-1 rounded-2xl bg-white p-2 text-center shadow-card hover:bg-sun-light">
-                <span aria-hidden="true" className="text-[36px] leading-none">{c.icon}</span>
+              <Link to={path(`${c.id}/`)} className="group flex min-h-[116px] flex-col items-center justify-center gap-2 rounded-2xl border border-sun-light/70 bg-white p-2 text-center shadow-sm transition-colors hover:border-sun hover:bg-sun-light/40">
+                <Emoji name={c.emoji} size={52} className="transition-transform duration-200 group-hover:scale-110" />
                 <span className="text-[17px] font-bold leading-tight">{c.name[lang]}</span>
               </Link>
             </li>
@@ -110,18 +124,7 @@ export function HomePage() {
 
       <AdSlot slot="home_mid" />
 
-      <section aria-labelledby="pop-title">
-        <h2 id="pop-title" className="mb-3 text-[28px] font-bold">{t.popular.title}</h2>
-        <div role="tablist" className="mb-4 flex gap-2 overflow-x-auto pb-1">
-          {(['featured', 'newest', 'season', 'weekday'] as Tab[]).map((k) => (
-            <button key={k} role="tab" aria-selected={tab === k} onClick={() => setTab(k)}
-              className={`min-h-touch shrink-0 rounded-full px-4 text-lg font-semibold ${tab === k ? 'bg-sun text-white' : 'bg-white'}`}>
-              {t.popular[k]}
-            </button>
-          ))}
-        </div>
-        <CardGrid cards={lists[tab]} />
-      </section>
+      {rails.map((r) => <CardRail key={r.id} {...r} />)}
     </div>
   );
 }

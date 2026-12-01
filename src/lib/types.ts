@@ -36,7 +36,8 @@ export interface GreetingCard {
 
 export interface Category {
   id: string;
-  icon: string;
+  icon: string; // unicode fallback (text contexts)
+  emoji: string; // Fluent 3D emoji file in public/emoji/<emoji>.webp
   order: number;
   name: Record<Lang, string>;
   seo: Record<Lang, { title: string; description: string }>;
@@ -53,4 +54,9 @@ export interface CardEdits {
   position?: TextPosition;
   from?: string; // sender name
   to?: string; // recipient name
+  textOffset?: { x: number; y: number }; // center of the text block on the 1080 canvas (drag-positioned)
+  stickers?: Sticker[]; // emoji stickers placed in the editor
+  bgCardId?: string; // borrow another card's background
 }
+
+export interface Sticker { name: string; x: number; y: number; size: number }
