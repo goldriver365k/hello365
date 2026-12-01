@@ -6,7 +6,6 @@ import { HomePage } from './pages/HomePage';
 import { CardListPage } from './pages/CardListPage';
 import { CardPage } from './pages/CardPage';
 import { FavoritesPage } from './pages/FavoritesPage';
-import { PricingPage } from './pages/PricingPage';
 import { LoginPage } from './pages/LoginPage';
 import { MyPage } from './pages/MyPage';
 import { ConsentPage } from './pages/ConsentPage';
@@ -34,11 +33,13 @@ export function App() {
         <Route path="cards" element={<CardListPage all />} />
         <Route path="card/:id" element={<CardPage />} />
         <Route path="favorites" element={<FavoritesPage />} />
-        <Route path="pricing" element={<PricingPage />} />
+        {/* Paid plans are disabled in the free-service phase: old links go to the guide. */}
+        <Route path="pricing" element={<Navigate to="../guide" relative="path" replace />} />
+        <Route path="refund" element={<Navigate to="../guide" relative="path" replace />} />
         <Route path="login" element={<LoginPage />} />
         <Route path="my" element={<MyPage />} />
         <Route path="consent/:token" element={<ConsentPage />} />
-        {(['about', 'guide', 'privacy', 'terms', 'copyright', 'refund'] as const).map((d) => (
+        {(['about', 'guide', 'privacy', 'terms', 'copyright'] as const).map((d) => (
           <Route key={d} path={d} element={<InfoPage doc={d} />} />
         ))}
         <Route path=":category" element={<CardListPage />} />

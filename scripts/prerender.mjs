@@ -16,23 +16,18 @@ const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replac
 
 const STATIC = {
   '': {
-    ko: ['HelloCard365 매일인사365 · 무료 아침 인사 이미지와 인사카드', '좋은 아침 인사, 건강·행복·행운 인사말 이미지를 카카오톡으로 무료로 보내세요. 매일 새로운 인사카드를 자동으로 받고 보낼 수도 있어요.'],
-    en: ['HelloCard365 — Free Good Morning Images & Daily Greeting Cards', 'Send free good morning images and daily greeting cards on WhatsApp, Facebook and more. Schedule daily cards for your loved ones.'],
+    ko: ['HelloCard365 매일인사365 · 무료 인사카드와 아침 인사 이미지', '무료 인사카드와 좋은 아침 인사 이미지를 회원가입 없이 카카오톡으로 보내세요. 무료 회원가입 후 매일 아침 인사카드를 자동으로 받고 보낼 수 있어요.'],
+    en: ['HelloCard365 — Free Greeting Cards & Good Morning Images', 'Free greeting cards and good morning images — no sign-up needed. Share on WhatsApp, Facebook and more, or get free automatic daily greetings.'],
   },
   'cards/': {
     ko: ['전체 인사카드 · 무료 인사카드 보내기', '아침 인사, 건강, 행복, 감사, 행운, 저녁 인사, 생일 축하 등 무료 인사카드 전체 모음.'],
     en: ['All Greeting Cards — Free Greeting Cards', 'Browse all free greeting cards: good morning, health, happiness, thank you, good luck, good night and birthday.'],
   },
-  'pricing/': {
-    ko: ['구독 요금 안내 · 자동 인사카드', '무료 인사카드는 언제나 무료. 매일 자동으로 받고 보내는 인사카드 구독 요금 안내.'],
-    en: ['Pricing — Scheduled Greeting Cards', 'Free cards are always free. See plans for daily and scheduled greeting cards.'],
-  },
-  'about/': { ko: ['서비스 소개', 'HelloCard365(매일인사365)는 가족·친구에게 매일 따뜻한 인사를 전하는 글로벌 인사카드 서비스입니다.'], en: ['About HelloCard365', 'HelloCard365 is a global greeting card service for sending warm wishes every day.'] },
+  'about/': { ko: ['서비스 소개', 'HelloCard365(매일인사365)는 누구나 무료로 이용하는 글로벌 인사카드 서비스입니다. 매일 아침 인사를 무료로 보내고 받아보세요.'], en: ['About HelloCard365', 'HelloCard365 is a global greeting card service for sending warm wishes every day.'] },
   'guide/': { ko: ['이용안내', 'HelloCard365 인사카드 보내는 방법과 홈 화면 추가 방법 안내.'], en: ['How it works', 'How to send a HelloCard365 greeting card and add it to your home screen.'] },
   'privacy/': { ko: ['개인정보처리방침', 'HelloCard365 개인정보처리방침'], en: ['Privacy Policy', 'HelloCard365 Privacy Policy'] },
   'terms/': { ko: ['서비스 이용약관', 'HelloCard365 서비스 이용약관'], en: ['Terms of Service', 'HelloCard365 Terms of Service'] },
   'copyright/': { ko: ['저작권 안내', 'HelloCard365 인사카드 이미지 저작권 안내'], en: ['Copyright', 'Copyright information for HelloCard365 greeting cards'] },
-  'refund/': { ko: ['구독 취소 및 환불 정책', 'HelloCard365 구독 취소 및 환불 정책'], en: ['Cancellation & Refunds', 'HelloCard365 cancellation and refund policy'] },
 };
 
 function cardList(lang, list) {
@@ -95,6 +90,13 @@ for (const lang of LANGS) {
       jsonLd: { '@context': 'https://schema.org', '@type': 'CreativeWork', name: t.title, text: t.body, inLanguage: lang, isAccessibleForFree: true },
     }));
   }
+}
+
+// ads.txt (AdSense) — only when the publisher ID is configured after approval
+const adClient = process.env.VITE_ADSENSE_CLIENT || '';
+if (/^ca-pub-\d{10,20}$/.test(adClient)) {
+  writeFileSync(`${dist}ads.txt`, `google.com, ${adClient.replace('ca-', '')}, DIRECT, f08c47fec0942fa0\n`);
+  console.log('ads.txt written');
 }
 
 const today = new Date().toISOString().slice(0, 10);

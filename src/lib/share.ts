@@ -9,6 +9,7 @@
 import type { CardEdits, GreetingCard, Lang } from './types';
 import { composeCardFile } from './compose';
 import { track } from './analytics';
+import { recordCardEvent } from './settings';
 
 export type ShareChannel = 'kakao' | 'whatsapp' | 'facebook' | 'messenger' | 'telegram' | 'email' | 'sms' | 'device' | 'save' | 'copy';
 
@@ -129,6 +130,7 @@ export async function shareCard(
   message: string,
 ): Promise<ShareOutcome> {
   track('share_click', { channel, card_id: card.id, category: card.category, lang });
+  recordCardEvent(card.id, channel === 'save' ? 'downloads' : 'shares'); // counts clicks, not confirmed deliveries
   const link = cardUrl(card, lang, edits);
   const text = `${message}\n${link}`;
   const open = (url: string) => window.open(url, '_blank', 'noopener,noreferrer');

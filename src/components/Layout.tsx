@@ -5,6 +5,8 @@ import { useAuth } from '../lib/auth';
 import { safeStorage } from '../lib/storage';
 import { LANGS } from '../lib/types';
 import { analyticsAvailable, analyticsConsent, initAnalytics, setAnalyticsConsent, track, trackPage } from '../lib/analytics';
+import { adConsent, adsConfigured, setAdConsent } from '../lib/ads';
+import { AdSlot } from './AdSlot';
 import { Logo } from './Logo';
 import { UpdatePrompt } from './UpdatePrompt';
 
@@ -14,7 +16,7 @@ const LANG_LABEL = { ko: '한국어', en: 'English' } as const;
 
 function Header() {
   const { t, lang, path } = useI18n();
-  const { userId, isPremium, signOut } = useAuth();
+  const { userId, signOut } = useAuth();
   const [open, setOpen] = useState(false);
   const nav = useNavigate();
   const loc = useLocation();
@@ -39,7 +41,7 @@ function Header() {
           </select>
           {userId ? (
             <Link to={path('my/')} className="hidden min-h-touch items-center rounded-xl bg-white px-3 text-lg font-semibold sm:flex">
-              {t.nav.my}{isPremium && <span className="ml-1 rounded bg-receive px-1 text-sm text-white">PRO</span>}
+              {t.nav.my}
             </Link>
           ) : (
             <Link to={path('login/')} className="hidden min-h-touch items-center rounded-xl bg-white px-3 text-lg font-semibold sm:flex">{t.nav.login}</Link>
@@ -55,7 +57,6 @@ function Header() {
           <ul className="mx-auto grid max-w-5xl grid-cols-2 gap-2 p-4 text-lg font-semibold">
             <li><Link className="block rounded-xl bg-cream px-4 py-3" to={path('cards/')}>{t.nav.all}</Link></li>
             <li><Link className="block rounded-xl bg-cream px-4 py-3" to={path('favorites/')}>{t.nav.favorites}</Link></li>
-            <li><Link className="block rounded-xl bg-cream px-4 py-3" to={path('pricing/')}>{t.nav.pricing}</Link></li>
             <li><Link className="block rounded-xl bg-cream px-4 py-3" to={path('guide/')}>{t.nav.guide}</Link></li>
             {userId ? (
               <>
@@ -103,12 +104,13 @@ function BottomNav() {
 function Footer() {
   const { t, path, lang } = useI18n();
   const links: [string, string][] = [
-    ['about/', t.footer.about], ['guide/', t.footer.guide], ['pricing/', t.footer.pricing], ['privacy/', t.footer.privacy],
-    ['terms/', t.footer.terms], ['copyright/', t.footer.copyright], ['refund/', t.footer.refund],
+    ['about/', t.footer.about], ['guide/', t.footer.guide], ['privacy/', t.footer.privacy],
+    ['terms/', t.footer.terms], ['copyright/', t.footer.copyright],
   ];
   return (
     <footer className="mt-12 border-t border-sun-light bg-sun-light/40 pb-28 pt-8">
       <div className="mx-auto max-w-5xl space-y-4 px-4">
+        <AdSlot slot="footer" className="mt-0" />
         <Logo />
         <p className="text-lg">{t.slogan}</p>
         <ul className="flex flex-wrap gap-x-5 gap-y-3 text-lg">
@@ -127,10 +129,11 @@ function Footer() {
 
 function CookieBar() {
   const { t } = useI18n();
-  const [show, setShow] = useState(analyticsAvailable && analyticsConsent() === null);
+  const [show, setShow] = useState((analyticsAvailable && analyticsConsent() === null) || (adsConfigured && adConsent() === null));
   useEffect(() => { initAnalytics(); }, []);
   if (!show) return null;
-  const choose = (v: 'granted' | 'denied') => { setAnalyticsConsent(v); setShow(false); };
+  // One simple bar for analytics + ad cookies (no full-screen popup). Declining keeps every feature working.
+  const choose = (v: 'granted' | 'denied') => { if (analyticsAvailable) setAnalyticsConsent(v); if (adsConfigured) setAdConsent(v); setShow(false); };
   return (
     <div className="fixed inset-x-0 bottom-[72px] z-40 px-3">
       <div className="mx-auto flex max-w-3xl flex-col gap-3 rounded-2xl bg-white p-4 shadow-card sm:flex-row sm:items-center">

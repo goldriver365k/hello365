@@ -8,6 +8,12 @@ import type { CardEdits, FontKey, GreetingCard, Lang } from './types';
 
 export const CARD_SIZE = 1080;
 
+/** Small brand mark on shared cards (never an ad). Admin-controlled via system_settings.card_watermark. */
+let watermark = { show: true, text: 'HelloCard365', size: 30 };
+export function setWatermark(w: { show: boolean; text: string; size: number }) {
+  watermark = { show: !!w.show, text: String(w.text || 'HelloCard365').slice(0, 40), size: Math.min(48, Math.max(18, Number(w.size) || 30)) };
+}
+
 export const FONTS: Record<FontKey, { family: string; weight: number; scale: number; label: string }> = {
   'noto-sans': { family: '"Noto Sans KR", "Noto Sans", sans-serif', weight: 700, scale: 1, label: 'Noto Sans KR' },
   'noto-serif': { family: '"Noto Serif KR", serif', weight: 700, scale: 1, label: 'Noto Serif KR' },
@@ -198,15 +204,15 @@ export async function renderCard(
     y += b.px * 1.15 + b.gap;
   }
 
-  if (opts.watermark !== false) {
-    ctx.font = `700 30px "Noto Sans KR", sans-serif`;
+  if (opts.watermark !== false && watermark.show) {
+    ctx.font = `700 ${watermark.size}px "Noto Sans KR", sans-serif`;
     ctx.textAlign = 'right';
     ctx.textBaseline = 'alphabetic';
     ctx.fillStyle = 'rgba(255,255,255,0.85)';
     ctx.strokeStyle = 'rgba(0,0,0,0.25)';
     ctx.lineWidth = 4;
-    ctx.strokeText('HelloCard365', CARD_SIZE - 36, CARD_SIZE - 32);
-    ctx.fillText('HelloCard365', CARD_SIZE - 36, CARD_SIZE - 32);
+    ctx.strokeText(watermark.text, CARD_SIZE - 36, CARD_SIZE - 32);
+    ctx.fillText(watermark.text, CARD_SIZE - 36, CARD_SIZE - 32);
   }
   return canvas;
 }

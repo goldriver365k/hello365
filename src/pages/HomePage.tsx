@@ -12,6 +12,7 @@ import { CardCanvas } from '../components/CardCanvas';
 import { CardGrid } from '../components/CardThumb';
 import { HeartIcon } from '../components/Icons';
 import { useToast } from '../components/Toast';
+import { AdSlot } from '../components/AdSlot';
 
 type Tab = 'featured' | 'newest' | 'season' | 'weekday';
 
@@ -26,10 +27,10 @@ export function HomePage() {
   const text = today.text[lang];
 
   useHead({
-    title: lang === 'ko' ? 'HelloCard365 매일인사365 · 무료 아침 인사 이미지와 인사카드' : 'HelloCard365 — Free Good Morning Images & Daily Greeting Cards',
+    title: lang === 'ko' ? 'HelloCard365 매일인사365 · 무료 인사카드와 아침 인사 이미지' : 'HelloCard365 — Free Greeting Cards & Good Morning Images',
     description: lang === 'ko'
-      ? '좋은 아침 인사, 건강·행복·행운 인사말 이미지를 카카오톡으로 무료로 보내세요. 매일 새로운 인사카드를 자동으로 받고 보낼 수도 있어요.'
-      : 'Send free good morning images and daily greeting cards on WhatsApp, Facebook and more. Schedule daily cards for your loved ones.',
+      ? '무료 인사카드와 좋은 아침 인사 이미지를 회원가입 없이 카카오톡으로 보내세요. 무료 회원가입 후 매일 아침 인사카드를 자동으로 받고 보낼 수 있어요.'
+      : 'Free greeting cards and good morning images — no sign-up needed. Share on WhatsApp, Facebook and more, or get free automatic daily greetings.',
     lang, path: `/${lang}/`,
   });
 
@@ -72,18 +73,18 @@ export function HomePage() {
         <h2 id="svc-title" className="mb-4 text-[28px] font-bold">{t.services.title}</h2>
         <div className="grid gap-4 md:grid-cols-3">
           <Link to={path('cards/')} className="block rounded-3xl bg-free p-5 text-white shadow-card hover:bg-free-dark">
-            <span className="text-btn font-extrabold">💌 {t.services.free.title}</span>
-            <span className="ml-2 rounded-lg bg-white/25 px-2 py-0.5 text-lg font-bold">{t.services.free.tag}</span>
+            <span className="block text-btn font-extrabold">💌 {t.services.free.title}</span>
+            <span className="mt-1 block w-fit rounded-lg bg-white/25 px-2 py-0.5 text-lg font-bold">{t.services.free.tag}</span>
             <p className="mt-2 text-lg">{t.services.free.desc}</p>
           </Link>
           <Link to={path('my/?tab=receive')} className="block rounded-3xl bg-receive p-5 text-white shadow-card hover:bg-receive-dark">
-            <span className="text-btn font-extrabold">☀️ {t.services.receive.title}</span>
-            <span className="ml-2 rounded-lg bg-white/25 px-2 py-0.5 text-lg font-bold">{t.services.receive.tag}</span>
+            <span className="block text-btn font-extrabold">☀️ {t.services.receive.title}</span>
+            <span className="mt-1 block w-fit rounded-lg bg-white/25 px-2 py-0.5 text-lg font-bold">{t.services.receive.tag}</span>
             <p className="mt-2 text-lg">{t.services.receive.desc}</p>
           </Link>
           <Link to={path('my/?tab=send')} className="block rounded-3xl bg-send p-5 text-white shadow-card hover:bg-send-dark">
-            <span className="text-btn font-extrabold">🕊️ {t.services.send.title}</span>
-            <span className="ml-2 rounded-lg bg-white/25 px-2 py-0.5 text-lg font-bold">{t.services.send.tag}</span>
+            <span className="block text-btn font-extrabold">🕊️ {t.services.send.title}</span>
+            <span className="mt-1 block w-fit rounded-lg bg-white/25 px-2 py-0.5 text-lg font-bold">{t.services.send.tag}</span>
             <p className="mt-2 text-lg">{t.services.send.desc}</p>
           </Link>
         </div>
@@ -102,6 +103,8 @@ export function HomePage() {
           ))}
         </ul>
       </section>
+
+      <AdSlot slot="home_mid" />
 
       <section aria-labelledby="pop-title">
         <h2 id="pop-title" className="mb-3 text-[28px] font-bold">{t.popular.title}</h2>

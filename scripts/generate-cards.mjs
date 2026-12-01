@@ -125,6 +125,66 @@ const M = {
   ],
 };
 
+
+// ── 수정지시서(무료 서비스 전환)에서 추가된 인사 종류 — 초기 100장 외 추가 카드 ──
+const EXTRA = {
+  'good-day': [
+    ['좋은 하루 되세요', '오늘 하루도 웃음 가득한 날 되세요.', 'Have a Good Day', 'May your day be full of smiles.'],
+    ['멋진 하루', '당신의 하루가 반짝반짝 빛나길.', 'A Wonderful Day', 'May your day shine bright.'],
+    ['즐거운 하루', '좋은 일들이 하나씩 찾아오는 하루 되세요.', 'A Joyful Day', 'May good things find you one by one.'],
+    ['편안한 하루', '마음 편히 쉬어 가는 하루 되세요.', 'A Relaxing Day', 'Take it easy and enjoy your day.'],
+    ['오늘도 화이팅', '좋은 하루 보내고 저녁에 웃으며 만나요.', 'You Got This Today', 'Have a great day and smile tonight.'],
+  ],
+  love: [
+    ['사랑해요', '언제나 당신을 생각하고 있어요.', 'I Love You', 'You are always on my mind.'],
+    ['사랑을 담아', '당신이 있어 매일이 행복합니다.', 'With Love', 'Every day is happy because of you.'],
+    ['보고 싶어요', '오늘도 당신이 많이 보고 싶어요.', 'I Miss You', 'I miss you so much today.'],
+    ['소중한 당신', '당신은 나의 가장 큰 행복입니다.', 'My Dearest', 'You are my greatest happiness.'],
+    ['늘 고맙고 사랑해요', '곁에 있어 줘서 정말 고마워요.', 'Thank You, My Love', 'Thank you for being by my side.'],
+  ],
+  friendship: [
+    ['친구야, 고마워', '늘 곁에 있어 줘서 든든해.', 'Thank You, Friend', 'I am grateful you are always there.'],
+    ['우리 우정 영원히', '오랜 친구가 최고의 선물이야.', 'Friends Forever', 'An old friend is the best gift.'],
+    ['보고 싶다, 친구야', '조만간 차 한잔 하자.', 'Miss You, Friend', 'Let us catch up over tea soon.'],
+    ['좋은 친구', '너와 함께라서 웃을 일이 많아.', 'Good Friends', 'With you, there is always a reason to smile.'],
+    ['친구에게', '오늘도 행복한 하루 보내길 바라.', 'To My Friend', 'Wishing you a happy day today.'],
+  ],
+  cheer: [
+    ['힘내세요!', '당신은 잘 해낼 수 있어요.', 'You Can Do It!', 'I believe in you.'],
+    ['응원합니다', '당신의 모든 도전을 응원해요.', 'Cheering for You', 'I support every step you take.'],
+    ['조금만 더 힘내요', '좋은 날이 곧 찾아올 거예요.', 'Hang In There', 'Better days are coming soon.'],
+    ['당신을 믿어요', '지금처럼만 하면 충분해요.', 'I Believe in You', 'Just keep going — you are doing great.'],
+    ['파이팅!', '오늘도 당신의 꿈을 향해!', 'Go for It!', 'Keep reaching for your dreams!'],
+  ],
+  comfort: [
+    ['괜찮아요', '힘든 날도 지나가요. 곁에 있을게요.', 'It Will Be Okay', 'Hard days pass. I am here for you.'],
+    ['토닥토닥', '오늘 하루 정말 수고 많았어요.', 'There, There', 'You did so well today.'],
+    ['위로를 전해요', '마음이 조금이나마 편안해지길 바랍니다.', 'Sending Comfort', 'I hope your heart feels a little lighter.'],
+    ['함께할게요', '혼자가 아니에요. 언제든 이야기해요.', 'You Are Not Alone', 'I am always here to listen.'],
+    ['따뜻한 마음을', '당신을 위해 기도합니다.', 'Thinking of You', 'Keeping you in my thoughts and prayers.'],
+  ],
+  celebrate: [
+    ['축하합니다!', '정말 기쁜 소식이에요. 진심으로 축하해요.', 'Congratulations!', 'What wonderful news — congratulations!'],
+    ['합격 축하해요', '그동안의 노력이 빛을 발했네요.', 'Congrats on Passing', 'All your hard work paid off.'],
+    ['결혼 축하합니다', '두 분의 앞날에 행복이 가득하길.', 'Happy Wedding', 'Wishing you a lifetime of happiness together.'],
+    ['결혼기념일 축하해요', '함께한 날들보다 더 행복한 날들이 이어지길.', 'Happy Anniversary', 'May the years ahead be even happier.'],
+    ['새 출발을 응원해요', '새로운 시작을 진심으로 축하합니다.', 'Congrats on Your New Start', 'Best wishes on your new beginning.'],
+  ],
+  'good-night': [
+    ['좋은 밤 되세요', '오늘 밤 푹 주무시고 행복한 꿈 꾸세요.', 'Good Night', 'Sleep well and have sweet dreams.'],
+    ['편안한 밤', '하루의 피로가 모두 풀리길 바랍니다.', 'A Peaceful Night', 'May all your tiredness melt away.'],
+    ['잘 자요', '별빛이 당신의 꿈을 지켜줄 거예요.', 'Sweet Dreams', 'May the stars watch over your dreams.'],
+    ['포근한 밤 되세요', '따뜻한 이불 속에서 푹 쉬세요.', 'Cozy Night', 'Rest well under a warm blanket.'],
+    ['내일 또 만나요', '좋은 꿈 꾸고 상쾌한 아침 맞이하세요.', 'See You Tomorrow', 'Dream well and wake up refreshed.'],
+  ],
+  seasons: [
+    ['따뜻한 봄날', '꽃향기 가득한 봄처럼 행복하세요.', 'Hello, Spring', 'Be as happy as a spring full of flowers.'],
+    ['시원한 여름', '무더위 건강 조심하시고 시원한 하루 보내세요.', 'Hello, Summer', 'Stay cool and healthy this summer.'],
+    ['풍성한 가을', '높고 푸른 하늘처럼 마음도 넉넉한 가을 되세요.', 'Hello, Autumn', 'Wishing you a rich and beautiful autumn.'],
+    ['포근한 겨울', '추운 날씨에 감기 조심하시고 따뜻하게 보내세요.', 'Hello, Winter', 'Stay warm and healthy this winter.'],
+  ],
+};
+
 const THEMES = {
   'good-morning': ['sunrise', 'coffee', 'flowers', 'nature', 'watercolor', 'sea'],
   health: ['nature', 'leaves', 'watercolor', 'sunrise', 'simple'],
@@ -135,6 +195,14 @@ const THEMES = {
   birthday: ['cake', 'hearts', 'cake', 'golden', 'flowers'],
   weekday: ['sunrise', 'coffee', 'flowers', 'clover', 'golden', 'animal', 'nature'],
   season: ['golden', 'snow', 'leaves'],
+  'good-day': ['sunrise', 'flowers', 'watercolor', 'nature', 'golden'],
+  love: ['hearts', 'flowers', 'hearts', 'watercolor', 'hearts'],
+  friendship: ['flowers', 'animal', 'coffee', 'watercolor', 'nature'],
+  cheer: ['golden', 'sunrise', 'clover', 'golden', 'sunrise'],
+  comfort: ['watercolor', 'nature', 'simple', 'sea', 'watercolor'],
+  celebrate: ['cake', 'golden', 'flowers', 'hearts', 'golden'],
+  'good-night': ['night', 'night', 'night', 'snow', 'night'],
+  seasons: ['flowers', 'sea', 'leaves', 'snow'],
 };
 const PALETTES = {
   sunrise: [['#FFB36B', '#FFDCA8', '#FF7E5F'], ['#F9D976', '#F39F86', '#E9A23B'], ['#FFC3A0', '#FFAFBD', '#FF8C6B']],
@@ -158,7 +226,7 @@ const DARK_THEMES = new Set(['night']);
 
 const cards = [];
 let n = 0;
-for (const [category, list] of Object.entries(M)) {
+for (const [category, list] of [...Object.entries(M), ...Object.entries(EXTRA)]) {
   list.forEach((m, i) => {
     n++;
     const themes = THEMES[category];
@@ -191,9 +259,12 @@ for (const [category, list] of Object.entries(M)) {
     };
     if (category === 'weekday') card.weekday = (i + 1) % 7; // 1=Mon ... 0=Sun (JS getDay)
     if (category === 'season') card.occasion = ['new-year', 'christmas', 'holiday'][i];
+    if (category === 'seasons') card.season = ['spring', 'summer', 'autumn', 'winter'][i];
+    if (EXTRA[category]) card.createdAt = '2026-12-02';
     cards.push(card);
   });
 }
-if (cards.length !== 100) throw new Error(`Expected 100 cards, got ${cards.length}`);
+const initial = cards.filter((c) => M[c.category]).length;
+if (initial !== 100) throw new Error(`Expected 100 initial cards, got ${initial}`);
 writeFileSync(new URL('../src/data/cards.json', import.meta.url), JSON.stringify(cards, null, 1) + '\n');
-console.log(`Wrote ${cards.length} cards`);
+console.log(`Wrote ${cards.length} cards (initial ${initial} + added ${cards.length - initial})`);

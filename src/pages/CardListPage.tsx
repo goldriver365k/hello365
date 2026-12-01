@@ -4,6 +4,7 @@ import { CARDS, cardsInCategory } from '../data/cards';
 import { CATEGORIES, categoryById } from '../data/categories';
 import { useHead } from '../lib/head';
 import { CardGrid } from '../components/CardThumb';
+import { AdSlot } from '../components/AdSlot';
 import { NotFoundPage } from './NotFoundPage';
 
 export function CardListPage({ all = false }: { all?: boolean }) {
@@ -31,7 +32,14 @@ export function CardListPage({ all = false }: { all?: boolean }) {
           </Link>
         ))}
       </nav>
-      <CardGrid cards={cards} />
+      <AdSlot slot="category_below" />
+      <CardGrid cards={cards.slice(0, 12)} />
+      {cards.length > 12 && (
+        <>
+          <AdSlot slot="list_mid" />
+          <CardGrid cards={cards.slice(12)} />
+        </>
+      )}
     </div>
   );
 }

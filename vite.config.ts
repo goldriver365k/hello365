@@ -29,6 +29,7 @@ export default defineConfig({
         globPatterns: ['**/*.{js,css,html,svg,png,webp,woff2}'],
         globIgnores: ['og-image.png', 'brand/**', '**/node_modules/**'],
         navigateFallback: '/index.html',
+        importScripts: ['/push-sw.js'], // Web Push handlers (public/push-sw.js)
         navigateFallbackDenylist: [/^\/admin/, /^\/api/, /^\/auth/],
         runtimeCaching: [
           {

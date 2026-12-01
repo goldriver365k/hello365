@@ -6,15 +6,25 @@ import { useHead } from '../lib/head';
 import { supabase } from '../lib/supabase';
 import { track } from '../lib/analytics';
 
+// External logins are shown only after the official provider setup is finished (flags set in Netlify env).
+const OAUTH = (['google', 'kakao', 'apple'] as const).filter((p) => import.meta.env[`VITE_AUTH_${p.toUpperCase()}`] === 'true');
+
 export function LoginPage() {
   const { t, lang, path } = useI18n();
   const { userId } = useAuth();
   const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || 'UTC';
-  const [values, setValues] = useState({ name: '', email: '', country: lang === 'ko' ? 'KR' : '', timezone: tz, terms: false, privacy: false, marketing: false });
+  // Country/time zone are auto-detected from the browser and can be edited.
+  const region = (navigator.languages ?? [navigator.language]).map((l) => l.split('-')[1]).find((r) => r && r.length === 2)?.toUpperCase();
+  const [values, setValues] = useState({ name: '', email: '', country: region ?? (lang === 'ko' ? 'KR' : ''), timezone: tz, terms: false, privacy: false, marketing: false });
   const [state, setState] = useState<'idle' | 'sending' | 'sent' | 'error'>('idle');
   const [err, setErr] = useState('');
   useHead({ title: t.auth.title, lang, path: `/${lang}/login/`, noindex: true });
   if (userId) return <Navigate to={path('my/')} replace />;
+
+  async function oauth(provider: (typeof OAUTH)[number]) {
+    if (!values.terms || !values.privacy) { setErr(t.auth.required); return; }
+    await supabase?.auth.signInWithOAuth({ provider, options: { redirectTo: `${window.location.origin}${path('my/')}` } });
+  }
 
   async function submit(e: FormEvent) {
     e.preventDefault();
@@ -72,7 +82,16 @@ export function LoginPage() {
           <button type="submit" disabled={!supabase || state === 'sending'} className="min-h-[60px] w-full rounded-2xl bg-sun text-btn font-bold text-white disabled:opacity-50">
             {state === 'sending' ? t.common.loading : t.auth.submit}
           </button>
-          <p className="text-base text-ink/80">{t.auth.oauthSoon}</p>
+          <p className="text-lg font-semibold text-free">✓ {t.auth.noPayment}</p>
+          {OAUTH.length > 0 ? (
+            <div className="grid gap-2">
+              {OAUTH.map((p) => (
+                <button key={p} type="button" onClick={() => oauth(p)} className="min-h-[56px] rounded-2xl border-2 border-ink/20 bg-white text-lg font-bold">
+                  {p === 'google' ? t.auth.google : p === 'kakao' ? t.auth.kakao : t.auth.apple}
+                </button>
+              ))}
+            </div>
+          ) : <p className="text-base text-ink/80">{t.auth.oauthSoon}</p>}
         </form>
       )}
     </div>

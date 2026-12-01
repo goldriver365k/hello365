@@ -2,6 +2,7 @@ import { useCallback, useEffect, useState } from 'react';
 import { safeStorage } from './storage';
 import { supabase } from './supabase';
 import { track } from './analytics';
+import { recordCardEvent } from './settings';
 
 const KEY = 'hc365.favorites';
 const EVENT = 'hc365:favorites';
@@ -43,6 +44,7 @@ export function useFavorites(userId?: string | null) {
       const next = has ? ids.filter((x) => x !== cardId) : [...ids, cardId];
       setIds(next);
       track(has ? 'favorite_remove' : 'favorite_add', { card_id: cardId });
+      if (!has) recordCardEvent(cardId, 'favorites');
       if (userId && supabase) {
         if (has) await supabase.from('favorites').delete().eq('card_id', cardId);
         else await supabase.from('favorites').insert({ user_id: userId, card_id: cardId });

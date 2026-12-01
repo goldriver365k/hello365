@@ -30,6 +30,7 @@ export interface GreetingCard {
   createdAt: string;
   weekday?: number; // JS getDay(): 0=Sun..6=Sat
   occasion?: 'new-year' | 'christmas' | 'holiday';
+  season?: 'spring' | 'summer' | 'autumn' | 'winter';
   license: { status: 'placeholder' | 'final'; source: string; note?: string };
 }
 

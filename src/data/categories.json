@@ -9,7 +9,7 @@
   },
   "seo": {
    "ko": {
-    "title": "좋은 아침 인사 이미지 · 무료 아침 인사카드",
+    "title": "좋은 아침 인사 이미지 · 무료 아침 인사말",
     "description": "카카오톡으로 바로 보내는 무료 좋은 아침 인사 이미지와 아침 인사말 모음. 매일 새로운 아침 인사카드를 보내 보세요."
    },
    "en": {
@@ -19,9 +19,28 @@
   }
  },
  {
+  "id": "good-day",
+  "icon": "☀️",
+  "order": 2,
+  "name": {
+   "ko": "좋은 하루",
+   "en": "Good Day"
+  },
+  "seo": {
+   "ko": {
+    "title": "좋은 하루 인사 · 무료 좋은 하루 이미지",
+    "description": "좋은 하루 되세요! 가족과 친구에게 보내는 무료 좋은 하루 인사 이미지와 인사말."
+   },
+   "en": {
+    "title": "Have a Good Day Images — Free Daily Wishes",
+    "description": "Free \"have a good day\" cards and daily wishes to share in one tap."
+   }
+  }
+ },
+ {
   "id": "health",
   "icon": "💪",
-  "order": 2,
+  "order": 3,
   "name": {
    "ko": "건강 기원",
    "en": "Health"
@@ -40,7 +59,7 @@
  {
   "id": "happiness",
   "icon": "😊",
-  "order": 3,
+  "order": 4,
   "name": {
    "ko": "행복 기원",
    "en": "Happiness"
@@ -59,7 +78,7 @@
  {
   "id": "thanks",
   "icon": "🙏",
-  "order": 4,
+  "order": 5,
   "name": {
    "ko": "감사 인사",
    "en": "Thank You"
@@ -78,7 +97,7 @@
  {
   "id": "luck",
   "icon": "🍀",
-  "order": 5,
+  "order": 6,
   "name": {
    "ko": "행운 기원",
    "en": "Good Luck"
@@ -95,9 +114,123 @@
   }
  },
  {
+  "id": "love",
+  "icon": "❤️",
+  "order": 7,
+  "name": {
+   "ko": "사랑",
+   "en": "Love"
+  },
+  "seo": {
+   "ko": {
+    "title": "사랑 인사말 · 사랑해요 이미지 무료",
+    "description": "사랑하는 사람에게 보내는 무료 사랑 인사카드와 보고 싶어요 이미지."
+   },
+   "en": {
+    "title": "Love Greeting Cards — Free I Love You Images",
+    "description": "Free love and miss-you cards to send to someone special."
+   }
+  }
+ },
+ {
+  "id": "friendship",
+  "icon": "🤝",
+  "order": 8,
+  "name": {
+   "ko": "우정",
+   "en": "Friendship"
+  },
+  "seo": {
+   "ko": {
+    "title": "우정 인사말 · 친구에게 보내는 인사카드",
+    "description": "친구에게 보내는 무료 우정 인사카드와 고마워 친구 이미지."
+   },
+   "en": {
+    "title": "Friendship Cards — Free Messages for Friends",
+    "description": "Free friendship greeting cards to thank and cheer your friends."
+   }
+  }
+ },
+ {
+  "id": "cheer",
+  "icon": "💪",
+  "order": 9,
+  "name": {
+   "ko": "응원",
+   "en": "Cheer Up"
+  },
+  "seo": {
+   "ko": {
+    "title": "응원 메시지 · 힘내세요 이미지 무료",
+    "description": "힘내세요! 응원과 격려를 전하는 무료 인사카드."
+   },
+   "en": {
+    "title": "Cheer Up Cards — Free Encouragement Messages",
+    "description": "Free you-can-do-it and encouragement cards."
+   }
+  }
+ },
+ {
+  "id": "comfort",
+  "icon": "🤗",
+  "order": 10,
+  "name": {
+   "ko": "위로",
+   "en": "Comfort"
+  },
+  "seo": {
+   "ko": {
+    "title": "위로의 말 · 위로 인사카드",
+    "description": "힘든 분께 따뜻한 위로를 전하는 무료 인사카드."
+   },
+   "en": {
+    "title": "Comfort & Sympathy Cards — Free Messages",
+    "description": "Free thinking-of-you and comfort cards for hard days."
+   }
+  }
+ },
+ {
+  "id": "birthday",
+  "icon": "🎂",
+  "order": 11,
+  "name": {
+   "ko": "생일",
+   "en": "Birthday"
+  },
+  "seo": {
+   "ko": {
+    "title": "생일 축하 이미지 · 축하 인사카드",
+    "description": "무료 생일 축하 이미지와 축하 인사말을 바로 보내 보세요."
+   },
+   "en": {
+    "title": "Birthday Greeting Cards — Free Happy Birthday Images",
+    "description": "Free birthday greeting cards and congratulation messages."
+   }
+  }
+ },
+ {
+  "id": "celebrate",
+  "icon": "🎊",
+  "order": 12,
+  "name": {
+   "ko": "축하",
+   "en": "Congratulations"
+  },
+  "seo": {
+   "ko": {
+    "title": "축하 인사말 · 결혼·합격 축하 이미지",
+    "description": "결혼, 합격, 결혼기념일 등 축하 인사를 무료로 보내세요."
+   },
+   "en": {
+    "title": "Congratulations Cards — Free Celebration Images",
+    "description": "Free congratulation cards for weddings, anniversaries and achievements."
+   }
+  }
+ },
+ {
   "id": "evening",
   "icon": "🌙",
-  "order": 6,
+  "order": 13,
   "name": {
    "ko": "저녁 인사",
    "en": "Good Evening"
@@ -114,28 +247,28 @@
   }
  },
  {
-  "id": "birthday",
-  "icon": "🎂",
-  "order": 7,
+  "id": "good-night",
+  "icon": "🌃",
+  "order": 14,
   "name": {
-   "ko": "생일·축하",
-   "en": "Birthday"
+   "ko": "좋은 밤",
+   "en": "Good Night"
   },
   "seo": {
    "ko": {
-    "title": "생일 축하 이미지 · 축하 인사카드",
-    "description": "무료 생일 축하 이미지와 축하 인사말을 바로 보내 보세요."
+    "title": "좋은 밤 인사 · 잘 자요 이미지 무료",
+    "description": "편안한 밤을 기원하는 무료 좋은 밤 인사 이미지와 잘 자요 인사말."
    },
    "en": {
-    "title": "Birthday Greeting Cards — Free Happy Birthday Images",
-    "description": "Free birthday greeting cards and congratulation messages."
+    "title": "Good Night Images — Free Sweet Dreams Cards",
+    "description": "Free good night images and sweet dreams wishes."
    }
   }
  },
  {
   "id": "weekday",
   "icon": "📅",
-  "order": 8,
+  "order": 15,
   "name": {
    "ko": "요일별 인사",
    "en": "Days of the Week"
@@ -152,16 +285,35 @@
   }
  },
  {
-  "id": "season",
-  "icon": "🎉",
-  "order": 9,
+  "id": "seasons",
+  "icon": "🍂",
+  "order": 16,
   "name": {
-   "ko": "계절·기념일",
-   "en": "Seasons & Holidays"
+   "ko": "계절별 인사",
+   "en": "Seasonal Greetings"
   },
   "seo": {
    "ko": {
-    "title": "새해 인사 · 크리스마스 · 명절 인사카드",
+    "title": "계절 인사말 · 봄 여름 가을 겨울 인사 이미지",
+    "description": "봄, 여름, 가을, 겨울 계절 인사말과 이미지를 무료로 보내세요."
+   },
+   "en": {
+    "title": "Seasonal Greeting Cards — Spring to Winter",
+    "description": "Free seasonal greetings for spring, summer, autumn and winter."
+   }
+  }
+ },
+ {
+  "id": "season",
+  "icon": "🎉",
+  "order": 17,
+  "name": {
+   "ko": "명절·기념일",
+   "en": "Holidays"
+  },
+  "seo": {
+   "ko": {
+    "title": "명절 인사 · 새해 인사 · 크리스마스 인사카드",
     "description": "새해, 크리스마스, 명절에 보내는 무료 인사카드."
    },
    "en": {

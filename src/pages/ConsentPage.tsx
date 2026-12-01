@@ -3,6 +3,9 @@ import { useParams } from 'react-router-dom';
 import { useI18n } from '../i18n/I18nProvider';
 import { useHead } from '../lib/head';
 import { functionsUrl } from '../lib/supabase';
+import { useSettings } from '../lib/settings';
+
+const TELEGRAM_BOT = import.meta.env.VITE_TELEGRAM_BOT_USERNAME as string | undefined;
 
 /**
  * Recipient consent page — no account needed. Talks to the `recipient-consent` Edge Function,
@@ -13,6 +16,8 @@ export function ConsentPage() {
   const { t, lang, f } = useI18n();
   const [state, setState] = useState<'loading' | 'ready' | 'granted' | 'declined' | 'invalid'>('loading');
   const [sender, setSender] = useState('');
+  const settings = useSettings();
+  const telegram = settings.public_channels.includes('telegram') && !!TELEGRAM_BOT;
   useHead({ title: t.consent.title, lang, noindex: true });
 
   useEffect(() => {
@@ -45,6 +50,10 @@ export function ConsentPage() {
           {state === 'ready' && (
             <div className="grid gap-3">
               <button className="min-h-[60px] rounded-2xl bg-free text-btn font-bold text-white" onClick={() => answer('grant')}>{t.consent.agree}</button>
+              {telegram && (
+                <a href={`https://t.me/${TELEGRAM_BOT}?start=r_${token}`} target="_blank" rel="noopener"
+                  className="flex min-h-[60px] items-center justify-center rounded-2xl bg-send text-btn font-bold text-white">✈️ {t.schedule.telegramConsent}</a>
+              )}
               <button className="min-h-[60px] rounded-2xl border-2 border-ink/30 text-lg font-bold" onClick={() => answer('decline')}>{t.consent.decline}</button>
             </div>
           )}

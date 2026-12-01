@@ -21,18 +21,20 @@ test('home shows today card, 3 services, 9 categories without errors', async ({ 
   await page.goto('/ko/');
   await expect(page.getByRole('heading', { name: '오늘의 인사카드' })).toBeVisible();
   await expect(page.getByText('인사카드 보내기').first()).toBeVisible();
-  await expect(page.getByText('매일 받아보기')).toBeVisible();
-  await expect(page.getByText('매일 보내기')).toBeVisible();
-  await expect(page.locator('#cat-title + ul li')).toHaveCount(9);
+  await expect(page.getByText('무료 · 회원가입 없이 이용')).toBeVisible();
+  await expect(page.getByText('무료 · 회원가입 후 이용')).toHaveCount(2);
+  await expect(page.locator('#cat-title + ul li')).toHaveCount(17);
   await expect.poll(() => canvasHasContent(page, 'canvas')).toBeGreaterThan(20);
   expect(errors).toEqual([]);
 });
 
 test('English home uses English copy', async ({ page }) => {
   await page.goto('/en/');
-  await expect(page.getByText('Send a Card')).toBeVisible();
-  await expect(page.getByText('Receive Daily Cards')).toBeVisible();
-  await expect(page.getByText('Send Daily Cards')).toBeVisible();
+  await expect(page.getByText('Send a Greeting Card')).toBeVisible();
+  await expect(page.getByText('Free · No Sign-up Required')).toBeVisible();
+  await expect(page.getByText('Receive Daily Greetings')).toBeVisible();
+  await expect(page.getByText('Send Daily Greetings')).toBeVisible();
+  await expect(page.getByText('Free · Sign-up Required')).toHaveCount(2);
 });
 
 test('category page lists 30 good-morning cards that render', async ({ page }) => {
@@ -93,11 +95,26 @@ test('language switch keeps the current page', async ({ page }) => {
   await expect(page.getByRole('heading', { level: 1 })).toContainText('Health');
 });
 
-test('pricing shows 4 draft plans and payment is not live', async ({ page }) => {
+test('free service: no paid plans, prices or payment buttons anywhere', async ({ page }) => {
+  for (const url of ['/ko/', '/ko/cards/', '/ko/card/good-morning-001/', '/ko/my/?tab=receive', '/ko/login/', '/ko/guide/', '/en/', '/en/login/']) {
+    await page.goto(url);
+    const text = await page.locator('body').innerText();
+    expect(text, url).not.toMatch(/유료|프리미엄|구독료|요금제|결제하기|Premium|Pricing|Subscribe|per month|\/mo\b/);
+  }
   await page.goto('/ko/pricing/');
-  await expect(page.locator('main li h2')).toHaveCount(4);
-  await expect(page.getByText('확정되지 않았습니다')).toBeVisible();
-  for (const b of await page.getByRole('button', { name: '결제 준비 중' }).all()) await expect(b).toBeDisabled();
+  await expect(page).toHaveURL(/\/ko\/guide\/?$/);
+});
+
+test('new greeting types are available (17)', async ({ page }) => {
+  for (const slug of ['good-day', 'love', 'friendship', 'cheer', 'comfort', 'celebrate', 'good-night', 'seasons']) {
+    await page.goto(`/ko/${slug}/`);
+    expect(await page.getByTestId('card-thumb').count(), slug).toBeGreaterThanOrEqual(4);
+  }
+});
+
+test('ads are not shown before AdSense approval and never inside the share area', async ({ page }) => {
+  await page.goto('/ko/card/good-morning-001/');
+  await expect(page.locator('[data-ad-slot-name]')).toHaveCount(0);
 });
 
 test('member pages are honest when the server is not connected', async ({ page }) => {

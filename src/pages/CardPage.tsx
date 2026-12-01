@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Link, useLocation, useNavigate, useParams } from 'react-router-dom';
 import { useI18n } from '../i18n/I18nProvider';
 import { cardById, cardsInCategory } from '../data/cards';
@@ -14,6 +14,8 @@ import { ShareSheet } from '../components/ShareSheet';
 import { CardGrid } from '../components/CardThumb';
 import { HeartIcon } from '../components/Icons';
 import { NotFoundPage } from './NotFoundPage';
+import { AdSlot } from '../components/AdSlot';
+import { recordCardEvent } from '../lib/settings';
 
 export function CardPage() {
   const { id = '' } = useParams();
@@ -32,6 +34,7 @@ export function CardPage() {
     description: card ? `${card.text[lang].body} ${lang === 'ko' ? '무료 인사카드를 카카오톡으로 보내 보세요.' : 'Send this free greeting card in one tap.'}` : undefined,
     lang, path: `/${lang}/card/${id}/`,
   });
+  useEffect(() => { if (card) recordCardEvent(card.id, 'views'); }, [card]);
   if (!card) return <NotFoundPage />;
   const text = { title: edits.title ?? card.text[lang].title, body: edits.body ?? card.text[lang].body };
 
@@ -59,6 +62,7 @@ export function CardPage() {
         </div>
         <div><ShareSheet card={card} edits={edits} /></div>
       </div>
+      <AdSlot slot="card_bottom" />
       <section>
         <h2 className="mb-3 text-[26px] font-bold">{t.card.similar}</h2>
         <CardGrid cards={cardsInCategory(card.category).filter((c) => c.id !== card.id).slice(0, 4)} />
