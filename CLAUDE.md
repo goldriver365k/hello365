@@ -1,14 +1,16 @@
 # CLAUDE.md — HelloCard365 개발 규칙 (Claude Code · Codex 공통)
 
-기준 문서: `PROJECT_SPEC.md` (작업지시서 원문). 현황: `DEVELOPMENT_STATUS.md`. Codex는 `AGENTS.md`도 읽는다.
+기준 문서: `PROJECT_SPEC.md` (작업지시서 원문 + **부록 A 무료 서비스 전환 수정지시서 — 충돌 시 우선**). 현황: `DEVELOPMENT_STATUS.md`. Codex는 `AGENTS.md`도 읽는다.
 
 ## 절대 규칙
 1. 사용자 노출 브랜드는 **HelloCard365** (한국어 보조명 매일인사365). 저장소 이름 `hello365`는 유지.
-2. 무료 기능(보기·편집·저장·공유·즐겨찾기)은 회원가입·결제를 요구하지 않는다.
-3. 자동 발송은 ① 유료 구독(서버 `memberships`) ② 수신자 동의(`recipients.consent_status='granted'`) ③ 활성 채널(`system_settings.enabled_channels`) 세 조건을 **서버에서** 모두 만족할 때만.
-4. 승인되지 않은 채널은 UI에 "준비 중"으로 표시하고 서버에서 발송하지 않는다. 현재 활성 채널: `email` 만 (`ACTIVE_CHANNELS` in `src/pages/MyPage.tsx`, DB `enabled_channels`).
+2. **모든 서비스 무료.** 보기·편집·저장·공유·즐겨찾기는 회원가입 불필요. 매일 받아보기/보내기는 **무료 회원가입 후** 이용. 유료·프리미엄·구독료·결제 문구/버튼을 화면에 넣지 않는다.
+3. 자동 발송은 ① 기능 플래그(`system_settings.features.auto_receive/auto_send`) ② 무료 한도(`free_limits`, 전체 일/월 발송량·비용 상한) ③ 수신자 동의(`consent_status='granted'`) ④ 활성 채널(`public_channels`/`enabled_channels`)을 **서버에서** 모두 만족할 때만. 기능이 꺼져 있으면 예약은 `waiting`.
+4. 승인되지 않은 채널은 UI에 "준비 중", 서버에서 거부. 서버 코드 준비: email·telegram·push (관리자 운영 설정에서 공개). 카카오·WhatsApp·Messenger·SMS는 2차.
+4-1. 유료 구독·결제는 비활성: `features.paid_subscriptions/payments=false`, DB 트리거 `memberships_block_paid`, `payment-webhook` 503. 대표자 별도 지시 전 활성화 금지.
+4-2. 광고(AdSense)는 `AdSlot`만 사용, 카드 이미지·공유 영역 안에 넣지 않음, 승인+관리자 ON+쿠키 동의 시에만 로드.
 5. 비밀 키는 Supabase Edge Function secrets에만. `VITE_` 변수에는 공개 값만. `.env`는 커밋 금지.
-6. 구독 권한은 결제 웹훅(`payment-webhook`, 서명 검증)만 부여한다. 프론트에서 절대 부여하지 않는다.
+6. (향후) 구독 권한은 결제 웹훅만 부여한다. 프론트에서 절대 부여하지 않는다.
 7. 작동하지 않는 기능을 완료로 보고하지 않는다. 임시 이미지는 `license.status = "placeholder"`.
 8. 시니어 가독성: 본문 ≥18px, 주요 버튼 ≥22px, 터치 영역 ≥48px, 팝업 최소화.
 9. GA4에는 개인정보를 보내지 않는다 (`track()`은 화이트리스트 파라미터만 전달).

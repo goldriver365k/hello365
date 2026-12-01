@@ -5,7 +5,8 @@
 2. Branch: 테스트는 개발 브랜치, 운영은 `main` (검증된 코드만 병합)
 3. Build command `npm run build`, Publish `dist` (이미 `netlify.toml`에 설정됨, Node 22)
 4. Site configuration → Environment variables (공개 값만):
-   `VITE_SITE_URL`, `VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY`, `VITE_GA_MEASUREMENT_ID`, `VITE_KAKAO_JS_KEY`, `VITE_FACEBOOK_APP_ID`
+   `VITE_SITE_URL`, `VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY`, `VITE_GA_MEASUREMENT_ID`, `VITE_KAKAO_JS_KEY`, `VITE_FACEBOOK_APP_ID`,
+   `VITE_ADSENSE_CLIENT` + `VITE_ADSENSE_SLOT_*`(승인 후), `VITE_TELEGRAM_BOT_USERNAME`, `VITE_VAPID_PUBLIC_KEY`, `VITE_AUTH_GOOGLE/KAKAO/APPLE` (전체 목록 `.env.example`)
    - 테스트 사이트에서는 `VITE_SITE_URL`을 테스트 주소로 두면 canonical/sitemap이 테스트 주소로 생성됨
 5. Deploy → 발급된 `https://<name>.netlify.app`에서 확인
 
@@ -22,5 +23,8 @@
 ## 4. 운영 기능 활성화 순서 (테스트 환경 보호)
 1. Supabase 연결 후 회원가입/로그인 확인
 2. Resend 도메인 인증 → 관리자 테스트 계정으로 예약 → `DELIVERY_ENABLED=true` 1회 확인 → 결과 확인
-3. 결제사 연동은 `payments_live=false` 상태로 테스트 결제 → 대표자 승인 후 `payments_live=true`
-4. 문제가 생기면 관리자 페이지 → 자동 발송 → "전체 발송 비상 중지"
+3. 관리자 → 운영 설정에서 "무료 자동 수신/발송" ON → 자동 발송 탭 "대기 중 예약 모두 활성화"
+4. Telegram·푸시: 키 설정 후 운영 설정 → 채널 공개
+5. 광고: AdSense 승인 → 환경변수 → 운영 설정 "광고 표시" ON
+6. 결제: 무료 서비스 단계에서는 연결하지 않음 (서버 차단)
+7. 문제가 생기면 관리자 페이지 → 자동 발송 → "전체 발송 비상 중지"
