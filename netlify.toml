@@ -10,12 +10,14 @@
   from = "/"
   to = "/ko/"
   status = 302
+  force = true
   conditions = { Language = ["ko"] }
 
 [[redirects]]
   from = "/"
   to = "/en/"
   status = 302
+  force = true
 
 # SPA fallback for client-only routes (consent links, my page, etc.). Pre-rendered pages are served first.
 [[redirects]]
