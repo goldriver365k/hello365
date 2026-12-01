@@ -307,7 +307,8 @@ function snowflake(ctx: Ctx, x: number, y: number, r: number, color: string) {
   ctx.restore();
 }
 
-export function drawArt(ctx: Ctx, theme: ArtTheme, palette: string[], seed: number) {
+/** `textPos` lets big motifs (moon) stay clear of where the greeting text sits. */
+export function drawArt(ctx: Ctx, theme: ArtTheme, palette: string[], seed: number, textPos: 'top' | 'center' | 'bottom' = 'center') {
   const r = rng(seed);
   const [c1, c2, c3] = palette;
   ctx.save();
@@ -486,10 +487,11 @@ export function drawArt(ctx: Ctx, theme: ArtTheme, palette: string[], seed: numb
       vGrad(ctx, [c1, c2]);
       for (let i = 0; i < 110; i++) circle(ctx, r() * S, r() * S * 0.8, 1 + r() * 3, alpha('#FFFFFF', 0.4 + r() * 0.6));
       for (let i = 0; i < 6; i++) star(ctx, r() * S, r() * S * 0.6, 10 + r() * 14, alpha(c3, 0.9));
-      const mx = r() > 0.5 ? 820 : 260;
-      glow(ctx, mx, 220, 240, c3);
-      circle(ctx, mx, 220, 90, c3);
-      circle(ctx, mx + 40, 195, 82, c1);
+      const mx = r() > 0.5 ? 860 : 220;
+      const my = textPos === 'top' ? 640 : 190;
+      glow(ctx, mx, my, 220, c3);
+      circle(ctx, mx, my, 80, c3);
+      circle(ctx, mx + 36, my - 22, 74, c1);
       hills(ctx, 900, 30, alpha('#000000', 0.35), r() * 6);
       break;
     }

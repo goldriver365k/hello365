@@ -40,20 +40,20 @@ function Header() {
 
   return (
     <header className="sticky top-0 z-40 border-b border-sun-light/80 bg-cream/90 backdrop-blur-md">
-      <div className="mx-auto flex max-w-6xl items-center justify-between gap-2 px-4 py-2">
+      <div className="mx-auto flex max-w-6xl items-center justify-between gap-2 px-3 py-2 min-[400px]:px-4">
         <Link to={path()} aria-label="HelloCard365 home" className="flex min-h-touch items-center"><Logo compact /></Link>
-        <nav aria-label="main" className="hidden items-center gap-1 lg:flex">
+        <nav aria-label="main" className="hidden items-center gap-1 xl:flex">
           {([['', t.nav.home, Home], ['cards/', t.nav.all, LayoutGrid], ['favorites/', t.nav.favorites, Heart], ['guide/', t.nav.guide, BookOpen]] as const).map(([to, l, Icon]) => (
             <NavLink key={to} to={path(to)} end={to === ''}
-              className={({ isActive }) => `flex min-h-touch items-center gap-2 rounded-full px-4 text-lg font-semibold transition-colors ${isActive ? 'bg-sun-light text-sun-dark' : 'hover:bg-white'}`}>
+              className={({ isActive }) => `flex min-h-touch items-center gap-2 rounded-full px-4 text-lg font-semibold transition-colors ${isActive ? 'bg-sun-light text-[#6E430A]' : 'hover:bg-white'}`}>
               <Icon size={20} aria-hidden="true" />{l}
             </NavLink>
           ))}
         </nav>
-        <div className="flex items-center gap-2">
+        <div className="flex shrink-0 items-center gap-1.5 min-[400px]:gap-2">
           <label className="sr-only" htmlFor="lang-select">{t.nav.language}</label>
           <select id="lang-select" value={lang} onChange={(e) => switchLang(e.target.value)}
-            className="min-h-touch cursor-pointer rounded-xl border-2 border-sun-light bg-white px-2 text-lg">
+            className="min-h-touch w-[88px] cursor-pointer rounded-xl border-2 border-sun-light bg-white px-1 text-lg min-[400px]:w-auto min-[400px]:px-2">
             {LANGS.map((l) => <option key={l} value={l}>{LANG_LABEL[l]}</option>)}
           </select>
           <Link to={path(userId ? 'my/' : 'login/')} className="hidden min-h-touch items-center gap-2 rounded-xl bg-white px-3 text-lg font-semibold shadow-sm sm:flex">
@@ -101,7 +101,7 @@ function BottomNav() {
     { to: path('my/'), label: t.nav.my, Icon: User },
   ];
   return (
-    <nav aria-label="bottom" className="fixed inset-x-0 bottom-0 z-40 border-t border-sun-light bg-white/95 pb-[env(safe-area-inset-bottom)] shadow-[0_-4px_16px_rgba(120,80,20,0.08)] backdrop-blur lg:hidden">
+    <nav aria-label="bottom" className="fixed inset-x-0 bottom-0 z-40 border-t border-sun-light bg-white/95 pb-[env(safe-area-inset-bottom)] shadow-[0_-4px_16px_rgba(120,80,20,0.08)] backdrop-blur xl:hidden">
       <ul className="mx-auto grid max-w-5xl grid-cols-4">
         {items.map(({ to, label, Icon, end }) => (
           <li key={to}>
@@ -142,7 +142,7 @@ function Footer() {
     ['terms/', t.footer.terms], ['copyright/', t.footer.copyright],
   ];
   return (
-    <footer className="mt-16 border-t border-sun-light bg-gradient-to-b from-sun-light/50 to-sun-light/20 pb-28 pt-10 lg:pb-12">
+    <footer className="mt-16 border-t border-sun-light bg-gradient-to-b from-sun-light/50 to-sun-light/20 pb-28 pt-10 xl:pb-12">
       <div className="mx-auto max-w-6xl space-y-5 px-4">
         <AdSlot slot="footer" className="mt-0" />
         <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
@@ -171,7 +171,7 @@ function CookieBar() {
   // One simple bar for analytics + ad cookies (no full-screen popup). Declining keeps every feature working.
   const choose = (v: 'granted' | 'denied') => { if (analyticsAvailable) setAnalyticsConsent(v); if (adsConfigured) setAdConsent(v); setShow(false); };
   return (
-    <div className="fixed inset-x-0 bottom-[72px] z-40 px-3 lg:bottom-4">
+    <div className="fixed inset-x-0 bottom-[72px] z-40 px-3 xl:bottom-4">
       <div className="mx-auto flex max-w-3xl flex-col gap-3 rounded-2xl bg-white p-4 shadow-card sm:flex-row sm:items-center">
         <p className="flex-1 text-lg">{t.cookie.text}</p>
         <div className="flex gap-2">

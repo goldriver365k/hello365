@@ -86,7 +86,7 @@ export class CardEffect {
           break;
         }
         case 'hearts': {
-          ctx.globalAlpha = 0.8; ctx.fillStyle = p.c; const s = p.s * 1.4 / 100;
+          ctx.globalAlpha = 0.6; ctx.fillStyle = p.c; const s = p.s * 1.4 / 100;
           ctx.scale(s, s); ctx.beginPath(); ctx.moveTo(0, 30); ctx.bezierCurveTo(0, 0, -50, 0, -50, 30); ctx.bezierCurveTo(-50, 60, 0, 80, 0, 100);
           ctx.bezierCurveTo(0, 80, 50, 60, 50, 30); ctx.bezierCurveTo(50, 0, 0, 0, 0, 30); ctx.fill();
           break;

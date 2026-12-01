@@ -21,7 +21,7 @@ export function Logo({ compact = false }: { compact?: boolean }) {
   return (
     <span className="inline-flex items-center gap-2">
       <LogoMark size={compact ? 36 : 42} />
-      <span className="font-extrabold tracking-tight text-[22px] sm:text-[24px] leading-none">
+      <span className="font-extrabold tracking-tight text-[20px] min-[400px]:text-[22px] sm:text-[24px] leading-none">
         <span className="text-ink">HelloCard</span>
         <span className="text-sun-dark">365</span>
       </span>

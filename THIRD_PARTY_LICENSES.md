@@ -1,0 +1,48 @@
+# THIRD_PARTY_LICENSES — HelloCard365
+
+Checked 2026-12-01. "Ships" = included in the website delivered to visitors. Commercial use is allowed for everything listed under "used".
+Only selected files are bundled (no full asset libraries).
+
+## Runtime libraries (ship)
+| Package | Version | License | Use |
+|---|---|---|---|
+| react / react-dom | 18.3.1 | MIT | UI |
+| react-router-dom | 7.18.7 | MIT | Routing |
+| @supabase/supabase-js | 2.120.0 | MIT | Members, database |
+| lucide-react | 1.85.0 | ISC | UI icons (navigation, buttons, email/SMS/share actions) — only the imported icons are bundled |
+| motion (Motion for React) | 14.14.0 | MIT | Small UI transitions (menu, hero card entrance); respects reduced-motion |
+| konva / react-konva | 10.12.0 / 18.2.16 | MIT | Drag-and-drop card layout editor (lazy-loaded only when the detailed editor opens) |
+| workbox-window (via vite-plugin-pwa) | 7.4.1 | MIT | PWA service worker |
+
+## Images and icons (ship)
+| Source | Version | License | What we use | Location |
+|---|---|---|---|---|
+| Microsoft Fluent Emoji — https://github.com/microsoft/fluentui-emoji | commit 1ffb34c (2026-08-24) | MIT | 26 selected **3D** emoji, resized to 160px WebP (144 KB total): sunrise, sun, sun-face, herb, smile, folded-hands, clover, heart, handshake, megaphone, hug, cake, confetti, moon, night, calendar, leaf, party, love-letter, dove, sparkles, bouquet, blossom, star, gift, coffee | `public/emoji/` (license: `public/emoji/LICENSE-fluentui-emoji.txt`) |
+| Simple Icons — https://github.com/simple-icons/simple-icons | 16.39.0 | CC0-1.0 (icon data) | SVG paths for KakaoTalk, WhatsApp, Facebook, Messenger, Telegram only | `src/components/BrandIcons.tsx` |
+| Google Fonts: Noto Sans KR, Noto Serif KR, Gowun Dodum, Nanum Pen Script, Jua | — | SIL OFL 1.1 | Site and card text | loaded from fonts.googleapis.com |
+
+**Trademarks:** KakaoTalk, WhatsApp, Facebook, Messenger and Telegram logos are trademarks of their owners. CC0 covers the SVG drawings, not the trademarks. We use each logo only to point to that service's official share function, unmodified, in the official color (Kakao share button guide: #FEE500 background with a black symbol; Meta brand resources for WhatsApp/Facebook/Messenger; Telegram #26A5E4), with the service name written under it. We do not imply endorsement. Email, SMS and the other generic actions use Lucide icons, not brand logos.
+
+## Development tools (do not ship)
+| Package / repo | Version | License | Use |
+|---|---|---|---|
+| vite, vitest, typescript, tailwindcss | 6.4.6 / 5.1.2 / 5.6.3 / 3.4.15 | MIT / MIT / Apache-2.0 / MIT | Build and test |
+| @playwright/test | 1.63.0 | Apache-2.0 | Browser tests |
+| @axe-core/playwright (axe-core) | 4.14.1 | MPL-2.0 | Accessibility tests (test-only; not modified or distributed) |
+| Claude Code skill: **frontend-design** — https://github.com/anthropics/skills | commit e4bb5d9 (2026-11-16) | Apache-2.0 | Design guidance for the AI developer | `.claude/skills/frontend-design/` (LICENSE.txt kept) |
+| Claude Code skill: **ui-ux-pro-max** — https://github.com/nextlevelbuilder/ui-ux-pro-max-skill | commit b9f48bb (2026-12-01) | MIT | Design/UX/accessibility guidance + local search data (tests folder removed) | `.claude/skills/ui-ux-pro-max/` (LICENSE kept) |
+
+## Reviewed and not installed
+| Project | License | Why not |
+|---|---|---|
+| Taste Skill (Leonxlnx/taste-skill) | MIT | 40 MB, and it auto-registers a Stop hook that runs Node scripts at the end of every session; targets photo-led corporate sites — poor fit, unnecessary risk |
+| shadcn/ui | MIT | Copies Radix-based components and a CSS-variable theme system; our senior-specific Tailwind components already cover the needs. Its patterns (focus rings, accessible states) were applied instead |
+| Swiper | MIT | Native CSS scroll-snap rails do finger swiping with no extra 40 KB+ JS, and work with screen readers and keyboards |
+| lottie-web / Noto Emoji Animation | MIT / Noto Animated Emoji: CC BY 4.0 | Code-drawn canvas effects cover the requested animations (rising sun, swaying flowers, twinkling stars, hearts, clovers, confetti, golden sparkles) without a 250 KB player or attribution-bound JSON files; mixing the Noto style with Fluent 3D would also break visual consistency |
+| Fabric.js | MIT | Konva chosen (one library only): smaller, first-class React binding, good touch dragging |
+| Noto Emoji (static) | OFL 1.1 / Apache-2.0 | Fluent 3D chosen as the single emoji style (no style mixing) |
+
+## Security notes
+- All npm packages pinned to exact versions; `npm audit --omit=dev`: 0 vulnerabilities (2026-12-01).
+- Skill files were read before installing: no network calls in the ui-ux-pro-max scripts (subprocess only in its removed tests), no hooks, no credential access.
+- No third-party script is loaded at runtime except Google Fonts, and (only when configured and consented) Google Analytics, Google AdSense and the Kakao share SDK.

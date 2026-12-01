@@ -17,7 +17,7 @@ import { NotFoundPage } from './NotFoundPage';
 import { AdSlot } from '../components/AdSlot';
 import { MotionToggle } from '../components/Layout';
 import { Emoji } from '../components/Emoji';
-import { ArrowLeft, ChevronRight } from 'lucide-react';
+import { ArrowLeft, ChevronRight, Pencil } from 'lucide-react';
 import { recordCardEvent } from '../lib/settings';
 
 export function CardPage() {
@@ -60,8 +60,8 @@ export function CardPage() {
               <HeartIcon filled={fav.has(card.id)} /> {fav.has(card.id) ? t.today.favorited : t.today.favorite}
             </button>
             <button type="button" aria-expanded={editing} onClick={() => setEditing((v) => !v)}
-              className="min-h-[56px] rounded-2xl border-2 border-sun bg-white text-lg font-bold">
-              ✏️ {editing ? t.card.hideEdit : t.card.editShort}
+              className="flex min-h-[56px] items-center justify-center gap-2 rounded-2xl border-2 border-sun bg-white text-lg font-bold">
+              <Pencil size={22} aria-hidden="true" className="text-sun-dark" /> {editing ? t.card.hideEdit : t.card.editShort}
             </button>
           </div>
           {editing && <CardEditor card={card} edits={edits} onChange={setEdits} />}

@@ -10,7 +10,7 @@ const DragEditor = lazy(() => import('./DragEditor'));
 const COLORS = ['#3A2A14', '#FFFFFF', '#B9761A', '#1F6B45', '#2F5D8A', '#C0392B', '#6A1B9A'];
 const STICKERS = ['heart', 'sparkles', 'blossom', 'bouquet', 'clover', 'star', 'sun-face', 'coffee', 'cake', 'gift', 'party', 'confetti', 'dove', 'love-letter', 'herb', 'leaf', 'moon', 'smile'];
 /** One background per art theme, so people can swap the picture but keep their message. */
-const BACKGROUNDS = Array.from(new Map(CARDS.map((c) => [`${c.art.theme}-${c.art.palette[0]}`, c])).values()).slice(0, 18);
+const BACKGROUNDS = Array.from(new Map(CARDS.map((c) => [c.art.theme, c])).values());
 
 function Section({ icon, title, children }: { icon: ReactNode; title: string; children: ReactNode }) {
   return (

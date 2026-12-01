@@ -63,7 +63,7 @@ export function ShareSheet({ card, edits }: { card: GreetingCard; edits: CardEdi
           {busy === 'device' ? t.share.preparing : t.today.send}
         </button>
       )}
-      <ul className="grid grid-cols-3 gap-3 sm:grid-cols-4 md:grid-cols-3 lg:grid-cols-4" role="list">
+      <ul className="grid grid-cols-2 gap-3 min-[400px]:grid-cols-3 sm:grid-cols-4 md:grid-cols-2 lg:grid-cols-3" role="list">
         {order.filter((c) => !(fileShare && c === 'device')).map((ch) => (
           <li key={ch}>
             <button type="button" onClick={() => onShare(ch)} disabled={!!busy} data-channel={ch}

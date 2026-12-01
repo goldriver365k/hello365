@@ -233,7 +233,7 @@ export async function renderCard(
   ctx.setTransform(size / CARD_SIZE, 0, 0, size / CARD_SIZE, 0, 0);
   ctx.clearRect(0, 0, CARD_SIZE, CARD_SIZE);
   if (bg) ctx.drawImage(bg, 0, 0, CARD_SIZE, CARD_SIZE);
-  else drawArt(ctx, bgCard.art.theme, bgCard.art.palette, bgCard.art.seed);
+  else drawArt(ctx, bgCard.art.theme, bgCard.art.palette, bgCard.art.seed, edits.textOffset ? (edits.textOffset.y < 400 ? 'top' : 'center') : (edits.position ?? card.layout.position));
 
   for (const { s, img } of stickers) if (img) ctx.drawImage(img, s.x - s.size / 2, s.y - s.size / 2, s.size, s.size);
   if (text) drawTextBlock(ctx, text.block, edits.textOffset?.x ?? CARD_SIZE / 2, text.cy);

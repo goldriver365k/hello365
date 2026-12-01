@@ -63,32 +63,32 @@ export function HomePage() {
       {/* Hero: today's card is the subject — a warm morning band, the date, and one clear action */}
       <section aria-labelledby="today-title" className="relative -mx-4 overflow-hidden px-4 pb-8 pt-4 sm:mx-0 sm:rounded-[2rem] sm:px-8 sm:pt-8"
         style={{ background: 'radial-gradient(120% 80% at 85% 0%, #FFE2A8 0%, #FFF3DA 35%, #FFFCF5 75%)' }}>
-        <div className="grid gap-6 md:grid-cols-[1.05fr_1fr] md:items-center md:gap-10">
-          <div className="order-2 space-y-4 md:order-1">
-            <p className="text-[22px] font-bold text-sun-dark">{new Date().toLocaleDateString(lang, { month: 'long', day: 'numeric', weekday: 'long' })}</p>
-            <h1 id="today-title" className="font-['Noto_Serif_KR',serif] text-[34px] font-bold leading-tight sm:text-[42px]">{t.today.title}</h1>
-            <p className="max-w-prose text-lg sm:text-[20px]">{t.today.lead}</p>
-            <div className="grid grid-cols-2 gap-3 pt-2">
-              <Link to={path(`card/${today.id}/`)} className="col-span-2 flex min-h-[68px] items-center justify-center gap-3 rounded-2xl bg-free text-btn font-bold text-white shadow-card transition-colors hover:bg-free-dark">
-                <Send size={26} aria-hidden="true" /> {t.today.send}
-              </Link>
-              <button type="button" onClick={onSave} className="flex min-h-[60px] items-center justify-center gap-2 rounded-2xl border-2 border-free bg-white text-lg font-bold text-free transition-colors hover:bg-free/5">
-                <Download size={22} aria-hidden="true" /> {t.today.save}
-              </button>
-              <button type="button" onClick={() => setOffset((o) => o + 1)} className="flex min-h-[60px] items-center justify-center gap-2 rounded-2xl border-2 border-sun bg-white text-lg font-bold transition-colors hover:bg-sun-light">
-                <RefreshCw size={22} aria-hidden="true" /> {t.today.another}
-              </button>
-              <button type="button" onClick={() => fav.toggle(today.id)} aria-pressed={fav.has(today.id)}
-                className="col-span-2 flex min-h-[60px] items-center justify-center gap-2 rounded-2xl border-2 border-sun-light bg-white text-lg font-bold transition-colors hover:border-sun">
-                <HeartIcon filled={fav.has(today.id)} /> {fav.has(today.id) ? t.today.favorited : t.today.favorite}
-              </button>
-            </div>
+        <div className="grid gap-5 md:grid-cols-[1.05fr_1fr] md:grid-rows-[auto_1fr] md:gap-x-10">
+          <div className="space-y-2 md:col-start-1 md:row-start-1 md:self-end">
+            <p className="text-[20px] font-bold text-sun-dark sm:text-[22px]">{new Date().toLocaleDateString(lang, { month: 'long', day: 'numeric', weekday: 'long' })}</p>
+            <h1 id="today-title" className="font-['Noto_Serif_KR',serif] text-[32px] font-bold leading-tight sm:text-[42px]">{t.today.title}</h1>
+            <p className="hidden max-w-prose text-lg sm:block sm:text-[20px]">{t.today.lead}</p>
           </div>
-          <motion.div key={today.id} className="order-1 md:order-2" initial={{ opacity: 0, scale: 0.97 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 0.35, ease: 'easeOut' }}>
+          <motion.div key={today.id} className="md:col-start-2 md:row-span-2 md:row-start-1 md:self-center" initial={{ opacity: 0, scale: 0.97 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 0.35, ease: 'easeOut' }}>
             <Link to={path(`card/${today.id}/`)} className="block rounded-[1.5rem] shadow-[0_18px_40px_rgba(120,80,20,0.22)]" aria-label={t.today.send}>
               <CardCanvas card={today} lang={lang} eager animated size={720} alt={`${text.title} — ${text.body}`} className="rounded-[1.5rem]" />
             </Link>
           </motion.div>
+          <div className="grid grid-cols-2 gap-3 md:col-start-1 md:row-start-2 md:self-start">
+            <Link to={path(`card/${today.id}/`)} className="col-span-2 flex min-h-[68px] items-center justify-center gap-3 rounded-2xl bg-free text-btn font-bold text-white shadow-card transition-colors hover:bg-free-dark">
+              <Send size={26} aria-hidden="true" /> {t.today.send}
+            </Link>
+            <button type="button" onClick={onSave} className="flex min-h-[60px] items-center justify-center gap-2 rounded-2xl border-2 border-free bg-white text-lg font-bold text-free transition-colors hover:bg-free/5">
+              <Download size={22} aria-hidden="true" /> {t.today.save}
+            </button>
+            <button type="button" onClick={() => setOffset((o) => o + 1)} className="flex min-h-[60px] items-center justify-center gap-2 rounded-2xl border-2 border-sun bg-white text-lg font-bold transition-colors hover:bg-sun-light">
+              <RefreshCw size={22} aria-hidden="true" /> {t.today.another}
+            </button>
+            <button type="button" onClick={() => fav.toggle(today.id)} aria-pressed={fav.has(today.id)}
+              className="col-span-2 flex min-h-[60px] items-center justify-center gap-2 rounded-2xl border-2 border-sun-light bg-white text-lg font-bold transition-colors hover:border-sun">
+              <HeartIcon filled={fav.has(today.id)} /> {fav.has(today.id) ? t.today.favorited : t.today.favorite}
+            </button>
+          </div>
         </div>
       </section>
 
@@ -99,8 +99,8 @@ export function HomePage() {
             <Link key={to} to={to} className={`group flex items-start gap-4 rounded-3xl p-5 text-white shadow-card transition-colors ${bg}`}>
               <span className="flex h-[72px] w-[72px] shrink-0 items-center justify-center rounded-2xl bg-white/90"><Emoji name={emoji} size={56} /></span>
               <span className="min-w-0 flex-1">
-                <span className="flex items-center justify-between gap-2 text-btn font-extrabold">{s.title}<ChevronRight size={26} aria-hidden="true" className="shrink-0 transition-transform group-hover:translate-x-1" /></span>
-                <span className="mt-1 block w-fit rounded-lg bg-black/20 px-2 py-0.5 text-lg font-bold">{s.tag}</span>
+                <span className="flex items-start justify-between gap-2 text-btn font-extrabold [overflow-wrap:anywhere]"><span className="min-w-0">{s.title}</span><ChevronRight size={26} aria-hidden="true" className="shrink-0 transition-transform group-hover:translate-x-1" /></span>
+                <span className="mt-1 inline-block max-w-full rounded-lg bg-black/20 px-2 py-0.5 text-lg font-bold">{s.tag}</span>
                 <span className="mt-2 block text-lg">{s.desc}</span>
               </span>
             </Link>
