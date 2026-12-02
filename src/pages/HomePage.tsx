@@ -60,12 +60,11 @@ export function HomePage() {
   return (
     <div className="space-y-12">
       {/* Hero: today's card is the subject — a warm morning band, the date, and one clear action */}
-      <section aria-labelledby="today-title" className="relative -mx-4 overflow-hidden px-4 pb-8 pt-4 sm:mx-0 sm:rounded-[2rem] sm:px-8 sm:pt-8"
-        style={{ background: 'radial-gradient(120% 80% at 85% 0%, #FFE2A8 0%, #FFF3DA 35%, #FFFCF5 75%)' }}>
-        <div className="grid gap-5 md:grid-cols-[1.05fr_1fr] md:grid-rows-[auto_1fr] md:gap-x-10">
+      <section aria-labelledby="today-title" className="hero-glow relative -mx-4 overflow-hidden px-4 pb-8 pt-4 sm:mx-0 sm:rounded-[2rem] sm:px-8 sm:pt-8">
+        <div className="grid gap-5 md:grid-cols-[1.05fr_1fr] md:grid-rows-[1fr_1fr] md:gap-x-10">
           <div className="space-y-2 md:col-start-1 md:row-start-1 md:self-end">
             <p className="text-[20px] font-bold text-sun-dark sm:text-[22px]">{new Date().toLocaleDateString(lang, { month: 'long', day: 'numeric', weekday: 'long' })}</p>
-            <h1 id="today-title" className="font-['Noto_Serif_KR',serif] text-[32px] font-bold leading-tight sm:text-[42px]">{t.today.title}</h1>
+            <h1 id="today-title" className="font-display text-[34px] font-bold leading-[1.15] sm:text-[44px] lg:text-[50px]">{t.today.title}</h1>
             <p className="hidden max-w-prose text-lg sm:block sm:text-[20px]">{t.today.lead}</p>
           </div>
           <motion.div key={today.id} className="md:col-start-2 md:row-span-2 md:row-start-1 md:self-center" initial={{ opacity: 0, scale: 0.97 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 0.35, ease: 'easeOut' }}>
@@ -109,7 +108,7 @@ export function HomePage() {
 
       <section aria-labelledby="cat-title">
         <h2 id="cat-title" className="mb-4 text-[28px] font-bold">{t.categories.title}</h2>
-        <ul className="grid grid-cols-3 gap-3 sm:grid-cols-4 lg:grid-cols-6" role="list">
+        <ul className="grid grid-cols-3 gap-3 sm:grid-cols-4 lg:grid-cols-5" role="list">
           {CATEGORIES.map((c) => (
             <li key={c.id}>
               <Link to={path(`${c.id}/`)} className="group flex min-h-[116px] flex-col items-center justify-center gap-2 rounded-2xl border border-sun-light/70 bg-white p-2 text-center shadow-sm transition-colors hover:border-sun hover:bg-sun-light/40">

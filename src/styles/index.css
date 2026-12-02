@@ -4,10 +4,26 @@
 
 @layer base {
   html { font-size: 18px; -webkit-text-size-adjust: 100%; }
-  body { @apply bg-cream text-ink antialiased; font-family: 'Noto Sans KR', 'Noto Sans', system-ui, sans-serif; }
+  /* UI text: Pretendard for ko/en; languages whose letters it lacks keep their Noto family (no mixed fonts inside a word). */
+  body { @apply bg-cream text-ink antialiased; font-family: 'Pretendard Variable', Pretendard, 'Noto Sans KR', system-ui, sans-serif; }
+  /* Korean: break lines between words, never inside one (seniors read whole words). */
+  html:lang(ko) body { word-break: keep-all; overflow-wrap: break-word; }
+  h1, h2, h3 { text-wrap: balance; }
+  p { text-wrap: pretty; }
+  html:lang(ko) :is(h1, h2, h3), html:lang(en) :is(h1, h2, h3) { letter-spacing: -0.02em; }
   html:lang(ja) body { font-family: 'Noto Sans JP', 'Noto Sans KR', system-ui, sans-serif; }
   html:lang(zh) body { font-family: 'Noto Sans SC', 'Noto Sans KR', system-ui, sans-serif; }
   html:lang(vi) body, html:lang(es) body { font-family: 'Noto Sans', 'Noto Sans KR', system-ui, sans-serif; }
   button, a, select, input, textarea { touch-action: manipulation; }
+  /* Display serif (hero title only), per language */
+  .font-display { font-family: 'Noto Serif KR', serif; }
+  html:lang(en) .font-display, html:lang(es) .font-display, html:lang(vi) .font-display { font-family: 'Noto Serif', 'Noto Serif KR', serif; }
+  html:lang(ja) .font-display { font-family: 'Noto Serif JP', serif; }
+  html:lang(zh) .font-display { font-family: 'Noto Serif SC', serif; }
   :focus-visible { outline: 3px solid #B9761A; outline-offset: 2px; }
+}
+
+@layer components {
+  /* Morning light behind today's card */
+  .hero-glow { background: radial-gradient(120% 80% at 85% 0%, theme('colors.dawn.DEFAULT') 0%, theme('colors.dawn.light') 35%, theme('colors.cream') 75%); }
 }

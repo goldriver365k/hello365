@@ -26,7 +26,7 @@ export function CardRail({ id, title, emoji, cards, seeAll }: { id: string; titl
         </div>
       </div>
       <ul ref={ref} role="list" aria-label={`${title} — ${t.popular.swipe}`}
-        className="-mx-4 flex snap-x snap-mandatory gap-4 overflow-x-auto scroll-smooth px-4 pb-3 [scrollbar-width:thin]">
+        className="-mx-4 flex snap-x snap-mandatory scroll-px-4 gap-4 overflow-x-auto scroll-smooth px-4 pb-3 [scrollbar-width:thin]">
         {cards.map((c) => (
           <li key={c.id} className="w-[44%] shrink-0 snap-start sm:w-[30%] lg:w-[23%]"><CardThumb card={c} /></li>
         ))}

@@ -27,7 +27,7 @@ export default defineConfig({
       },
       workbox: {
         globPatterns: ['**/*.{js,css,html,svg,png,webp,woff2}'],
-        globIgnores: ['og-image.png', 'brand/**', 'cards/**', '**/node_modules/**'], // card photos are cached on first view (runtimeCaching below)
+        globIgnores: ['og-image.png', 'brand/**', 'cards/**', '**/node_modules/**', '**/PretendardVariable.subset.*'], // card photos are cached on first view (runtimeCaching below)
         navigateFallback: '/index.html',
         importScripts: ['/push-sw.js'], // Web Push handlers (public/push-sw.js)
         navigateFallbackDenylist: [/^\/admin/, /^\/api/, /^\/auth/],
@@ -37,6 +37,12 @@ export default defineConfig({
             urlPattern: ({ url }) => /\/cards\/.*\.(webp|png|jpg)$/.test(url.pathname),
             handler: 'CacheFirst',
             options: { cacheName: 'card-images', expiration: { maxEntries: 300, maxAgeSeconds: 60 * 60 * 24 * 30 } },
+          },
+          {
+            // Pretendard subsets (92 files, only the ones a page needs are downloaded) — cached on first use
+            urlPattern: ({ url }) => /\/assets\/PretendardVariable\.subset\./.test(url.pathname),
+            handler: 'CacheFirst',
+            options: { cacheName: 'ui-font', expiration: { maxEntries: 100, maxAgeSeconds: 60 * 60 * 24 * 365 } },
           },
           {
             urlPattern: ({ url }) => url.origin === 'https://fonts.gstatic.com' || url.origin === 'https://fonts.googleapis.com',

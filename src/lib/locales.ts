@@ -12,6 +12,7 @@ export const LOCALES = data as unknown as Record<Lang, LocaleInfo>;
 
 /** Extra Google Fonts per language, loaded only when that language is opened (Korean fonts load from index.html). */
 const LANG_FONT_CSS: Partial<Record<Lang, string>> = {
+  en: 'family=Noto+Serif:wght@700',
   ja: 'family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@700',
   zh: 'family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@700',
   vi: 'family=Noto+Sans:wght@400;500;700&family=Noto+Serif:wght@700',

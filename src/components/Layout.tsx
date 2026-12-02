@@ -45,7 +45,7 @@ function Header() {
         <nav aria-label="main" className={`hidden items-center gap-1 ${LONG_NAV.includes(lang) ? 'min-[1400px]:flex' : 'xl:flex'}`}>
           {([['', t.nav.home, Home], ['cards/', t.nav.all, LayoutGrid], ['favorites/', t.nav.favorites, Heart], ['guide/', t.nav.guide, BookOpen]] as const).map(([to, l, Icon]) => (
             <NavLink key={to} to={path(to)} end={to === ''}
-              className={({ isActive }) => `flex min-h-touch items-center gap-1.5 whitespace-nowrap rounded-full px-3 text-lg font-semibold transition-colors ${isActive ? 'bg-sun-light text-[#6E430A]' : 'hover:bg-white'}`}>
+              className={({ isActive }) => `flex min-h-touch items-center gap-1.5 whitespace-nowrap rounded-full px-3 text-lg font-semibold transition-colors ${isActive ? 'bg-sun-light text-sun-deep' : 'hover:bg-white'}`}>
               <Icon size={20} aria-hidden="true" />{l}
             </NavLink>
           ))}
@@ -60,7 +60,7 @@ function Header() {
             {userId ? <User size={20} aria-hidden="true" /> : <LogIn size={20} aria-hidden="true" />}{userId ? t.nav.my : t.nav.login}
           </Link>
           <button type="button" aria-expanded={open} aria-controls="main-menu" onClick={() => setOpen((v) => !v)} aria-label={t.nav.menu}
-            className="flex min-h-touch min-w-touch items-center justify-center gap-1 whitespace-nowrap rounded-xl bg-sun-dark px-3 text-lg font-bold text-white shadow-sm transition-colors hover:bg-[#9C6212]">
+            className="flex min-h-touch min-w-touch items-center justify-center gap-1 whitespace-nowrap rounded-xl bg-sun-dark px-3 text-lg font-bold text-white shadow-sm transition-colors hover:bg-sun-deep">
             {open ? <X size={24} aria-hidden="true" /> : <Menu size={24} aria-hidden="true" />}<span className="hidden sm:inline">{t.nav.menu}</span>
           </button>
         </div>
