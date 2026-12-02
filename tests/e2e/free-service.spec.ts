@@ -16,14 +16,14 @@ async function canvasHasContent(page: Page, selector: string) {
   });
 }
 
-test('home shows today card, 3 services, 19 categories without errors', async ({ page }) => {
+test('home shows today card, 3 services, 23 categories without errors', async ({ page }) => {
   const errors = collectErrors(page);
   await page.goto('/ko/');
   await expect(page.getByRole('heading', { name: '오늘의 인사카드' })).toBeVisible();
   await expect(page.getByText('인사카드 보내기').first()).toBeVisible();
   await expect(page.getByText('무료 · 회원가입 없이 이용')).toBeVisible();
   await expect(page.getByText('무료 · 회원가입 후 이용')).toHaveCount(2);
-  await expect(page.locator('#cat-title + ul li')).toHaveCount(19);
+  await expect(page.locator('#cat-title + ul li')).toHaveCount(23);
   await expect.poll(() => canvasHasContent(page, 'canvas')).toBeGreaterThan(20);
   expect(errors).toEqual([]);
 });
@@ -42,6 +42,10 @@ for (const [lang, today, send] of [
   ['zh', '今日卡片', '发送问候卡'],
   ['es', 'Tarjeta de hoy', 'Enviar una tarjeta'],
   ['vi', 'Thiệp hôm nay', 'Gửi thiệp chào'],
+  ['pt', 'Cartão do dia', 'Enviar um cartão'],
+  ['id', 'Kartu hari ini', 'Kirim kartu ucapan'],
+  ['fr', 'Carte du jour', 'Envoyer une carte'],
+  ['th', 'การ์ดวันนี้', 'ส่งการ์ดอวยพร'],
 ] as const) {
   test(`${lang} home and card page use ${lang} copy and render the card`, async ({ page }) => {
     const errors = collectErrors(page);
@@ -49,7 +53,7 @@ for (const [lang, today, send] of [
     await expect(page.locator('html')).toHaveAttribute('lang', lang);
     await expect(page.getByRole('heading', { name: today })).toBeVisible();
     await expect(page.getByText(send).first()).toBeVisible();
-    await expect(page.locator('#cat-title + ul li')).toHaveCount(19);
+    await expect(page.locator('#cat-title + ul li')).toHaveCount(23);
     await page.goto(`/${lang}/card/family-001/`);
     await expect.poll(() => canvasHasContent(page, 'canvas')).toBeGreaterThan(20);
     expect(errors).toEqual([]);
@@ -63,17 +67,17 @@ test('switching language keeps the same page', async ({ page }) => {
   await expect(page.locator('html')).toHaveAttribute('lang', 'vi');
 });
 
-test('language menu offers all 6 languages', async ({ page }) => {
+test('language menu offers all 10 languages', async ({ page }) => {
   await page.goto('/ko/');
   const opts = page.locator('header select option');
-  await expect(opts).toHaveCount(6);
-  await expect(opts).toHaveText(['한국어', 'English', '日本語', '中文', 'Español', 'Tiếng Việt']);
+  await expect(opts).toHaveCount(10);
+  await expect(opts).toHaveText(['한국어', 'English', '日本語', '中文', 'Español', 'Tiếng Việt', 'Português', 'Bahasa Indonesia', 'Français', 'ภาษาไทย']);
 });
 
-test('category page lists 30 good-morning cards that render', async ({ page }) => {
+test('category page lists 40 good-morning cards that render', async ({ page }) => {
   await page.goto('/ko/good-morning/');
   await expect(page.getByRole('heading', { level: 1 })).toContainText('좋은 아침');
-  await expect(page.getByTestId('card-thumb')).toHaveCount(30);
+  await expect(page.getByTestId('card-thumb')).toHaveCount(40);
   await expect.poll(() => canvasHasContent(page, '[data-testid=card-thumb] canvas')).toBeGreaterThan(20);
 });
 

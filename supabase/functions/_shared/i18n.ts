@@ -1,6 +1,6 @@
 // Delivery message strings (email, Telegram) per language. Keep in sync with src/lib/types.ts LANGS.
-export type DLang = 'ko' | 'en' | 'ja' | 'zh' | 'es' | 'vi';
-export const DLANGS: DLang[] = ['ko', 'en', 'ja', 'zh', 'es', 'vi'];
+export type DLang = 'ko' | 'en' | 'ja' | 'zh' | 'es' | 'vi' | 'pt' | 'id' | 'fr' | 'th';
+export const DLANGS: DLang[] = ['ko', 'en', 'ja', 'zh', 'es', 'vi', 'pt', 'id', 'fr', 'th'];
 export const toDLang = (l: string | null | undefined): DLang => (DLANGS as string[]).includes(l ?? '') ? (l as DLang) : 'en';
 
 interface Strings {
@@ -29,4 +29,16 @@ export const DELIVERY: Record<DLang, Strings> = {
   vi: { subject: (s) => (s ? `${s} gửi bạn thiệp chào hôm nay 💌` : 'Thiệp chào hôm nay đã đến 💌'), from: (s) => `— ${s}`,
         share: 'Gửi thiệp này cho người khác', visit: 'Ghé HelloCard365', manage: 'Đổi giờ nhận · Hủy nhận', footer: 'Email này chỉ gửi đến người đã đồng ý nhận thiệp.',
         tgMore: 'Xem thêm thiệp · Gửi', tgSettings: 'Cài đặt · Hủy nhận' },
+  pt: { subject: (s) => (s ? `Um cartão de ${s} para você 💌` : 'Seu cartão de hoje chegou 💌'), from: (s) => `— Com carinho, ${s}`,
+        share: 'Enviar este cartão para alguém', visit: 'Visitar o HelloCard365', manage: 'Mudar horário · Cancelar', footer: 'Você recebe este e-mail porque aceitou receber cartões.',
+        tgMore: 'Mais cartões · Enviar', tgSettings: 'Configurações · Cancelar' },
+  id: { subject: (s) => (s ? `Kartu ucapan dari ${s} 💌` : 'Kartu ucapan hari ini sudah tiba 💌'), from: (s) => `— Salam hangat, ${s}`,
+        share: 'Kirim kartu ini ke orang lain', visit: 'Kunjungi HelloCard365', manage: 'Ubah jam · Berhenti berlangganan', footer: 'Email ini dikirim karena kamu setuju menerima kartu ucapan.',
+        tgMore: 'Kartu lainnya · Kirim', tgSettings: 'Pengaturan · Berhenti' },
+  fr: { subject: (s) => (s ? `Une carte de ${s} pour vous 💌` : 'Votre carte du jour est arrivée 💌'), from: (s) => `— Avec affection, ${s}`,
+        share: 'Envoyer cette carte à quelqu’un', visit: 'Visiter HelloCard365', manage: 'Changer l’heure · Se désinscrire', footer: 'Vous recevez cet e-mail car vous avez accepté de recevoir des cartes.',
+        tgMore: 'Plus de cartes · Envoyer', tgSettings: 'Réglages · Se désinscrire' },
+  th: { subject: (s) => (s ? `การ์ดอวยพรจาก ${s} 💌` : 'การ์ดอวยพรวันนี้มาถึงแล้ว 💌'), from: (s) => `— ด้วยรัก ${s}`,
+        share: 'ส่งการ์ดนี้ให้คนอื่น', visit: 'ไปที่ HelloCard365', manage: 'เปลี่ยนเวลารับ · ยกเลิกการรับ', footer: 'อีเมลนี้ส่งถึงผู้ที่ยินยอมรับการ์ดอวยพรเท่านั้น',
+        tgMore: 'ดูการ์ดเพิ่ม · ส่ง', tgSettings: 'ตั้งค่า · ยกเลิก' },
 };

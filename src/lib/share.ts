@@ -21,6 +21,10 @@ export const CHANNEL_ORDER: Record<Lang, ShareChannel[]> = {
   zh: ['device', 'save', 'copy', 'whatsapp', 'telegram', 'facebook', 'messenger', 'email', 'sms', 'kakao'],
   es: ['whatsapp', 'device', 'facebook', 'messenger', 'telegram', 'sms', 'email', 'save', 'copy', 'kakao'],
   vi: ['device', 'messenger', 'facebook', 'save', 'whatsapp', 'telegram', 'sms', 'email', 'copy', 'kakao'],
+  pt: ['whatsapp', 'device', 'facebook', 'messenger', 'telegram', 'sms', 'email', 'save', 'copy', 'kakao'],
+  id: ['whatsapp', 'device', 'facebook', 'messenger', 'telegram', 'save', 'sms', 'email', 'copy', 'kakao'],
+  fr: ['whatsapp', 'device', 'messenger', 'facebook', 'sms', 'email', 'telegram', 'save', 'copy', 'kakao'],
+  th: ['device', 'facebook', 'messenger', 'save', 'whatsapp', 'telegram', 'sms', 'email', 'copy', 'kakao'],
 };
 
 const EDIT_KEYS: (keyof CardEdits)[] = ['title', 'body', 'from', 'to'];

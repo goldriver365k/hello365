@@ -1,5 +1,5 @@
-export type Lang = 'ko' | 'en' | 'ja' | 'zh' | 'es' | 'vi';
-export const LANGS: Lang[] = ['ko', 'en', 'ja', 'zh', 'es', 'vi'];
+export type Lang = 'ko' | 'en' | 'ja' | 'zh' | 'es' | 'vi' | 'pt' | 'id' | 'fr' | 'th';
+export const LANGS: Lang[] = ['ko', 'en', 'ja', 'zh', 'es', 'vi', 'pt', 'id', 'fr', 'th'];
 
 export type ArtTheme =
   | 'sunrise' | 'coffee' | 'flowers' | 'nature' | 'watercolor' | 'sea' | 'leaves' | 'simple'
@@ -29,7 +29,7 @@ export interface GreetingCard {
   featured?: boolean;
   createdAt: string;
   weekday?: number; // JS getDay(): 0=Sun..6=Sat
-  occasion?: 'new-year' | 'christmas' | 'holiday';
+  occasion?: 'new-year' | 'christmas' | 'holiday' | 'lunar-new-year' | 'chuseok' | 'parents-day' | 'teachers-day';
   season?: 'spring' | 'summer' | 'autumn' | 'winter';
   license: { status: 'placeholder' | 'final'; source: string; note?: string };
 }

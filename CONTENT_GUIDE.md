@@ -33,8 +33,10 @@ python3 -I scripts/import_backgrounds.py <폴더> --source "Canva AI image gener
 - `npm run generate:cards`를 다시 실행해도 정식 이미지와 레이아웃은 유지됩니다.
 - Canva 작업 방법: AI 이미지 생성(정사각형, 글자 없음, 중앙 여백) → 정사각형 디자인에 꽉 채워 넣기 → PNG 1080×1080 내보내기.
 
-## 언어 (한국어·English·日本語·中文·Español·Tiếng Việt)
-- 카드 문구: 한국어·영어는 `scripts/generate-cards.mjs`, 나머지 언어는 `scripts/card-i18n/<언어>.mjs` (카드 id → [제목, 본문]). 한 언어라도 빠지면 생성 스크립트가 멈춥니다.
+## 언어 (한국어·English·日本語·中文·Español·Tiếng Việt·Português·Bahasa Indonesia·Français·ภาษาไทย)
+- 카드 문구: 한국어·영어는 `scripts/generate-cards.mjs`, 나머지 언어는 `scripts/card-i18n/<언어>.mjs`(+ 추가분 `<언어>-2.mjs`, 카드 id → [제목, 본문]). 한 언어라도 빠지면 생성 스크립트가 멈춥니다.
+- 화면은 카드 문구를 언어별로 나눈 파일(`src/data/generated/`, 빌드 때 자동 생성)에서 그 언어만 내려받습니다.
+- 기념일 카드(설날·추석·어버이날·스승의날)는 날짜가 가까워지면 홈의 '오늘의 카드'로 자동 표시됩니다. 설날·추석은 음력이라 `src/lib/daily.ts`에 2026~2035년 날짜가 들어 있습니다(2036년부터 추가 필요).
 - 새 카드를 넣을 때는 6개 언어 문구를 모두 쓰세요. 번역이 아니라 그 나라에서 자연스러운 인사로.
 - 새 언어 추가: `src/lib/types.ts`의 `LANGS` → `src/i18n/<언어>.ts` 사전 → `src/data/locales.json` → `categories.json` 이름·SEO → `scripts/card-i18n/<언어>.mjs` → `supabase/functions/_shared/i18n.ts` → `languages` 마이그레이션. TypeScript가 빠진 곳을 알려 줍니다.
 

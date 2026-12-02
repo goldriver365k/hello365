@@ -1,50 +1,182 @@
 {
  "ko": {
-  "label": "한국어", "ogLocale": "ko_KR",
-  "home": ["HelloCard365 매일인사365 · 무료 인사카드와 아침 인사 이미지", "무료 인사카드와 좋은 아침 인사 이미지를 회원가입 없이 카카오톡으로 보내세요. 무료 회원가입 후 매일 아침 인사카드를 자동으로 받고 보낼 수 있어요."],
-  "cards": ["전체 인사카드 · 무료 인사카드 보내기", "아침 인사, 건강, 행복, 감사, 행운, 저녁 인사, 생일 축하 등 무료 인사카드 전체 모음."],
+  "label": "한국어",
+  "ogLocale": "ko_KR",
+  "home": [
+   "HelloCard365 매일인사365 · 무료 인사카드와 아침 인사 이미지",
+   "무료 인사카드와 좋은 아침 인사 이미지를 회원가입 없이 카카오톡으로 보내세요. 무료 회원가입 후 매일 아침 인사카드를 자동으로 받고 보낼 수 있어요."
+  ],
+  "cards": [
+   "전체 인사카드 · 무료 인사카드 보내기",
+   "아침 인사, 건강, 행복, 감사, 행운, 저녁 인사, 생일 축하 등 무료 인사카드 전체 모음."
+  ],
   "cardSuffix": "무료 인사카드를 카카오톡으로 보내 보세요.",
-  "from": "- {name} 드림 -", "to": "{name}께",
-  "fontSample": "가나다 Aa", "kakaoButton": "인사카드 보기", "region": "KR"
+  "from": "- {name} 드림 -",
+  "to": "{name}께",
+  "fontSample": "가나다 Aa",
+  "kakaoButton": "인사카드 보기",
+  "region": "KR"
  },
  "en": {
-  "label": "English", "ogLocale": "en_US",
-  "home": ["HelloCard365 — Free Greeting Cards & Good Morning Images", "Free greeting cards and good morning images — no sign-up needed. Share on WhatsApp, Facebook and more, or get free automatic daily greetings."],
-  "cards": ["All Greeting Cards — Free Greeting Cards", "Browse all free greeting cards: good morning, health, happiness, thank you, good luck, good night and birthday."],
+  "label": "English",
+  "ogLocale": "en_US",
+  "home": [
+   "HelloCard365 — Free Greeting Cards & Good Morning Images",
+   "Free greeting cards and good morning images — no sign-up needed. Share on WhatsApp, Facebook and more, or get free automatic daily greetings."
+  ],
+  "cards": [
+   "All Greeting Cards — Free Greeting Cards",
+   "Browse all free greeting cards: good morning, health, happiness, thank you, good luck, good night and birthday."
+  ],
   "cardSuffix": "Send this free greeting card in one tap.",
-  "from": "— From {name}", "to": "Dear {name},",
-  "fontSample": "Hello Aa", "kakaoButton": "View card", "region": ""
+  "from": "— From {name}",
+  "to": "Dear {name},",
+  "fontSample": "Hello Aa",
+  "kakaoButton": "View card",
+  "region": ""
  },
  "ja": {
-  "label": "日本語", "ogLocale": "ja_JP",
-  "home": ["HelloCard365 — 無料のあいさつカード・おはよう画像", "無料のあいさつカードとおはよう画像を、登録不要ですぐに送れます。無料登録で毎朝のあいさつカードを自動で受け取り・送ることもできます。"],
-  "cards": ["すべてのあいさつカード・無料で送る", "おはよう、健康、幸せ、ありがとう、幸運、おやすみ、誕生日など、無料のあいさつカードをすべて集めました。"],
+  "label": "日本語",
+  "ogLocale": "ja_JP",
+  "home": [
+   "HelloCard365 — 無料のあいさつカード・おはよう画像",
+   "無料のあいさつカードとおはよう画像を、登録不要ですぐに送れます。無料登録で毎朝のあいさつカードを自動で受け取り・送ることもできます。"
+  ],
+  "cards": [
+   "すべてのあいさつカード・無料で送る",
+   "おはよう、健康、幸せ、ありがとう、幸運、おやすみ、誕生日など、無料のあいさつカードをすべて集めました。"
+  ],
   "cardSuffix": "無料のあいさつカードをワンタップで送れます。",
-  "from": "— {name}より", "to": "{name}へ",
-  "fontSample": "あいう Aa", "kakaoButton": "カードを見る", "region": "JP"
+  "from": "— {name}より",
+  "to": "{name}へ",
+  "fontSample": "あいう Aa",
+  "kakaoButton": "カードを見る",
+  "region": "JP"
  },
  "zh": {
-  "label": "中文", "ogLocale": "zh_CN",
-  "home": ["HelloCard365 — 免费问候卡和早安图片", "免费问候卡和早安图片，无需注册即可发送。免费注册后，每天早上自动接收和发送问候卡。"],
-  "cards": ["全部问候卡 · 免费发送", "早安、健康、幸福、感谢、好运、晚安、生日等免费问候卡大全。"],
+  "label": "中文",
+  "ogLocale": "zh_CN",
+  "home": [
+   "HelloCard365 — 免费问候卡和早安图片",
+   "免费问候卡和早安图片，无需注册即可发送。免费注册后，每天早上自动接收和发送问候卡。"
+  ],
+  "cards": [
+   "全部问候卡 · 免费发送",
+   "早安、健康、幸福、感谢、好运、晚安、生日等免费问候卡大全。"
+  ],
   "cardSuffix": "一键发送这张免费问候卡。",
-  "from": "—— {name} 敬上", "to": "亲爱的{name}：",
-  "fontSample": "你好 Aa", "kakaoButton": "查看卡片", "region": "CN"
+  "from": "—— {name} 敬上",
+  "to": "亲爱的{name}：",
+  "fontSample": "你好 Aa",
+  "kakaoButton": "查看卡片",
+  "region": "CN"
  },
  "es": {
-  "label": "Español", "ogLocale": "es_ES",
-  "home": ["HelloCard365 — Tarjetas de saludo e imágenes de buenos días gratis", "Tarjetas de saludo e imágenes de buenos días gratis, sin registrarte. Compártelas por WhatsApp, Facebook y más, o recibe saludos diarios automáticos gratis."],
-  "cards": ["Todas las tarjetas — Tarjetas de saludo gratis", "Todas las tarjetas gratis: buenos días, salud, felicidad, gracias, buena suerte, buenas noches y cumpleaños."],
+  "label": "Español",
+  "ogLocale": "es_ES",
+  "home": [
+   "HelloCard365 — Tarjetas de saludo e imágenes de buenos días gratis",
+   "Tarjetas de saludo e imágenes de buenos días gratis, sin registrarte. Compártelas por WhatsApp, Facebook y más, o recibe saludos diarios automáticos gratis."
+  ],
+  "cards": [
+   "Todas las tarjetas — Tarjetas de saludo gratis",
+   "Todas las tarjetas gratis: buenos días, salud, felicidad, gracias, buena suerte, buenas noches y cumpleaños."
+  ],
   "cardSuffix": "Envía esta tarjeta gratis con un toque.",
-  "from": "— Con cariño, {name}", "to": "Para {name}:",
-  "fontSample": "Hola Aa", "kakaoButton": "Ver tarjeta", "region": ""
+  "from": "— Con cariño, {name}",
+  "to": "Para {name}:",
+  "fontSample": "Hola Aa",
+  "kakaoButton": "Ver tarjeta",
+  "region": ""
  },
  "vi": {
-  "label": "Tiếng Việt", "ogLocale": "vi_VN",
-  "home": ["HelloCard365 — Thiệp chào và ảnh chào buổi sáng miễn phí", "Thiệp chào và ảnh chào buổi sáng miễn phí, không cần đăng ký. Chia sẻ qua WhatsApp, Facebook và nhiều ứng dụng khác, hoặc nhận lời chào tự động mỗi ngày miễn phí."],
-  "cards": ["Tất cả thiệp chào · Gửi thiệp miễn phí", "Tất cả thiệp miễn phí: chào buổi sáng, sức khỏe, hạnh phúc, cảm ơn, may mắn, chúc ngủ ngon và sinh nhật."],
+  "label": "Tiếng Việt",
+  "ogLocale": "vi_VN",
+  "home": [
+   "HelloCard365 — Thiệp chào và ảnh chào buổi sáng miễn phí",
+   "Thiệp chào và ảnh chào buổi sáng miễn phí, không cần đăng ký. Chia sẻ qua WhatsApp, Facebook và nhiều ứng dụng khác, hoặc nhận lời chào tự động mỗi ngày miễn phí."
+  ],
+  "cards": [
+   "Tất cả thiệp chào · Gửi thiệp miễn phí",
+   "Tất cả thiệp miễn phí: chào buổi sáng, sức khỏe, hạnh phúc, cảm ơn, may mắn, chúc ngủ ngon và sinh nhật."
+  ],
   "cardSuffix": "Gửi tấm thiệp miễn phí này chỉ với một chạm.",
-  "from": "— {name}", "to": "Gửi {name},",
-  "fontSample": "Xin chào Aa", "kakaoButton": "Xem thiệp", "region": "VN"
+  "from": "— {name}",
+  "to": "Gửi {name},",
+  "fontSample": "Xin chào Aa",
+  "kakaoButton": "Xem thiệp",
+  "region": "VN"
+ },
+ "pt": {
+  "label": "Português",
+  "ogLocale": "pt_BR",
+  "home": [
+   "HelloCard365 — Cartões e imagens de bom dia grátis",
+   "Cartões e imagens de bom dia grátis, sem cadastro. Compartilhe no WhatsApp, Facebook e outros, ou receba mensagens diárias automáticas de graça."
+  ],
+  "cards": [
+   "Todos os cartões — Cartões grátis",
+   "Todos os cartões grátis: bom dia, saúde, felicidade, obrigado, boa sorte, boa noite e aniversário."
+  ],
+  "cardSuffix": "Envie este cartão grátis com um toque.",
+  "from": "— Com carinho, {name}",
+  "to": "Para {name},",
+  "fontSample": "Olá Aa",
+  "kakaoButton": "Ver cartão",
+  "region": "BR"
+ },
+ "id": {
+  "label": "Bahasa Indonesia",
+  "ogLocale": "id_ID",
+  "home": [
+   "HelloCard365 — Kartu ucapan & gambar selamat pagi gratis",
+   "Kartu ucapan dan gambar selamat pagi gratis, tanpa daftar. Bagikan lewat WhatsApp, Facebook, dan lainnya, atau terima sapaan harian otomatis gratis."
+  ],
+  "cards": [
+   "Semua kartu ucapan — Kirim gratis",
+   "Semua kartu gratis: selamat pagi, sehat, bahagia, terima kasih, semoga beruntung, selamat malam, dan ulang tahun."
+  ],
+  "cardSuffix": "Kirim kartu ucapan gratis ini dengan sekali ketuk.",
+  "from": "— Salam hangat, {name}",
+  "to": "Untuk {name},",
+  "fontSample": "Halo Aa",
+  "kakaoButton": "Lihat kartu",
+  "region": "ID"
+ },
+ "fr": {
+  "label": "Français",
+  "ogLocale": "fr_FR",
+  "home": [
+   "HelloCard365 — Cartes de vœux et images bonjour gratuites",
+   "Cartes de vœux et images « bonjour » gratuites, sans inscription. Partagez sur WhatsApp, Facebook et ailleurs, ou recevez gratuitement un message chaque jour."
+  ],
+  "cards": [
+   "Toutes les cartes — Cartes de vœux gratuites",
+   "Toutes les cartes gratuites : bonjour, santé, bonheur, merci, bonne chance, bonne nuit et anniversaire."
+  ],
+  "cardSuffix": "Envoyez cette carte gratuite en un geste.",
+  "from": "— Avec affection, {name}",
+  "to": "À {name},",
+  "fontSample": "Bonjour Aa",
+  "kakaoButton": "Voir la carte",
+  "region": "FR"
+ },
+ "th": {
+  "label": "ภาษาไทย",
+  "ogLocale": "th_TH",
+  "home": [
+   "HelloCard365 — การ์ดอวยพรและรูปสวัสดีตอนเช้าฟรี",
+   "การ์ดอวยพรและรูปสวัสดีตอนเช้าฟรี ไม่ต้องสมัคร แชร์ผ่าน WhatsApp, Facebook และแอปอื่นๆ หรือรับคำทักทายอัตโนมัติทุกวันฟรี"
+  ],
+  "cards": [
+   "การ์ดอวยพรทั้งหมด · ส่งฟรี",
+   "การ์ดฟรีทั้งหมด: สวัสดีตอนเช้า สุขภาพ ความสุข ขอบคุณ โชคดี ราตรีสวัสดิ์ และวันเกิด"
+  ],
+  "cardSuffix": "ส่งการ์ดอวยพรฟรีนี้ได้ในแตะเดียว",
+  "from": "— ด้วยรัก {name}",
+  "to": "ถึง {name}",
+  "fontSample": "สวัสดี Aa",
+  "kakaoButton": "ดูการ์ด",
+  "region": "TH"
  }
 }

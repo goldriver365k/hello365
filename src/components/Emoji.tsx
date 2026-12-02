@@ -5,6 +5,7 @@
 export const EMOJI_NAMES = [
   'sunrise', 'sun', 'sun-face', 'herb', 'smile', 'folded-hands', 'clover', 'heart', 'handshake', 'megaphone', 'hug', 'cake',
   'confetti', 'moon', 'night', 'calendar', 'leaf', 'party', 'love-letter', 'dove', 'sparkles', 'bouquet', 'blossom', 'star', 'gift', 'coffee',
+  'red-envelope', 'full-moon', 'rose', 'books',
 ] as const;
 export type EmojiName = (typeof EMOJI_NAMES)[number];
 export const emojiSrc = (name: string) => `/emoji/${name}.webp`;

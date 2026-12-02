@@ -390,6 +390,10 @@ const KIND_LABELS: Record<Lang, string[]> = {
   zh: ['生日', '结婚纪念日', '家庭纪念日', '节日', '新年', '圣诞节', '自定义'],
   es: ['Cumpleaños', 'Aniversario de boda', 'Día familiar', 'Festivo', 'Año Nuevo', 'Navidad', 'Personalizado'],
   vi: ['Sinh nhật', 'Kỷ niệm ngày cưới', 'Ngày gia đình', 'Ngày lễ', 'Năm mới', 'Giáng sinh', 'Tùy chọn'],
+  pt: ['Aniversário', 'Aniversário de casamento', 'Dia da família', 'Feriado', 'Ano Novo', 'Natal', 'Personalizado'],
+  id: ['Ulang tahun', 'Ulang tahun pernikahan', 'Hari keluarga', 'Hari raya', 'Tahun Baru', 'Natal', 'Lainnya'],
+  fr: ['Anniversaire', 'Anniversaire de mariage', 'Fête de famille', 'Jour férié', 'Nouvel An', 'Noël', 'Autre'],
+  th: ['วันเกิด', 'วันครบรอบแต่งงาน', 'วันครอบครัว', 'วันหยุดเทศกาล', 'ปีใหม่', 'คริสต์มาส', 'กำหนดเอง'],
 };
 const SPECIAL_KINDS = Object.fromEntries(Object.entries(KIND_LABELS).map(([l, names]) => [l, KIND_KEYS.map((key, i) => [key, names[i]] as [string, string])])) as Record<Lang, [string, string][]>;
 

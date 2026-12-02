@@ -31,6 +31,10 @@ const LANG_FONTS: Partial<Record<Lang, { sans: string; serif: string }>> = {
   zh: { sans: '"Noto Sans SC", sans-serif', serif: '"Noto Serif SC", serif' },
   vi: { sans: '"Noto Sans", sans-serif', serif: '"Noto Serif", serif' },
   es: { sans: '"Noto Sans", sans-serif', serif: '"Noto Serif", serif' },
+  pt: { sans: '"Noto Sans", sans-serif', serif: '"Noto Serif", serif' },
+  fr: { sans: '"Noto Sans", sans-serif', serif: '"Noto Serif", serif' },
+  id: { sans: '"Noto Sans", sans-serif', serif: '"Noto Serif", serif' },
+  th: { sans: '"Noto Sans Thai", "Noto Sans", sans-serif', serif: '"Noto Serif Thai", "Noto Serif", serif' },
 };
 /** Font choices shown in the editor: languages without Korean display fonts get sans + serif only. */
 export function fontChoices(lang: Lang): FontKey[] {
@@ -71,34 +75,40 @@ export async function ensureFont(font: FontKey, sample: string, lang: Lang = 'ko
   }
 }
 
-/** Wrap text to lines that fit maxWidth. Splits on spaces, then by character for long words (CJK). */
+/**
+ * Wrap text to lines that fit maxWidth.
+ * Words come from Intl.Segmenter when the text has Thai/Japanese/Chinese (no spaces between words),
+ * otherwise from spaces. A word wider than a line is split by grapheme (never inside a Thai syllable mark).
+ * A line never starts with closing punctuation.
+ */
 const NO_LINE_START = '。、，．！？：；」』）】〉》…ー〜,.!?:;)';
+const NO_SPACE_SCRIPT = /[\u0E00-\u0E7F\u3040-\u30FF\u3400-\u9FFF\uF900-\uFAFF]/;
+type Seg = { segment(s: string): Iterable<{ segment: string }> };
+const SegmenterCtor = (globalThis as { Intl?: { Segmenter?: new (l?: string, o?: { granularity: string }) => Seg } }).Intl?.Segmenter;
+const wordSeg = SegmenterCtor ? new SegmenterCtor(undefined, { granularity: 'word' }) : null;
+const graphemeSeg = SegmenterCtor ? new SegmenterCtor(undefined, { granularity: 'grapheme' }) : null;
+function tokens(para: string): string[] {
+  if (wordSeg && NO_SPACE_SCRIPT.test(para)) return [...wordSeg.segment(para)].map((x) => x.segment);
+  return para.split(/( )/).filter(Boolean);
+}
+const graphemes = (w: string) => (graphemeSeg ? [...graphemeSeg.segment(w)].map((x) => x.segment) : [...w]);
 export function wrapText(measure: (s: string) => number, text: string, maxWidth: number): string[] {
   const lines: string[] = [];
   for (const para of text.split('\n')) {
-    const words = para.split(' ');
     let line = '';
-    for (const word of words) {
-      const candidate = line ? `${line} ${word}` : word;
-      if (measure(candidate) <= maxWidth) {
-        line = candidate;
-        continue;
-      }
-      if (line) lines.push(line);
-      if (measure(word) <= maxWidth) {
-        line = word;
-      } else {
-        line = '';
-        for (const ch of word) {
-          // CJK: never start a line with closing punctuation (。、！ etc.)
-          if (measure(line + ch) > maxWidth && line && !NO_LINE_START.includes(ch)) {
-            lines.push(line);
-            line = ch;
-          } else line += ch;
-        }
+    const push = () => { lines.push(line.trimEnd()); line = ''; };
+    for (const tok of tokens(para)) {
+      if (!line && tok === ' ') continue;
+      if (measure(line + tok) <= maxWidth || (line && NO_LINE_START.includes(tok[0]))) { line += tok; continue; }
+      if (line) push();
+      if (tok === ' ') continue;
+      if (measure(tok) <= maxWidth) { line = tok; continue; }
+      for (const g of graphemes(tok)) {
+        if (line && measure(line + g) > maxWidth && !NO_LINE_START.includes(g)) push();
+        line += g;
       }
     }
-    lines.push(line);
+    lines.push(line.trimEnd());
   }
   return lines.filter((l, i, a) => l !== '' || (i > 0 && i < a.length - 1));
 }

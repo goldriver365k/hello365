@@ -6,8 +6,8 @@ import { LANGS } from './types';
 import { wrapText } from './compose';
 
 describe('multilingual content', () => {
-  it('has 200 cards with title and message in every language', () => {
-    expect(cards).toHaveLength(200);
+  it('has 300+ cards with title and message in every language', () => {
+    expect(cards.length).toBeGreaterThanOrEqual(300);
     for (const c of cards as { id: string; text: Record<string, { title: string; body: string }> }[])
       for (const l of LANGS) {
         expect(c.text[l]?.title, `${c.id} ${l}`).toBeTruthy();
@@ -24,5 +24,18 @@ describe('multilingual content', () => {
   it('never starts a wrapped CJK line with closing punctuation', () => {
     const lines = wrapText((s) => s.length * 10, 'おはようございます。今日も元気で。', 90);
     for (const line of lines.slice(1)) expect('。、！？').not.toContain(line[0]);
+  });
+});
+
+describe('line wrapping for scripts without spaces', () => {
+  it('breaks Thai between words, never inside a syllable', () => {
+    const lines = wrapText((s) => s.length * 10, 'ขอให้วันนี้เป็นวันที่สดใสและมีความสุข', 100);
+    expect(lines.length).toBeGreaterThan(1);
+    // no line may start with a Thai combining vowel/tone mark (U+0E31, U+0E34–U+0E3A, U+0E47–U+0E4E)
+    for (const l of lines) expect(/^[ัิ-ฺ็-๎]/.test(l)).toBe(false);
+    expect(lines.join('')).toBe('ขอให้วันนี้เป็นวันที่สดใสและมีความสุข');
+  });
+  it('keeps Latin words whole', () => {
+    expect(wrapText((s) => s.length * 10, 'Bonne journée à vous', 120)).toEqual(['Bonne', 'journée à', 'vous']);
   });
 });

@@ -17,6 +17,10 @@ const LANG_FONT_CSS: Partial<Record<Lang, string>> = {
   zh: 'family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@700',
   vi: 'family=Noto+Sans:wght@400;500;700&family=Noto+Serif:wght@700',
   es: 'family=Noto+Sans:wght@400;500;700&family=Noto+Serif:wght@700',
+  pt: 'family=Noto+Sans:wght@400;500;700&family=Noto+Serif:wght@700',
+  fr: 'family=Noto+Sans:wght@400;500;700&family=Noto+Serif:wght@700',
+  id: 'family=Noto+Sans:wght@400;500;700&family=Noto+Serif:wght@700',
+  th: 'family=Noto+Sans+Thai:wght@400;500;700&family=Noto+Serif+Thai:wght@700&family=Noto+Sans:wght@400;700',
 };
 export function ensureLangFonts(lang: Lang) {
   const q = LANG_FONT_CSS[lang];

@@ -1,12 +1,16 @@
 /** About / How-it-works pages for ja, zh, es, vi. Legal documents fall back to English (see InfoPage). */
 type Doc = { title: string; description: string; sections: [string, string[]][]; draft?: boolean };
-type Extra = 'ja' | 'zh' | 'es' | 'vi';
+type Extra = 'ja' | 'zh' | 'es' | 'vi' | 'pt' | 'id' | 'fr' | 'th';
 
 export const LEGAL_FALLBACK_NOTE: Record<Extra, string> = {
   ja: '※ この文書は現在英語版のみです。日本語版は準備中です。',
   zh: '※ 本文件目前仅提供英文版，中文版正在准备中。',
   es: '※ Por ahora este documento solo está disponible en inglés. La versión en español está en preparación.',
   vi: '※ Hiện tài liệu này chỉ có bản tiếng Anh. Bản tiếng Việt đang được chuẩn bị.',
+  pt: '※ Por enquanto este documento está disponível só em inglês. A versão em português está sendo preparada.',
+  id: '※ Saat ini dokumen ini hanya tersedia dalam bahasa Inggris. Versi bahasa Indonesia sedang disiapkan.',
+  fr: '※ Ce document n’est pour l’instant disponible qu’en anglais. La version française est en préparation.',
+  th: '※ ขณะนี้เอกสารนี้มีเฉพาะภาษาอังกฤษ ฉบับภาษาไทยกำลังจัดทำ',
 };
 
 export const DRAFT_NOTE_EXTRA: Record<Extra, string> = {
@@ -14,9 +18,13 @@ export const DRAFT_NOTE_EXTRA: Record<Extra, string> = {
   zh: '※ 本文件为上线前草案，将在付费及自动发送功能上线前经法律审核后确定。',
   es: '※ Este es un borrador previo al lanzamiento. Se finalizará tras una revisión legal antes de activar las funciones de pago y automáticas.',
   vi: '※ Đây là bản nháp trước khi ra mắt. Sẽ được hoàn thiện sau khi rà soát pháp lý trước khi mở tính năng trả phí và gửi tự động.',
+  pt: '※ Este é um rascunho anterior ao lançamento. Será finalizado após revisão jurídica, antes de liberar os recursos pagos e automáticos.',
+  id: '※ Ini adalah draf sebelum peluncuran. Akan difinalkan setelah tinjauan hukum sebelum fitur berbayar dan otomatis dibuka.',
+  fr: '※ Ceci est une version provisoire avant le lancement. Elle sera finalisée après relecture juridique, avant l’ouverture des fonctions payantes et automatiques.',
+  th: '※ นี่คือฉบับร่างก่อนเปิดให้บริการ จะสรุปหลังการตรวจสอบทางกฎหมายก่อนเปิดฟีเจอร์แบบชำระเงินและการส่งอัตโนมัติ',
 };
 
-export const DOCS_EXTRA: Record<'about' | 'guide', Record<Extra, Doc>> = {
+export const DOCS_EXTRA: Record<'about' | 'guide', Partial<Record<Extra, Doc>>> = {
   about: {
     ja: { title: 'HelloCard365 について', description: 'HelloCard365 は、家族や友だちに毎日温かいあいさつを届ける、世界向けのあいさつカードサービスです。', sections: [
       ['HelloCard365 とは', ['毎日届ける小さなあいさつ、大きくなる幸せ。HelloCard365 では、誰でも美しいあいさつカードを選んで、WhatsApp・Facebook・Telegram・メールなどで送れます。', '大きな文字とシンプルな画面で、ご年配の方にも使いやすく作りました。']],

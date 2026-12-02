@@ -7,6 +7,10 @@ import { ja } from './ja';
 import { zh } from './zh';
 import { es } from './es';
 import { vi } from './vi';
+import { pt } from './pt';
+import { id } from './id';
+import { fr } from './fr';
+import { th } from './th';
 
 const ko = {
   brand: 'HelloCard365',
@@ -384,7 +388,7 @@ const en: Messages = {
   common: { loading: 'Loading…', error: 'Something went wrong. Please try again.', comingSoon: 'Coming soon', retry: 'Try again', yes: 'Yes', no: 'No', offline: 'You are offline.' },
 };
 
-export const MESSAGES: Record<Lang, Messages> = { ko, en, ja, zh, es, vi };
+export const MESSAGES: Record<Lang, Messages> = { ko, en, ja, zh, es, vi, pt, id, fr, th };
 
 export function format(s: string, vars: Record<string, string | number>) {
   return s.replace(/\{(\w+)\}/g, (_, k) => String(vars[k] ?? ''));

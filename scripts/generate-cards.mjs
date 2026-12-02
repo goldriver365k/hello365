@@ -2,7 +2,7 @@
 // Backgrounds are PROCEDURAL PLACEHOLDERS drawn by src/lib/cardArt.ts (license.status = "placeholder").
 // When final artwork (WebP) is produced, set `image` and change license.status to "final".
 // Usage: node scripts/generate-cards.mjs
-import { writeFileSync, readFileSync, existsSync } from 'node:fs';
+import { writeFileSync, readFileSync, existsSync, readdirSync } from 'node:fs';
 
 // Keep final artwork already imported (scripts/import_backgrounds.py) when regenerating.
 const OUT = new URL('../src/data/cards.json', import.meta.url);
@@ -278,6 +278,174 @@ const ADDED = {
   ],
 };
 
+// ── 2026-12-03 카드 확장: 300장 이상으로 (기념일 4종 + 기존 종류 보강) ──
+const ADDED2 = {
+  'lunar-new-year': [
+    ['새해 복 많이 받으세요', '설날 아침, 온 가족이 건강하고 행복하시길 바랍니다.', 'Happy Lunar New Year', 'Wishing your whole family health and happiness this New Year.'],
+    ['즐거운 설날 보내세요', '가족과 함께 따뜻하고 넉넉한 설 명절 되세요.', 'Happy New Year Holiday', 'Enjoy a warm and plentiful holiday with your family.'],
+    ['복 많이 받으세요', '올해는 좋은 일만 가득하시길 바랍니다.', 'Many Blessings', 'May this year bring you only good things.'],
+    ['새해 소망을 담아', '바라시는 모든 일이 이루어지는 한 해 되세요.', 'New Year Wishes', 'May all your hopes come true this year.'],
+    ['건강한 새해', '새해에는 더 건강하고 웃음 가득하시길.', 'A Healthy New Year', 'Wishing you more health and laughter this year.'],
+    ['부모님, 새해 복 많이 받으세요', '늘 감사드리며 건강하시길 기원합니다.', 'Happy New Year, Mom and Dad', 'Always grateful, and wishing you good health.'],
+    ['행복한 설 명절', '고향 가는 길 안전하고 즐거운 시간 보내세요.', 'Happy Holidays', 'Safe travels and happy times with family.'],
+    ['새해에도 함께해요', '올해도 잘 부탁드립니다. 늘 고맙습니다.', 'Together Again This Year', 'Thank you for everything — here is to another year together.'],
+  ],
+  chuseok: [
+    ['풍성한 한가위 되세요', '보름달처럼 넉넉하고 행복한 추석 보내세요.', 'Happy Harvest Moon', 'Wishing you a holiday as full and bright as the moon.'],
+    ['즐거운 추석 보내세요', '가족과 함께 웃음 가득한 명절 되세요.', 'Happy Chuseok', 'Enjoy a holiday full of laughter with your family.'],
+    ['한가위만 같아라', '오늘처럼 매일 풍성하고 행복하시길.', 'May Every Day Be Like Today', 'May every day be as rich and happy as this holiday.'],
+    ['보름달에 소원을', '둥근 달님께 당신의 소원을 함께 빕니다.', 'Make a Wish on the Moon', 'Wishing on the full moon for your dreams to come true.'],
+    ['넉넉한 명절 되세요', '마음까지 풍요로운 추석 되시길 바랍니다.', 'A Bountiful Holiday', 'May your heart be full this holiday.'],
+    ['고향 가는 길', '안전하게 다녀오시고 즐거운 시간 보내세요.', 'Safe Travels Home', 'Travel safely and enjoy your time back home.'],
+    ['감사한 한가위', '올 한 해 결실에 감사하는 추석 되세요.', 'A Thankful Harvest', 'A holiday to be grateful for this year\'s blessings.'],
+    ['달빛처럼 환하게', '추석 보름달처럼 환한 날들이 이어지길.', 'Bright as the Moonlight', 'May your days shine as bright as the harvest moon.'],
+  ],
+  'parents-day': [
+    ['어버이 은혜 감사합니다', '낳아 주시고 길러 주신 사랑, 잊지 않겠습니다.', 'Thank You, Mom and Dad', 'I will never forget the love that raised me.'],
+    ['사랑하는 부모님께', '늘 건강하시고 오래오래 곁에 계셔 주세요.', 'To My Dear Parents', 'Please stay healthy and with me for many years.'],
+    ['엄마, 사랑해요', '엄마의 따뜻한 사랑이 제 힘이에요.', 'I Love You, Mom', 'Your warm love is my strength.'],
+    ['아빠, 고마워요', '언제나 든든한 아빠가 있어 행복해요.', 'Thank You, Dad', 'I am so happy to have you always by my side.'],
+    ['카네이션을 드려요', '감사한 마음을 꽃 한 송이에 담았습니다.', 'A Carnation for You', 'My gratitude, wrapped in a single flower.'],
+    ['부모님 건강하세요', '부모님의 건강과 행복을 늘 기도합니다.', 'Stay Healthy, Mom and Dad', 'Always praying for your health and happiness.'],
+    ['어머니 감사합니다', '어머니의 사랑은 세상에서 가장 큰 선물입니다.', 'Thank You, Mother', 'A mother\'s love is the greatest gift in the world.'],
+    ['아버지 감사합니다', '묵묵히 지켜 주신 사랑에 감사드립니다.', 'Thank You, Father', 'Thank you for your quiet, steady love.'],
+    ['언제나 고맙습니다', '표현은 서툴러도 마음은 늘 감사합니다.', 'Always Thankful', 'I may not say it often, but I am always grateful.'],
+    ['효도할게요', '앞으로 더 자주 찾아뵙고 웃게 해 드릴게요.', 'I Will Make You Proud', 'I will visit more often and keep you smiling.'],
+  ],
+  'teachers-day': [
+    ['스승의 은혜 감사합니다', '선생님 덕분에 오늘의 제가 있습니다.', 'Thank You, Teacher', 'Thanks to you, I am who I am today.'],
+    ['존경하는 선생님께', '가르쳐 주신 모든 것을 마음에 새기겠습니다.', 'To My Respected Teacher', 'I will keep everything you taught me in my heart.'],
+    ['선생님, 감사합니다', '따뜻한 가르침에 진심으로 감사드립니다.', 'Thank You So Much', 'Heartfelt thanks for your warm teaching.'],
+    ['늘 건강하세요, 선생님', '선생님의 건강과 행복을 기원합니다.', 'Stay Well, Teacher', 'Wishing you good health and happiness.'],
+    ['잊지 않을게요', '선생님과 함께한 시간은 소중한 추억이에요.', 'I Will Never Forget', 'The time with you is a precious memory.'],
+    ['마음의 등불', '어두울 때 길을 밝혀 주셔서 고맙습니다.', 'A Light on My Path', 'Thank you for lighting my way.'],
+    ['감사의 꽃을 드려요', '작은 꽃에 큰 감사를 담았습니다.', 'Flowers of Thanks', 'A small flower with great thanks.'],
+    ['최고의 선생님', '선생님은 제 인생의 최고의 선생님이에요.', 'The Best Teacher', 'You are the best teacher of my life.'],
+  ],
+  'good-morning': [
+    ['좋은 아침이에요', '오늘도 당신의 하루를 응원해요.', 'Good Morning', 'Cheering you on today.'],
+    ['상쾌한 출발', '맑은 마음으로 힘찬 하루 시작하세요.', 'A Fresh Start', 'Start a bright day with a clear mind.'],
+    ['아침 햇살처럼', '당신의 하루가 환하게 빛나길.', 'Like the Morning Sun', 'May your day shine brightly.'],
+    ['좋은 아침입니다', '따뜻한 아침 식사 꼭 챙기세요.', 'Good Morning!', 'Do not forget a warm breakfast.'],
+    ['기분 좋은 시작', '웃는 얼굴로 하루를 열어요.', 'A Happy Start', 'Open the day with a smile.'],
+    ['좋은 아침', '오늘도 좋은 일이 생길 거예요.', 'Good Morning', 'Something good will happen today.'],
+    ['반가운 아침입니다', '밤새 편히 주무셨나요? 좋은 하루 되세요.', 'Good Morning to You', 'Did you sleep well? Have a lovely day.'],
+    ['산뜻한 하루 되세요', '가벼운 마음으로 즐겁게 보내세요.', 'Have a Bright Day', 'Enjoy the day with a light heart.'],
+    ['오늘 아침도 감사해요', '새 하루를 선물받은 것에 감사합니다.', 'Thankful This Morning', 'Grateful for the gift of a new day.'],
+    ['좋은 아침이에요', '꽃향기처럼 향기로운 하루 되세요.', 'Good Morning', 'May your day be as sweet as flowers.'],
+  ],
+  'good-day': [
+    ['좋은 하루 보내세요', '마음 따뜻한 일이 가득하길 바라요.', 'Have a Lovely Day', 'May your day be full of heartwarming moments.'],
+    ['오늘도 행복하게', '작은 일에도 감사하는 하루 되세요.', 'Happy Today', 'Find joy in the little things today.'],
+    ['힘찬 하루', '오늘 계획하신 일 모두 잘되길.', 'A Strong Day', 'May everything you planned go well.'],
+    ['편안한 오후', '잠시 쉬어 가며 여유를 즐기세요.', 'A Relaxing Afternoon', 'Take a break and enjoy the moment.'],
+    ['멋진 하루 되세요', '당신의 하루를 진심으로 응원합니다.', 'Have a Great Day', 'Sincerely cheering for your day.'],
+  ],
+  health: [
+    ['건강 꼭 챙기세요', '규칙적인 식사와 충분한 잠이 최고예요.', 'Take Care of Your Health', 'Regular meals and good sleep are the best medicine.'],
+    ['늘 건강하시길', '건강한 몸과 마음으로 행복하세요.', 'Wishing You Good Health', 'Be happy in body and mind.'],
+    ['오늘도 튼튼하게', '가벼운 운동으로 활기찬 하루 보내세요.', 'Strong and Well', 'Stay lively with some light exercise.'],
+    ['건강이 보물이에요', '무리하지 마시고 편히 쉬세요.', 'Health Is a Treasure', 'Do not overdo it — rest easy.'],
+    ['감기 조심하세요', '따뜻하게 입고 건강하게 지내세요.', 'Watch Out for Colds', 'Dress warmly and stay healthy.'],
+  ],
+  happiness: [
+    ['행복한 오늘', '당신의 오늘이 행복으로 채워지길.', 'A Happy Today', 'May today be filled with happiness.'],
+    ['웃음꽃 활짝', '웃음이 끊이지 않는 하루 되세요.', 'Smiles in Bloom', 'Have a day that never runs out of smiles.'],
+    ['행복을 빌어요', '당신의 모든 날이 행복하길 바랍니다.', 'Wishing You Happiness', 'May all your days be happy.'],
+    ['기쁨 한 아름', '두 팔 가득 기쁨을 안겨 드려요.', 'An Armful of Joy', 'Sending you an armful of joy.'],
+    ['행복은 지금부터', '오늘부터 더 행복해지실 거예요.', 'Happiness Starts Now', 'You will be even happier from today.'],
+  ],
+  thanks: [
+    ['고마운 마음 전해요', '늘 배려해 주셔서 감사합니다.', 'Sending My Thanks', 'Thank you for always being so kind.'],
+    ['정말 감사합니다', '도와주신 덕분에 큰 힘이 되었어요.', 'Thank You So Much', 'Your help meant so much to me.'],
+    ['감사합니다', '함께해 주신 모든 순간이 소중합니다.', 'Thank You', 'Every moment with you is precious.'],
+    ['덕분입니다', '당신 덕분에 오늘도 웃습니다.', 'All Thanks to You', 'Thanks to you, I am smiling today.'],
+    ['마음 깊이 감사해요', '받은 사랑 꼭 갚을게요.', 'Deeply Grateful', 'I will return the love you have given me.'],
+  ],
+  luck: [
+    ['좋은 소식 있기를', '기다리시는 소식이 곧 찾아오길.', 'Hoping for Good News', 'May the news you are waiting for come soon.'],
+    ['행운이 가득', '오늘 하루 행운이 당신 편이에요.', 'Luck Is on Your Side', 'Luck is on your side today.'],
+    ['대박 기원', '하시는 일마다 큰 성공 거두세요.', 'Wishing You Big Success', 'May every effort bring great success.'],
+    ['복이 넝쿨째', '복이 넝쿨째 굴러들어오길 바랍니다.', 'Blessings Galore', 'May blessings roll in one after another.'],
+    ['행운의 네잎클로버', '작은 행운이 큰 기쁨이 되길.', 'Four-Leaf Clover', 'May a little luck bring great joy.'],
+  ],
+  evening: [
+    ['편안한 저녁 되세요', '오늘 하루도 정말 수고 많으셨어요.', 'Have a Restful Evening', 'You worked so hard today.'],
+    ['노을이 예쁜 저녁', '아름다운 노을처럼 마음도 따뜻하길.', 'A Beautiful Sunset', 'May your heart glow like the evening sky.'],
+    ['따뜻한 저녁', '가족과 함께 맛있는 저녁 드세요.', 'A Warm Evening', 'Enjoy a delicious dinner with your family.'],
+    ['오늘도 잘했어요', '하루를 잘 마친 당신을 칭찬해요.', 'Well Done Today', 'Proud of you for a day well done.'],
+    ['쉼이 있는 저녁', '오늘 밤은 푹 쉬고 충전하세요.', 'An Evening to Rest', 'Rest well and recharge tonight.'],
+  ],
+  love: [
+    ['당신이 좋아요', '함께 있으면 마음이 편안해요.', 'I Like Being with You', 'My heart is at ease when we are together.'],
+    ['영원히 함께', '앞으로도 지금처럼 함께해요.', 'Forever Together', 'Let us stay together, just like now.'],
+    ['사랑이 가득', '오늘도 사랑 가득한 하루 보내요.', 'Full of Love', 'Have a day full of love.'],
+    ['보고 싶은 당신', '빨리 만나서 얼굴 보고 싶어요.', 'Missing You', 'I cannot wait to see you.'],
+    ['우리 사랑', '당신과 함께여서 매일이 선물이에요.', 'Our Love', 'Every day with you is a gift.'],
+  ],
+  friendship: [
+    ['고마운 친구', '힘들 때 곁에 있어 줘서 고마워.', 'A Friend Indeed', 'Thank you for being there when times were hard.'],
+    ['우리 또 만나자', '맛있는 거 먹으면서 수다 떨자.', 'Let\'s Meet Again', 'Let us chat over something delicious.'],
+    ['친구야 사랑해', '네가 있어 매일이 즐거워.', 'Love You, Friend', 'Every day is fun because of you.'],
+    ['오랜 친구에게', '세월이 흘러도 변치 않는 우정을.', 'To an Old Friend', 'A friendship that never fades.'],
+    ['든든한 내 편', '언제든 기대도 괜찮아.', 'Always Here for You', 'You can always lean on me.'],
+  ],
+  cheer: [
+    ['포기하지 마세요', '조금만 더 가면 꿈에 닿을 거예요.', 'Don\'t Give Up', 'Your dream is just a little further.'],
+    ['오늘도 파이팅', '당신의 열정을 응원합니다.', 'Fighting Today!', 'Cheering for your passion.'],
+    ['잘될 거예요', '당신이라면 분명 해낼 수 있어요.', 'It Will Work Out', 'I know you can do it.'],
+    ['한 걸음씩', '천천히 가도 결국 도착해요.', 'Step by Step', 'Slow and steady gets you there.'],
+    ['면접 잘 보세요', '당신의 진가를 보여 주세요.', 'Good Luck at Your Interview', 'Show them who you really are.'],
+  ],
+  comfort: [
+    ['마음을 다해 응원해요', '지금의 아픔도 곧 지나갈 거예요.', 'Thinking of You', 'This pain will pass too.'],
+    ['괜찮아, 다 잘될 거야', '오늘은 스스로를 꼭 안아 주세요.', 'It\'s Okay', 'Give yourself a hug today.'],
+    ['곁에 있을게요', '혼자 견디지 않아도 돼요.', 'I\'ll Stay by You', 'You do not have to bear it alone.'],
+    ['따뜻한 위로를', '당신의 마음에 평안이 깃들기를.', 'Warm Comfort', 'May peace fill your heart.'],
+    ['쉬어 가도 괜찮아요', '지친 마음에 작은 쉼표를.', 'It\'s Okay to Rest', 'A little pause for a tired heart.'],
+  ],
+  celebrate: [
+    ['취업 축하해요', '새로운 시작을 진심으로 응원해요.', 'Congrats on the New Job', 'Cheering for your new beginning.'],
+    ['이사 축하해요', '새 보금자리에서 행복하세요.', 'Happy New Home', 'Be happy in your new home.'],
+    ['은퇴를 축하드립니다', '그동안 정말 수고 많으셨습니다.', 'Happy Retirement', 'Thank you for all your years of hard work.'],
+    ['돌 축하해요', '아기의 첫 생일을 진심으로 축하합니다.', 'Happy First Birthday, Baby', 'Congratulations on your little one\'s first birthday.'],
+    ['수상 축하드려요', '노력의 결실을 진심으로 축하합니다.', 'Congrats on Your Award', 'Your hard work has borne fruit.'],
+  ],
+  'good-night': [
+    ['잘 자요', '오늘 밤 꿈속에서 만나요.', 'Sleep Tight', 'See you in my dreams tonight.'],
+    ['평온한 밤', '모든 걱정 내려놓고 푹 쉬세요.', 'A Peaceful Night', 'Put your worries down and rest well.'],
+    ['포근한 꿈', '구름처럼 포근한 꿈 꾸세요.', 'Cozy Dreams', 'Dream dreams as soft as clouds.'],
+    ['오늘도 고마웠어요', '좋은 밤 보내고 내일 또 만나요.', 'Thanks for Today', 'Good night, and see you tomorrow.'],
+    ['달님이 지켜 줄 거예요', '편안하게 잠드세요.', 'The Moon Is Watching Over You', 'Sleep peacefully.'],
+  ],
+  birthday: [
+    ['생일 축하드려요', '태어나 주셔서 정말 감사합니다.', 'Happy Birthday', 'So thankful that you were born.'],
+    ['행복한 생일 보내세요', '오늘 하루 마음껏 축하받으세요.', 'Have a Happy Birthday', 'Enjoy every bit of today.'],
+    ['생일 축하해, 사랑해', '네가 있어 내 세상이 빛나.', 'Happy Birthday, I Love You', 'You make my world brighter.'],
+    ['특별한 날 축하해요', '올해도 꿈꾸는 모든 것을 이루세요.', 'Happy Special Day', 'May you achieve everything you dream of this year.'],
+    ['생일 축하합니다', '건강하고 행복한 한 해 되세요.', 'Happy Birthday!', 'Wishing you a healthy, happy year.'],
+  ],
+  'get-well': [
+    ['쾌유를 빕니다', '하루빨리 털고 일어나시길 바랍니다.', 'Get Well Soon', 'Hoping you will be up and about very soon.'],
+    ['푹 쉬세요', '지금은 몸을 돌보는 게 먼저예요.', 'Rest Well', 'Right now, taking care of yourself comes first.'],
+    ['수술 잘 되길', '모든 것이 잘될 거예요. 응원합니다.', 'Wishing You a Good Surgery', 'Everything will be fine. I am cheering for you.'],
+    ['기운 내세요', '따뜻한 마음으로 회복을 기원합니다.', 'Keep Your Spirits Up', 'Wishing you a warm and speedy recovery.'],
+    ['건강한 모습으로', '다시 웃으며 만날 날을 기다려요.', 'See You Well Again', 'Looking forward to smiling together again.'],
+  ],
+  family: [
+    ['사랑하는 가족에게', '늘 곁에 있어 줘서 고마워요.', 'To My Dear Family', 'Thank you for always being there.'],
+    ['형제자매에게', '어릴 때부터 함께해 줘서 고마워.', 'To My Siblings', 'Thank you for being with me since we were little.'],
+    ['우리 집이 최고', '가족과 함께하는 시간이 가장 행복해요.', 'Home Sweet Home', 'Time with family is the happiest time.'],
+    ['손주에게', '건강하고 씩씩하게 자라렴.', 'To My Grandchild', 'Grow up healthy and strong.'],
+  ],
+  seasons: [
+    ['봄꽃처럼', '봄꽃처럼 활짝 웃는 날들 되세요.', 'Like Spring Flowers', 'May your days bloom with smiles.'],
+    ['여름 건강 챙기세요', '시원한 물 자주 드시고 건강하세요.', 'Stay Healthy This Summer', 'Drink plenty of cool water and stay well.'],
+    ['가을 하늘처럼', '높고 맑은 가을 하늘처럼 상쾌하세요.', 'Like the Autumn Sky', 'Feel as fresh as the clear autumn sky.'],
+    ['따뜻한 겨울 되세요', '추위에 건강 조심하시고 포근하게 지내세요.', 'Have a Warm Winter', 'Stay warm and healthy in the cold.'],
+  ],
+};
+
 const THEMES = {
   'good-morning': ['sunrise', 'coffee', 'flowers', 'nature', 'watercolor', 'sea'],
   health: ['nature', 'leaves', 'watercolor', 'sunrise', 'simple'],
@@ -298,6 +466,10 @@ const THEMES = {
   seasons: ['flowers', 'sea', 'leaves', 'snow'],
   'get-well': ['nature', 'leaves', 'watercolor', 'sunrise', 'simple'],
   family: ['flowers', 'hearts', 'watercolor', 'coffee', 'sunrise', 'hearts'],
+  'lunar-new-year': ['golden', 'flowers', 'golden', 'snow'],
+  chuseok: ['golden', 'night', 'leaves', 'golden'],
+  'parents-day': ['flowers', 'hearts', 'flowers', 'watercolor'],
+  'teachers-day': ['flowers', 'watercolor', 'nature', 'simple'],
 };
 const PALETTES = {
   sunrise: [['#FFB36B', '#FFDCA8', '#FF7E5F'], ['#F9D976', '#F39F86', '#E9A23B'], ['#FFC3A0', '#FFAFBD', '#FF8C6B']],
@@ -320,14 +492,20 @@ const FONTS = ['noto-sans', 'noto-serif', 'gowun', 'nanum-pen', 'jua'];
 const DARK_THEMES = new Set(['night']);
 
 // Card text in the other languages lives in scripts/card-i18n/<lang>.mjs (id → [title, body]).
-const I18N_LANGS = ['ja', 'zh', 'es', 'vi'];
+const I18N_LANGS = ['ja', 'zh', 'es', 'vi', 'pt', 'id', 'fr', 'th'];
 const I18N = {};
-for (const l of I18N_LANGS) I18N[l] = (await import(`./card-i18n/${l}.mjs`)).default;
+// A language may be split over several files: <lang>.mjs, <lang>-2.mjs, …
+const I18N_FILES = readdirSync(new URL('./card-i18n/', import.meta.url));
+for (const l of I18N_LANGS) {
+  I18N[l] = {};
+  for (const f of I18N_FILES.filter((f) => f === `${l}.mjs` || f.startsWith(`${l}-`)).sort())
+    Object.assign(I18N[l], (await import(`./card-i18n/${f}`)).default);
+}
 
 const cards = [];
 const perCat = {};
 let n = 0;
-const groups = [['M', M], ['EXTRA', EXTRA], ['ADDED', ADDED]];
+const groups = [['M', M], ['EXTRA', EXTRA], ['ADDED', ADDED], ['ADDED2', ADDED2]];
 for (const [group, data] of groups) for (const [category, list] of Object.entries(data)) {
   list.forEach((m) => {
     n++;
@@ -367,7 +545,8 @@ for (const [group, data] of groups) for (const [category, list] of Object.entrie
     if (prev?.image && prev.license?.status === 'final') { card.image = prev.image; card.license = prev.license; card.layout = prev.layout; }
     if (category === 'weekday') card.weekday = (i + 1) % 7; // 1=Mon ... 0=Sun (JS getDay)
     if (category === 'season') card.occasion = ['new-year', 'christmas', 'holiday'][i];
-    if (category === 'seasons') card.season = ['spring', 'summer', 'autumn', 'winter'][i];
+    if (category === 'seasons') card.season = ['spring', 'summer', 'autumn', 'winter'][i % 4];
+    if (['lunar-new-year', 'chuseok', 'parents-day', 'teachers-day'].includes(category)) card.occasion = category;
     if (group !== 'M') card.createdAt = '2026-12-02';
     cards.push(card);
   });

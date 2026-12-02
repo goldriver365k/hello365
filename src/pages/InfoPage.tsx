@@ -3,6 +3,7 @@ import { useHead } from '../lib/head';
 import type { Lang } from '../lib/types';
 import { NotFoundPage } from './NotFoundPage';
 import { DOCS_EXTRA, DRAFT_NOTE_EXTRA, LEGAL_FALLBACK_NOTE } from './infoDocsI18n';
+import { DOCS_EXTRA2 } from './infoDocsI18n2';
 
 const CONTACT = 'goldriver365@gmail.com';
 type Doc = { title: string; description: string; sections: [string, string[]][]; draft?: boolean };
@@ -106,6 +107,8 @@ export const DOCS: Record<string, Partial<Record<Lang, Doc>>> = {
 
 Object.assign(DOCS.about, DOCS_EXTRA.about);
 Object.assign(DOCS.guide, DOCS_EXTRA.guide);
+Object.assign(DOCS.about, DOCS_EXTRA2.about as unknown as Partial<Record<Lang, Doc>>);
+Object.assign(DOCS.guide, DOCS_EXTRA2.guide as unknown as Partial<Record<Lang, Doc>>);
 
 export function InfoPage({ doc }: { doc: keyof typeof DOCS }) {
   const { lang } = useI18n();

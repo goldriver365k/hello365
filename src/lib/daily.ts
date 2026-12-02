@@ -13,9 +13,28 @@ export function seasonOf(d = new Date(), southern = false): Season {
   return ({ spring: 'autumn', summer: 'winter', autumn: 'spring', winter: 'summer' } as const)[s];
 }
 
-/** Upcoming occasion within the next ~2 weeks (or just passed for New Year). */
+/** Lunar-calendar holidays (Gregorian dates of the main day), 2026–2035. */
+const LUNAR_NEW_YEAR: Record<number, string> = {
+  2026: '02-17', 2027: '02-06', 2028: '01-26', 2029: '02-13', 2030: '02-03', 2031: '01-23', 2032: '02-11', 2033: '01-31', 2034: '02-19', 2035: '02-08',
+};
+const CHUSEOK: Record<number, string> = {
+  2026: '09-25', 2027: '09-15', 2028: '10-03', 2029: '09-22', 2030: '09-12', 2031: '10-01', 2032: '09-19', 2033: '09-08', 2034: '09-27', 2035: '09-16',
+};
+/** True when `d` is from `before` days ahead of the holiday through `after` days past it. */
+function near(d: Date, mmdd: string | undefined, before = 10, after = 2) {
+  if (!mmdd) return false;
+  const [m, day] = mmdd.split('-').map(Number);
+  const diff = (Date.UTC(d.getFullYear(), m - 1, day) - Date.UTC(d.getFullYear(), d.getMonth(), d.getDate())) / 86400000;
+  return diff <= before && diff >= -after;
+}
+
+/** Upcoming occasion within the next ~10 days (or just passed). */
 export function currentOccasion(d = new Date()): GreetingCard['occasion'] | null {
-  const m = d.getMonth() + 1, day = d.getDate();
+  const m = d.getMonth() + 1, day = d.getDate(), y = d.getFullYear();
+  if (near(d, LUNAR_NEW_YEAR[y])) return 'lunar-new-year';
+  if (near(d, CHUSEOK[y])) return 'chuseok';
+  if (m === 5 && day >= 1 && day <= 8) return 'parents-day'; // Korea 5/8 (Mother's Day falls on the 2nd Sunday of May in many countries)
+  if (m === 5 && day >= 9 && day <= 15) return 'teachers-day'; // Korea 5/15
   if ((m === 12 && day >= 26) || (m === 1 && day <= 7)) return 'new-year';
   if (m === 12 && day >= 10 && day <= 25) return 'christmas';
   return null;
@@ -28,8 +47,8 @@ export function currentOccasion(d = new Date()): GreetingCard['occasion'] | null
  */
 export function todaysCard(cards: GreetingCard[], d = new Date(), offset = 0): GreetingCard {
   const occ = currentOccasion(d);
-  const occasionCard = occ ? cards.find((c) => c.occasion === occ) : undefined;
-  if (occasionCard && offset === 0) return occasionCard;
+  const occasionCards = occ ? cards.filter((c) => c.occasion === occ) : [];
+  if (occasionCards.length && offset === 0) return occasionCards[localDayIndex(d) % occasionCards.length];
   const pool = cards.filter((c) => c.category === (d.getHours() >= 18 ? 'evening' : 'good-morning'));
   const list = pool.length ? pool : cards;
   const idx = (localDayIndex(d) + offset) % list.length;

@@ -42,7 +42,7 @@ function Header() {
     <header className="sticky top-0 z-40 border-b border-sun-light/80 bg-cream/90 backdrop-blur-md">
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-2 px-3 py-2 min-[400px]:px-4">
         <Link to={path()} aria-label="HelloCard365 home" className="flex min-h-touch items-center"><Logo compact /></Link>
-        <nav aria-label="main" className={`hidden items-center gap-1 ${LONG_NAV.includes(lang) ? 'min-[1400px]:flex' : 'xl:flex'}`}>
+        <nav aria-label="main" className={`hidden items-center gap-1 ${NAV_FROM[lang] ?? 'xl:flex'}`}>
           {([['', t.nav.home, Home], ['cards/', t.nav.all, LayoutGrid], ['favorites/', t.nav.favorites, Heart], ['guide/', t.nav.guide, BookOpen]] as const).map(([to, l, Icon]) => (
             <NavLink key={to} to={path(to)} end={to === ''}
               className={({ isActive }) => `flex min-h-touch items-center gap-1.5 whitespace-nowrap rounded-full px-3 text-lg font-semibold transition-colors ${isActive ? 'bg-sun-light text-sun-deep' : 'hover:bg-white'}`}>
@@ -123,8 +123,8 @@ function BottomNav() {
   );
 }
 
-/** Languages whose menu labels are too long for the inline nav at 1280px. */
-const LONG_NAV: string[] = ['es', 'vi'];
+/** Width from which the inline menu fits, per language (label length differs a lot); below it the Menu button covers it. */
+const NAV_FROM: Partial<Record<string, string>> = { ja: 'min-[1400px]:flex', id: 'min-[1400px]:flex', th: 'min-[1400px]:flex', es: '2xl:flex', vi: '2xl:flex', pt: '2xl:flex', fr: 'min-[1600px]:flex' };
 
 export function MotionToggle({ className = '' }: { className?: string }) {
   const { t } = useI18n();

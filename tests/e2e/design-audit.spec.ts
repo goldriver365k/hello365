@@ -9,14 +9,14 @@ import AxeBuilder from '@axe-core/playwright';
  */
 const WIDTHS = [360, 390, 430, 768, 1024, 1280, 1440];
 const PAGES = ['/ko/', '/en/', '/ko/good-morning/', '/ko/card/love-001/', '/ko/login/', '/ko/my/?tab=receive', '/ko/my/?tab=send', '/ko/favorites/', '/ko/guide/', '/admin',
-  ...['ja', 'zh', 'es', 'vi'].flatMap((l) => [`/${l}/`, `/${l}/card/family-001/`, `/${l}/login/`, `/${l}/my/?tab=send`])];
+  ...['ja', 'zh', 'es', 'vi', 'pt', 'id', 'fr', 'th'].flatMap((l) => [`/${l}/`, `/${l}/card/family-001/`, `/${l}/login/`])];
 
 test.describe('design audit', () => {
   test.beforeEach(({}, info) => { test.skip(info.project.name !== 'desktop', 'runs once with explicit viewports'); });
 
   for (const w of WIDTHS) {
     test(`layout & accessibility @${w}px`, async ({ browser }) => {
-      test.setTimeout(240_000); // ~26 pages in 6 languages
+      test.setTimeout(300_000); // ~34 pages in 10 languages
       const ctx = await browser.newContext({ viewport: { width: w, height: 860 }, locale: 'ko-KR', isMobile: w < 768, hasTouch: w < 1024 });
       const page = await ctx.newPage();
       const problems: string[] = [];

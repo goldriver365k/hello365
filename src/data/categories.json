@@ -9,7 +9,11 @@
    "ja": "おはよう",
    "zh": "早上好",
    "es": "Buenos días",
-   "vi": "Chào buổi sáng"
+   "vi": "Chào buổi sáng",
+   "pt": "Bom dia",
+   "id": "Selamat pagi",
+   "fr": "Bonjour",
+   "th": "สวัสดีตอนเช้า"
   },
   "seo": {
    "ko": {
@@ -35,6 +39,22 @@
    "vi": {
     "title": "Ảnh chào buổi sáng · Thiệp chào buổi sáng miễn phí",
     "description": "Ảnh và lời chào buổi sáng miễn phí, gửi ngay qua Messenger, WhatsApp và nhiều ứng dụng khác chỉ với một chạm."
+   },
+   "pt": {
+    "title": "Imagens de bom dia e cartões grátis",
+    "description": "Imagens, cartões e mensagens de bom dia grátis para mandar no WhatsApp, Facebook e Telegram com um toque."
+   },
+   "id": {
+    "title": "Gambar selamat pagi & kartu ucapan gratis",
+    "description": "Gambar, kartu, dan ucapan selamat pagi gratis untuk dibagikan lewat WhatsApp, Facebook, dan Telegram."
+   },
+   "fr": {
+    "title": "Images bonjour et cartes gratuites",
+    "description": "Images, cartes et messages « bonjour » gratuits à partager sur WhatsApp, Facebook et Telegram en un geste."
+   },
+   "th": {
+    "title": "รูปสวัสดีตอนเช้า · การ์ดอวยพรฟรี",
+    "description": "รูปและคำอวยพรสวัสดีตอนเช้าฟรี ส่งผ่าน WhatsApp, Facebook และ Telegram ได้ในแตะเดียว"
    }
   },
   "emoji": "sunrise"
@@ -49,7 +69,11 @@
    "ja": "良い一日を",
    "zh": "祝你愉快",
    "es": "Buen día",
-   "vi": "Ngày tốt lành"
+   "vi": "Ngày tốt lành",
+   "pt": "Bom dia a dia",
+   "id": "Hari yang baik",
+   "fr": "Bonne journée",
+   "th": "ขอให้เป็นวันที่ดี"
   },
   "seo": {
    "ko": {
@@ -75,6 +99,22 @@
    "vi": {
     "title": "Ảnh chúc một ngày tốt lành · Lời chúc mỗi ngày",
     "description": "Thiệp chúc một ngày tốt lành miễn phí gửi đến gia đình và bạn bè."
+   },
+   "pt": {
+    "title": "Imagens de tenha um bom dia — grátis",
+    "description": "Cartões grátis para desejar um bom dia à família e aos amigos."
+   },
+   "id": {
+    "title": "Gambar ucapan semoga harimu menyenangkan",
+    "description": "Kartu gratis untuk mendoakan hari yang baik bagi keluarga dan teman."
+   },
+   "fr": {
+    "title": "Images bonne journée — cartes gratuites",
+    "description": "Cartes gratuites pour souhaiter une bonne journée à vos proches."
+   },
+   "th": {
+    "title": "รูปขอให้เป็นวันที่ดี · คำอวยพรรายวัน",
+    "description": "การ์ดฟรีสำหรับอวยพรให้ครอบครัวและเพื่อนมีวันที่ดี"
    }
   },
   "emoji": "sun-face"
@@ -89,7 +129,11 @@
    "ja": "健康",
    "zh": "健康",
    "es": "Salud",
-   "vi": "Sức khỏe"
+   "vi": "Sức khỏe",
+   "pt": "Saúde",
+   "id": "Kesehatan",
+   "fr": "Santé",
+   "th": "สุขภาพ"
   },
   "seo": {
    "ko": {
@@ -115,6 +159,22 @@
    "vi": {
     "title": "Thiệp chúc sức khỏe miễn phí",
     "description": "Thiệp chúc sức khỏe, lời hỏi thăm ấm áp gửi đến người thân yêu."
+   },
+   "pt": {
+    "title": "Cartões de saúde — mensagens grátis",
+    "description": "Cartões grátis para desejar saúde e bem-estar a quem você ama."
+   },
+   "id": {
+    "title": "Kartu ucapan semoga sehat — gratis",
+    "description": "Kartu gratis untuk mendoakan kesehatan orang tersayang."
+   },
+   "fr": {
+    "title": "Cartes de vœux de santé — gratuites",
+    "description": "Cartes gratuites pour souhaiter santé et bien-être à vos proches."
+   },
+   "th": {
+    "title": "การ์ดอวยพรสุขภาพแข็งแรงฟรี",
+    "description": "การ์ดฟรีสำหรับอวยพรให้คนที่รักสุขภาพแข็งแรง"
    }
   },
   "emoji": "herb"
@@ -129,7 +189,11 @@
    "ja": "幸せ",
    "zh": "幸福",
    "es": "Felicidad",
-   "vi": "Hạnh phúc"
+   "vi": "Hạnh phúc",
+   "pt": "Felicidade",
+   "id": "Kebahagiaan",
+   "fr": "Bonheur",
+   "th": "ความสุข"
   },
   "seo": {
    "ko": {
@@ -155,6 +219,22 @@
    "vi": {
     "title": "Ảnh chúc hạnh phúc · Thiệp vui vẻ",
     "description": "Thiệp chúc hạnh phúc, một ngày vui vẻ miễn phí."
+   },
+   "pt": {
+    "title": "Imagens de felicidade — cartões grátis",
+    "description": "Cartões grátis para desejar felicidade e alegria todos os dias."
+   },
+   "id": {
+    "title": "Gambar ucapan bahagia — kartu gratis",
+    "description": "Kartu gratis untuk mendoakan kebahagiaan setiap hari."
+   },
+   "fr": {
+    "title": "Images de bonheur — cartes gratuites",
+    "description": "Cartes gratuites pour souhaiter bonheur et joie chaque jour."
+   },
+   "th": {
+    "title": "รูปอวยพรความสุข · การ์ดฟรี",
+    "description": "การ์ดฟรีสำหรับอวยพรให้มีความสุขทุกวัน"
    }
   },
   "emoji": "smile"
@@ -169,7 +249,11 @@
    "ja": "ありがとう",
    "zh": "感谢",
    "es": "Gracias",
-   "vi": "Cảm ơn"
+   "vi": "Cảm ơn",
+   "pt": "Obrigado",
+   "id": "Terima kasih",
+   "fr": "Merci",
+   "th": "ขอบคุณ"
   },
   "seo": {
    "ko": {
@@ -195,6 +279,22 @@
    "vi": {
     "title": "Thiệp cảm ơn miễn phí",
     "description": "Thiệp cảm ơn miễn phí để gửi lời tri ân chân thành."
+   },
+   "pt": {
+    "title": "Cartões de agradecimento grátis",
+    "description": "Cartões de obrigado grátis para agradecer de coração."
+   },
+   "id": {
+    "title": "Kartu ucapan terima kasih gratis",
+    "description": "Kartu terima kasih gratis untuk menyampaikan rasa syukur."
+   },
+   "fr": {
+    "title": "Cartes de remerciement gratuites",
+    "description": "Cartes de remerciement gratuites pour dire merci du fond du cœur."
+   },
+   "th": {
+    "title": "การ์ดขอบคุณฟรี",
+    "description": "การ์ดขอบคุณฟรีสำหรับแสดงความขอบคุณจากใจ"
    }
   },
   "emoji": "folded-hands"
@@ -209,7 +309,11 @@
    "ja": "幸運",
    "zh": "好运",
    "es": "Buena suerte",
-   "vi": "May mắn"
+   "vi": "May mắn",
+   "pt": "Boa sorte",
+   "id": "Keberuntungan",
+   "fr": "Bonne chance",
+   "th": "โชคดี"
   },
   "seo": {
    "ko": {
@@ -235,6 +339,22 @@
    "vi": {
     "title": "Thiệp chúc may mắn miễn phí",
     "description": "Thiệp chúc may mắn, thành công, vạn sự như ý."
+   },
+   "pt": {
+    "title": "Cartões de boa sorte grátis",
+    "description": "Cartões grátis para desejar boa sorte e sucesso."
+   },
+   "id": {
+    "title": "Kartu ucapan semoga beruntung — gratis",
+    "description": "Kartu gratis untuk mendoakan keberuntungan dan kesuksesan."
+   },
+   "fr": {
+    "title": "Cartes bonne chance — gratuites",
+    "description": "Cartes gratuites pour souhaiter bonne chance et réussite."
+   },
+   "th": {
+    "title": "การ์ดอวยพรโชคดีฟรี",
+    "description": "การ์ดฟรีสำหรับอวยพรให้โชคดีและประสบความสำเร็จ"
    }
   },
   "emoji": "clover"
@@ -249,7 +369,11 @@
    "ja": "愛",
    "zh": "爱情",
    "es": "Amor",
-   "vi": "Tình yêu"
+   "vi": "Tình yêu",
+   "pt": "Amor",
+   "id": "Cinta",
+   "fr": "Amour",
+   "th": "ความรัก"
   },
   "seo": {
    "ko": {
@@ -275,6 +399,22 @@
    "vi": {
     "title": "Thiệp tình yêu · Ảnh yêu thương miễn phí",
     "description": "Thiệp tình yêu miễn phí để gửi lời yêu thương."
+   },
+   "pt": {
+    "title": "Cartões de amor — imagens de eu te amo",
+    "description": "Cartões de amor grátis para dizer eu te amo."
+   },
+   "id": {
+    "title": "Kartu cinta — gambar aku sayang kamu",
+    "description": "Kartu cinta gratis untuk mengungkapkan rasa sayang."
+   },
+   "fr": {
+    "title": "Cartes d’amour — images je t’aime",
+    "description": "Cartes d’amour gratuites pour dire je t’aime."
+   },
+   "th": {
+    "title": "การ์ดความรัก · รูปบอกรัก",
+    "description": "การ์ดความรักฟรีสำหรับบอกรักคนสำคัญ"
    }
   },
   "emoji": "heart"
@@ -289,7 +429,11 @@
    "ja": "友情",
    "zh": "友谊",
    "es": "Amistad",
-   "vi": "Tình bạn"
+   "vi": "Tình bạn",
+   "pt": "Amizade",
+   "id": "Persahabatan",
+   "fr": "Amitié",
+   "th": "มิตรภาพ"
   },
   "seo": {
    "ko": {
@@ -315,6 +459,22 @@
    "vi": {
     "title": "Thiệp tình bạn · Lời nhắn cho bạn bè",
     "description": "Thiệp tình bạn miễn phí gửi đến những người bạn thân."
+   },
+   "pt": {
+    "title": "Cartões de amizade — mensagens para amigos",
+    "description": "Cartões grátis para seus amigos de sempre."
+   },
+   "id": {
+    "title": "Kartu persahabatan — ucapan untuk sahabat",
+    "description": "Kartu gratis untuk sahabat-sahabatmu."
+   },
+   "fr": {
+    "title": "Cartes d’amitié — messages pour les amis",
+    "description": "Cartes gratuites pour vos amis de toujours."
+   },
+   "th": {
+    "title": "การ์ดมิตรภาพ · ข้อความถึงเพื่อน",
+    "description": "การ์ดฟรีสำหรับเพื่อนรัก"
    }
   },
   "emoji": "handshake"
@@ -329,7 +489,11 @@
    "ja": "応援",
    "zh": "加油",
    "es": "Ánimo",
-   "vi": "Cổ vũ"
+   "vi": "Cổ vũ",
+   "pt": "Força",
+   "id": "Semangat",
+   "fr": "Encouragements",
+   "th": "กำลังใจ"
   },
   "seo": {
    "ko": {
@@ -355,6 +519,22 @@
    "vi": {
     "title": "Thiệp cổ vũ · Lời động viên",
     "description": "Thiệp cổ vũ, động viên miễn phí."
+   },
+   "pt": {
+    "title": "Cartões de incentivo — mensagens de ânimo",
+    "description": "Cartões grátis para dar força e ânimo."
+   },
+   "id": {
+    "title": "Kartu penyemangat — kata-kata semangat",
+    "description": "Kartu gratis untuk menyemangati orang tersayang."
+   },
+   "fr": {
+    "title": "Cartes d’encouragement — messages de soutien",
+    "description": "Cartes gratuites pour encourager et soutenir."
+   },
+   "th": {
+    "title": "การ์ดให้กำลังใจ · คำให้กำลังใจ",
+    "description": "การ์ดฟรีสำหรับให้กำลังใจคนที่คุณห่วงใย"
    }
   },
   "emoji": "megaphone"
@@ -369,7 +549,11 @@
    "ja": "なぐさめ",
    "zh": "安慰",
    "es": "Consuelo",
-   "vi": "An ủi"
+   "vi": "An ủi",
+   "pt": "Conforto",
+   "id": "Penghiburan",
+   "fr": "Réconfort",
+   "th": "ปลอบใจ"
   },
   "seo": {
    "ko": {
@@ -395,6 +579,22 @@
    "vi": {
     "title": "Thiệp an ủi, chia buồn",
     "description": "Thiệp an ủi, chia buồn miễn phí."
+   },
+   "pt": {
+    "title": "Cartões de conforto e condolências",
+    "description": "Cartões grátis de conforto e apoio nos momentos difíceis."
+   },
+   "id": {
+    "title": "Kartu penghiburan dan belasungkawa",
+    "description": "Kartu gratis untuk menghibur di saat sulit."
+   },
+   "fr": {
+    "title": "Cartes de réconfort et de condoléances",
+    "description": "Cartes gratuites de réconfort dans les moments difficiles."
+   },
+   "th": {
+    "title": "การ์ดปลอบใจและแสดงความเสียใจ",
+    "description": "การ์ดฟรีสำหรับปลอบใจในช่วงเวลาที่ยากลำบาก"
    }
   },
   "emoji": "hug"
@@ -409,7 +609,11 @@
    "ja": "誕生日",
    "zh": "生日",
    "es": "Cumpleaños",
-   "vi": "Sinh nhật"
+   "vi": "Sinh nhật",
+   "pt": "Aniversário",
+   "id": "Ulang tahun",
+   "fr": "Anniversaire",
+   "th": "วันเกิด"
   },
   "seo": {
    "ko": {
@@ -435,6 +639,22 @@
    "vi": {
     "title": "Thiệp sinh nhật · Ảnh chúc mừng sinh nhật",
     "description": "Thiệp và ảnh chúc mừng sinh nhật miễn phí."
+   },
+   "pt": {
+    "title": "Cartões de aniversário — imagens de parabéns",
+    "description": "Cartões e imagens de feliz aniversário grátis."
+   },
+   "id": {
+    "title": "Kartu ulang tahun — gambar selamat ulang tahun",
+    "description": "Kartu dan gambar ucapan selamat ulang tahun gratis."
+   },
+   "fr": {
+    "title": "Cartes d’anniversaire — images joyeux anniversaire",
+    "description": "Cartes et images de joyeux anniversaire gratuites."
+   },
+   "th": {
+    "title": "การ์ดวันเกิด · รูปสุขสันต์วันเกิด",
+    "description": "การ์ดและรูปสุขสันต์วันเกิดฟรี"
    }
   },
   "emoji": "cake"
@@ -449,7 +669,11 @@
    "ja": "お祝い",
    "zh": "祝贺",
    "es": "Felicidades",
-   "vi": "Chúc mừng"
+   "vi": "Chúc mừng",
+   "pt": "Parabéns",
+   "id": "Selamat",
+   "fr": "Félicitations",
+   "th": "แสดงความยินดี"
   },
   "seo": {
    "ko": {
@@ -475,6 +699,22 @@
    "vi": {
     "title": "Thiệp chúc mừng miễn phí",
     "description": "Thiệp chúc mừng: cưới hỏi, tốt nghiệp, thăng chức, khai trương."
+   },
+   "pt": {
+    "title": "Cartões de parabéns grátis",
+    "description": "Cartões grátis para casamento, formatura, promoção e mais."
+   },
+   "id": {
+    "title": "Kartu ucapan selamat gratis",
+    "description": "Kartu gratis untuk pernikahan, wisuda, promosi, dan lainnya."
+   },
+   "fr": {
+    "title": "Cartes de félicitations gratuites",
+    "description": "Cartes gratuites pour mariage, diplôme, promotion et plus."
+   },
+   "th": {
+    "title": "การ์ดแสดงความยินดีฟรี",
+    "description": "การ์ดฟรีสำหรับงานแต่ง เรียนจบ เลื่อนตำแหน่ง และอื่นๆ"
    }
   },
   "emoji": "confetti"
@@ -489,7 +729,11 @@
    "ja": "こんばんは",
    "zh": "晚上好",
    "es": "Buenas tardes",
-   "vi": "Chào buổi tối"
+   "vi": "Chào buổi tối",
+   "pt": "Boa noite (fim de dia)",
+   "id": "Selamat malam",
+   "fr": "Bonsoir",
+   "th": "สวัสดีตอนเย็น"
   },
   "seo": {
    "ko": {
@@ -515,6 +759,22 @@
    "vi": {
     "title": "Ảnh chào buổi tối · Thiệp buổi tối",
     "description": "Thiệp chào buổi tối miễn phí gửi lời hỏi thăm cuối ngày."
+   },
+   "pt": {
+    "title": "Imagens de boa noite e fim de tarde",
+    "description": "Cartões grátis para cumprimentar no fim do dia."
+   },
+   "id": {
+    "title": "Gambar selamat malam · kartu ucapan malam",
+    "description": "Kartu gratis untuk menyapa di penghujung hari."
+   },
+   "fr": {
+    "title": "Images bonsoir — cartes du soir",
+    "description": "Cartes gratuites pour saluer en fin de journée."
+   },
+   "th": {
+    "title": "รูปสวัสดีตอนเย็น · การ์ดยามค่ำ",
+    "description": "การ์ดฟรีสำหรับทักทายตอนเย็น"
    }
   },
   "emoji": "moon"
@@ -529,7 +789,11 @@
    "ja": "おやすみ",
    "zh": "晚安",
    "es": "Buenas noches",
-   "vi": "Chúc ngủ ngon"
+   "vi": "Chúc ngủ ngon",
+   "pt": "Boa noite",
+   "id": "Selamat tidur",
+   "fr": "Bonne nuit",
+   "th": "ราตรีสวัสดิ์"
   },
   "seo": {
    "ko": {
@@ -555,6 +819,22 @@
    "vi": {
     "title": "Ảnh chúc ngủ ngon miễn phí",
     "description": "Ảnh và thiệp chúc ngủ ngon, mơ đẹp miễn phí."
+   },
+   "pt": {
+    "title": "Imagens de boa noite — bons sonhos",
+    "description": "Imagens e cartões de boa noite grátis."
+   },
+   "id": {
+    "title": "Gambar selamat tidur gratis",
+    "description": "Gambar dan kartu ucapan selamat tidur gratis."
+   },
+   "fr": {
+    "title": "Images bonne nuit — doux rêves",
+    "description": "Images et cartes bonne nuit gratuites."
+   },
+   "th": {
+    "title": "รูปราตรีสวัสดิ์ฟรี",
+    "description": "รูปและการ์ดราตรีสวัสดิ์ฝันดีฟรี"
    }
   },
   "emoji": "night"
@@ -569,7 +849,11 @@
    "ja": "曜日のあいさつ",
    "zh": "每周问候",
    "es": "Días de la semana",
-   "vi": "Lời chào theo thứ"
+   "vi": "Lời chào theo thứ",
+   "pt": "Dias da semana",
+   "id": "Hari dalam seminggu",
+   "fr": "Jours de la semaine",
+   "th": "ทักทายตามวัน"
   },
   "seo": {
    "ko": {
@@ -595,6 +879,22 @@
    "vi": {
     "title": "Lời chào cho mỗi ngày trong tuần",
     "description": "Thiệp chào từ thứ Hai đến Chủ Nhật miễn phí."
+   },
+   "pt": {
+    "title": "Mensagens para cada dia da semana",
+    "description": "Cartões grátis de segunda a domingo."
+   },
+   "id": {
+    "title": "Ucapan untuk setiap hari dalam seminggu",
+    "description": "Kartu gratis dari Senin sampai Minggu."
+   },
+   "fr": {
+    "title": "Messages pour chaque jour de la semaine",
+    "description": "Cartes gratuites du lundi au dimanche."
+   },
+   "th": {
+    "title": "คำทักทายสำหรับทุกวันในสัปดาห์",
+    "description": "การ์ดฟรีตั้งแต่วันจันทร์ถึงวันอาทิตย์"
    }
   },
   "emoji": "calendar"
@@ -609,7 +909,11 @@
    "ja": "季節のあいさつ",
    "zh": "四季问候",
    "es": "Estaciones",
-   "vi": "Bốn mùa"
+   "vi": "Bốn mùa",
+   "pt": "Estações",
+   "id": "Musim",
+   "fr": "Saisons",
+   "th": "ฤดูกาล"
   },
   "seo": {
    "ko": {
@@ -635,6 +939,22 @@
    "vi": {
     "title": "Thiệp chào bốn mùa xuân hạ thu đông",
     "description": "Thiệp chào theo mùa miễn phí."
+   },
+   "pt": {
+    "title": "Cartões das estações — da primavera ao inverno",
+    "description": "Cartões grátis para cada estação do ano."
+   },
+   "id": {
+    "title": "Kartu musim — dari musim semi hingga dingin",
+    "description": "Kartu gratis untuk setiap musim."
+   },
+   "fr": {
+    "title": "Cartes de saison — du printemps à l’hiver",
+    "description": "Cartes gratuites pour chaque saison."
+   },
+   "th": {
+    "title": "การ์ดตามฤดูกาล · ใบไม้ผลิถึงหน้าหนาว",
+    "description": "การ์ดฟรีสำหรับทุกฤดูกาล"
    }
   },
   "emoji": "leaf"
@@ -649,7 +969,11 @@
    "ja": "年末年始・行事",
    "zh": "节日",
    "es": "Fiestas",
-   "vi": "Lễ tết"
+   "vi": "Lễ tết",
+   "pt": "Festas",
+   "id": "Hari raya",
+   "fr": "Fêtes",
+   "th": "เทศกาล"
   },
   "seo": {
    "ko": {
@@ -675,6 +999,22 @@
    "vi": {
     "title": "Thiệp năm mới, Giáng sinh, ngày lễ",
     "description": "Thiệp chúc mừng năm mới, Giáng sinh và ngày lễ miễn phí."
+   },
+   "pt": {
+    "title": "Cartões de festas — Ano Novo e Natal",
+    "description": "Cartões grátis de Ano Novo, Natal e feriados."
+   },
+   "id": {
+    "title": "Kartu hari raya — Tahun Baru & Natal",
+    "description": "Kartu gratis untuk Tahun Baru, Natal, dan hari raya."
+   },
+   "fr": {
+    "title": "Cartes de fêtes — Nouvel An et Noël",
+    "description": "Cartes gratuites pour le Nouvel An, Noël et les fêtes."
+   },
+   "th": {
+    "title": "การ์ดเทศกาล · ปีใหม่และคริสต์มาส",
+    "description": "การ์ดฟรีสำหรับปีใหม่ คริสต์มาส และวันหยุด"
    }
   },
   "emoji": "party"
@@ -690,7 +1030,11 @@
    "ja": "お見舞い",
    "zh": "早日康复",
    "es": "Que te mejores",
-   "vi": "Mau khỏe"
+   "vi": "Mau khỏe",
+   "pt": "Melhoras",
+   "id": "Lekas sembuh",
+   "fr": "Bon rétablissement",
+   "th": "หายป่วยไวๆ"
   },
   "seo": {
    "ko": {
@@ -716,6 +1060,22 @@
    "vi": {
     "title": "Thiệp chúc mau khỏe, sớm bình phục",
     "description": "Thiệp chúc mau khỏe miễn phí gửi người thân, bạn bè."
+   },
+   "pt": {
+    "title": "Cartões de melhoras — pronta recuperação",
+    "description": "Cartões grátis para desejar melhoras a família e amigos."
+   },
+   "id": {
+    "title": "Kartu ucapan lekas sembuh gratis",
+    "description": "Kartu gratis untuk mendoakan kesembuhan keluarga dan teman."
+   },
+   "fr": {
+    "title": "Cartes de prompt rétablissement gratuites",
+    "description": "Cartes gratuites pour souhaiter un bon rétablissement."
+   },
+   "th": {
+    "title": "การ์ดขอให้หายป่วยไวๆ",
+    "description": "การ์ดฟรีสำหรับอวยพรให้ครอบครัวและเพื่อนหายป่วยเร็วๆ"
    }
   }
  },
@@ -730,7 +1090,11 @@
    "ja": "家族へ",
    "zh": "家人",
    "es": "Familia",
-   "vi": "Gia đình"
+   "vi": "Gia đình",
+   "pt": "Família",
+   "id": "Keluarga",
+   "fr": "Famille",
+   "th": "ครอบครัว"
   },
   "seo": {
    "ko": {
@@ -756,6 +1120,262 @@
    "vi": {
     "title": "Thiệp gia đình · Gửi bố mẹ, ông bà",
     "description": "Thiệp miễn phí gửi bố mẹ, ông bà và con cái."
+   },
+   "pt": {
+    "title": "Cartões para a família — mãe, pai e avós",
+    "description": "Cartões grátis para mãe, pai, avós e filhos."
+   },
+   "id": {
+    "title": "Kartu untuk keluarga — ibu, ayah, kakek nenek",
+    "description": "Kartu gratis untuk ibu, ayah, kakek nenek, dan anak."
+   },
+   "fr": {
+    "title": "Cartes pour la famille — maman, papa, grands-parents",
+    "description": "Cartes gratuites pour maman, papa, les grands-parents et les enfants."
+   },
+   "th": {
+    "title": "การ์ดถึงครอบครัว · พ่อ แม่ ปู่ย่าตายาย",
+    "description": "การ์ดฟรีสำหรับพ่อ แม่ ปู่ย่าตายาย และลูกๆ"
+   }
+  }
+ },
+ {
+  "id": "lunar-new-year",
+  "icon": "🧧",
+  "emoji": "red-envelope",
+  "order": 20,
+  "name": {
+   "ko": "설날",
+   "en": "Lunar New Year",
+   "ja": "旧正月",
+   "zh": "春节",
+   "es": "Año Nuevo Lunar",
+   "vi": "Tết Nguyên Đán",
+   "pt": "Ano Novo Lunar",
+   "id": "Imlek",
+   "fr": "Nouvel An lunaire",
+   "th": "ตรุษจีน"
+  },
+  "seo": {
+   "ko": {
+    "title": "설날 인사카드 · 새해 복 많이 받으세요",
+    "description": "설날 아침 가족·친지에게 보내는 무료 새해 인사카드와 덕담."
+   },
+   "en": {
+    "title": "Lunar New Year Cards — Free New Year Wishes",
+    "description": "Free Lunar New Year cards and wishes for family and friends."
+   },
+   "ja": {
+    "title": "旧正月のあいさつカード（無料）",
+    "description": "家族や友だちに送る、無料の旧正月あいさつカード。"
+   },
+   "zh": {
+    "title": "春节贺卡 · 新春祝福",
+    "description": "送给家人朋友的免费春节贺卡和新春祝福。"
+   },
+   "es": {
+    "title": "Tarjetas de Año Nuevo Lunar gratis",
+    "description": "Tarjetas gratis de Año Nuevo Lunar para familia y amigos."
+   },
+   "vi": {
+    "title": "Thiệp chúc Tết miễn phí",
+    "description": "Thiệp và lời chúc Tết miễn phí gửi gia đình, bạn bè."
+   },
+   "pt": {
+    "title": "Cartões de Ano Novo Lunar grátis",
+    "description": "Cartões grátis de Ano Novo Lunar para família e amigos."
+   },
+   "id": {
+    "title": "Kartu ucapan Imlek gratis",
+    "description": "Kartu dan ucapan Tahun Baru Imlek gratis untuk keluarga dan teman."
+   },
+   "fr": {
+    "title": "Cartes du Nouvel An lunaire gratuites",
+    "description": "Cartes gratuites du Nouvel An lunaire pour vos proches."
+   },
+   "th": {
+    "title": "การ์ดอวยพรตรุษจีนฟรี",
+    "description": "การ์ดและคำอวยพรตรุษจีนฟรีสำหรับครอบครัวและเพื่อน"
+   }
+  }
+ },
+ {
+  "id": "chuseok",
+  "icon": "🌕",
+  "emoji": "full-moon",
+  "order": 21,
+  "name": {
+   "ko": "추석",
+   "en": "Chuseok & Harvest Moon",
+   "ja": "秋夕・中秋",
+   "zh": "中秋",
+   "es": "Chuseok y luna de la cosecha",
+   "vi": "Trung thu",
+   "pt": "Chuseok e lua da colheita",
+   "id": "Chuseok & Festival Bulan",
+   "fr": "Chuseok et lune des moissons",
+   "th": "ชูซอก · ไหว้พระจันทร์"
+  },
+  "seo": {
+   "ko": {
+    "title": "추석 인사카드 · 풍성한 한가위",
+    "description": "추석 명절에 보내는 무료 한가위 인사카드와 인사말."
+   },
+   "en": {
+    "title": "Chuseok & Mid-Autumn Cards — Free Harvest Moon Wishes",
+    "description": "Free Chuseok and Mid-Autumn festival cards for family and friends."
+   },
+   "ja": {
+    "title": "秋夕・中秋のあいさつカード",
+    "description": "満月の季節に送る、無料の秋夕・中秋カード。"
+   },
+   "zh": {
+    "title": "中秋贺卡 · 中秋祝福",
+    "description": "免费的中秋节贺卡和祝福语。"
+   },
+   "es": {
+    "title": "Tarjetas de Chuseok y Festival del Medio Otoño",
+    "description": "Tarjetas gratis para Chuseok y el Festival del Medio Otoño."
+   },
+   "vi": {
+    "title": "Thiệp chúc Trung thu miễn phí",
+    "description": "Thiệp chúc Trung thu, Chuseok miễn phí."
+   },
+   "pt": {
+    "title": "Cartões de Chuseok e Festival do Meio do Outono",
+    "description": "Cartões grátis para o Chuseok e o Festival do Meio do Outono."
+   },
+   "id": {
+    "title": "Kartu Chuseok & Festival Pertengahan Musim Gugur",
+    "description": "Kartu gratis untuk Chuseok dan Festival Kue Bulan."
+   },
+   "fr": {
+    "title": "Cartes de Chuseok et de la fête de la mi-automne",
+    "description": "Cartes gratuites pour Chuseok et la fête de la mi-automne."
+   },
+   "th": {
+    "title": "การ์ดชูซอกและเทศกาลไหว้พระจันทร์",
+    "description": "การ์ดฟรีสำหรับวันชูซอกและเทศกาลไหว้พระจันทร์"
+   }
+  }
+ },
+ {
+  "id": "parents-day",
+  "icon": "🌹",
+  "emoji": "rose",
+  "order": 22,
+  "name": {
+   "ko": "어버이날",
+   "en": "Parents' Day",
+   "ja": "父母の日",
+   "zh": "父母节",
+   "es": "Día de los padres",
+   "vi": "Ngày của cha mẹ",
+   "pt": "Dia dos pais",
+   "id": "Hari orang tua",
+   "fr": "Fête des parents",
+   "th": "วันพ่อวันแม่"
+  },
+  "seo": {
+   "ko": {
+    "title": "어버이날 카드 · 부모님 감사 인사",
+    "description": "어버이날 부모님께 보내는 무료 감사 카드와 카네이션 인사."
+   },
+   "en": {
+    "title": "Parents' Day Cards — Mother's & Father's Day Messages",
+    "description": "Free cards to thank mom and dad on Parents', Mother's and Father's Day."
+   },
+   "ja": {
+    "title": "父母の日・母の日・父の日カード",
+    "description": "お父さん・お母さんに感謝を伝える無料カード。"
+   },
+   "zh": {
+    "title": "父母节贺卡 · 母亲节父亲节祝福",
+    "description": "送给爸爸妈妈的免费感恩贺卡。"
+   },
+   "es": {
+    "title": "Tarjetas para mamá y papá — Día de la Madre y del Padre",
+    "description": "Tarjetas gratis para agradecer a mamá y papá."
+   },
+   "vi": {
+    "title": "Thiệp tri ân cha mẹ · Ngày của Mẹ, Ngày của Cha",
+    "description": "Thiệp miễn phí gửi lời cảm ơn đến bố mẹ."
+   },
+   "pt": {
+    "title": "Cartões para mãe e pai — Dia das Mães e dos Pais",
+    "description": "Cartões grátis para agradecer à mãe e ao pai."
+   },
+   "id": {
+    "title": "Kartu untuk ayah dan ibu — Hari Ibu & Hari Ayah",
+    "description": "Kartu gratis untuk berterima kasih kepada ayah dan ibu."
+   },
+   "fr": {
+    "title": "Cartes pour maman et papa — fête des mères et des pères",
+    "description": "Cartes gratuites pour remercier maman et papa."
+   },
+   "th": {
+    "title": "การ์ดขอบคุณพ่อแม่ · วันแม่ วันพ่อ",
+    "description": "การ์ดฟรีสำหรับขอบคุณพ่อและแม่"
+   }
+  }
+ },
+ {
+  "id": "teachers-day",
+  "icon": "📚",
+  "emoji": "books",
+  "order": 23,
+  "name": {
+   "ko": "스승의날",
+   "en": "Teachers' Day",
+   "ja": "先生の日",
+   "zh": "教师节",
+   "es": "Día del Maestro",
+   "vi": "Ngày Nhà giáo",
+   "pt": "Dia do Professor",
+   "id": "Hari Guru",
+   "fr": "Journée des enseignants",
+   "th": "วันครู"
+  },
+  "seo": {
+   "ko": {
+    "title": "스승의날 카드 · 선생님 감사 인사",
+    "description": "스승의날 선생님께 보내는 무료 감사 카드와 인사말."
+   },
+   "en": {
+    "title": "Teachers' Day Cards — Free Thank-You Messages for Teachers",
+    "description": "Free cards to thank your teachers."
+   },
+   "ja": {
+    "title": "先生への感謝カード",
+    "description": "先生に感謝を伝える無料カード。"
+   },
+   "zh": {
+    "title": "教师节贺卡 · 感谢老师",
+    "description": "送给老师的免费感恩贺卡。"
+   },
+   "es": {
+    "title": "Tarjetas del Día del Maestro gratis",
+    "description": "Tarjetas gratis para agradecer a tus maestros."
+   },
+   "vi": {
+    "title": "Thiệp tri ân thầy cô miễn phí",
+    "description": "Thiệp miễn phí gửi lời cảm ơn đến thầy cô."
+   },
+   "pt": {
+    "title": "Cartões do Dia do Professor grátis",
+    "description": "Cartões grátis para agradecer aos professores."
+   },
+   "id": {
+    "title": "Kartu Hari Guru gratis",
+    "description": "Kartu gratis untuk berterima kasih kepada guru."
+   },
+   "fr": {
+    "title": "Cartes pour remercier un enseignant",
+    "description": "Cartes gratuites pour remercier vos professeurs."
+   },
+   "th": {
+    "title": "การ์ดวันครู · ขอบคุณคุณครู",
+    "description": "การ์ดฟรีสำหรับขอบคุณคุณครู"
    }
   }
  }
