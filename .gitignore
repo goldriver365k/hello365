@@ -12,3 +12,4 @@ test-results
 .netlify
 supabase/.temp
 *.tsbuildinfo
+src/data/generated

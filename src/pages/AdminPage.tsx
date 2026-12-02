@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowLeft, BarChart3, ImageIcon, Send, Settings2, Users, Wallet, type LucideIcon } from 'lucide-react';
-import { CARDS } from '../data/cards';
+import { CARDS, loadCardText } from '../data/cards';
 import { CATEGORIES } from '../data/categories';
 import { useAuth } from '../lib/auth';
 import { canvasToBlob, FONTS, renderCard } from '../lib/compose';
@@ -25,8 +25,11 @@ export function AdminPage() {
   const [tab, setTab] = useState<Tab>('dashboard');
   useHead({ title: 'Admin', noindex: true });
   const devLocal = import.meta.env.DEV && !supabase;
+  // Admin edits and composes every language: load all card text first.
+  const [textReady, setTextReady] = useState(false);
+  useEffect(() => { void Promise.all(LANGS.map(loadCardText)).then(() => setTextReady(true)); }, []);
 
-  if (!ready) return <p className="p-8 text-lg">Loading…</p>;
+  if (!ready || !textReady) return <p className="p-8 text-lg">Loading…</p>;
   if (!devLocal && (!supabase || !userId || !isAdmin)) {
     return (
       <div className="mx-auto max-w-lg space-y-4 p-8 text-center">

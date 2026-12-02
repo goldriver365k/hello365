@@ -1,6 +1,8 @@
+import { useEffect, useState } from 'react';
 import { Navigate, Outlet, Route, Routes, useParams } from 'react-router-dom';
 import { I18nProvider, detectLang } from './i18n/I18nProvider';
 import { LANGS, type Lang } from './lib/types';
+import { cardTextReady, loadCardText } from './data/cards';
 import { Layout } from './components/Layout';
 import { HomePage } from './pages/HomePage';
 import { CardListPage } from './pages/CardListPage';
@@ -15,10 +17,17 @@ import { NotFoundPage } from './pages/NotFoundPage';
 
 function LangShell() {
   const { lang } = useParams();
-  if (!lang || !(LANGS as string[]).includes(lang)) return <Navigate to={`/${detectLang()}/`} replace />;
+  const valid = !!lang && (LANGS as string[]).includes(lang);
+  // Readiness is checked on every render, so a page never renders in a language whose text is not loaded yet.
+  const [, rerender] = useState(0);
+  const ready = valid && cardTextReady(lang as Lang);
+  useEffect(() => {
+    if (valid && !ready) void loadCardText(lang as Lang).finally(() => rerender((n) => n + 1));
+  }, [lang, valid, ready]);
+  if (!valid) return <Navigate to={`/${detectLang()}/`} replace />;
   return (
     <I18nProvider lang={lang as Lang}>
-      <Layout><Outlet /></Layout>
+      <Layout>{ready ? <Outlet /> : <p role="status" className="py-16 text-center text-lg">…</p>}</Layout>
     </I18nProvider>
   );
 }
