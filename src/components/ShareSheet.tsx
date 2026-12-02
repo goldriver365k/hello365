@@ -69,7 +69,7 @@ export function ShareSheet({ card, edits }: { card: GreetingCard; edits: CardEdi
             <button type="button" onClick={() => onShare(ch)} disabled={!!busy} data-channel={ch}
               className="flex w-full min-h-[104px] flex-col items-center justify-center gap-2 rounded-2xl border-2 border-sun-light bg-cream px-1 py-3 transition-colors hover:border-sun hover:bg-white disabled:opacity-60">
               {busy === ch ? <span className="flex h-[52px] w-[52px] items-center justify-center text-2xl" aria-hidden="true">…</span> : <ChannelIcon channel={ch} />}
-              <span className="whitespace-nowrap text-center text-[18px] font-bold leading-tight">{t.share[ch]}</span>
+              <span className="max-w-full text-balance text-center text-[18px] font-bold leading-tight hyphens-auto [overflow-wrap:anywhere]">{t.share[ch]}</span>
             </button>
           </li>
         ))}

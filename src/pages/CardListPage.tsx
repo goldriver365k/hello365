@@ -1,4 +1,5 @@
 import { Link, useParams } from 'react-router-dom';
+import { LOCALES } from '../lib/locales';
 import { useI18n } from '../i18n/I18nProvider';
 import { CARDS, cardsInCategory } from '../data/cards';
 import { CATEGORIES, categoryById } from '../data/categories';
@@ -16,8 +17,8 @@ export function CardListPage({ all = false }: { all?: boolean }) {
   const cards = cat ? cardsInCategory(cat.id) : CARDS;
 
   useHead({
-    title: cat ? cat.seo[lang].title : lang === 'ko' ? '전체 인사카드 · 무료 인사카드 보내기' : 'All Greeting Cards — Free Greeting Cards',
-    description: cat ? cat.seo[lang].description : lang === 'ko' ? '아침 인사, 건강, 행복, 감사, 행운, 저녁 인사, 생일 축하 등 무료 인사카드 전체 모음.' : 'Browse all free greeting cards: good morning, health, happiness, thank you, good luck, good night and birthday.',
+    title: cat ? cat.seo[lang].title : LOCALES[lang].cards[0],
+    description: cat ? cat.seo[lang].description : LOCALES[lang].cards[1],
     lang, path: `/${lang}/${cat ? cat.id : 'cards'}/`,
   });
   if (!all && !cat) return <NotFoundPage />;

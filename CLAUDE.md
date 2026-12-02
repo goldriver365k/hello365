@@ -34,7 +34,7 @@ DB 변경 시 `npm run test:db`(로컬 PostgreSQL), Edge Function 변경 시 `de
 - 카드 합성: `src/lib/compose.ts` (텍스트는 배경과 분리, 공유 시 1080×1080 PNG로 합성)
 - 임시 배경: `src/lib/cardArt.ts` (코드로 그린 배경, 저작권 문제 없음)
 - 공유: `src/lib/share.ts` (공식 공유 URL / Web Share API / Kakao SDK만 사용)
-- 다국어: `src/i18n/messages.ts` (새 언어 = 같은 키의 사전 추가, 타입이 누락을 검사)
+- 다국어(ko·en·ja·zh·es·vi): UI `src/i18n/messages.ts`+`src/i18n/<lang>.ts`(같은 키, 타입이 누락 검사) · 언어 정보 `src/data/locales.json` · 카드 문구 `scripts/card-i18n/<lang>.mjs` · 인사 종류 이름 `src/data/categories.json` · 발송 메시지 `supabase/functions/_shared/i18n.ts` · DB `languages` 마이그레이션
 - 스케줄·카드선정 순수 로직: `supabase/functions/_shared/{schedule,cardSelection}.ts` (+ `schedule.test.ts`)
 - DB: `supabase/migrations/*.sql`, 테스트 `supabase/tests/10_rls_test.sql`
 - 카드 데이터 원본: `scripts/generate-cards.mjs` → `src/data/cards.json` → `npm run seed:cards` → `supabase/seed.sql`

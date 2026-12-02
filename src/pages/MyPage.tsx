@@ -1,4 +1,6 @@
 import { useEffect, useMemo, useState, type FormEvent } from 'react';
+import { LOCALES } from '../lib/locales';
+import { LANGS, type Lang } from '../lib/types';
 import { Link, useSearchParams } from 'react-router-dom';
 import { useI18n } from '../i18n/I18nProvider';
 import { useAuth } from '../lib/auth';
@@ -380,6 +382,17 @@ function ScheduleForm({ kind }: { kind: 'self' | 'recipient' }) {
   );
 }
 
+const KIND_KEYS = ['birthday', 'wedding', 'family', 'holiday', 'new-year', 'christmas', 'custom'];
+const KIND_LABELS: Record<Lang, string[]> = {
+  ko: ['생일', '결혼기념일', '가족 기념일', '명절', '새해', '크리스마스', '직접 지정'],
+  en: ['Birthday', 'Wedding anniversary', 'Family day', 'Holiday', 'New Year', 'Christmas', 'Custom'],
+  ja: ['誕生日', '結婚記念日', '家族の記念日', '祝日', 'お正月', 'クリスマス', 'その他'],
+  zh: ['生日', '结婚纪念日', '家庭纪念日', '节日', '新年', '圣诞节', '自定义'],
+  es: ['Cumpleaños', 'Aniversario de boda', 'Día familiar', 'Festivo', 'Año Nuevo', 'Navidad', 'Personalizado'],
+  vi: ['Sinh nhật', 'Kỷ niệm ngày cưới', 'Ngày gia đình', 'Ngày lễ', 'Năm mới', 'Giáng sinh', 'Tùy chọn'],
+};
+const SPECIAL_KINDS = Object.fromEntries(Object.entries(KIND_LABELS).map(([l, names]) => [l, KIND_KEYS.map((key, i) => [key, names[i]] as [string, string])])) as Record<Lang, [string, string][]>;
+
 const emptyRecipient = (lang: string) => ({ id: '', name: '', nickname: '', relation: '', email: '', language: lang, timezone: Intl.DateTimeFormat().resolvedOptions().timeZone, birthday: '', group_key: 'family' });
 
 function Recipients() {
@@ -402,7 +415,7 @@ function Recipients() {
     if (error) toast(errText(error.message, t, f, lim));
     else { setV(emptyRecipient(lang)); reload(); toast(t.my.saved); }
   }
-  const consentUrl = (r: Recipient) => `${window.location.origin}/${r.language === 'ko' ? 'ko' : 'en'}/consent/${r.consent_token}/`;
+  const consentUrl = (r: Recipient) => `${window.location.origin}/${(LANGS as string[]).includes(r.language) ? r.language : 'en'}/consent/${r.consent_token}/`;
   async function copyConsent(r: Recipient) { await copyText(consentUrl(r)); toast(t.share.copied); }
   async function copyTelegram(r: Recipient) { await copyText(`https://t.me/${TELEGRAM_BOT}?start=r_${r.consent_token}`); toast(t.share.copied); }
   async function stop(r: Recipient) {
@@ -434,7 +447,7 @@ function Recipients() {
         <label className={label}>{t.recipients.relation}<input className={field} value={v.relation} maxLength={20} onChange={(e) => setV({ ...v, relation: e.target.value })} /></label>
         <label className={label}>{t.recipients.email}<input className={field} type="email" value={v.email} onChange={(e) => setV({ ...v, email: e.target.value })} /></label>
         <label className={label}>{t.recipients.language}
-          <select className={field} value={v.language} onChange={(e) => setV({ ...v, language: e.target.value })}><option value="ko">한국어</option><option value="en">English</option></select>
+          <select className={field} value={v.language} onChange={(e) => setV({ ...v, language: e.target.value })}>{LANGS.map((l) => <option key={l} value={l}>{LOCALES[l].label}</option>)}</select>
         </label>
         <label className={label}>{t.schedule.timezone}<input className={field} value={v.timezone} onChange={(e) => setV({ ...v, timezone: e.target.value })} /></label>
         <label className={label}>{t.recipients.birthday}<input className={field} type="date" value={v.birthday} onChange={(e) => setV({ ...v, birthday: e.target.value })} /></label>
@@ -517,9 +530,7 @@ function SpecialDates() {
   const { rows: recipients } = useTable<Recipient>('recipients');
   const { rows, reload } = useTable<SpecialDate>('special_dates', 'date');
   const [v, setV] = useState({ title: '', date: '', repeat: true, recipientId: '', kind: 'birthday' });
-  const kinds: [string, string][] = lang === 'ko'
-    ? [['birthday', '생일'], ['wedding', '결혼기념일'], ['family', '가족 기념일'], ['holiday', '명절'], ['new-year', '새해'], ['christmas', '크리스마스'], ['custom', '직접 지정']]
-    : [['birthday', 'Birthday'], ['wedding', 'Wedding anniversary'], ['family', 'Family day'], ['holiday', 'Holiday'], ['new-year', 'New Year'], ['christmas', 'Christmas'], ['custom', 'Custom']];
+  const kinds = SPECIAL_KINDS[lang];
   async function add(e: FormEvent) {
     e.preventDefault();
     const { error } = await supabase!.from('special_dates').insert({ user_id: userId, title: v.title.slice(0, 60), date: v.date, repeat_yearly: v.repeat, recipient_id: v.recipientId || null, kind: v.kind });

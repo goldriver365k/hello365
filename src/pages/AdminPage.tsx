@@ -8,7 +8,7 @@ import { canvasToBlob, FONTS, renderCard } from '../lib/compose';
 import { useHead } from '../lib/head';
 import { downloadFile } from '../lib/share';
 import { supabase } from '../lib/supabase';
-import type { FontKey, GreetingCard, Lang, TextPosition } from '../lib/types';
+import { LANGS, type FontKey, type GreetingCard, type Lang, type TextPosition } from '../lib/types';
 
 /**
  * /admin — protected. The UI checks profile.role for convenience, but every admin read/write
@@ -143,7 +143,7 @@ function CardTool() {
   async function saveAllComposites() {
     if (!supabase) return;
     let ok = 0;
-    for (const c of cards) for (const l of ['ko', 'en'] as Lang[]) {
+    for (const c of cards) for (const l of LANGS) {
       const cv = document.createElement('canvas');
       await renderCard(cv, c, l, {}, 1080);
       const { error } = await supabase.storage.from('card-composites').upload(`${l}/${c.id}.png`, await canvasToBlob(cv), { upsert: true, contentType: 'image/png' });
@@ -168,7 +168,7 @@ function CardTool() {
       </div>
       <div className={box}>
         <div className="mb-2 flex gap-2">
-          {(['ko', 'en'] as Lang[]).map((l) => <button key={l} onClick={() => setLang(l)} className={`min-h-touch rounded-lg px-4 text-lg ${lang === l ? 'bg-sun-dark text-white' : 'bg-cream'}`}>{l}</button>)}
+          {LANGS.map((l) => <button key={l} onClick={() => setLang(l)} className={`min-h-touch rounded-lg px-4 text-lg ${lang === l ? 'bg-sun-dark text-white' : 'bg-cream'}`}>{l}</button>)}
         </div>
         <canvas ref={ref} className="w-full rounded-xl" />
         <p className="mt-2 text-base">라이선스: {card.license.status} · {card.license.source}</p>

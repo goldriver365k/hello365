@@ -37,7 +37,7 @@ export function useHead(o: { title: string; description?: string; lang?: Lang; p
     setMeta('property', 'og:image', o.image ?? `${SITE_URL}/og-image.png`);
     setMeta('name', 'robots', o.noindex ? 'noindex, nofollow' : 'index, follow');
     if (o.path !== undefined && o.lang) {
-      const rest = o.path.replace(/^\/(ko|en)\//, '');
+      const rest = o.path.replace(new RegExp(`^/(${LANGS.join('|')})/`), '');
       setLink('canonical', `${SITE_URL}/${o.lang}/${rest}`);
       setMeta('property', 'og:url', `${SITE_URL}/${o.lang}/${rest}`);
       for (const l of LANGS) setLink('alternate', `${SITE_URL}/${l}/${rest}`, l);

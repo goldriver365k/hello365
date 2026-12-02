@@ -1,0 +1,32 @@
+// Delivery message strings (email, Telegram) per language. Keep in sync with src/lib/types.ts LANGS.
+export type DLang = 'ko' | 'en' | 'ja' | 'zh' | 'es' | 'vi';
+export const DLANGS: DLang[] = ['ko', 'en', 'ja', 'zh', 'es', 'vi'];
+export const toDLang = (l: string | null | undefined): DLang => (DLANGS as string[]).includes(l ?? '') ? (l as DLang) : 'en';
+
+interface Strings {
+  subject: (s?: string | null) => string;
+  from: (s: string) => string;
+  share: string; visit: string; manage: string; footer: string;
+  tgMore: string; tgSettings: string;
+}
+
+export const DELIVERY: Record<DLang, Strings> = {
+  ko: { subject: (s) => (s ? `${s}님이 보낸 오늘의 인사카드 💌` : '오늘의 인사카드가 도착했어요 💌'), from: (s) => `- ${s} 드림 -`,
+        share: '이 카드 다른 사람에게 보내기', visit: 'HelloCard365 방문하기', manage: '수신 시간 변경 · 수신 중지', footer: '이 메일은 수신에 동의하신 분께만 발송됩니다.',
+        tgMore: '다른 인사카드 보기 · 보내기', tgSettings: '수신 설정 · 중지' },
+  en: { subject: (s) => (s ? `A greeting card from ${s} 💌` : "Today's greeting card is here 💌"), from: (s) => `— From ${s}`,
+        share: 'Send this card to someone', visit: 'Visit HelloCard365', manage: 'Change time · Unsubscribe', footer: 'You receive this email because you agreed to receive greeting cards.',
+        tgMore: 'More cards · Send to someone', tgSettings: 'Settings · Unsubscribe' },
+  ja: { subject: (s) => (s ? `${s}さんから今日のあいさつカード 💌` : '今日のあいさつカードが届きました 💌'), from: (s) => `— ${s}より`,
+        share: 'このカードをほかの人に送る', visit: 'HelloCard365 を見る', manage: '受け取り時間の変更・受け取り停止', footer: 'このメールは受け取りに同意された方にのみ送信しています。',
+        tgMore: 'ほかのカードを見る・送る', tgSettings: '受け取り設定・停止' },
+  zh: { subject: (s) => (s ? `${s} 给你发来今日问候卡 💌` : '今日问候卡已送达 💌'), from: (s) => `—— ${s} 敬上`,
+        share: '把这张卡片发给别人', visit: '访问 HelloCard365', manage: '更改接收时间 · 取消接收', footer: '此邮件仅发送给已同意接收的用户。',
+        tgMore: '查看更多卡片 · 发送', tgSettings: '接收设置 · 取消' },
+  es: { subject: (s) => (s ? `Una tarjeta de saludo de ${s} 💌` : 'Llegó tu tarjeta de hoy 💌'), from: (s) => `— Con cariño, ${s}`,
+        share: 'Enviar esta tarjeta a alguien', visit: 'Visitar HelloCard365', manage: 'Cambiar hora · Darse de baja', footer: 'Recibes este correo porque aceptaste recibir tarjetas de saludo.',
+        tgMore: 'Más tarjetas · Enviar', tgSettings: 'Ajustes · Darse de baja' },
+  vi: { subject: (s) => (s ? `${s} gửi bạn thiệp chào hôm nay 💌` : 'Thiệp chào hôm nay đã đến 💌'), from: (s) => `— ${s}`,
+        share: 'Gửi thiệp này cho người khác', visit: 'Ghé HelloCard365', manage: 'Đổi giờ nhận · Hủy nhận', footer: 'Email này chỉ gửi đến người đã đồng ý nhận thiệp.',
+        tgMore: 'Xem thêm thiệp · Gửi', tgSettings: 'Cài đặt · Hủy nhận' },
+};

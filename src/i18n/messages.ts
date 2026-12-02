@@ -2,6 +2,12 @@
  * UI strings. Add a new language by adding a dictionary with the same keys
  * (TypeScript enforces completeness through the `Messages` type).
  */
+import type { Lang } from '../lib/types';
+import { ja } from './ja';
+import { zh } from './zh';
+import { es } from './es';
+import { vi } from './vi';
+
 const ko = {
   brand: 'HelloCard365',
   brandLocal: '매일인사365',
@@ -378,7 +384,7 @@ const en: Messages = {
   common: { loading: 'Loading…', error: 'Something went wrong. Please try again.', comingSoon: 'Coming soon', retry: 'Try again', yes: 'Yes', no: 'No', offline: 'You are offline.' },
 };
 
-export const MESSAGES = { ko, en } as const;
+export const MESSAGES: Record<Lang, Messages> = { ko, en, ja, zh, es, vi };
 
 export function format(s: string, vars: Record<string, string | number>) {
   return s.replace(/\{(\w+)\}/g, (_, k) => String(vars[k] ?? ''));

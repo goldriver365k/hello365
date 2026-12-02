@@ -2,19 +2,21 @@ import { expect, test } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 
 /**
- * Design audit (작업지시서 §9): 6 widths × key pages.
+ * Design audit (작업지시서 §9): 7 widths × key pages in every language.
  * - axe-core WCAG 2.1 A/AA: no serious/critical violations
  * - no horizontal page scroll, no clipped button/label text
  * - interactive targets ≥ 44px (inline text links inside sentences excluded)
  */
-const WIDTHS = [360, 390, 430, 768, 1024, 1440];
-const PAGES = ['/ko/', '/en/', '/ko/good-morning/', '/ko/card/love-001/', '/ko/login/', '/ko/my/?tab=receive', '/ko/my/?tab=send', '/ko/favorites/', '/ko/guide/', '/admin'];
+const WIDTHS = [360, 390, 430, 768, 1024, 1280, 1440];
+const PAGES = ['/ko/', '/en/', '/ko/good-morning/', '/ko/card/love-001/', '/ko/login/', '/ko/my/?tab=receive', '/ko/my/?tab=send', '/ko/favorites/', '/ko/guide/', '/admin',
+  ...['ja', 'zh', 'es', 'vi'].flatMap((l) => [`/${l}/`, `/${l}/card/family-001/`, `/${l}/login/`, `/${l}/my/?tab=send`])];
 
 test.describe('design audit', () => {
   test.beforeEach(({}, info) => { test.skip(info.project.name !== 'desktop', 'runs once with explicit viewports'); });
 
   for (const w of WIDTHS) {
     test(`layout & accessibility @${w}px`, async ({ browser }) => {
+      test.setTimeout(240_000); // ~26 pages in 6 languages
       const ctx = await browser.newContext({ viewport: { width: w, height: 860 }, locale: 'ko-KR', isMobile: w < 768, hasTouch: w < 1024 });
       const page = await ctx.newPage();
       const problems: string[] = [];

@@ -1,4 +1,5 @@
 import { useMemo, useState } from 'react';
+import { LOCALES } from '../lib/locales';
 import { Link } from 'react-router-dom';
 import { motion } from 'motion/react';
 import { ChevronRight, Download, RefreshCw, Send } from 'lucide-react';
@@ -30,10 +31,8 @@ export function HomePage() {
   const text = today.text[lang];
 
   useHead({
-    title: lang === 'ko' ? 'HelloCard365 매일인사365 · 무료 인사카드와 아침 인사 이미지' : 'HelloCard365 — Free Greeting Cards & Good Morning Images',
-    description: lang === 'ko'
-      ? '무료 인사카드와 좋은 아침 인사 이미지를 회원가입 없이 카카오톡으로 보내세요. 무료 회원가입 후 매일 아침 인사카드를 자동으로 받고 보낼 수 있어요.'
-      : 'Free greeting cards and good morning images — no sign-up needed. Share on WhatsApp, Facebook and more, or get free automatic daily greetings.',
+    title: LOCALES[lang].home[0],
+    description: LOCALES[lang].home[1],
     lang, path: `/${lang}/`,
   });
 
@@ -115,7 +114,7 @@ export function HomePage() {
             <li key={c.id}>
               <Link to={path(`${c.id}/`)} className="group flex min-h-[116px] flex-col items-center justify-center gap-2 rounded-2xl border border-sun-light/70 bg-white p-2 text-center shadow-sm transition-colors hover:border-sun hover:bg-sun-light/40">
                 <Emoji name={c.emoji} size={52} className="transition-transform duration-200 group-hover:scale-110" />
-                <span className="text-[17px] font-bold leading-tight">{c.name[lang]}</span>
+                <span className="max-w-full text-[17px] font-bold leading-tight hyphens-auto [overflow-wrap:anywhere]">{c.name[lang]}</span>
               </Link>
             </li>
           ))}

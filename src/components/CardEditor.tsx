@@ -1,8 +1,9 @@
 import { lazy, Suspense, useEffect, useRef, useState, type ReactNode } from 'react';
+import { LOCALES } from '../lib/locales';
 import { ImageIcon, Move, Palette, PenLine, Smile } from 'lucide-react';
 import { useI18n } from '../i18n/I18nProvider';
-import { FONTS, renderCard } from '../lib/compose';
-import type { CardEdits, FontKey, GreetingCard, TextPosition } from '../lib/types';
+import { fontChoices, fontFor, renderCard } from '../lib/compose';
+import type { CardEdits, GreetingCard, TextPosition } from '../lib/types';
 import { CARDS, cardsInCategory } from '../data/cards';
 import { Emoji } from './Emoji';
 
@@ -140,9 +141,9 @@ export function CardEditor({ card, edits, onChange }: { card: GreetingCard; edit
         <div>
           <p className={label}>{t.edit.font}</p>
           <div className="mt-2 flex flex-wrap gap-2">
-            {(Object.keys(FONTS) as FontKey[]).map((k) => (
-              <button key={k} type="button" className={chip((edits.font ?? card.layout.font) === k)} style={{ fontFamily: FONTS[k].family }} onClick={() => set({ font: k })}>
-                {lang === 'ko' ? '가나다 Aa' : 'Hello Aa'}
+            {fontChoices(lang).map((k) => (
+              <button key={k} type="button" className={chip((edits.font ?? card.layout.font) === k)} style={{ fontFamily: fontFor(k, lang).family }} onClick={() => set({ font: k })}>
+                {LOCALES[lang].fontSample}
               </button>
             ))}
           </div>

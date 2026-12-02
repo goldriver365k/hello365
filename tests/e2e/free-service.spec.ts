@@ -16,14 +16,14 @@ async function canvasHasContent(page: Page, selector: string) {
   });
 }
 
-test('home shows today card, 3 services, 9 categories without errors', async ({ page }) => {
+test('home shows today card, 3 services, 19 categories without errors', async ({ page }) => {
   const errors = collectErrors(page);
   await page.goto('/ko/');
   await expect(page.getByRole('heading', { name: '오늘의 인사카드' })).toBeVisible();
   await expect(page.getByText('인사카드 보내기').first()).toBeVisible();
   await expect(page.getByText('무료 · 회원가입 없이 이용')).toBeVisible();
   await expect(page.getByText('무료 · 회원가입 후 이용')).toHaveCount(2);
-  await expect(page.locator('#cat-title + ul li')).toHaveCount(17);
+  await expect(page.locator('#cat-title + ul li')).toHaveCount(19);
   await expect.poll(() => canvasHasContent(page, 'canvas')).toBeGreaterThan(20);
   expect(errors).toEqual([]);
 });
@@ -35,6 +35,39 @@ test('English home uses English copy', async ({ page }) => {
   await expect(page.getByText('Receive Daily Greetings')).toBeVisible();
   await expect(page.getByText('Send Daily Greetings')).toBeVisible();
   await expect(page.getByText('Free · Sign-up Required')).toHaveCount(2);
+});
+
+for (const [lang, today, send] of [
+  ['ja', '今日のカード', 'カードを送る'],
+  ['zh', '今日卡片', '发送问候卡'],
+  ['es', 'Tarjeta de hoy', 'Enviar una tarjeta'],
+  ['vi', 'Thiệp hôm nay', 'Gửi thiệp chào'],
+] as const) {
+  test(`${lang} home and card page use ${lang} copy and render the card`, async ({ page }) => {
+    const errors = collectErrors(page);
+    await page.goto(`/${lang}/`);
+    await expect(page.locator('html')).toHaveAttribute('lang', lang);
+    await expect(page.getByRole('heading', { name: today })).toBeVisible();
+    await expect(page.getByText(send).first()).toBeVisible();
+    await expect(page.locator('#cat-title + ul li')).toHaveCount(19);
+    await page.goto(`/${lang}/card/family-001/`);
+    await expect.poll(() => canvasHasContent(page, 'canvas')).toBeGreaterThan(20);
+    expect(errors).toEqual([]);
+  });
+}
+
+test('switching language keeps the same page', async ({ page }) => {
+  await page.goto('/ja/card/love-001/');
+  await page.selectOption('#lang-select', 'vi');
+  await expect(page).toHaveURL(/\/vi\/card\/love-001\/$/);
+  await expect(page.locator('html')).toHaveAttribute('lang', 'vi');
+});
+
+test('language menu offers all 6 languages', async ({ page }) => {
+  await page.goto('/ko/');
+  const opts = page.locator('header select option');
+  await expect(opts).toHaveCount(6);
+  await expect(opts).toHaveText(['한국어', 'English', '日本語', '中文', 'Español', 'Tiếng Việt']);
 });
 
 test('category page lists 30 good-morning cards that render', async ({ page }) => {

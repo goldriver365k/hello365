@@ -1,9 +1,10 @@
 // Email delivery via Resend (https://resend.com/docs/api-reference/emails/send-email).
 import { env, escapeHtml, SITE_URL } from './env.ts';
+import { DELIVERY, type DLang } from './i18n.ts';
 
 export interface CardEmail {
   to: string;
-  lang: 'ko' | 'en';
+  lang: DLang;
   title: string;
   body: string;
   imageUrl: string;
@@ -13,15 +14,8 @@ export interface CardEmail {
   idempotencyKey: string;
 }
 
-const T = {
-  ko: { subject: (s?: string | null) => (s ? `${s}님이 보낸 오늘의 인사카드 💌` : '오늘의 인사카드가 도착했어요 💌'), from: (s: string) => `- ${s} 드림 -`,
-        share: '이 카드 다른 사람에게 보내기', visit: 'HelloCard365 방문하기', manage: '수신 시간 변경 · 수신 중지', footer: '이 메일은 수신에 동의하신 분께만 발송됩니다.' },
-  en: { subject: (s?: string | null) => (s ? `A greeting card from ${s} 💌` : "Today's greeting card is here 💌"), from: (s: string) => `— From ${s}`,
-        share: 'Send this card to someone', visit: 'Visit HelloCard365', manage: 'Change time · Unsubscribe', footer: 'You receive this email because you agreed to receive greeting cards.' },
-};
-
 export function renderEmail(m: CardEmail) {
-  const t = T[m.lang];
+  const t = DELIVERY[m.lang];
   const btn = (href: string, label: string, bg: string) =>
     `<a href="${escapeHtml(href)}" style="display:inline-block;margin:6px;padding:14px 22px;border-radius:12px;background:${bg};color:#fff;font-size:18px;font-weight:700;text-decoration:none">${escapeHtml(label)}</a>`;
   const html = `<!doctype html><html lang="${m.lang}"><body style="margin:0;background:#FFFCF5;font-family:'Noto Sans KR',Arial,sans-serif;color:#333">

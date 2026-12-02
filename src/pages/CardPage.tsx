@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { LOCALES } from '../lib/locales';
 import { Link, useLocation, useNavigate, useParams } from 'react-router-dom';
 import { useI18n } from '../i18n/I18nProvider';
 import { cardById, cardsInCategory } from '../data/cards';
@@ -34,7 +35,7 @@ export function CardPage() {
 
   useHead({
     title: card ? `${card.text[lang].title} — ${cat?.name[lang] ?? ''}` : t.card.notFound,
-    description: card ? `${card.text[lang].body} ${lang === 'ko' ? '무료 인사카드를 카카오톡으로 보내 보세요.' : 'Send this free greeting card in one tap.'}` : undefined,
+    description: card ? `${card.text[lang].body} ${LOCALES[lang].cardSuffix}` : undefined,
     lang, path: `/${lang}/card/${id}/`,
   });
   useEffect(() => { if (card) recordCardEvent(card.id, 'views'); }, [card]);

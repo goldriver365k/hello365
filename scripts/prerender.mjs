@@ -10,21 +10,24 @@ const dist = new URL('../dist/', import.meta.url).pathname;
 const template = readFileSync(`${dist}index.html`, 'utf8');
 const cards = JSON.parse(readFileSync(new URL('../src/data/cards.json', import.meta.url), 'utf8'));
 const categories = JSON.parse(readFileSync(new URL('../src/data/categories.json', import.meta.url), 'utf8'));
-const LANGS = ['ko', 'en'];
+const locales = JSON.parse(readFileSync(new URL('../src/data/locales.json', import.meta.url), 'utf8'));
+const LANGS = Object.keys(locales);
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
 const STATIC = {
-  '': {
-    ko: ['HelloCard365 매일인사365 · 무료 인사카드와 아침 인사 이미지', '무료 인사카드와 좋은 아침 인사 이미지를 회원가입 없이 카카오톡으로 보내세요. 무료 회원가입 후 매일 아침 인사카드를 자동으로 받고 보낼 수 있어요.'],
-    en: ['HelloCard365 — Free Greeting Cards & Good Morning Images', 'Free greeting cards and good morning images — no sign-up needed. Share on WhatsApp, Facebook and more, or get free automatic daily greetings.'],
-  },
-  'cards/': {
-    ko: ['전체 인사카드 · 무료 인사카드 보내기', '아침 인사, 건강, 행복, 감사, 행운, 저녁 인사, 생일 축하 등 무료 인사카드 전체 모음.'],
-    en: ['All Greeting Cards — Free Greeting Cards', 'Browse all free greeting cards: good morning, health, happiness, thank you, good luck, good night and birthday.'],
-  },
-  'about/': { ko: ['서비스 소개', 'HelloCard365(매일인사365)는 누구나 무료로 이용하는 글로벌 인사카드 서비스입니다. 매일 아침 인사를 무료로 보내고 받아보세요.'], en: ['About HelloCard365', 'HelloCard365 is a global greeting card service for sending warm wishes every day.'] },
-  'guide/': { ko: ['이용안내', 'HelloCard365 인사카드 보내는 방법과 홈 화면 추가 방법 안내.'], en: ['How it works', 'How to send a HelloCard365 greeting card and add it to your home screen.'] },
+  '': Object.fromEntries(LANGS.map((l) => [l, locales[l].home])),
+  'cards/': Object.fromEntries(LANGS.map((l) => [l, locales[l].cards])),
+  'about/': { ko: ['서비스 소개', 'HelloCard365(매일인사365)는 누구나 무료로 이용하는 글로벌 인사카드 서비스입니다. 매일 아침 인사를 무료로 보내고 받아보세요.'], en: ['About HelloCard365', 'HelloCard365 is a global greeting card service for sending warm wishes every day.'],
+    ja: ['HelloCard365 について', 'HelloCard365 は、家族や友だちに毎日温かいあいさつを届ける、世界向けの無料あいさつカードサービスです。'],
+    zh: ['关于 HelloCard365', 'HelloCard365 是面向全球的免费问候卡服务，每天为家人和朋友送上温暖问候。'],
+    es: ['Acerca de HelloCard365', 'HelloCard365 es un servicio global y gratuito de tarjetas de saludo para enviar buenos deseos cada día.'],
+    vi: ['Giới thiệu HelloCard365', 'HelloCard365 là dịch vụ thiệp chào miễn phí toàn cầu để gửi lời chúc ấm áp mỗi ngày.'] },
+  'guide/': { ko: ['이용안내', 'HelloCard365 인사카드 보내는 방법과 홈 화면 추가 방법 안내.'], en: ['How it works', 'How to send a HelloCard365 greeting card and add it to your home screen.'],
+    ja: ['使い方', 'HelloCard365 のカードの送り方と、ホーム画面への追加方法。'],
+    zh: ['使用说明', 'HelloCard365 问候卡的发送方法和添加到主屏幕的方法。'],
+    es: ['Cómo funciona', 'Cómo enviar una tarjeta de HelloCard365 y añadirla a la pantalla de inicio.'],
+    vi: ['Hướng dẫn', 'Cách gửi thiệp HelloCard365 và thêm vào màn hình chính.'] },
   'privacy/': { ko: ['개인정보처리방침', 'HelloCard365 개인정보처리방침'], en: ['Privacy Policy', 'HelloCard365 Privacy Policy'] },
   'terms/': { ko: ['서비스 이용약관', 'HelloCard365 서비스 이용약관'], en: ['Terms of Service', 'HelloCard365 Terms of Service'] },
   'copyright/': { ko: ['저작권 안내', 'HelloCard365 인사카드 이미지 저작권 안내'], en: ['Copyright', 'Copyright information for HelloCard365 greeting cards'] },
@@ -45,7 +48,7 @@ function page({ lang, rest, title, description, body, jsonLd }) {
     ...LANGS.map((l) => `<link rel="alternate" hreflang="${l}" href="${SITE}/${l}/${rest}" />`),
     `<link rel="alternate" hreflang="x-default" href="${SITE}/en/${rest}" />`,
     `<meta property="og:url" content="${url}" />`,
-    `<meta property="og:locale" content="${lang === 'ko' ? 'ko_KR' : 'en_US'}" />`,
+    `<meta property="og:locale" content="${locales[lang].ogLocale}" />`,
     `<meta property="og:description" content="${esc(description)}" />`,
     jsonLd ? `<script type="application/ld+json">${JSON.stringify(jsonLd).replace(/</g, '\\u003c')}</script>` : '',
   ].join('\n    ');
@@ -66,7 +69,7 @@ const urls = [];
 for (const lang of LANGS) {
   const orgLd = { '@context': 'https://schema.org', '@type': 'WebSite', name: 'HelloCard365', alternateName: '매일인사365', url: `${SITE}/${lang}/`, inLanguage: lang };
   for (const [rest, meta] of Object.entries(STATIC)) {
-    const [title, description] = meta[lang];
+    const [title, description] = meta[lang] ?? meta.en; // legal pages: English until translated
     let body = catNav(lang);
     if (rest === '') body += cardList(lang, cards.filter((c) => c.featured));
     if (rest === 'cards/') body += cardList(lang, cards);
@@ -85,7 +88,7 @@ for (const lang of LANGS) {
     const t = c.text[lang];
     urls.push(page({
       lang, rest: `card/${c.id}/`, title: `${t.title} — ${cat.name[lang]}`,
-      description: `${t.body} ${lang === 'ko' ? '무료 인사카드를 카카오톡으로 보내 보세요.' : 'Send this free greeting card in one tap.'}`,
+      description: `${t.body} ${locales[lang].cardSuffix}`,
       body: `<p><a href="/${lang}/${cat.id}/">${esc(cat.name[lang])}</a></p>`,
       jsonLd: { '@context': 'https://schema.org', '@type': 'CreativeWork', name: t.title, text: t.body, inLanguage: lang, isAccessibleForFree: true },
     }));
@@ -103,7 +106,7 @@ const today = new Date().toISOString().slice(0, 10);
 writeFileSync(`${dist}sitemap.xml`, `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 ${urls.map((u) => {
-  const rest = u.replace(`${SITE}/`, '').replace(/^(ko|en)\//, '');
+  const rest = u.replace(`${SITE}/`, '').replace(new RegExp(`^(${LANGS.join('|')})/`), '');
   return `  <url><loc>${u}</loc><lastmod>${today}</lastmod>${LANGS.map((l) => `<xhtml:link rel="alternate" hreflang="${l}" href="${SITE}/${l}/${rest}"/>`).join('')}</url>`;
 }).join('\n')}
 </urlset>

@@ -8,6 +8,7 @@
  */
 import type { CardEdits, GreetingCard, Lang } from './types';
 import { composeCardFile } from './compose';
+import { LOCALES } from './locales';
 import { track } from './analytics';
 import { recordCardEvent } from './settings';
 
@@ -16,6 +17,10 @@ export type ShareChannel = 'kakao' | 'whatsapp' | 'facebook' | 'messenger' | 'te
 export const CHANNEL_ORDER: Record<Lang, ShareChannel[]> = {
   ko: ['kakao', 'device', 'sms', 'save', 'whatsapp', 'facebook', 'messenger', 'telegram', 'email', 'copy'],
   en: ['whatsapp', 'device', 'facebook', 'messenger', 'telegram', 'sms', 'email', 'save', 'copy', 'kakao'],
+  ja: ['device', 'save', 'sms', 'email', 'facebook', 'messenger', 'whatsapp', 'telegram', 'copy', 'kakao'],
+  zh: ['device', 'save', 'copy', 'whatsapp', 'telegram', 'facebook', 'messenger', 'email', 'sms', 'kakao'],
+  es: ['whatsapp', 'device', 'facebook', 'messenger', 'telegram', 'sms', 'email', 'save', 'copy', 'kakao'],
+  vi: ['device', 'messenger', 'facebook', 'save', 'whatsapp', 'telegram', 'sms', 'email', 'copy', 'kakao'],
 };
 
 const EDIT_KEYS: (keyof CardEdits)[] = ['title', 'body', 'from', 'to'];
@@ -153,7 +158,7 @@ export async function shareCard(
               imageHeight: 1080,
               link: { mobileWebUrl: link, webUrl: link },
             },
-            buttons: [{ title: lang === 'ko' ? '인사카드 보기' : 'View card', link: { mobileWebUrl: link, webUrl: link } }],
+            buttons: [{ title: LOCALES[lang].kakaoButton, link: { mobileWebUrl: link, webUrl: link } }],
           });
           return { kind: 'shared' };
         }

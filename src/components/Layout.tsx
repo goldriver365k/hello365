@@ -6,6 +6,7 @@ import { useI18n, LANG_KEY } from '../i18n/I18nProvider';
 import { useAuth } from '../lib/auth';
 import { safeStorage } from '../lib/storage';
 import { LANGS } from '../lib/types';
+import { LOCALES } from '../lib/locales';
 import { analyticsAvailable, analyticsConsent, initAnalytics, setAnalyticsConsent, track, trackPage } from '../lib/analytics';
 import { adConsent, adsConfigured, setAdConsent } from '../lib/ads';
 import { useMotionPref } from '../lib/motionPref';
@@ -15,7 +16,6 @@ import { UpdatePrompt } from './UpdatePrompt';
 
 const CONTACT = 'goldriver365@gmail.com';
 const DIGISTEP = 'https://digistep365.com/?utm_source=hellocard365&utm_medium=referral&utm_campaign=crosspromo';
-const LANG_LABEL = { ko: '한국어', en: 'English' } as const;
 
 function MenuItem({ to, icon: Icon, label, onClick }: { to?: string; icon: LucideIcon; label: string; onClick?: () => void }) {
   const cls = 'flex min-h-[56px] w-full items-center gap-3 rounded-2xl bg-cream px-4 text-lg font-semibold transition-colors hover:bg-sun-light';
@@ -35,17 +35,17 @@ function Header() {
   function switchLang(next: string) {
     safeStorage.set(LANG_KEY, next);
     track('language_change', { lang: next });
-    nav(loc.pathname.replace(/^\/(ko|en)(?=\/|$)/, `/${next}`) + loc.search);
+    nav(loc.pathname.replace(new RegExp(`^/(${LANGS.join('|')})(?=/|$)`), `/${next}`) + loc.search);
   }
 
   return (
     <header className="sticky top-0 z-40 border-b border-sun-light/80 bg-cream/90 backdrop-blur-md">
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-2 px-3 py-2 min-[400px]:px-4">
         <Link to={path()} aria-label="HelloCard365 home" className="flex min-h-touch items-center"><Logo compact /></Link>
-        <nav aria-label="main" className="hidden items-center gap-1 xl:flex">
+        <nav aria-label="main" className={`hidden items-center gap-1 ${LONG_NAV.includes(lang) ? 'min-[1400px]:flex' : 'xl:flex'}`}>
           {([['', t.nav.home, Home], ['cards/', t.nav.all, LayoutGrid], ['favorites/', t.nav.favorites, Heart], ['guide/', t.nav.guide, BookOpen]] as const).map(([to, l, Icon]) => (
             <NavLink key={to} to={path(to)} end={to === ''}
-              className={({ isActive }) => `flex min-h-touch items-center gap-2 rounded-full px-4 text-lg font-semibold transition-colors ${isActive ? 'bg-sun-light text-[#6E430A]' : 'hover:bg-white'}`}>
+              className={({ isActive }) => `flex min-h-touch items-center gap-1.5 whitespace-nowrap rounded-full px-3 text-lg font-semibold transition-colors ${isActive ? 'bg-sun-light text-[#6E430A]' : 'hover:bg-white'}`}>
               <Icon size={20} aria-hidden="true" />{l}
             </NavLink>
           ))}
@@ -54,7 +54,7 @@ function Header() {
           <label className="sr-only" htmlFor="lang-select">{t.nav.language}</label>
           <select id="lang-select" value={lang} onChange={(e) => switchLang(e.target.value)}
             className="min-h-touch w-[88px] cursor-pointer rounded-xl border-2 border-sun-light bg-white px-1 text-lg min-[400px]:w-auto min-[400px]:px-2">
-            {LANGS.map((l) => <option key={l} value={l}>{LANG_LABEL[l]}</option>)}
+            {LANGS.map((l) => <option key={l} value={l}>{LOCALES[l].label}</option>)}
           </select>
           <Link to={path(userId ? 'my/' : 'login/')} className="hidden min-h-touch items-center gap-2 rounded-xl bg-white px-3 text-lg font-semibold shadow-sm sm:flex">
             {userId ? <User size={20} aria-hidden="true" /> : <LogIn size={20} aria-hidden="true" />}{userId ? t.nav.my : t.nav.login}
@@ -122,6 +122,9 @@ function BottomNav() {
     </nav>
   );
 }
+
+/** Languages whose menu labels are too long for the inline nav at 1280px. */
+const LONG_NAV: string[] = ['es', 'vi'];
 
 export function MotionToggle({ className = '' }: { className?: string }) {
   const { t } = useI18n();

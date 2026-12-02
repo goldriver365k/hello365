@@ -10,6 +10,7 @@ import { adminClient, env, json, SITE_URL, SUPABASE_URL } from '../_shared/env.t
 import { computeNextRun, deliveryKey, zonedParts, type ScheduleRule } from '../_shared/schedule.ts';
 import { hashString, selectCard, type SelectableCard } from '../_shared/cardSelection.ts';
 import { sendEmail } from '../_shared/email.ts';
+import { DELIVERY, toDLang } from '../_shared/i18n.ts';
 import { sendTelegramCard } from '../_shared/telegram.ts';
 import { sendPush } from '../_shared/push.ts';
 
@@ -165,18 +166,18 @@ async function processQueue(now: Date) {
     const attempts = item.attempts + 1;
     try {
       const { data: sched } = await db.from('sending_schedules').select('kind, sender_name').eq('id', item.schedule_id).maybeSingle();
-      const lang = item.language === 'ko' ? 'ko' : 'en';
-      const t = catalog!.text.get(`${item.card_id}:${item.language}`) ?? { title: 'HelloCard365', body: '' };
-      const imageUrl = `${SUPABASE_URL}/storage/v1/object/public/card-composites/${item.language}/${item.card_id}.png`;
-      const cardUrl = `${SITE_URL}/${item.language}/card/${item.card_id}/?utm_source=${item.channel}&utm_medium=scheduled`;
+      const lang = toDLang(item.language);
+      const t = catalog!.text.get(`${item.card_id}:${lang}`) ?? { title: 'HelloCard365', body: '' };
+      const imageUrl = `${SUPABASE_URL}/storage/v1/object/public/card-composites/${lang}/${item.card_id}.png`;
+      const cardUrl = `${SITE_URL}/${lang}/card/${item.card_id}/?utm_source=${item.channel}&utm_medium=scheduled`;
       const sender = sched?.kind === 'recipient' ? sched.sender_name : null;
-      let manageUrl = `${SITE_URL}/${item.language}/my/?tab=receive`;
+      let manageUrl = `${SITE_URL}/${lang}/my/?tab=receive`;
       let recipient: { email: string | null; consent_status: string; consent_token: string; channel_address: Record<string, unknown> } | null = null;
       if (item.recipient_id) {
         const { data: r } = await db.from('recipients').select('email, consent_status, consent_token, channel_address').eq('id', item.recipient_id).single();
         if (r?.consent_status !== 'granted') throw Object.assign(new Error('consent revoked before send'), { final: true });
         recipient = r;
-        manageUrl = `${SITE_URL}/${item.language}/consent/${r.consent_token}/`;
+        manageUrl = `${SITE_URL}/${lang}/consent/${r.consent_token}/`;
       }
       const userChannel = async (ch: string) =>
         (await db.from('delivery_channels').select('id, address').eq('user_id', item.user_id).eq('channel', ch).eq('verified', true)).data ?? [];
@@ -189,10 +190,10 @@ async function processQueue(now: Date) {
       } else if (item.channel === 'telegram') {
         const chatId = recipient ? recipient.channel_address?.telegram_chat_id : (await userChannel('telegram'))[0]?.address?.chat_id;
         if (!chatId) throw Object.assign(new Error('telegram not connected'), { final: true });
-        const caption = `${t.title}\n${t.body}${sender ? `\n${lang === 'ko' ? `- ${sender} 드림 -` : `— From ${sender}`}` : ''}\n\nHelloCard365`;
+        const caption = `${t.title}\n${t.body}${sender ? `\n${DELIVERY[lang].from(sender)}` : ''}\n\nHelloCard365`;
         res = await sendTelegramCard({ chatId: chatId as string, imageUrl, caption, buttons: [
-          { text: lang === 'ko' ? '다른 인사카드 보기 · 보내기' : 'More cards · Send to someone', url: cardUrl },
-          { text: lang === 'ko' ? '수신 설정 · 중지' : 'Settings · Unsubscribe', url: manageUrl },
+          { text: DELIVERY[lang].tgMore, url: cardUrl },
+          { text: DELIVERY[lang].tgSettings, url: manageUrl },
         ] });
       } else if (item.channel === 'push' && !recipient) {
         const subs = await userChannel('push');

@@ -2,16 +2,19 @@ import { useI18n } from '../i18n/I18nProvider';
 import { useHead } from '../lib/head';
 import type { Lang } from '../lib/types';
 import { NotFoundPage } from './NotFoundPage';
+import { DOCS_EXTRA, DRAFT_NOTE_EXTRA, LEGAL_FALLBACK_NOTE } from './infoDocsI18n';
 
 const CONTACT = 'goldriver365@gmail.com';
 type Doc = { title: string; description: string; sections: [string, string[]][]; draft?: boolean };
 
 const DRAFT_NOTE: Record<Lang, string> = {
+  ...DRAFT_NOTE_EXTRA,
   ko: '※ 본 문서는 서비스 출시 전 초안입니다. 결제·자동 발송 기능 운영 전 법률 검토 후 확정됩니다.',
   en: '※ This is a pre-launch draft. It will be finalized after legal review before paid and automated features go live.',
 };
 
-export const DOCS: Record<string, Record<Lang, Doc>> = {
+// ko/en for every page; ja/zh/es/vi for about & guide. Missing languages fall back to English with a notice.
+export const DOCS: Record<string, Partial<Record<Lang, Doc>>> = {
   about: {
     ko: { title: '서비스 소개', description: 'HelloCard365(매일인사365)는 가족·친구에게 매일 따뜻한 인사를 전하는 글로벌 인사카드 서비스입니다.', sections: [
       ['HelloCard365는', ['매일 전하는 작은 인사, 커지는 행복. HelloCard365(매일인사365)는 누구나 쉽게 아름다운 인사카드를 골라 카카오톡, WhatsApp, 문자 등으로 보낼 수 있는 서비스입니다.', '큰 글씨와 단순한 화면으로 어르신들도 쉽게 이용할 수 있도록 만들었습니다.']],
@@ -87,28 +90,33 @@ export const DOCS: Record<string, Record<Lang, Doc>> = {
     ko: { title: '저작권 안내', description: 'HelloCard365 인사카드 이미지 저작권 안내', sections: [
       ['인사카드 이미지', ['HelloCard365의 인사카드 배경은 자체 제작 이미지, 상업적 이용이 허용된 이미지 및 적법하게 이용할 수 있는 AI 생성 이미지만 사용합니다.', '현재 표시되는 일부 카드는 코드로 생성한 임시 디자인이며 정식 이미지로 교체될 예정입니다.']],
       ['개인적인 이용', ['인사카드는 가족·친구에게 보내는 개인적·비상업적 목적으로 자유롭게 공유할 수 있습니다. 카드 이미지를 판매하거나 상업적으로 재배포할 수 없습니다.']],
-      ['글꼴', ['Noto Sans KR, Noto Serif KR, Gowun Dodum, Nanum Pen Script, Jua 등 SIL Open Font License 글꼴을 사용합니다.']],
+      ['글꼴', ['Noto Sans KR·JP·SC, Noto Serif KR·JP·SC, Noto Sans, Noto Serif, Gowun Dodum, Nanum Pen Script, Jua 등 SIL Open Font License 글꼴을 사용합니다.']],
       ['이모티콘·아이콘', ['이모티콘: Microsoft Fluent Emoji (MIT 라이선스). 아이콘: Lucide (ISC), Simple Icons (CC0). 카카오톡·WhatsApp·Facebook·Messenger·Telegram 로고는 각 회사의 상표이며, 해당 서비스로 공유하는 버튼을 표시하는 데에만 사용합니다.']],
       ['권리 침해 신고', [`저작권 관련 문의: ${CONTACT}`]],
     ] },
     en: { title: 'Copyright', description: 'Copyright information for HelloCard365 greeting cards', sections: [
       ['Card images', ['HelloCard365 uses only original artwork, commercially licensed images and lawfully usable AI-generated images.', 'Some cards currently show temporary code-generated designs that will be replaced with final artwork.']],
       ['Personal use', ['You may freely share cards for personal, non-commercial purposes. Selling or commercially redistributing card images is not permitted.']],
-      ['Fonts', ['Fonts are licensed under the SIL Open Font License (Noto Sans KR, Noto Serif KR, Gowun Dodum, Nanum Pen Script, Jua).']],
+      ['Fonts', ['Fonts are licensed under the SIL Open Font License (Noto Sans KR/JP/SC, Noto Serif KR/JP/SC, Noto Sans, Noto Serif, Gowun Dodum, Nanum Pen Script, Jua).']],
       ['Emoji & icons', ['Emoji: Microsoft Fluent Emoji (MIT). Icons: Lucide (ISC), Simple Icons (CC0). KakaoTalk, WhatsApp, Facebook, Messenger and Telegram logos are trademarks of their owners, used only to label share buttons.']],
       ['Reports', [CONTACT]],
     ] },
   },
 };
 
+Object.assign(DOCS.about, DOCS_EXTRA.about);
+Object.assign(DOCS.guide, DOCS_EXTRA.guide);
+
 export function InfoPage({ doc }: { doc: keyof typeof DOCS }) {
   const { lang } = useI18n();
-  const d = DOCS[doc]?.[lang];
+  const own = DOCS[doc]?.[lang];
+  const d = own ?? DOCS[doc]?.en;
   useHead({ title: d?.title ?? '404', description: d?.description, lang, path: `/${lang}/${doc}/` });
   if (!d) return <NotFoundPage />;
   return (
     <article className="mx-auto max-w-3xl space-y-6">
       <h1 className="text-[30px] font-extrabold">{d.title}</h1>
+      {!own && lang !== 'en' && lang !== 'ko' && <p className="rounded-2xl border-2 border-sun-light bg-white p-4 text-lg">{LEGAL_FALLBACK_NOTE[lang]}</p>}
       {d.draft && <p className="rounded-2xl border-2 border-sun bg-white p-4 text-lg">{DRAFT_NOTE[lang]}</p>}
       {d.sections.map(([h, ps]) => (
         <section key={h} className="space-y-2">

@@ -4,6 +4,7 @@
  * so the same background works for every language.
  */
 import { drawArt } from './cardArt';
+import { LOCALES } from './locales';
 import type { CardEdits, FontKey, GreetingCard, Lang } from './types';
 import { cardById } from '../data/cards';
 
@@ -23,6 +24,26 @@ export const FONTS: Record<FontKey, { family: string; weight: number; scale: num
   jua: { family: '"Jua", sans-serif', weight: 400, scale: 1.05, label: 'Jua' },
 };
 
+type FontSpec = { family: string; weight: number; scale: number; label: string };
+/** Korean display fonts have no Japanese/Chinese/Vietnamese glyphs — use Noto families for those languages. */
+const LANG_FONTS: Partial<Record<Lang, { sans: string; serif: string }>> = {
+  ja: { sans: '"Noto Sans JP", sans-serif', serif: '"Noto Serif JP", serif' },
+  zh: { sans: '"Noto Sans SC", sans-serif', serif: '"Noto Serif SC", serif' },
+  vi: { sans: '"Noto Sans", sans-serif', serif: '"Noto Serif", serif' },
+  es: { sans: '"Noto Sans", sans-serif', serif: '"Noto Serif", serif' },
+};
+/** Font choices shown in the editor: languages without Korean display fonts get sans + serif only. */
+export function fontChoices(lang: Lang): FontKey[] {
+  return LANG_FONTS[lang] ? ['noto-sans', 'noto-serif'] : (Object.keys(FONTS) as FontKey[]);
+}
+export function fontFor(font: FontKey, lang: Lang): FontSpec {
+  const base = FONTS[font] ?? FONTS['noto-sans'];
+  const alt = LANG_FONTS[lang];
+  if (!alt) return base;
+  const serif = font === 'noto-serif' || font === 'gowun';
+  return { family: serif ? alt.serif : alt.sans, weight: font === 'nanum-pen' ? 500 : 700, scale: 1, label: base.label };
+}
+
 const imageCache = new Map<string, Promise<HTMLImageElement>>();
 function loadImage(src: string) {
   if (!imageCache.has(src)) {
@@ -40,9 +61,9 @@ function loadImage(src: string) {
   return imageCache.get(src)!;
 }
 
-export async function ensureFont(font: FontKey, sample: string) {
+export async function ensureFont(font: FontKey, sample: string, lang: Lang = 'ko') {
   if (typeof document === 'undefined' || !document.fonts) return;
-  const f = FONTS[font];
+  const f = fontFor(font, lang);
   try {
     await document.fonts.load(`${f.weight} 60px ${f.family}`, sample);
   } catch {
@@ -51,6 +72,7 @@ export async function ensureFont(font: FontKey, sample: string) {
 }
 
 /** Wrap text to lines that fit maxWidth. Splits on spaces, then by character for long words (CJK). */
+const NO_LINE_START = '。、，．！？：；」』）】〉》…ー〜,.!?:;)';
 export function wrapText(measure: (s: string) => number, text: string, maxWidth: number): string[] {
   const lines: string[] = [];
   for (const para of text.split('\n')) {
@@ -68,7 +90,8 @@ export function wrapText(measure: (s: string) => number, text: string, maxWidth:
       } else {
         line = '';
         for (const ch of word) {
-          if (measure(line + ch) > maxWidth && line) {
+          // CJK: never start a line with closing punctuation (。、！ etc.)
+          if (measure(line + ch) > maxWidth && line && !NO_LINE_START.includes(ch)) {
             lines.push(line);
             line = ch;
           } else line += ch;
@@ -107,11 +130,11 @@ export function resolveText(card: GreetingCard, lang: Lang, edits: CardEdits = {
 
 export function signature(lang: Lang, from?: string) {
   if (!from?.trim()) return '';
-  return lang === 'ko' ? `- ${from.trim()} 드림 -` : `— From ${from.trim()}`;
+  return LOCALES[lang].from.replace('{name}', from.trim());
 }
 export function salutation(lang: Lang, to?: string) {
   if (!to?.trim()) return '';
-  return lang === 'ko' ? `${to.trim()}께` : `Dear ${to.trim()},`;
+  return LOCALES[lang].to.replace('{name}', to.trim());
 }
 
 interface TextBlock {
@@ -127,11 +150,11 @@ const PAD_X = 60, PAD_Y = 46;
 /** Measures the greeting text block (salutation, title, message, signature) on the 1080 canvas. */
 async function measureText(card: GreetingCard, lang: Lang, edits: CardEdits): Promise<{ block: TextBlock; cy: number }> {
   const layout = { ...card.layout, ...stripUndef(edits) };
-  const font = FONTS[layout.font as FontKey] ?? FONTS['noto-sans'];
+  const font = fontFor(layout.font as FontKey, lang);
   const { title, body } = resolveText(card, lang, edits);
   const sal = salutation(lang, edits.to);
   const sig = signature(lang, edits.from);
-  await ensureFont(layout.font as FontKey, `${title}${body}${sal}${sig}`);
+  await ensureFont(layout.font as FontKey, `${title}${body}${sal}${sig}`, lang);
 
   const m = document.createElement('canvas').getContext('2d')!;
   const fam = (px: number, w = font.weight) => `${w} ${px}px ${font.family}`;

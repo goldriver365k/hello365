@@ -1,4 +1,5 @@
 import { useState, type FormEvent } from 'react';
+import { LOCALES } from '../lib/locales';
 import { Navigate } from 'react-router-dom';
 import { useI18n } from '../i18n/I18nProvider';
 import { useAuth } from '../lib/auth';
@@ -16,7 +17,7 @@ export function LoginPage() {
   const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || 'UTC';
   // Country/time zone are auto-detected from the browser and can be edited.
   const region = (navigator.languages ?? [navigator.language]).map((l) => l.split('-')[1]).find((r) => r && r.length === 2)?.toUpperCase();
-  const [values, setValues] = useState({ name: '', email: '', country: region ?? (lang === 'ko' ? 'KR' : ''), timezone: tz, terms: false, privacy: false, marketing: false });
+  const [values, setValues] = useState({ name: '', email: '', country: region ?? LOCALES[lang].region, timezone: tz, terms: false, privacy: false, marketing: false });
   const [state, setState] = useState<'idle' | 'sending' | 'sent' | 'error'>('idle');
   const [err, setErr] = useState('');
   useHead({ title: t.auth.title, lang, path: `/${lang}/login/`, noindex: true });
