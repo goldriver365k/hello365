@@ -19,6 +19,13 @@ test('sitemap and robots', async ({ request }) => {
   expect(robots).toContain('Sitemap: https://hellocard365.com/sitemap.xml');
 });
 
+test('favicon.ico is a real icon, not the app page', async ({ request }) => {
+  const r = await request.get('/favicon.ico');
+  expect(r.status()).toBe(200);
+  expect(r.headers()['content-type']).not.toContain('text/html');
+  expect((await r.body()).subarray(0, 4)).toEqual(Buffer.from([0, 0, 1, 0]));
+});
+
 test('PWA manifest and service worker', async ({ page, request }) => {
   const m = await (await request.get('/manifest.webmanifest')).json();
   expect(m.name).toBe('HelloCard365');

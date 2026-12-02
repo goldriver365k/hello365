@@ -17,7 +17,7 @@ async function shot(html, w, h, out) {
 const icon = (pad, bg = '#FFFCF5') => (s) =>
   `<div style="width:${s}px;height:${s}px;background:${bg};display:flex;align-items:center;justify-content:center"><div style="width:${s - pad * 2}px;height:${s - pad * 2}px">${mark.replace('<svg ', '<svg width="100%" height="100%" ')}</div></div>`;
 
-for (const [s, name] of [[192, 'icons/icon-192.png'], [512, 'icons/icon-512.png'], [180, 'icons/apple-touch-icon.png'], [32, 'icons/favicon-32.png']]) {
+for (const [s, name] of [[192, 'icons/icon-192.png'], [512, 'icons/icon-512.png'], [180, 'icons/apple-touch-icon.png'], [32, 'icons/favicon-32.png'], [48, 'icons/favicon-48.png'], [96, 'icons/favicon-96x96.png']]) {
   await shot(icon(Math.round(s * 0.08))(s), s, s, name);
 }
 await shot(icon(Math.round(512 * 0.2), '#FFF2D6')(512), 512, 512, 'icons/icon-maskable-512.png');

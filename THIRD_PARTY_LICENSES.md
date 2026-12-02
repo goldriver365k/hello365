@@ -1,6 +1,6 @@
 # THIRD_PARTY_LICENSES — HelloCard365
 
-Checked 2026-12-01. "Ships" = included in the website delivered to visitors. Commercial use is allowed for everything listed under "used".
+Checked 2026-12-01 (updated 2026-12-03). "Ships" = included in the website delivered to visitors. Commercial use is allowed for everything listed under "used".
 Only selected files are bundled (no full asset libraries).
 
 ## Runtime libraries (ship)
@@ -20,6 +20,7 @@ Only selected files are bundled (no full asset libraries).
 | Microsoft Fluent Emoji — https://github.com/microsoft/fluentui-emoji | commit 1ffb34c (2026-08-24) | MIT | 26 selected **3D** emoji, resized to 160px WebP (144 KB total): sunrise, sun, sun-face, herb, smile, folded-hands, clover, heart, handshake, megaphone, hug, cake, confetti, moon, night, calendar, leaf, party, love-letter, dove, sparkles, bouquet, blossom, star, gift, coffee | `public/emoji/` (license: `public/emoji/LICENSE-fluentui-emoji.txt`) |
 | Simple Icons — https://github.com/simple-icons/simple-icons | 16.39.0 | CC0-1.0 (icon data) | SVG paths for KakaoTalk, WhatsApp, Facebook, Messenger, Telegram only | `src/components/BrandIcons.tsx` |
 | Canva AI image generation (in the owner's Canva account) | generated 2026-12-02 | Canva Content License & AI Product Terms (commercial use permitted for generated outputs; owner to keep account terms) | Final card backgrounds (text-free, 1080px + 540px WebP). Each card's `license.source/note` in `src/data/cards.json` records it. All 139 cards, from 43 text-free theme backgrounds (shared across cards of the same category) | `public/cards/` |
+| Pretendard Variable — https://github.com/orioncactus/pretendard (npm `pretendard`) | 1.3.9 | SIL OFL 1.1 | Site UI text for Korean and English (dynamic subsets: 92 woff2 files, a page downloads only the pieces it uses; cached on first use, not pre-downloaded). Not used for card images or for ja/zh/es/vi, whose letters it does not fully cover | bundled from `node_modules/pretendard/dist/web/variable/` (license in the CSS header and `node_modules/pretendard/LICENSE`) |
 | Google Fonts: Noto Sans KR, Noto Serif KR, Gowun Dodum, Nanum Pen Script, Jua; Noto Sans JP / Noto Serif JP (ja), Noto Sans SC / Noto Serif SC (zh), Noto Sans / Noto Serif (es, vi) | — | SIL OFL 1.1 | Site and card text (language fonts load only on that language's pages) | loaded from fonts.googleapis.com |
 
 **Trademarks:** KakaoTalk, WhatsApp, Facebook, Messenger and Telegram logos are trademarks of their owners. CC0 covers the SVG drawings, not the trademarks. We use each logo only to point to that service's official share function, unmodified, in the official color (Kakao share button guide: #FEE500 background with a black symbol; Meta brand resources for WhatsApp/Facebook/Messenger; Telegram #26A5E4), with the service name written under it. We do not imply endorsement. Email, SMS and the other generic actions use Lucide icons, not brand logos.
@@ -42,6 +43,9 @@ Only selected files are bundled (no full asset libraries).
 | lottie-web / Noto Emoji Animation | MIT / Noto Animated Emoji: CC BY 4.0 | Code-drawn canvas effects cover the requested animations (rising sun, swaying flowers, twinkling stars, hearts, clovers, confetti, golden sparkles) without a 250 KB player or attribution-bound JSON files; mixing the Noto style with Fluent 3D would also break visual consistency |
 | Fabric.js | MIT | Konva chosen (one library only): smaller, first-class React binding, good touch dragging |
 | Noto Emoji (static) | OFL 1.1 / Apache-2.0 | Fluent 3D chosen as the single emoji style (no style mixing) |
+| SVG-Edit (SVG-Edit/svgedit) | MIT | A browser drawing app, not website code. The logo is a small hand-written SVG (`public/favicon.svg`, `public/brand/logo.svg`) and is edited directly |
+| Penpot (penpot/penpot) | MPL-2.0 | A self-hosted design tool (server app), not website code. Useful later for the owner to keep logo/color/type references; nothing to install in this repository |
+| RealFaviconGenerator | — (web service; its libraries are MIT) | Its current recommended favicon set was followed (`favicon.ico` 16/32/48, 96px PNG, SVG, 180px Apple icon, 192/512 + maskable). Files are rendered from our own logo by `scripts/render-icons.mjs`, so no extra dependency or upload of the logo to an outside service |
 
 ## Security notes
 - All npm packages pinned to exact versions; `npm audit --omit=dev`: 0 vulnerabilities (2026-12-01).
