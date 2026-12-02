@@ -22,6 +22,17 @@
 - 금지: 인터넷 이미지 무단 사용, 실존 인물, 상표·로고, 타 캐릭터
 - AI 생성 이미지는 이용 약관상 상업 이용 가능한 도구만 사용하고, 사용 도구·생성일을 `license.note`에 기록
 
+## 정식 배경 이미지 넣기 (자동)
+1. 카드 id 이름으로 저장한 이미지 폴더 준비 (예: `good-morning-002.png`, 글자 없는 정사각형)
+2. 변환·연결:
+```bash
+python3 -I scripts/import_backgrounds.py <폴더> --source "Canva AI image generation" --note "생성일·도구"
+```
+3. `npm run seed:cards` → 빌드·테스트 → 커밋
+- 1080px(공유용)과 540px(목록용) WebP가 `public/cards/`에 생성되고, 카드의 `license.status`가 `final`로 바뀝니다(임시 이미지 안내 문구 자동 제거).
+- `npm run generate:cards`를 다시 실행해도 정식 이미지와 레이아웃은 유지됩니다.
+- Canva 작업 방법: AI 이미지 생성(정사각형, 글자 없음, 중앙 여백) → 정사각형 디자인에 꽉 채워 넣기 → PNG 1080×1080 내보내기.
+
 ## 카드 추가·수정 절차
 1. 초기 100장 재생성: `scripts/generate-cards.mjs`의 문구 목록 수정 → `npm run generate:cards`
 2. 개별 조정: `/admin` → 인사카드 관리(개발 모드는 `npm run dev` 후 `/admin`)에서 편집 → **JSON 내보내기** → `src/data/cards.json` 교체 → 커밋

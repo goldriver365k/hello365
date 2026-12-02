@@ -2,7 +2,11 @@
 // Backgrounds are PROCEDURAL PLACEHOLDERS drawn by src/lib/cardArt.ts (license.status = "placeholder").
 // When final artwork (WebP) is produced, set `image` and change license.status to "final".
 // Usage: node scripts/generate-cards.mjs
-import { writeFileSync } from 'node:fs';
+import { writeFileSync, readFileSync, existsSync } from 'node:fs';
+
+// Keep final artwork already imported (scripts/import_backgrounds.py) when regenerating.
+const OUT = new URL('../src/data/cards.json', import.meta.url);
+const previous = existsSync(OUT) ? Object.fromEntries(JSON.parse(readFileSync(OUT, 'utf8')).map((c) => [c.id, c])) : {};
 
 const M = {
   'good-morning': [
@@ -257,6 +261,8 @@ for (const [category, list] of [...Object.entries(M), ...Object.entries(EXTRA)])
       createdAt: `2026-12-${String(1 + (n % 28)).padStart(2, '0')}`,
       license: { status: 'placeholder', source: 'HelloCard365 procedural artwork (code-generated)', note: 'Replace with final licensed artwork' },
     };
+    const prev = previous[id];
+    if (prev?.image && prev.license?.status === 'final') { card.image = prev.image; card.license = prev.license; card.layout = prev.layout; }
     if (category === 'weekday') card.weekday = (i + 1) % 7; // 1=Mon ... 0=Sun (JS getDay)
     if (category === 'season') card.occasion = ['new-year', 'christmas', 'holiday'][i];
     if (category === 'seasons') card.season = ['spring', 'summer', 'autumn', 'winter'][i];
@@ -266,5 +272,5 @@ for (const [category, list] of [...Object.entries(M), ...Object.entries(EXTRA)])
 }
 const initial = cards.filter((c) => M[c.category]).length;
 if (initial !== 100) throw new Error(`Expected 100 initial cards, got ${initial}`);
-writeFileSync(new URL('../src/data/cards.json', import.meta.url), JSON.stringify(cards, null, 1) + '\n');
+writeFileSync(OUT, JSON.stringify(cards, null, 1) + '\n');
 console.log(`Wrote ${cards.length} cards (initial ${initial} + added ${cards.length - initial})`);

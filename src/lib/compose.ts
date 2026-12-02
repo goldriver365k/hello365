@@ -221,7 +221,11 @@ export async function renderCard(
   const text = opts.text !== false ? await measureText(card, lang, edits) : null;
   let bg: HTMLImageElement | null = null;
   if (bgCard.image) {
-    try { bg = await loadImage(bgCard.image); } catch { bg = null; /* fall back to procedural art */ }
+    // thumbnails use the 540px variant; shares/downloads use the full 1080px image
+    const src = size <= 540 ? bgCard.image.replace(/\.webp$/, '-540.webp') : bgCard.image;
+    try { bg = await loadImage(src); } catch {
+      try { bg = await loadImage(bgCard.image); } catch { bg = null; /* fall back to procedural art */ }
+    }
   }
   const stickers = opts.stickers !== false && edits.stickers?.length
     ? await Promise.all(edits.stickers.map(async (s) => ({ s, img: await loadImage(`/emoji/${s.name}.webp`).catch(() => null) })))

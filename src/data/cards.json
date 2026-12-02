@@ -11,7 +11,7 @@
    ],
    "seed": 7919
   },
-  "image": null,
+  "image": "/cards/good-morning-001.webp",
   "text": {
    "ko": {
     "title": "좋은 아침입니다",
@@ -27,15 +27,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "bottom",
+   "position": "center",
    "panel": true
   },
   "featured": true,
   "createdAt": "2026-12-02",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -1766,7 +1766,7 @@
    ],
    "seed": 364274
   },
-  "image": null,
+  "image": "/cards/happiness-001.webp",
   "text": {
    "ko": {
     "title": "행복하세요",
@@ -1782,15 +1782,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "bottom",
+   "position": "center",
    "panel": true
   },
   "featured": true,
   "createdAt": "2026-12-19",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -2546,7 +2546,7 @@
    ],
    "seed": 522654
   },
-  "image": null,
+  "image": "/cards/luck-001.webp",
   "text": {
    "ko": {
     "title": "행운을 빕니다",
@@ -2568,9 +2568,9 @@
   "featured": true,
   "createdAt": "2026-12-11",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -3326,7 +3326,7 @@
    ],
    "seed": 681034
   },
-  "image": null,
+  "image": "/cards/birthday-001.webp",
   "text": {
    "ko": {
     "title": "생일 축하합니다",
@@ -3348,9 +3348,9 @@
   "featured": true,
   "createdAt": "2026-12-03",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -5091,7 +5091,7 @@
    ],
    "seed": 1037389
   },
-  "image": null,
+  "image": "/cards/good-night-001.webp",
   "text": {
    "ko": {
     "title": "좋은 밤 되세요",
@@ -5107,15 +5107,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#FFFFFF",
-   "position": "top",
+   "position": "center",
    "panel": true
   },
   "featured": true,
   "createdAt": "2026-12-02",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -5366,7 +5366,7 @@
    ],
    "seed": 1092822
   },
-  "image": null,
+  "image": "/cards/seasons-003.webp",
   "text": {
    "ko": {
     "title": "풍성한 가을",
@@ -5382,15 +5382,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "top",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-02",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   },
   "season": "autumn"
  },

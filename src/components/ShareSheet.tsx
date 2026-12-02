@@ -19,7 +19,7 @@ export function ShareSheet({ card, edits }: { card: GreetingCard; edits: CardEdi
   const [busy, setBusy] = useState<ShareChannel | 'video' | null>(null);
   const fileShare = typeof window !== 'undefined' && canShareFiles();
   const order = CHANNEL_ORDER[lang];
-  const effect = effectFor(card.art.theme, card.category);
+  const effect = effectFor(card.art.theme, card.category, !!card.image);
   const canVideo = typeof window !== 'undefined' && effect !== 'none' && videoRecordingSupported();
 
   async function onShare(ch: ShareChannel) {

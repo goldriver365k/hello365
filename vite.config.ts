@@ -27,7 +27,7 @@ export default defineConfig({
       },
       workbox: {
         globPatterns: ['**/*.{js,css,html,svg,png,webp,woff2}'],
-        globIgnores: ['og-image.png', 'brand/**', '**/node_modules/**'],
+        globIgnores: ['og-image.png', 'brand/**', 'cards/**', '**/node_modules/**'], // card photos are cached on first view (runtimeCaching below)
         navigateFallback: '/index.html',
         importScripts: ['/push-sw.js'], // Web Push handlers (public/push-sw.js)
         navigateFallbackDenylist: [/^\/admin/, /^\/api/, /^\/auth/],

@@ -48,7 +48,7 @@ export function CardCanvas({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [visible, card.id, lang, editsKey, size]);
 
-  const kind = effectFor(card.art.theme, card.category);
+  const kind = effectFor(card.art.theme, card.category, !!(edits?.bgCardId ? null : card.image));
   const runFx = animated && motionOn && onScreen && kind !== 'none';
   // Animated view: background → effect → text, so bold motion never hides the greeting.
   useEffect(() => {

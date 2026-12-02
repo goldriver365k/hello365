@@ -8,7 +8,9 @@ import { rng } from './cardArt';
 
 export type EffectKind = 'sunrise' | 'petals' | 'leaves' | 'stars' | 'hearts' | 'clovers' | 'confetti' | 'sparkles' | 'snow' | 'none';
 
-export function effectFor(theme: ArtTheme, category: string): EffectKind {
+export function effectFor(theme: ArtTheme, category: string, hasImage = false): EffectKind {
+  // Final artwork already paints its own sun → no second sun on top; use golden light instead.
+  if (hasImage && (theme === 'sunrise' || theme === 'sea')) return 'sparkles';
   if (category === 'birthday' || category === 'celebrate' || theme === 'cake') return 'confetti';
   if (theme === 'sunrise' || theme === 'sea') return 'sunrise';
   if (theme === 'night') return 'stars';
