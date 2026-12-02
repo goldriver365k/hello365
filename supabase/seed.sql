@@ -50,25 +50,25 @@ insert into public.card_translations (card_id, language, title, body) values ('g
 insert into public.card_translations (card_id, language, title, body) values ('good-morning-002', 'en', 'Fresh Morning!', 'May your day feel as fresh as the morning air.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('good-morning-002', 'background', null, 'procedural:coffee', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('good-morning-002', 'background', null, '/cards/good-morning-002.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('good-morning-003', 'good-morning', '{"theme":"flowers","palette":["#EEE6FF","#B79CFF","#F6A6C9"],"seed":23757}'::jsonb, '{"font":"noto-sans","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"top","panel":true}'::jsonb, false, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('good-morning-003', 'good-morning', '{"theme":"flowers","palette":["#EEE6FF","#B79CFF","#F6A6C9"],"seed":23757}'::jsonb, '{"font":"noto-sans","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('good-morning-003', 'ko', '좋은 아침', '당신의 하루에 따뜻한 햇살이 가득하길 바랍니다.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('good-morning-003', 'en', 'Good Morning', 'May warm sunshine fill your whole day.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('good-morning-003', 'background', null, 'procedural:flowers', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('good-morning-003', 'background', null, '/cards/good-morning-003.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('good-morning-004', 'good-morning', '{"theme":"nature","palette":["#D7ECFF","#8FC1E8","#4E8C5E"],"seed":31676}'::jsonb, '{"font":"gowun","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"bottom","panel":true}'::jsonb, false, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('good-morning-004', 'good-morning', '{"theme":"nature","palette":["#D7ECFF","#8FC1E8","#4E8C5E"],"seed":31676}'::jsonb, '{"font":"gowun","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('good-morning-004', 'ko', '안녕하세요, 좋은 아침!', '웃음이 끊이지 않는 하루 되세요.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('good-morning-004', 'en', 'Hello, Good Morning!', 'Have a day full of smiles.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('good-morning-004', 'background', null, 'procedural:nature', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('good-morning-004', 'background', null, '/cards/good-morning-004.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
 insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('good-morning-005', 'good-morning', '{"theme":"watercolor","palette":["#F4F1FF","#C7B8F5","#F9C6D3"],"seed":39595}'::jsonb, '{"font":"jua","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
@@ -77,25 +77,25 @@ insert into public.card_translations (card_id, language, title, body) values ('g
 insert into public.card_translations (card_id, language, title, body) values ('good-morning-005', 'en', 'A Lovely Morning', 'Sending warm greetings to someone special.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('good-morning-005', 'background', null, 'procedural:watercolor', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('good-morning-005', 'background', null, '/cards/good-morning-005.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('good-morning-006', 'good-morning', '{"theme":"sea","palette":["#D8F1FF","#7FC8F8","#2E86C1"],"seed":47514}'::jsonb, '{"font":"noto-serif","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"top","panel":true}'::jsonb, false, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('good-morning-006', 'good-morning', '{"theme":"sea","palette":["#D8F1FF","#7FC8F8","#2E86C1"],"seed":47514}'::jsonb, '{"font":"noto-serif","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('good-morning-006', 'ko', '기분 좋은 아침입니다', '좋은 일만 가득한 하루 되세요.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('good-morning-006', 'en', 'Happy Morning!', 'Wishing you nothing but good things today.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('good-morning-006', 'background', null, 'procedural:sea', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('good-morning-006', 'background', null, '/cards/good-morning-006.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('good-morning-007', 'good-morning', '{"theme":"sunrise","palette":["#FFB36B","#FFDCA8","#FF7E5F"],"seed":55433}'::jsonb, '{"font":"nanum-pen","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"bottom","panel":true}'::jsonb, false, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('good-morning-007', 'good-morning', '{"theme":"sunrise","palette":["#FFB36B","#FFDCA8","#FF7E5F"],"seed":55433}'::jsonb, '{"font":"nanum-pen","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('good-morning-007', 'ko', '좋은 아침이에요', '커피 한 잔의 여유와 함께 힘찬 하루 시작하세요.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('good-morning-007', 'en', 'Good Morning', 'Enjoy your coffee and start the day with energy.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('good-morning-007', 'background', null, 'procedural:sunrise', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('good-morning-007', 'background', null, '/cards/good-morning-007.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
 insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('good-morning-008', 'good-morning', '{"theme":"coffee","palette":["#FBEBD9","#D9A97A","#6E4127"],"seed":63352}'::jsonb, '{"font":"noto-sans","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
@@ -104,25 +104,25 @@ insert into public.card_translations (card_id, language, title, body) values ('g
 insert into public.card_translations (card_id, language, title, body) values ('good-morning-008', 'en', 'Sunny Morning', 'Have a peaceful and joyful day.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('good-morning-008', 'background', null, 'procedural:coffee', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('good-morning-008', 'background', null, '/cards/good-morning-008.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('good-morning-009', 'good-morning', '{"theme":"flowers","palette":["#EEE6FF","#B79CFF","#F6A6C9"],"seed":71271}'::jsonb, '{"font":"gowun","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"top","panel":true}'::jsonb, false, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('good-morning-009', 'good-morning', '{"theme":"flowers","palette":["#EEE6FF","#B79CFF","#F6A6C9"],"seed":71271}'::jsonb, '{"font":"gowun","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('good-morning-009', 'ko', '좋은 아침입니다', '당신의 미소가 오늘을 더 빛나게 합니다.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('good-morning-009', 'en', 'Good Morning!', 'Your smile makes today brighter.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('good-morning-009', 'background', null, 'procedural:flowers', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('good-morning-009', 'background', null, '/cards/good-morning-009.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('good-morning-010', 'good-morning', '{"theme":"nature","palette":["#D7ECFF","#8FC1E8","#4E8C5E"],"seed":79190}'::jsonb, '{"font":"jua","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"bottom","panel":true}'::jsonb, false, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('good-morning-010', 'good-morning', '{"theme":"nature","palette":["#D7ECFF","#8FC1E8","#4E8C5E"],"seed":79190}'::jsonb, '{"font":"jua","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('good-morning-010', 'ko', '새로운 하루의 시작', '오늘도 멋진 하루가 기다리고 있어요.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('good-morning-010', 'en', 'A New Day Begins', 'A wonderful day is waiting for you.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('good-morning-010', 'background', null, 'procedural:nature', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('good-morning-010', 'background', null, '/cards/good-morning-010.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
 insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('good-morning-011', 'good-morning', '{"theme":"watercolor","palette":["#F4F1FF","#C7B8F5","#F9C6D3"],"seed":87109}'::jsonb, '{"font":"noto-serif","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
@@ -131,25 +131,25 @@ insert into public.card_translations (card_id, language, title, body) values ('g
 insert into public.card_translations (card_id, language, title, body) values ('good-morning-011', 'en', 'Good Morning', 'Take care of yourself and have a happy day.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('good-morning-011', 'background', null, 'procedural:watercolor', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('good-morning-011', 'background', null, '/cards/good-morning-011.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('good-morning-012', 'good-morning', '{"theme":"sea","palette":["#D8F1FF","#7FC8F8","#2E86C1"],"seed":95028}'::jsonb, '{"font":"nanum-pen","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"top","panel":true}'::jsonb, false, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('good-morning-012', 'good-morning', '{"theme":"sea","palette":["#D8F1FF","#7FC8F8","#2E86C1"],"seed":95028}'::jsonb, '{"font":"nanum-pen","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('good-morning-012', 'ko', '상쾌한 하루 되세요', '오늘 아침도 당신을 응원합니다.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('good-morning-012', 'en', 'Have a Fresh Day', 'Cheering for you this morning.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('good-morning-012', 'background', null, 'procedural:sea', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('good-morning-012', 'background', null, '/cards/good-morning-012.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('good-morning-013', 'good-morning', '{"theme":"sunrise","palette":["#FFB36B","#FFDCA8","#FF7E5F"],"seed":102947}'::jsonb, '{"font":"noto-sans","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"bottom","panel":true}'::jsonb, false, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('good-morning-013', 'good-morning', '{"theme":"sunrise","palette":["#FFB36B","#FFDCA8","#FF7E5F"],"seed":102947}'::jsonb, '{"font":"noto-sans","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('good-morning-013', 'ko', '좋은 아침입니다', '마음까지 따뜻해지는 하루 되세요.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('good-morning-013', 'en', 'Good Morning!', 'May your heart feel warm all day long.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('good-morning-013', 'background', null, 'procedural:sunrise', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('good-morning-013', 'background', null, '/cards/good-morning-013.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
 insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('good-morning-014', 'good-morning', '{"theme":"coffee","palette":["#FBEBD9","#D9A97A","#6E4127"],"seed":110866}'::jsonb, '{"font":"gowun","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
@@ -158,25 +158,25 @@ insert into public.card_translations (card_id, language, title, body) values ('g
 insert into public.card_translations (card_id, language, title, body) values ('good-morning-014', 'en', 'Morning Greetings', 'Let us begin today with a grateful heart.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('good-morning-014', 'background', null, 'procedural:coffee', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('good-morning-014', 'background', null, '/cards/good-morning-014.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('good-morning-015', 'good-morning', '{"theme":"flowers","palette":["#EEE6FF","#B79CFF","#F6A6C9"],"seed":118785}'::jsonb, '{"font":"jua","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"top","panel":true}'::jsonb, false, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('good-morning-015', 'good-morning', '{"theme":"flowers","palette":["#EEE6FF","#B79CFF","#F6A6C9"],"seed":118785}'::jsonb, '{"font":"jua","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('good-morning-015', 'ko', '좋은 아침이에요', '작은 행복들이 모여 큰 기쁨이 되는 하루 되세요.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('good-morning-015', 'en', 'Good Morning', 'May small joys add up to great happiness today.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('good-morning-015', 'background', null, 'procedural:flowers', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('good-morning-015', 'background', null, '/cards/good-morning-015.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('good-morning-016', 'good-morning', '{"theme":"nature","palette":["#D7ECFF","#8FC1E8","#4E8C5E"],"seed":126704}'::jsonb, '{"font":"noto-serif","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"bottom","panel":true}'::jsonb, false, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('good-morning-016', 'good-morning', '{"theme":"nature","palette":["#D7ECFF","#8FC1E8","#4E8C5E"],"seed":126704}'::jsonb, '{"font":"noto-serif","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('good-morning-016', 'ko', '활기찬 아침', '힘차게 웃으며 오늘을 맞이해요.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('good-morning-016', 'en', 'An Energetic Morning', 'Greet the day with a big smile.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('good-morning-016', 'background', null, 'procedural:nature', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('good-morning-016', 'background', null, '/cards/good-morning-016.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
 insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('good-morning-017', 'good-morning', '{"theme":"watercolor","palette":["#F4F1FF","#C7B8F5","#F9C6D3"],"seed":134623}'::jsonb, '{"font":"nanum-pen","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
@@ -185,25 +185,25 @@ insert into public.card_translations (card_id, language, title, body) values ('g
 insert into public.card_translations (card_id, language, title, body) values ('good-morning-017', 'en', 'Good Morning!', 'Wishing you a safe and smooth day.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('good-morning-017', 'background', null, 'procedural:watercolor', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('good-morning-017', 'background', null, '/cards/good-morning-017.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('good-morning-018', 'good-morning', '{"theme":"sea","palette":["#D8F1FF","#7FC8F8","#2E86C1"],"seed":142542}'::jsonb, '{"font":"noto-sans","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"top","panel":true}'::jsonb, false, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('good-morning-018', 'good-morning', '{"theme":"sea","palette":["#D8F1FF","#7FC8F8","#2E86C1"],"seed":142542}'::jsonb, '{"font":"noto-sans","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('good-morning-018', 'ko', '반가운 아침 인사', '보고 싶은 마음 담아 인사 전합니다.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('good-morning-018', 'en', 'Morning Hello', 'Sending this greeting with warm thoughts of you.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('good-morning-018', 'background', null, 'procedural:sea', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('good-morning-018', 'background', null, '/cards/good-morning-018.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('good-morning-019', 'good-morning', '{"theme":"sunrise","palette":["#FFB36B","#FFDCA8","#FF7E5F"],"seed":150461}'::jsonb, '{"font":"gowun","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"bottom","panel":true}'::jsonb, false, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('good-morning-019', 'good-morning', '{"theme":"sunrise","palette":["#FFB36B","#FFDCA8","#FF7E5F"],"seed":150461}'::jsonb, '{"font":"gowun","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('good-morning-019', 'ko', '좋은 아침', '꽃처럼 활짝 피어나는 하루 되세요.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('good-morning-019', 'en', 'Good Morning', 'May your day bloom like a flower.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('good-morning-019', 'background', null, 'procedural:sunrise', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('good-morning-019', 'background', null, '/cards/good-morning-019.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
 insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('good-morning-020', 'good-morning', '{"theme":"coffee","palette":["#FBEBD9","#D9A97A","#6E4127"],"seed":158380}'::jsonb, '{"font":"jua","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
@@ -212,25 +212,25 @@ insert into public.card_translations (card_id, language, title, body) values ('g
 insert into public.card_translations (card_id, language, title, body) values ('good-morning-020', 'en', 'A Clear Morning', 'Step lightly into a joyful day.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('good-morning-020', 'background', null, 'procedural:coffee', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('good-morning-020', 'background', null, '/cards/good-morning-020.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('good-morning-021', 'good-morning', '{"theme":"flowers","palette":["#EEE6FF","#B79CFF","#F6A6C9"],"seed":166299}'::jsonb, '{"font":"noto-serif","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"top","panel":true}'::jsonb, false, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('good-morning-021', 'good-morning', '{"theme":"flowers","palette":["#EEE6FF","#B79CFF","#F6A6C9"],"seed":166299}'::jsonb, '{"font":"noto-serif","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('good-morning-021', 'ko', '좋은 아침이에요', '오늘도 당신이 있어 참 좋습니다.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('good-morning-021', 'en', 'Good Morning', 'I am so glad to have you in my life.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('good-morning-021', 'background', null, 'procedural:flowers', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('good-morning-021', 'background', null, '/cards/good-morning-021.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('good-morning-022', 'good-morning', '{"theme":"nature","palette":["#D7ECFF","#8FC1E8","#4E8C5E"],"seed":174218}'::jsonb, '{"font":"nanum-pen","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"bottom","panel":true}'::jsonb, false, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('good-morning-022', 'good-morning', '{"theme":"nature","palette":["#D7ECFF","#8FC1E8","#4E8C5E"],"seed":174218}'::jsonb, '{"font":"nanum-pen","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('good-morning-022', 'ko', '포근한 아침', '따뜻한 차 한 잔처럼 편안한 하루 되세요.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('good-morning-022', 'en', 'A Cozy Morning', 'Have a day as comforting as a warm cup of tea.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('good-morning-022', 'background', null, 'procedural:nature', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('good-morning-022', 'background', null, '/cards/good-morning-022.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
 insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('good-morning-023', 'good-morning', '{"theme":"watercolor","palette":["#F4F1FF","#C7B8F5","#F9C6D3"],"seed":182137}'::jsonb, '{"font":"noto-sans","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
@@ -239,25 +239,25 @@ insert into public.card_translations (card_id, language, title, body) values ('g
 insert into public.card_translations (card_id, language, title, body) values ('good-morning-023', 'en', 'Good Morning!', 'May health and happiness always be with you.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('good-morning-023', 'background', null, 'procedural:watercolor', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('good-morning-023', 'background', null, '/cards/good-morning-023.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('good-morning-024', 'good-morning', '{"theme":"sea","palette":["#D8F1FF","#7FC8F8","#2E86C1"],"seed":190056}'::jsonb, '{"font":"gowun","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"top","panel":true}'::jsonb, false, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('good-morning-024', 'good-morning', '{"theme":"sea","palette":["#D8F1FF","#7FC8F8","#2E86C1"],"seed":190056}'::jsonb, '{"font":"gowun","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('good-morning-024', 'ko', '힘내세요, 좋은 아침!', '오늘 하루도 잘 해내실 거예요.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('good-morning-024', 'en', 'Good Morning, You Can Do It!', 'You will do great today.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('good-morning-024', 'background', null, 'procedural:sea', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('good-morning-024', 'background', null, '/cards/good-morning-024.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('good-morning-025', 'good-morning', '{"theme":"sunrise","palette":["#FFB36B","#FFDCA8","#FF7E5F"],"seed":197975}'::jsonb, '{"font":"jua","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"bottom","panel":true}'::jsonb, false, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('good-morning-025', 'good-morning', '{"theme":"sunrise","palette":["#FFB36B","#FFDCA8","#FF7E5F"],"seed":197975}'::jsonb, '{"font":"jua","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('good-morning-025', 'ko', '좋은 아침', '감사와 기쁨이 넘치는 하루 되세요.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('good-morning-025', 'en', 'Good Morning', 'Have a day overflowing with gratitude and joy.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('good-morning-025', 'background', null, 'procedural:sunrise', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('good-morning-025', 'background', null, '/cards/good-morning-025.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
 insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('good-morning-026', 'good-morning', '{"theme":"coffee","palette":["#FBEBD9","#D9A97A","#6E4127"],"seed":205894}'::jsonb, '{"font":"noto-serif","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
@@ -266,25 +266,25 @@ insert into public.card_translations (card_id, language, title, body) values ('g
 insert into public.card_translations (card_id, language, title, body) values ('good-morning-026', 'en', 'A Bright Morning', 'Enjoy good times with good people.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('good-morning-026', 'background', null, 'procedural:coffee', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('good-morning-026', 'background', null, '/cards/good-morning-026.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('good-morning-027', 'good-morning', '{"theme":"flowers","palette":["#EEE6FF","#B79CFF","#F6A6C9"],"seed":213813}'::jsonb, '{"font":"nanum-pen","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"top","panel":true}'::jsonb, false, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('good-morning-027', 'good-morning', '{"theme":"flowers","palette":["#EEE6FF","#B79CFF","#F6A6C9"],"seed":213813}'::jsonb, '{"font":"nanum-pen","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('good-morning-027', 'ko', '좋은 아침입니다', '오늘의 햇살이 당신을 환하게 비춰주길.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('good-morning-027', 'en', 'Good Morning!', 'May today''s sunshine light up your way.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('good-morning-027', 'background', null, 'procedural:flowers', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('good-morning-027', 'background', null, '/cards/good-morning-027.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('good-morning-028', 'good-morning', '{"theme":"nature","palette":["#D7ECFF","#8FC1E8","#4E8C5E"],"seed":221732}'::jsonb, '{"font":"noto-sans","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"bottom","panel":true}'::jsonb, false, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('good-morning-028', 'good-morning', '{"theme":"nature","palette":["#D7ECFF","#8FC1E8","#4E8C5E"],"seed":221732}'::jsonb, '{"font":"noto-sans","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('good-morning-028', 'ko', '평안한 아침', '몸도 마음도 편안한 하루 되세요.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('good-morning-028', 'en', 'A Peaceful Morning', 'Wishing you peace of body and mind today.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('good-morning-028', 'background', null, 'procedural:nature', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('good-morning-028', 'background', null, '/cards/good-morning-028.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
 insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('good-morning-029', 'good-morning', '{"theme":"watercolor","palette":["#F4F1FF","#C7B8F5","#F9C6D3"],"seed":229651}'::jsonb, '{"font":"gowun","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
@@ -293,25 +293,25 @@ insert into public.card_translations (card_id, language, title, body) values ('g
 insert into public.card_translations (card_id, language, title, body) values ('good-morning-029', 'en', 'Good Morning', 'Have a lucky and cheerful day.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('good-morning-029', 'background', null, 'procedural:watercolor', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('good-morning-029', 'background', null, '/cards/good-morning-029.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('good-morning-030', 'good-morning', '{"theme":"sea","palette":["#D8F1FF","#7FC8F8","#2E86C1"],"seed":237570}'::jsonb, '{"font":"jua","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"top","panel":true}'::jsonb, false, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('good-morning-030', 'good-morning', '{"theme":"sea","palette":["#D8F1FF","#7FC8F8","#2E86C1"],"seed":237570}'::jsonb, '{"font":"jua","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('good-morning-030', 'ko', '오늘도 좋은 아침', '사랑하는 마음을 담아 인사합니다.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('good-morning-030', 'en', 'Another Good Morning', 'Greeting you with love today.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('good-morning-030', 'background', null, 'procedural:sea', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('good-morning-030', 'background', null, '/cards/good-morning-030.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('health-001', 'health', '{"theme":"nature","palette":["#CDEFD8","#7CC49A","#3E8E63"],"seed":245489}'::jsonb, '{"font":"noto-serif","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"bottom","panel":true}'::jsonb, true, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('health-001', 'health', '{"theme":"nature","palette":["#CDEFD8","#7CC49A","#3E8E63"],"seed":245489}'::jsonb, '{"font":"noto-serif","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, true, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('health-001', 'ko', '늘 건강하세요', '건강이 최고의 행복입니다.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('health-001', 'en', 'Stay Healthy', 'Good health is the greatest happiness.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('health-001', 'background', null, 'procedural:nature', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('health-001', 'background', null, '/cards/health-001.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
 insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('health-002', 'health', '{"theme":"leaves","palette":["#EAF7E5","#8BC34A","#4C8C2B"],"seed":253408}'::jsonb, '{"font":"nanum-pen","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, true, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
@@ -320,25 +320,25 @@ insert into public.card_translations (card_id, language, title, body) values ('h
 insert into public.card_translations (card_id, language, title, body) values ('health-002', 'en', 'Wishing You Health', 'Stay well and healthy today.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('health-002', 'background', null, 'procedural:leaves', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('health-002', 'background', null, '/cards/health-002.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('health-003', 'health', '{"theme":"watercolor","palette":["#EFFAF4","#A8E6CF","#FFD3B6"],"seed":261327}'::jsonb, '{"font":"noto-sans","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"top","panel":true}'::jsonb, false, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('health-003', 'health', '{"theme":"watercolor","palette":["#EFFAF4","#A8E6CF","#FFD3B6"],"seed":261327}'::jsonb, '{"font":"noto-sans","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('health-003', 'ko', '건강하게 지내세요', '몸도 마음도 튼튼한 하루 되세요.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('health-003', 'en', 'Be Well', 'Strong in body, calm in mind.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('health-003', 'background', null, 'procedural:watercolor', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('health-003', 'background', null, '/cards/health-003.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('health-004', 'health', '{"theme":"sunrise","palette":["#FFB36B","#FFDCA8","#FF7E5F"],"seed":269246}'::jsonb, '{"font":"gowun","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"bottom","panel":true}'::jsonb, false, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('health-004', 'health', '{"theme":"sunrise","palette":["#FFB36B","#FFDCA8","#FF7E5F"],"seed":269246}'::jsonb, '{"font":"gowun","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('health-004', 'ko', '건강이 제일이에요', '식사 잘 챙기시고 푹 쉬세요.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('health-004', 'en', 'Health Comes First', 'Eat well and rest well.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('health-004', 'background', null, 'procedural:sunrise', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('health-004', 'background', null, '/cards/health-004.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
 insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('health-005', 'health', '{"theme":"simple","palette":["#FFFCF5","#E9A23B","#B9761A"],"seed":277165}'::jsonb, '{"font":"jua","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
@@ -347,25 +347,25 @@ insert into public.card_translations (card_id, language, title, body) values ('h
 insert into public.card_translations (card_id, language, title, body) values ('health-005', 'en', 'Wishing You Good Health', 'May you always be lively and healthy.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('health-005', 'background', null, 'procedural:simple', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('health-005', 'background', null, '/cards/health-005.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('health-006', 'health', '{"theme":"nature","palette":["#D7ECFF","#8FC1E8","#4E8C5E"],"seed":285084}'::jsonb, '{"font":"noto-serif","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"top","panel":true}'::jsonb, false, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('health-006', 'health', '{"theme":"nature","palette":["#D7ECFF","#8FC1E8","#4E8C5E"],"seed":285084}'::jsonb, '{"font":"noto-serif","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('health-006', 'ko', '오늘도 건강하게', '가벼운 산책으로 상쾌한 하루 보내세요.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('health-006', 'en', 'Healthy Today', 'Enjoy a light walk and a refreshing day.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('health-006', 'background', null, 'procedural:nature', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('health-006', 'background', null, '/cards/health-006.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('health-007', 'health', '{"theme":"leaves","palette":["#FFF4E0","#F2A65A","#C0392B"],"seed":293003}'::jsonb, '{"font":"nanum-pen","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"bottom","panel":true}'::jsonb, false, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('health-007', 'health', '{"theme":"leaves","palette":["#FFF4E0","#F2A65A","#C0392B"],"seed":293003}'::jsonb, '{"font":"nanum-pen","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('health-007', 'ko', '건강하세요', '당신의 건강을 늘 기도합니다.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('health-007', 'en', 'Be Healthy', 'Always praying for your good health.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('health-007', 'background', null, 'procedural:leaves', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('health-007', 'background', null, '/cards/health-007.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
 insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('health-008', 'health', '{"theme":"watercolor","palette":["#F4F1FF","#C7B8F5","#F9C6D3"],"seed":300922}'::jsonb, '{"font":"noto-sans","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
@@ -374,25 +374,25 @@ insert into public.card_translations (card_id, language, title, body) values ('h
 insert into public.card_translations (card_id, language, title, body) values ('health-008', 'en', 'Take Care This Season', 'Dress warmly and stay well.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('health-008', 'background', null, 'procedural:watercolor', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('health-008', 'background', null, '/cards/health-008.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('health-009', 'health', '{"theme":"sunrise","palette":["#FFC3A0","#FFAFBD","#FF8C6B"],"seed":308841}'::jsonb, '{"font":"gowun","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"top","panel":true}'::jsonb, false, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('health-009', 'health', '{"theme":"sunrise","palette":["#FFC3A0","#FFAFBD","#FF8C6B"],"seed":308841}'::jsonb, '{"font":"gowun","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('health-009', 'ko', '건강한 하루', '물 많이 드시고 건강 챙기세요.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('health-009', 'en', 'A Healthy Day', 'Drink plenty of water and take care.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('health-009', 'background', null, 'procedural:sunrise', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('health-009', 'background', null, '/cards/health-009.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('health-010', 'health', '{"theme":"simple","palette":["#FFF8F0","#D8B48A","#8B5E3C"],"seed":316760}'::jsonb, '{"font":"jua","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"bottom","panel":true}'::jsonb, false, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('health-010', 'health', '{"theme":"simple","palette":["#FFF8F0","#D8B48A","#8B5E3C"],"seed":316760}'::jsonb, '{"font":"jua","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('health-010', 'ko', '무병장수하세요', '오래오래 건강하게 함께해요.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('health-010', 'en', 'Long and Healthy Life', 'Let us stay healthy together for many years.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('health-010', 'background', null, 'procedural:simple', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('health-010', 'background', null, '/cards/health-010.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
 insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('health-011', 'health', '{"theme":"nature","palette":["#CDEFD8","#7CC49A","#3E8E63"],"seed":324679}'::jsonb, '{"font":"noto-serif","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
@@ -401,25 +401,25 @@ insert into public.card_translations (card_id, language, title, body) values ('h
 insert into public.card_translations (card_id, language, title, body) values ('health-011', 'en', 'Take Good Care', 'Do not overdo it — have a relaxing day.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('health-011', 'background', null, 'procedural:nature', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('health-011', 'background', null, '/cards/health-011.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('health-012', 'health', '{"theme":"leaves","palette":["#EAF7E5","#8BC34A","#4C8C2B"],"seed":332598}'::jsonb, '{"font":"nanum-pen","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"top","panel":true}'::jsonb, false, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('health-012', 'health', '{"theme":"leaves","palette":["#EAF7E5","#8BC34A","#4C8C2B"],"seed":332598}'::jsonb, '{"font":"nanum-pen","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('health-012', 'ko', '튼튼한 하루', '웃음이 최고의 보약입니다.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('health-012', 'en', 'A Strong Day', 'Laughter is the best medicine.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('health-012', 'background', null, 'procedural:leaves', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('health-012', 'background', null, '/cards/health-012.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('health-013', 'health', '{"theme":"watercolor","palette":["#FDF2E9","#F8C8A8","#A8D8EA"],"seed":340517}'::jsonb, '{"font":"noto-sans","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"bottom","panel":true}'::jsonb, false, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('health-013', 'health', '{"theme":"watercolor","palette":["#FDF2E9","#F8C8A8","#A8D8EA"],"seed":340517}'::jsonb, '{"font":"noto-sans","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('health-013', 'ko', '건강을 기원합니다', '하루하루 더 건강해지시길.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('health-013', 'en', 'Wishing You Wellness', 'May you grow healthier day by day.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('health-013', 'background', null, 'procedural:watercolor', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('health-013', 'background', null, '/cards/health-013.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
 insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('health-014', 'health', '{"theme":"sunrise","palette":["#F9D976","#F39F86","#E9A23B"],"seed":348436}'::jsonb, '{"font":"gowun","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
@@ -428,16 +428,16 @@ insert into public.card_translations (card_id, language, title, body) values ('h
 insert into public.card_translations (card_id, language, title, body) values ('health-014', 'en', 'Stay Well', 'Missing you and wishing you good health.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('health-014', 'background', null, 'procedural:sunrise', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('health-014', 'background', null, '/cards/health-014.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('health-015', 'health', '{"theme":"simple","palette":["#FFFCF5","#E9A23B","#B9761A"],"seed":356355}'::jsonb, '{"font":"jua","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"top","panel":true}'::jsonb, false, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('health-015', 'health', '{"theme":"simple","palette":["#FFFCF5","#E9A23B","#B9761A"],"seed":356355}'::jsonb, '{"font":"jua","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('health-015', 'ko', '건강한 미소', '건강한 웃음이 가득한 하루 되세요.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('health-015', 'en', 'A Healthy Smile', 'Have a day full of healthy laughter.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('health-015', 'background', null, 'procedural:simple', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('health-015', 'background', null, '/cards/health-015.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
 insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('happiness-001', 'happiness', '{"theme":"flowers","palette":["#FFE4EC","#F7A8C0","#E85D8A"],"seed":364274}'::jsonb, '{"font":"noto-serif","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, true, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
@@ -455,25 +455,25 @@ insert into public.card_translations (card_id, language, title, body) values ('h
 insert into public.card_translations (card_id, language, title, body) values ('happiness-002', 'en', 'A Happy Day', 'Find reasons to smile in little things.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('happiness-002', 'background', null, 'procedural:hearts', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('happiness-002', 'background', null, '/cards/happiness-002.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('happiness-003', 'happiness', '{"theme":"watercolor","palette":["#EFFAF4","#A8E6CF","#FFD3B6"],"seed":380112}'::jsonb, '{"font":"noto-sans","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"top","panel":true}'::jsonb, false, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('happiness-003', 'happiness', '{"theme":"watercolor","palette":["#EFFAF4","#A8E6CF","#FFD3B6"],"seed":380112}'::jsonb, '{"font":"noto-sans","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('happiness-003', 'ko', '늘 행복하세요', '당신의 행복을 진심으로 응원합니다.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('happiness-003', 'en', 'Always Be Happy', 'Sincerely cheering for your happiness.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('happiness-003', 'background', null, 'procedural:watercolor', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('happiness-003', 'background', null, '/cards/happiness-003.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('happiness-004', 'happiness', '{"theme":"golden","palette":["#2B2116","#E9A23B","#FFD27A"],"seed":388031}'::jsonb, '{"font":"gowun","titleSize":84,"bodySize":50,"color":"#FFFFFF","position":"bottom","panel":true}'::jsonb, false, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('happiness-004', 'happiness', '{"theme":"golden","palette":["#2B2116","#E9A23B","#FFD27A"],"seed":388031}'::jsonb, '{"font":"gowun","titleSize":84,"bodySize":50,"color":"#FFFFFF","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('happiness-004', 'ko', '행복 가득', '좋은 일들이 줄줄이 찾아오길.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('happiness-004', 'en', 'Full of Happiness', 'May good things come your way, one after another.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('happiness-004', 'background', null, 'procedural:golden', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('happiness-004', 'background', null, '/cards/happiness-004.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
 insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('happiness-005', 'happiness', '{"theme":"animal","palette":["#FFF5E6","#F4B183","#8B5E3C"],"seed":395950}'::jsonb, '{"font":"jua","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
@@ -482,25 +482,25 @@ insert into public.card_translations (card_id, language, title, body) values ('h
 insert into public.card_translations (card_id, language, title, body) values ('happiness-005', 'en', 'A Joyful Day', 'Have a day that delights your heart.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('happiness-005', 'background', null, 'procedural:animal', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('happiness-005', 'background', null, '/cards/happiness-005.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('happiness-006', 'happiness', '{"theme":"flowers","palette":["#EEE6FF","#B79CFF","#F6A6C9"],"seed":403869}'::jsonb, '{"font":"noto-serif","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"top","panel":true}'::jsonb, false, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('happiness-006', 'happiness', '{"theme":"flowers","palette":["#EEE6FF","#B79CFF","#F6A6C9"],"seed":403869}'::jsonb, '{"font":"noto-serif","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('happiness-006', 'ko', '행복을 전해요', '이 카드에 작은 행복을 담아 보냅니다.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('happiness-006', 'en', 'Sending Happiness', 'Sending a little happiness with this card.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('happiness-006', 'background', null, 'procedural:flowers', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('happiness-006', 'background', null, '/cards/happiness-006.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('happiness-007', 'happiness', '{"theme":"hearts","palette":["#FFE8EE","#FF8FAB","#E63E6D"],"seed":411788}'::jsonb, '{"font":"nanum-pen","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"bottom","panel":true}'::jsonb, false, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('happiness-007', 'happiness', '{"theme":"hearts","palette":["#FFE8EE","#FF8FAB","#E63E6D"],"seed":411788}'::jsonb, '{"font":"nanum-pen","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('happiness-007', 'ko', '오늘도 행복하게', '웃음꽃이 활짝 피는 하루 되세요.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('happiness-007', 'en', 'Happy Today', 'May laughter bloom all day long.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('happiness-007', 'background', null, 'procedural:hearts', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('happiness-007', 'background', null, '/cards/happiness-007.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
 insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('happiness-008', 'happiness', '{"theme":"watercolor","palette":["#F4F1FF","#C7B8F5","#F9C6D3"],"seed":419707}'::jsonb, '{"font":"noto-sans","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
@@ -509,43 +509,43 @@ insert into public.card_translations (card_id, language, title, body) values ('h
 insert into public.card_translations (card_id, language, title, body) values ('happiness-008', 'en', 'Happy Moments', 'Enjoy every precious moment.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('happiness-008', 'background', null, 'procedural:watercolor', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('happiness-008', 'background', null, '/cards/happiness-008.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('happiness-009', 'happiness', '{"theme":"golden","palette":["#FFF6DC","#F2C14E","#B8860B"],"seed":427626}'::jsonb, '{"font":"gowun","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"top","panel":true}'::jsonb, false, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('happiness-009', 'happiness', '{"theme":"golden","palette":["#FFF6DC","#F2C14E","#B8860B"],"seed":427626}'::jsonb, '{"font":"gowun","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('happiness-009', 'ko', '행복이 함께하길', '당신 곁에 늘 행복이 머물길.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('happiness-009', 'en', 'Happiness Be With You', 'May happiness always stay by your side.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('happiness-009', 'background', null, 'procedural:golden', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('happiness-009', 'background', null, '/cards/happiness-009.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('happiness-010', 'happiness', '{"theme":"animal","palette":["#EAF6FF","#9CC9EE","#5B4636"],"seed":435545}'::jsonb, '{"font":"jua","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"bottom","panel":true}'::jsonb, false, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('happiness-010', 'happiness', '{"theme":"animal","palette":["#EAF6FF","#9CC9EE","#5B4636"],"seed":435545}'::jsonb, '{"font":"jua","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('happiness-010', 'ko', '마음까지 행복하게', '따뜻한 마음이 전해지는 하루 되세요.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('happiness-010', 'en', 'Happy at Heart', 'May warmth reach your heart today.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('happiness-010', 'background', null, 'procedural:animal', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('happiness-010', 'background', null, '/cards/happiness-010.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('thanks-001', 'thanks', '{"theme":"flowers","palette":["#FFE4EC","#F7A8C0","#E85D8A"],"seed":443464}'::jsonb, '{"font":"noto-serif","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"top","panel":true}'::jsonb, true, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('thanks-001', 'thanks', '{"theme":"flowers","palette":["#FFE4EC","#F7A8C0","#E85D8A"],"seed":443464}'::jsonb, '{"font":"noto-serif","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, true, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('thanks-001', 'ko', '감사합니다', '늘 곁에 있어 주셔서 고맙습니다.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('thanks-001', 'en', 'Thank You', 'Thank you for always being there.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('thanks-001', 'background', null, 'procedural:flowers', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('thanks-001', 'background', null, '/cards/thanks-001.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('thanks-002', 'thanks', '{"theme":"simple","palette":["#FFF8F0","#D8B48A","#8B5E3C"],"seed":451383}'::jsonb, '{"font":"nanum-pen","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"bottom","panel":true}'::jsonb, true, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('thanks-002', 'thanks', '{"theme":"simple","palette":["#FFF8F0","#D8B48A","#8B5E3C"],"seed":451383}'::jsonb, '{"font":"nanum-pen","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, true, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('thanks-002', 'ko', '고맙습니다', '당신 덕분에 오늘도 행복합니다.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('thanks-002', 'en', 'Thanks So Much', 'Because of you, I am happy today.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('thanks-002', 'background', null, 'procedural:simple', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('thanks-002', 'background', null, '/cards/thanks-002.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
 insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('thanks-003', 'thanks', '{"theme":"watercolor","palette":["#EFFAF4","#A8E6CF","#FFD3B6"],"seed":459302}'::jsonb, '{"font":"noto-sans","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
@@ -554,25 +554,25 @@ insert into public.card_translations (card_id, language, title, body) values ('t
 insert into public.card_translations (card_id, language, title, body) values ('thanks-003', 'en', 'With Gratitude', 'Grateful for all the love you have given.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('thanks-003', 'background', null, 'procedural:watercolor', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('thanks-003', 'background', null, '/cards/thanks-003.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('thanks-004', 'thanks', '{"theme":"hearts","palette":["#FFE8EE","#FF8FAB","#E63E6D"],"seed":467221}'::jsonb, '{"font":"gowun","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"top","panel":true}'::jsonb, false, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('thanks-004', 'thanks', '{"theme":"hearts","palette":["#FFE8EE","#FF8FAB","#E63E6D"],"seed":467221}'::jsonb, '{"font":"gowun","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('thanks-004', 'ko', '진심으로 감사드려요', '따뜻한 마음 잊지 않겠습니다.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('thanks-004', 'en', 'Heartfelt Thanks', 'I will never forget your kindness.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('thanks-004', 'background', null, 'procedural:hearts', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('thanks-004', 'background', null, '/cards/thanks-004.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('thanks-005', 'thanks', '{"theme":"flowers","palette":["#FFF1D6","#FFC857","#F28C8C"],"seed":475140}'::jsonb, '{"font":"jua","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"bottom","panel":true}'::jsonb, false, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('thanks-005', 'thanks', '{"theme":"flowers","palette":["#FFF1D6","#FFC857","#F28C8C"],"seed":475140}'::jsonb, '{"font":"jua","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('thanks-005', 'ko', '언제나 고마워요', '함께해 주셔서 감사합니다.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('thanks-005', 'en', 'Always Grateful', 'Thank you for being with me.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('thanks-005', 'background', null, 'procedural:flowers', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('thanks-005', 'background', null, '/cards/thanks-005.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
 insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('thanks-006', 'thanks', '{"theme":"simple","palette":["#FFF8F0","#D8B48A","#8B5E3C"],"seed":483059}'::jsonb, '{"font":"noto-serif","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
@@ -581,25 +581,25 @@ insert into public.card_translations (card_id, language, title, body) values ('t
 insert into public.card_translations (card_id, language, title, body) values ('thanks-006', 'en', 'Thank You', 'May today be full of things to be thankful for.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('thanks-006', 'background', null, 'procedural:simple', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('thanks-006', 'background', null, '/cards/thanks-006.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('thanks-007', 'thanks', '{"theme":"watercolor","palette":["#FDF2E9","#F8C8A8","#A8D8EA"],"seed":490978}'::jsonb, '{"font":"nanum-pen","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"top","panel":true}'::jsonb, false, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('thanks-007', 'thanks', '{"theme":"watercolor","palette":["#FDF2E9","#F8C8A8","#A8D8EA"],"seed":490978}'::jsonb, '{"font":"nanum-pen","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('thanks-007', 'ko', '고마운 당신께', '당신은 제게 큰 선물입니다.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('thanks-007', 'en', 'To Someone Special', 'You are a wonderful gift to me.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('thanks-007', 'background', null, 'procedural:watercolor', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('thanks-007', 'background', null, '/cards/thanks-007.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('thanks-008', 'thanks', '{"theme":"hearts","palette":["#FFE8EE","#FF8FAB","#E63E6D"],"seed":498897}'::jsonb, '{"font":"noto-sans","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"bottom","panel":true}'::jsonb, false, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('thanks-008', 'thanks', '{"theme":"hearts","palette":["#FFE8EE","#FF8FAB","#E63E6D"],"seed":498897}'::jsonb, '{"font":"noto-sans","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('thanks-008', 'ko', '감사의 인사', '작은 마음이지만 감사를 전합니다.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('thanks-008', 'en', 'A Note of Thanks', 'A small card with a big thank you.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('thanks-008', 'background', null, 'procedural:hearts', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('thanks-008', 'background', null, '/cards/thanks-008.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
 insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('thanks-009', 'thanks', '{"theme":"flowers","palette":["#EEE6FF","#B79CFF","#F6A6C9"],"seed":506816}'::jsonb, '{"font":"gowun","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
@@ -608,16 +608,16 @@ insert into public.card_translations (card_id, language, title, body) values ('t
 insert into public.card_translations (card_id, language, title, body) values ('thanks-009', 'en', 'Always Thankful', 'Thank you for your constant support.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('thanks-009', 'background', null, 'procedural:flowers', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('thanks-009', 'background', null, '/cards/thanks-009.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('thanks-010', 'thanks', '{"theme":"simple","palette":["#FFF8F0","#D8B48A","#8B5E3C"],"seed":514735}'::jsonb, '{"font":"jua","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"top","panel":true}'::jsonb, false, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('thanks-010', 'thanks', '{"theme":"simple","palette":["#FFF8F0","#D8B48A","#8B5E3C"],"seed":514735}'::jsonb, '{"font":"jua","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('thanks-010', 'ko', '감사한 하루', '감사하는 마음이 행복을 부릅니다.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('thanks-010', 'en', 'A Grateful Day', 'A grateful heart invites happiness.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('thanks-010', 'background', null, 'procedural:simple', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('thanks-010', 'background', null, '/cards/thanks-010.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
 insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('luck-001', 'luck', '{"theme":"clover","palette":["#EAF8E6","#6BBF59","#2E7D32"],"seed":522654}'::jsonb, '{"font":"noto-serif","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, true, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
@@ -628,23 +628,23 @@ insert into public.card_translations (card_id, language, title, body) values ('l
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
   values ('luck-001', 'background', null, '/cards/luck-001.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('luck-002', 'luck', '{"theme":"golden","palette":["#2B2116","#E9A23B","#FFD27A"],"seed":530573}'::jsonb, '{"font":"nanum-pen","titleSize":84,"bodySize":50,"color":"#FFFFFF","position":"top","panel":true}'::jsonb, true, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('luck-002', 'luck', '{"theme":"golden","palette":["#2B2116","#E9A23B","#FFD27A"],"seed":530573}'::jsonb, '{"font":"nanum-pen","titleSize":84,"bodySize":50,"color":"#FFFFFF","position":"center","panel":true}'::jsonb, true, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('luck-002', 'ko', '행운 가득', '네잎클로버처럼 행운이 함께하길.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('luck-002', 'en', 'Full of Luck', 'May luck be with you like a four-leaf clover.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('luck-002', 'background', null, 'procedural:golden', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('luck-002', 'background', null, '/cards/luck-002.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('luck-003', 'luck', '{"theme":"clover","palette":["#EAF8E6","#6BBF59","#2E7D32"],"seed":538492}'::jsonb, '{"font":"noto-sans","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"bottom","panel":true}'::jsonb, false, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('luck-003', 'luck', '{"theme":"clover","palette":["#EAF8E6","#6BBF59","#2E7D32"],"seed":538492}'::jsonb, '{"font":"noto-sans","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('luck-003', 'ko', '대박 나세요', '하시는 일 모두 잘되길 바랍니다.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('luck-003', 'en', 'Wishing You Success', 'May everything you do go well.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('luck-003', 'background', null, 'procedural:clover', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('luck-003', 'background', null, '/cards/luck-003.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
 insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('luck-004', 'luck', '{"theme":"golden","palette":["#2B2116","#E9A23B","#FFD27A"],"seed":546411}'::jsonb, '{"font":"gowun","titleSize":84,"bodySize":50,"color":"#FFFFFF","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
@@ -653,25 +653,25 @@ insert into public.card_translations (card_id, language, title, body) values ('l
 insert into public.card_translations (card_id, language, title, body) values ('luck-004', 'en', 'Only Good Things', 'Have a day overflowing with blessings.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('luck-004', 'background', null, 'procedural:golden', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('luck-004', 'background', null, '/cards/luck-004.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('luck-005', 'luck', '{"theme":"sunrise","palette":["#F9D976","#F39F86","#E9A23B"],"seed":554330}'::jsonb, '{"font":"jua","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"top","panel":true}'::jsonb, false, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('luck-005', 'luck', '{"theme":"sunrise","palette":["#F9D976","#F39F86","#E9A23B"],"seed":554330}'::jsonb, '{"font":"jua","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('luck-005', 'ko', '행운의 하루', '뜻밖의 기쁨이 찾아오는 날 되세요.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('luck-005', 'en', 'A Lucky Day', 'May a happy surprise come your way.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('luck-005', 'background', null, 'procedural:sunrise', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('luck-005', 'background', null, '/cards/luck-005.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('luck-006', 'luck', '{"theme":"clover","palette":["#F3FBEF","#8ED16F","#3B8F2F"],"seed":562249}'::jsonb, '{"font":"noto-serif","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"bottom","panel":true}'::jsonb, false, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('luck-006', 'luck', '{"theme":"clover","palette":["#F3FBEF","#8ED16F","#3B8F2F"],"seed":562249}'::jsonb, '{"font":"noto-serif","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('luck-006', 'ko', '복 많이 받으세요', '건강과 행운이 늘 함께하길.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('luck-006', 'en', 'Many Blessings', 'May health and luck always be with you.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('luck-006', 'background', null, 'procedural:clover', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('luck-006', 'background', null, '/cards/luck-006.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
 insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('luck-007', 'luck', '{"theme":"golden","palette":["#FFF6DC","#F2C14E","#B8860B"],"seed":570168}'::jsonb, '{"font":"nanum-pen","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
@@ -680,25 +680,25 @@ insert into public.card_translations (card_id, language, title, body) values ('l
 insert into public.card_translations (card_id, language, title, body) values ('luck-007', 'en', 'Golden Luck', 'Sending sparkling luck your way.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('luck-007', 'background', null, 'procedural:golden', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('luck-007', 'background', null, '/cards/luck-007.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('luck-008', 'luck', '{"theme":"clover","palette":["#F3FBEF","#8ED16F","#3B8F2F"],"seed":578087}'::jsonb, '{"font":"noto-sans","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"top","panel":true}'::jsonb, false, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('luck-008', 'luck', '{"theme":"clover","palette":["#F3FBEF","#8ED16F","#3B8F2F"],"seed":578087}'::jsonb, '{"font":"noto-sans","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('luck-008', 'ko', '소원 성취하세요', '바라는 모든 일이 이루어지길.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('luck-008', 'en', 'May Your Wishes Come True', 'May all your wishes come true.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('luck-008', 'background', null, 'procedural:clover', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('luck-008', 'background', null, '/cards/luck-008.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('luck-009', 'luck', '{"theme":"golden","palette":["#FFF6DC","#F2C14E","#B8860B"],"seed":586006}'::jsonb, '{"font":"gowun","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"bottom","panel":true}'::jsonb, false, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('luck-009', 'luck', '{"theme":"golden","palette":["#FFF6DC","#F2C14E","#B8860B"],"seed":586006}'::jsonb, '{"font":"gowun","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('luck-009', 'ko', '행운이 함께해요', '오늘도 좋은 기운 받으세요.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('luck-009', 'en', 'Luck Is With You', 'Feel the good energy today.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('luck-009', 'background', null, 'procedural:golden', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('luck-009', 'background', null, '/cards/luck-009.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
 insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('luck-010', 'luck', '{"theme":"sunrise","palette":["#FFB36B","#FFDCA8","#FF7E5F"],"seed":593925}'::jsonb, '{"font":"jua","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
@@ -707,16 +707,16 @@ insert into public.card_translations (card_id, language, title, body) values ('l
 insert into public.card_translations (card_id, language, title, body) values ('luck-010', 'en', 'Sending Good Vibes', 'Sending lucky vibes to you.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('luck-010', 'background', null, 'procedural:sunrise', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('luck-010', 'background', null, '/cards/luck-010.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('evening-001', 'evening', '{"theme":"night","palette":["#0F1E3D","#24407A","#F7E27E"],"seed":601844}'::jsonb, '{"font":"noto-serif","titleSize":84,"bodySize":50,"color":"#FFFFFF","position":"bottom","panel":true}'::jsonb, true, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('evening-001', 'evening', '{"theme":"night","palette":["#0F1E3D","#24407A","#F7E27E"],"seed":601844}'::jsonb, '{"font":"noto-serif","titleSize":84,"bodySize":50,"color":"#FFFFFF","position":"center","panel":true}'::jsonb, true, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('evening-001', 'ko', '좋은 저녁입니다', '오늘 하루도 수고 많으셨습니다.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('evening-001', 'en', 'Good Evening', 'You worked hard today — well done.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('evening-001', 'background', null, 'procedural:night', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('evening-001', 'background', null, '/cards/evening-001.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
 insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('evening-002', 'evening', '{"theme":"night","palette":["#1B1035","#3E2A78","#FFD27A"],"seed":609763}'::jsonb, '{"font":"nanum-pen","titleSize":84,"bodySize":50,"color":"#FFFFFF","position":"center","panel":true}'::jsonb, true, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
@@ -725,25 +725,25 @@ insert into public.card_translations (card_id, language, title, body) values ('e
 insert into public.card_translations (card_id, language, title, body) values ('evening-002', 'en', 'Have a Restful Night', 'Sweet and cozy dreams to you.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('evening-002', 'background', null, 'procedural:night', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('evening-002', 'background', null, '/cards/evening-002.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('evening-003', 'evening', '{"theme":"sea","palette":["#D8F1FF","#7FC8F8","#2E86C1"],"seed":617682}'::jsonb, '{"font":"noto-sans","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"top","panel":true}'::jsonb, false, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('evening-003', 'evening', '{"theme":"sea","palette":["#D8F1FF","#7FC8F8","#2E86C1"],"seed":617682}'::jsonb, '{"font":"noto-sans","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('evening-003', 'ko', '좋은 밤', '오늘의 피로는 훌훌 털어버리세요.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('evening-003', 'en', 'Good Night', 'Let go of today''s tiredness.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('evening-003', 'background', null, 'procedural:sea', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('evening-003', 'background', null, '/cards/evening-003.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('evening-004', 'evening', '{"theme":"watercolor","palette":["#FDF2E9","#F8C8A8","#A8D8EA"],"seed":625601}'::jsonb, '{"font":"gowun","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"bottom","panel":true}'::jsonb, false, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('evening-004', 'evening', '{"theme":"watercolor","palette":["#FDF2E9","#F8C8A8","#A8D8EA"],"seed":625601}'::jsonb, '{"font":"gowun","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('evening-004', 'ko', '수고하셨어요', '따뜻한 저녁 시간 보내세요.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('evening-004', 'en', 'Well Done Today', 'Enjoy a warm and relaxing evening.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('evening-004', 'background', null, 'procedural:watercolor', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('evening-004', 'background', null, '/cards/evening-004.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
 insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('evening-005', 'evening', '{"theme":"night","palette":["#0F1E3D","#24407A","#F7E27E"],"seed":633520}'::jsonb, '{"font":"jua","titleSize":84,"bodySize":50,"color":"#FFFFFF","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
@@ -752,25 +752,25 @@ insert into public.card_translations (card_id, language, title, body) values ('e
 insert into public.card_translations (card_id, language, title, body) values ('evening-005', 'en', 'A Peaceful Evening', 'Have a happy evening with your family.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('evening-005', 'background', null, 'procedural:night', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('evening-005', 'background', null, '/cards/evening-005.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('evening-006', 'evening', '{"theme":"night","palette":["#1B1035","#3E2A78","#FFD27A"],"seed":641439}'::jsonb, '{"font":"noto-serif","titleSize":84,"bodySize":50,"color":"#FFFFFF","position":"top","panel":true}'::jsonb, false, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('evening-006', 'evening', '{"theme":"night","palette":["#1B1035","#3E2A78","#FFD27A"],"seed":641439}'::jsonb, '{"font":"noto-serif","titleSize":84,"bodySize":50,"color":"#FFFFFF","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('evening-006', 'ko', '잘 자요', '내일도 좋은 하루가 기다려요.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('evening-006', 'en', 'Sleep Well', 'Another good day awaits tomorrow.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('evening-006', 'background', null, 'procedural:night', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('evening-006', 'background', null, '/cards/evening-006.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('evening-007', 'evening', '{"theme":"sea","palette":["#D8F1FF","#7FC8F8","#2E86C1"],"seed":649358}'::jsonb, '{"font":"nanum-pen","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"bottom","panel":true}'::jsonb, false, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('evening-007', 'evening', '{"theme":"sea","palette":["#D8F1FF","#7FC8F8","#2E86C1"],"seed":649358}'::jsonb, '{"font":"nanum-pen","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('evening-007', 'ko', '포근한 밤', '별빛처럼 반짝이는 꿈 꾸세요.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('evening-007', 'en', 'A Cozy Night', 'Dream dreams as bright as the stars.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('evening-007', 'background', null, 'procedural:sea', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('evening-007', 'background', null, '/cards/evening-007.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
 insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('evening-008', 'evening', '{"theme":"watercolor","palette":["#F4F1FF","#C7B8F5","#F9C6D3"],"seed":657277}'::jsonb, '{"font":"noto-sans","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
@@ -779,25 +779,25 @@ insert into public.card_translations (card_id, language, title, body) values ('e
 insert into public.card_translations (card_id, language, title, body) values ('evening-008', 'en', 'Good Evening', 'Enjoy a tasty dinner and rest well.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('evening-008', 'background', null, 'procedural:watercolor', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('evening-008', 'background', null, '/cards/evening-008.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('evening-009', 'evening', '{"theme":"night","palette":["#0F1E3D","#24407A","#F7E27E"],"seed":665196}'::jsonb, '{"font":"gowun","titleSize":84,"bodySize":50,"color":"#FFFFFF","position":"top","panel":true}'::jsonb, false, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('evening-009', 'evening', '{"theme":"night","palette":["#0F1E3D","#24407A","#F7E27E"],"seed":665196}'::jsonb, '{"font":"gowun","titleSize":84,"bodySize":50,"color":"#FFFFFF","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('evening-009', 'ko', '오늘도 고생 많았어요', '편히 쉬고 내일 또 힘내요.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('evening-009', 'en', 'You Did Great Today', 'Rest easy and recharge for tomorrow.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('evening-009', 'background', null, 'procedural:night', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('evening-009', 'background', null, '/cards/evening-009.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('evening-010', 'evening', '{"theme":"night","palette":["#1B1035","#3E2A78","#FFD27A"],"seed":673115}'::jsonb, '{"font":"jua","titleSize":84,"bodySize":50,"color":"#FFFFFF","position":"bottom","panel":true}'::jsonb, false, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('evening-010', 'evening', '{"theme":"night","palette":["#1B1035","#3E2A78","#FFD27A"],"seed":673115}'::jsonb, '{"font":"jua","titleSize":84,"bodySize":50,"color":"#FFFFFF","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('evening-010', 'ko', '굿나잇', '달빛이 당신의 밤을 지켜주길.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('evening-010', 'en', 'Good Night', 'May the moonlight watch over your night.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('evening-010', 'background', null, 'procedural:night', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('evening-010', 'background', null, '/cards/evening-010.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
 insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('birthday-001', 'birthday', '{"theme":"cake","palette":["#FFF0F5","#FFB6C1","#8E7CC3"],"seed":681034}'::jsonb, '{"font":"noto-serif","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"top","panel":true}'::jsonb, true, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
@@ -808,14 +808,14 @@ insert into public.card_translations (card_id, language, title, body) values ('b
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
   values ('birthday-001', 'background', null, '/cards/birthday-001.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('birthday-002', 'birthday', '{"theme":"hearts","palette":["#FFE8EE","#FF8FAB","#E63E6D"],"seed":688953}'::jsonb, '{"font":"nanum-pen","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"bottom","panel":true}'::jsonb, true, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('birthday-002', 'birthday', '{"theme":"hearts","palette":["#FFE8EE","#FF8FAB","#E63E6D"],"seed":688953}'::jsonb, '{"font":"nanum-pen","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, true, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('birthday-002', 'ko', '축하해요!', '오늘은 세상에서 가장 특별한 날이에요.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('birthday-002', 'en', 'Congratulations!', 'Today is the most special day in the world.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('birthday-002', 'background', null, 'procedural:hearts', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('birthday-002', 'background', null, '/cards/birthday-002.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
 insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('birthday-003', 'birthday', '{"theme":"cake","palette":["#FFF0F5","#FFB6C1","#8E7CC3"],"seed":696872}'::jsonb, '{"font":"noto-sans","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
@@ -824,34 +824,34 @@ insert into public.card_translations (card_id, language, title, body) values ('b
 insert into public.card_translations (card_id, language, title, body) values ('birthday-003', 'en', 'Happy Birthday', 'Wishing you a healthy and happy year ahead.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('birthday-003', 'background', null, 'procedural:cake', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('birthday-003', 'background', null, '/cards/birthday-003.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('birthday-004', 'birthday', '{"theme":"golden","palette":["#2B2116","#E9A23B","#FFD27A"],"seed":704791}'::jsonb, '{"font":"gowun","titleSize":84,"bodySize":50,"color":"#FFFFFF","position":"top","panel":true}'::jsonb, false, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('birthday-004', 'birthday', '{"theme":"golden","palette":["#2B2116","#E9A23B","#FFD27A"],"seed":704791}'::jsonb, '{"font":"gowun","titleSize":84,"bodySize":50,"color":"#FFFFFF","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('birthday-004', 'ko', '진심으로 축하드립니다', '기쁜 일이 가득한 날 되세요.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('birthday-004', 'en', 'Warmest Congratulations', 'May your day be full of joy.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('birthday-004', 'background', null, 'procedural:golden', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('birthday-004', 'background', null, '/cards/birthday-004.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('birthday-005', 'birthday', '{"theme":"flowers","palette":["#FFF1D6","#FFC857","#F28C8C"],"seed":712710}'::jsonb, '{"font":"jua","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"bottom","panel":true}'::jsonb, false, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('birthday-005', 'birthday', '{"theme":"flowers","palette":["#FFF1D6","#FFC857","#F28C8C"],"seed":712710}'::jsonb, '{"font":"jua","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('birthday-005', 'ko', '행복한 생일', '당신의 모든 꿈이 이루어지길.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('birthday-005', 'en', 'Happy Birthday', 'May all your dreams come true.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('birthday-005', 'background', null, 'procedural:flowers', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('birthday-005', 'background', null, '/cards/birthday-005.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('weekday-001', 'weekday', '{"theme":"sunrise","palette":["#FFB36B","#FFDCA8","#FF7E5F"],"seed":720629}'::jsonb, '{"font":"noto-serif","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"bottom","panel":true}'::jsonb, true, 1, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('weekday-001', 'weekday', '{"theme":"sunrise","palette":["#FFB36B","#FFDCA8","#FF7E5F"],"seed":720629}'::jsonb, '{"font":"noto-serif","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, true, 1, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('weekday-001', 'ko', '행복한 월요일', '한 주의 시작, 힘차게 출발해요!')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('weekday-001', 'en', 'Happy Monday', 'A fresh week — let us start strong!')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('weekday-001', 'background', null, 'procedural:sunrise', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('weekday-001', 'background', null, '/cards/weekday-001.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
 insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('weekday-002', 'weekday', '{"theme":"coffee","palette":["#FBEBD9","#D9A97A","#6E4127"],"seed":728548}'::jsonb, '{"font":"nanum-pen","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, true, 2, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
@@ -860,25 +860,25 @@ insert into public.card_translations (card_id, language, title, body) values ('w
 insert into public.card_translations (card_id, language, title, body) values ('weekday-002', 'en', 'Terrific Tuesday', 'Have an energetic Tuesday.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('weekday-002', 'background', null, 'procedural:coffee', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('weekday-002', 'background', null, '/cards/weekday-002.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('weekday-003', 'weekday', '{"theme":"flowers","palette":["#EEE6FF","#B79CFF","#F6A6C9"],"seed":736467}'::jsonb, '{"font":"noto-sans","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"top","panel":true}'::jsonb, false, 3, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('weekday-003', 'weekday', '{"theme":"flowers","palette":["#EEE6FF","#B79CFF","#F6A6C9"],"seed":736467}'::jsonb, '{"font":"noto-sans","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, 3, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('weekday-003', 'ko', '기분 좋은 수요일', '한 주의 절반, 조금만 더 힘내요.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('weekday-003', 'en', 'Wonderful Wednesday', 'Halfway there — keep going!')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('weekday-003', 'background', null, 'procedural:flowers', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('weekday-003', 'background', null, '/cards/weekday-003.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('weekday-004', 'weekday', '{"theme":"clover","palette":["#F3FBEF","#8ED16F","#3B8F2F"],"seed":744386}'::jsonb, '{"font":"gowun","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"bottom","panel":true}'::jsonb, false, 4, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('weekday-004', 'weekday', '{"theme":"clover","palette":["#F3FBEF","#8ED16F","#3B8F2F"],"seed":744386}'::jsonb, '{"font":"gowun","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, 4, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('weekday-004', 'ko', '즐거운 목요일', '주말이 가까워지고 있어요.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('weekday-004', 'en', 'Thankful Thursday', 'The weekend is getting closer.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('weekday-004', 'background', null, 'procedural:clover', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('weekday-004', 'background', null, '/cards/weekday-004.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
 insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('weekday-005', 'weekday', '{"theme":"golden","palette":["#FFF6DC","#F2C14E","#B8860B"],"seed":752305}'::jsonb, '{"font":"jua","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, 5, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
@@ -887,43 +887,43 @@ insert into public.card_translations (card_id, language, title, body) values ('w
 insert into public.card_translations (card_id, language, title, body) values ('weekday-005', 'en', 'Happy Friday', 'Great job this week!')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('weekday-005', 'background', null, 'procedural:golden', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('weekday-005', 'background', null, '/cards/weekday-005.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('weekday-006', 'weekday', '{"theme":"animal","palette":["#EAF6FF","#9CC9EE","#5B4636"],"seed":760224}'::jsonb, '{"font":"noto-serif","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"top","panel":true}'::jsonb, false, 6, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('weekday-006', 'weekday', '{"theme":"animal","palette":["#EAF6FF","#9CC9EE","#5B4636"],"seed":760224}'::jsonb, '{"font":"noto-serif","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, 6, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('weekday-006', 'ko', '여유로운 토요일', '편안하고 즐거운 주말 보내세요.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('weekday-006', 'en', 'Relaxing Saturday', 'Enjoy a relaxing weekend.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('weekday-006', 'background', null, 'procedural:animal', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('weekday-006', 'background', null, '/cards/weekday-006.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('weekday-007', 'weekday', '{"theme":"nature","palette":["#CDEFD8","#7CC49A","#3E8E63"],"seed":768143}'::jsonb, '{"font":"nanum-pen","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"bottom","panel":true}'::jsonb, false, 0, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('weekday-007', 'weekday', '{"theme":"nature","palette":["#CDEFD8","#7CC49A","#3E8E63"],"seed":768143}'::jsonb, '{"font":"nanum-pen","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, 0, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('weekday-007', 'ko', '행복한 일요일', '충전하는 일요일 되세요.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('weekday-007', 'en', 'Happy Sunday', 'Recharge and enjoy your Sunday.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('weekday-007', 'background', null, 'procedural:nature', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('weekday-007', 'background', null, '/cards/weekday-007.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('season-001', 'season', '{"theme":"golden","palette":["#FFF6DC","#F2C14E","#B8860B"],"seed":776062}'::jsonb, '{"font":"nanum-pen","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"top","panel":true}'::jsonb, true, null, 'new-year')
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('season-001', 'season', '{"theme":"golden","palette":["#FFF6DC","#F2C14E","#B8860B"],"seed":776062}'::jsonb, '{"font":"nanum-pen","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, true, null, 'new-year')
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('season-001', 'ko', '새해 복 많이 받으세요', '새해에도 건강과 행복이 가득하길 바랍니다.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('season-001', 'en', 'Happy New Year', 'Wishing you health and happiness in the new year.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('season-001', 'background', null, 'procedural:golden', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('season-001', 'background', null, '/cards/season-001.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('season-002', 'season', '{"theme":"snow","palette":["#EAF4FF","#B8D8F8","#2C5F8A"],"seed":783981}'::jsonb, '{"font":"noto-sans","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"bottom","panel":true}'::jsonb, true, null, 'christmas')
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('season-002', 'season', '{"theme":"snow","palette":["#EAF4FF","#B8D8F8","#2C5F8A"],"seed":783981}'::jsonb, '{"font":"noto-sans","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, true, null, 'christmas')
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('season-002', 'ko', '메리 크리스마스', '따뜻하고 행복한 성탄절 보내세요.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('season-002', 'en', 'Merry Christmas', 'Wishing you a warm and joyful Christmas.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('season-002', 'background', null, 'procedural:snow', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('season-002', 'background', null, '/cards/season-002.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
 insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('season-003', 'season', '{"theme":"leaves","palette":["#FFF4E0","#F2A65A","#C0392B"],"seed":791900}'::jsonb, '{"font":"gowun","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, 'holiday')
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
@@ -932,25 +932,25 @@ insert into public.card_translations (card_id, language, title, body) values ('s
 insert into public.card_translations (card_id, language, title, body) values ('season-003', 'en', 'Happy Holidays', 'Enjoy a joyful holiday with your family.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('season-003', 'background', null, 'procedural:leaves', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('season-003', 'background', null, '/cards/season-003.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('good-day-001', 'good-day', '{"theme":"sunrise","palette":["#FFB36B","#FFDCA8","#FF7E5F"],"seed":799819}'::jsonb, '{"font":"noto-serif","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"top","panel":true}'::jsonb, true, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('good-day-001', 'good-day', '{"theme":"sunrise","palette":["#FFB36B","#FFDCA8","#FF7E5F"],"seed":799819}'::jsonb, '{"font":"noto-serif","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, true, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('good-day-001', 'ko', '좋은 하루 되세요', '오늘 하루도 웃음 가득한 날 되세요.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('good-day-001', 'en', 'Have a Good Day', 'May your day be full of smiles.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('good-day-001', 'background', null, 'procedural:sunrise', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('good-day-001', 'background', null, '/cards/good-day-001.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('good-day-002', 'good-day', '{"theme":"flowers","palette":["#FFF1D6","#FFC857","#F28C8C"],"seed":807738}'::jsonb, '{"font":"nanum-pen","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"bottom","panel":true}'::jsonb, true, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('good-day-002', 'good-day', '{"theme":"flowers","palette":["#FFF1D6","#FFC857","#F28C8C"],"seed":807738}'::jsonb, '{"font":"nanum-pen","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, true, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('good-day-002', 'ko', '멋진 하루', '당신의 하루가 반짝반짝 빛나길.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('good-day-002', 'en', 'A Wonderful Day', 'May your day shine bright.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('good-day-002', 'background', null, 'procedural:flowers', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('good-day-002', 'background', null, '/cards/good-day-002.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
 insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('good-day-003', 'good-day', '{"theme":"watercolor","palette":["#EFFAF4","#A8E6CF","#FFD3B6"],"seed":815657}'::jsonb, '{"font":"noto-sans","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
@@ -959,34 +959,34 @@ insert into public.card_translations (card_id, language, title, body) values ('g
 insert into public.card_translations (card_id, language, title, body) values ('good-day-003', 'en', 'A Joyful Day', 'May good things find you one by one.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('good-day-003', 'background', null, 'procedural:watercolor', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('good-day-003', 'background', null, '/cards/good-day-003.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('good-day-004', 'good-day', '{"theme":"nature","palette":["#D7ECFF","#8FC1E8","#4E8C5E"],"seed":823576}'::jsonb, '{"font":"gowun","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"top","panel":true}'::jsonb, false, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('good-day-004', 'good-day', '{"theme":"nature","palette":["#D7ECFF","#8FC1E8","#4E8C5E"],"seed":823576}'::jsonb, '{"font":"gowun","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('good-day-004', 'ko', '편안한 하루', '마음 편히 쉬어 가는 하루 되세요.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('good-day-004', 'en', 'A Relaxing Day', 'Take it easy and enjoy your day.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('good-day-004', 'background', null, 'procedural:nature', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('good-day-004', 'background', null, '/cards/good-day-004.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('good-day-005', 'good-day', '{"theme":"golden","palette":["#FFF6DC","#F2C14E","#B8860B"],"seed":831495}'::jsonb, '{"font":"jua","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"bottom","panel":true}'::jsonb, false, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('good-day-005', 'good-day', '{"theme":"golden","palette":["#FFF6DC","#F2C14E","#B8860B"],"seed":831495}'::jsonb, '{"font":"jua","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('good-day-005', 'ko', '오늘도 화이팅', '좋은 하루 보내고 저녁에 웃으며 만나요.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('good-day-005', 'en', 'You Got This Today', 'Have a great day and smile tonight.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('good-day-005', 'background', null, 'procedural:golden', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('good-day-005', 'background', null, '/cards/good-day-005.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('love-001', 'love', '{"theme":"hearts","palette":["#FFE8EE","#FF8FAB","#E63E6D"],"seed":839414}'::jsonb, '{"font":"noto-serif","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"bottom","panel":true}'::jsonb, true, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('love-001', 'love', '{"theme":"hearts","palette":["#FFE8EE","#FF8FAB","#E63E6D"],"seed":839414}'::jsonb, '{"font":"noto-serif","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, true, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('love-001', 'ko', '사랑해요', '언제나 당신을 생각하고 있어요.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('love-001', 'en', 'I Love You', 'You are always on my mind.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('love-001', 'background', null, 'procedural:hearts', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('love-001', 'background', null, '/cards/love-001.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
 insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('love-002', 'love', '{"theme":"flowers","palette":["#FFF1D6","#FFC857","#F28C8C"],"seed":847333}'::jsonb, '{"font":"nanum-pen","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, true, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
@@ -995,25 +995,25 @@ insert into public.card_translations (card_id, language, title, body) values ('l
 insert into public.card_translations (card_id, language, title, body) values ('love-002', 'en', 'With Love', 'Every day is happy because of you.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('love-002', 'background', null, 'procedural:flowers', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('love-002', 'background', null, '/cards/love-002.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('love-003', 'love', '{"theme":"hearts","palette":["#FFE8EE","#FF8FAB","#E63E6D"],"seed":855252}'::jsonb, '{"font":"noto-sans","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"top","panel":true}'::jsonb, false, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('love-003', 'love', '{"theme":"hearts","palette":["#FFE8EE","#FF8FAB","#E63E6D"],"seed":855252}'::jsonb, '{"font":"noto-sans","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('love-003', 'ko', '보고 싶어요', '오늘도 당신이 많이 보고 싶어요.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('love-003', 'en', 'I Miss You', 'I miss you so much today.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('love-003', 'background', null, 'procedural:hearts', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('love-003', 'background', null, '/cards/love-003.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('love-004', 'love', '{"theme":"watercolor","palette":["#FDF2E9","#F8C8A8","#A8D8EA"],"seed":863171}'::jsonb, '{"font":"gowun","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"bottom","panel":true}'::jsonb, false, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('love-004', 'love', '{"theme":"watercolor","palette":["#FDF2E9","#F8C8A8","#A8D8EA"],"seed":863171}'::jsonb, '{"font":"gowun","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('love-004', 'ko', '소중한 당신', '당신은 나의 가장 큰 행복입니다.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('love-004', 'en', 'My Dearest', 'You are my greatest happiness.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('love-004', 'background', null, 'procedural:watercolor', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('love-004', 'background', null, '/cards/love-004.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
 insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('love-005', 'love', '{"theme":"hearts","palette":["#FFE8EE","#FF8FAB","#E63E6D"],"seed":871090}'::jsonb, '{"font":"jua","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
@@ -1022,7 +1022,7 @@ insert into public.card_translations (card_id, language, title, body) values ('l
 insert into public.card_translations (card_id, language, title, body) values ('love-005', 'en', 'Thank You, My Love', 'Thank you for being by my side.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('love-005', 'background', null, 'procedural:hearts', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('love-005', 'background', null, '/cards/love-005.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
 insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('friendship-001', 'friendship', '{"theme":"flowers","palette":["#FFE4EC","#F7A8C0","#E85D8A"],"seed":879009}'::jsonb, '{"font":"noto-serif","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, true, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
@@ -1031,25 +1031,25 @@ insert into public.card_translations (card_id, language, title, body) values ('f
 insert into public.card_translations (card_id, language, title, body) values ('friendship-001', 'en', 'Thank You, Friend', 'I am grateful you are always there.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('friendship-001', 'background', null, 'procedural:flowers', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('friendship-001', 'background', null, '/cards/friendship-001.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('friendship-002', 'friendship', '{"theme":"animal","palette":["#EAF6FF","#9CC9EE","#5B4636"],"seed":886928}'::jsonb, '{"font":"nanum-pen","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"top","panel":true}'::jsonb, true, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('friendship-002', 'friendship', '{"theme":"animal","palette":["#EAF6FF","#9CC9EE","#5B4636"],"seed":886928}'::jsonb, '{"font":"nanum-pen","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, true, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('friendship-002', 'ko', '우리 우정 영원히', '오랜 친구가 최고의 선물이야.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('friendship-002', 'en', 'Friends Forever', 'An old friend is the best gift.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('friendship-002', 'background', null, 'procedural:animal', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('friendship-002', 'background', null, '/cards/friendship-002.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('friendship-003', 'friendship', '{"theme":"coffee","palette":["#F3E3CF","#C69C6D","#7B4A2A"],"seed":894847}'::jsonb, '{"font":"noto-sans","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"bottom","panel":true}'::jsonb, false, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('friendship-003', 'friendship', '{"theme":"coffee","palette":["#F3E3CF","#C69C6D","#7B4A2A"],"seed":894847}'::jsonb, '{"font":"noto-sans","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('friendship-003', 'ko', '보고 싶다, 친구야', '조만간 차 한잔 하자.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('friendship-003', 'en', 'Miss You, Friend', 'Let us catch up over tea soon.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('friendship-003', 'background', null, 'procedural:coffee', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('friendship-003', 'background', null, '/cards/friendship-003.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
 insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('friendship-004', 'friendship', '{"theme":"watercolor","palette":["#FDF2E9","#F8C8A8","#A8D8EA"],"seed":902766}'::jsonb, '{"font":"gowun","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
@@ -1058,34 +1058,34 @@ insert into public.card_translations (card_id, language, title, body) values ('f
 insert into public.card_translations (card_id, language, title, body) values ('friendship-004', 'en', 'Good Friends', 'With you, there is always a reason to smile.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('friendship-004', 'background', null, 'procedural:watercolor', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('friendship-004', 'background', null, '/cards/friendship-004.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('friendship-005', 'friendship', '{"theme":"nature","palette":["#CDEFD8","#7CC49A","#3E8E63"],"seed":910685}'::jsonb, '{"font":"jua","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"top","panel":true}'::jsonb, false, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('friendship-005', 'friendship', '{"theme":"nature","palette":["#CDEFD8","#7CC49A","#3E8E63"],"seed":910685}'::jsonb, '{"font":"jua","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('friendship-005', 'ko', '친구에게', '오늘도 행복한 하루 보내길 바라.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('friendship-005', 'en', 'To My Friend', 'Wishing you a happy day today.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('friendship-005', 'background', null, 'procedural:nature', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('friendship-005', 'background', null, '/cards/friendship-005.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('cheer-001', 'cheer', '{"theme":"golden","palette":["#FFF6DC","#F2C14E","#B8860B"],"seed":918604}'::jsonb, '{"font":"noto-serif","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"top","panel":true}'::jsonb, true, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('cheer-001', 'cheer', '{"theme":"golden","palette":["#FFF6DC","#F2C14E","#B8860B"],"seed":918604}'::jsonb, '{"font":"noto-serif","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, true, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('cheer-001', 'ko', '힘내세요!', '당신은 잘 해낼 수 있어요.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('cheer-001', 'en', 'You Can Do It!', 'I believe in you.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('cheer-001', 'background', null, 'procedural:golden', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('cheer-001', 'background', null, '/cards/cheer-001.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('cheer-002', 'cheer', '{"theme":"sunrise","palette":["#F9D976","#F39F86","#E9A23B"],"seed":926523}'::jsonb, '{"font":"nanum-pen","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"bottom","panel":true}'::jsonb, true, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('cheer-002', 'cheer', '{"theme":"sunrise","palette":["#F9D976","#F39F86","#E9A23B"],"seed":926523}'::jsonb, '{"font":"nanum-pen","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, true, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('cheer-002', 'ko', '응원합니다', '당신의 모든 도전을 응원해요.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('cheer-002', 'en', 'Cheering for You', 'I support every step you take.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('cheer-002', 'background', null, 'procedural:sunrise', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('cheer-002', 'background', null, '/cards/cheer-002.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
 insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('cheer-003', 'cheer', '{"theme":"clover","palette":["#EAF8E6","#6BBF59","#2E7D32"],"seed":934442}'::jsonb, '{"font":"noto-sans","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
@@ -1094,34 +1094,34 @@ insert into public.card_translations (card_id, language, title, body) values ('c
 insert into public.card_translations (card_id, language, title, body) values ('cheer-003', 'en', 'Hang In There', 'Better days are coming soon.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('cheer-003', 'background', null, 'procedural:clover', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('cheer-003', 'background', null, '/cards/cheer-003.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('cheer-004', 'cheer', '{"theme":"golden","palette":["#2B2116","#E9A23B","#FFD27A"],"seed":942361}'::jsonb, '{"font":"gowun","titleSize":84,"bodySize":50,"color":"#FFFFFF","position":"top","panel":true}'::jsonb, false, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('cheer-004', 'cheer', '{"theme":"golden","palette":["#2B2116","#E9A23B","#FFD27A"],"seed":942361}'::jsonb, '{"font":"gowun","titleSize":84,"bodySize":50,"color":"#FFFFFF","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('cheer-004', 'ko', '당신을 믿어요', '지금처럼만 하면 충분해요.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('cheer-004', 'en', 'I Believe in You', 'Just keep going — you are doing great.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('cheer-004', 'background', null, 'procedural:golden', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('cheer-004', 'background', null, '/cards/cheer-004.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('cheer-005', 'cheer', '{"theme":"sunrise","palette":["#F9D976","#F39F86","#E9A23B"],"seed":950280}'::jsonb, '{"font":"jua","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"bottom","panel":true}'::jsonb, false, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('cheer-005', 'cheer', '{"theme":"sunrise","palette":["#F9D976","#F39F86","#E9A23B"],"seed":950280}'::jsonb, '{"font":"jua","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('cheer-005', 'ko', '파이팅!', '오늘도 당신의 꿈을 향해!')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('cheer-005', 'en', 'Go for It!', 'Keep reaching for your dreams!')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('cheer-005', 'background', null, 'procedural:sunrise', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('cheer-005', 'background', null, '/cards/cheer-005.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('comfort-001', 'comfort', '{"theme":"watercolor","palette":["#FDF2E9","#F8C8A8","#A8D8EA"],"seed":958199}'::jsonb, '{"font":"noto-serif","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"bottom","panel":true}'::jsonb, true, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('comfort-001', 'comfort', '{"theme":"watercolor","palette":["#FDF2E9","#F8C8A8","#A8D8EA"],"seed":958199}'::jsonb, '{"font":"noto-serif","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, true, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('comfort-001', 'ko', '괜찮아요', '힘든 날도 지나가요. 곁에 있을게요.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('comfort-001', 'en', 'It Will Be Okay', 'Hard days pass. I am here for you.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('comfort-001', 'background', null, 'procedural:watercolor', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('comfort-001', 'background', null, '/cards/comfort-001.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
 insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('comfort-002', 'comfort', '{"theme":"nature","palette":["#D7ECFF","#8FC1E8","#4E8C5E"],"seed":966118}'::jsonb, '{"font":"nanum-pen","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, true, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
@@ -1130,25 +1130,25 @@ insert into public.card_translations (card_id, language, title, body) values ('c
 insert into public.card_translations (card_id, language, title, body) values ('comfort-002', 'en', 'There, There', 'You did so well today.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('comfort-002', 'background', null, 'procedural:nature', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('comfort-002', 'background', null, '/cards/comfort-002.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('comfort-003', 'comfort', '{"theme":"simple","palette":["#FFFCF5","#E9A23B","#B9761A"],"seed":974037}'::jsonb, '{"font":"noto-sans","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"top","panel":true}'::jsonb, false, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('comfort-003', 'comfort', '{"theme":"simple","palette":["#FFFCF5","#E9A23B","#B9761A"],"seed":974037}'::jsonb, '{"font":"noto-sans","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('comfort-003', 'ko', '위로를 전해요', '마음이 조금이나마 편안해지길 바랍니다.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('comfort-003', 'en', 'Sending Comfort', 'I hope your heart feels a little lighter.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('comfort-003', 'background', null, 'procedural:simple', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('comfort-003', 'background', null, '/cards/comfort-003.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('comfort-004', 'comfort', '{"theme":"sea","palette":["#D8F1FF","#7FC8F8","#2E86C1"],"seed":981956}'::jsonb, '{"font":"gowun","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"bottom","panel":true}'::jsonb, false, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('comfort-004', 'comfort', '{"theme":"sea","palette":["#D8F1FF","#7FC8F8","#2E86C1"],"seed":981956}'::jsonb, '{"font":"gowun","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('comfort-004', 'ko', '함께할게요', '혼자가 아니에요. 언제든 이야기해요.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('comfort-004', 'en', 'You Are Not Alone', 'I am always here to listen.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('comfort-004', 'background', null, 'procedural:sea', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('comfort-004', 'background', null, '/cards/comfort-004.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
 insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('comfort-005', 'comfort', '{"theme":"watercolor","palette":["#F4F1FF","#C7B8F5","#F9C6D3"],"seed":989875}'::jsonb, '{"font":"jua","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
@@ -1157,7 +1157,7 @@ insert into public.card_translations (card_id, language, title, body) values ('c
 insert into public.card_translations (card_id, language, title, body) values ('comfort-005', 'en', 'Thinking of You', 'Keeping you in my thoughts and prayers.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('comfort-005', 'background', null, 'procedural:watercolor', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('comfort-005', 'background', null, '/cards/comfort-005.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
 insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('celebrate-001', 'celebrate', '{"theme":"cake","palette":["#FFF0F5","#FFB6C1","#8E7CC3"],"seed":997794}'::jsonb, '{"font":"noto-serif","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, true, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
@@ -1166,25 +1166,25 @@ insert into public.card_translations (card_id, language, title, body) values ('c
 insert into public.card_translations (card_id, language, title, body) values ('celebrate-001', 'en', 'Congratulations!', 'What wonderful news — congratulations!')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('celebrate-001', 'background', null, 'procedural:cake', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('celebrate-001', 'background', null, '/cards/celebrate-001.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('celebrate-002', 'celebrate', '{"theme":"golden","palette":["#2B2116","#E9A23B","#FFD27A"],"seed":1005713}'::jsonb, '{"font":"nanum-pen","titleSize":84,"bodySize":50,"color":"#FFFFFF","position":"top","panel":true}'::jsonb, true, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('celebrate-002', 'celebrate', '{"theme":"golden","palette":["#2B2116","#E9A23B","#FFD27A"],"seed":1005713}'::jsonb, '{"font":"nanum-pen","titleSize":84,"bodySize":50,"color":"#FFFFFF","position":"center","panel":true}'::jsonb, true, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('celebrate-002', 'ko', '합격 축하해요', '그동안의 노력이 빛을 발했네요.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('celebrate-002', 'en', 'Congrats on Passing', 'All your hard work paid off.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('celebrate-002', 'background', null, 'procedural:golden', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('celebrate-002', 'background', null, '/cards/celebrate-002.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('celebrate-003', 'celebrate', '{"theme":"flowers","palette":["#EEE6FF","#B79CFF","#F6A6C9"],"seed":1013632}'::jsonb, '{"font":"noto-sans","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"bottom","panel":true}'::jsonb, false, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('celebrate-003', 'celebrate', '{"theme":"flowers","palette":["#EEE6FF","#B79CFF","#F6A6C9"],"seed":1013632}'::jsonb, '{"font":"noto-sans","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('celebrate-003', 'ko', '결혼 축하합니다', '두 분의 앞날에 행복이 가득하길.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('celebrate-003', 'en', 'Happy Wedding', 'Wishing you a lifetime of happiness together.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('celebrate-003', 'background', null, 'procedural:flowers', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('celebrate-003', 'background', null, '/cards/celebrate-003.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
 insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('celebrate-004', 'celebrate', '{"theme":"hearts","palette":["#FFE8EE","#FF8FAB","#E63E6D"],"seed":1021551}'::jsonb, '{"font":"gowun","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
@@ -1193,16 +1193,16 @@ insert into public.card_translations (card_id, language, title, body) values ('c
 insert into public.card_translations (card_id, language, title, body) values ('celebrate-004', 'en', 'Happy Anniversary', 'May the years ahead be even happier.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('celebrate-004', 'background', null, 'procedural:hearts', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('celebrate-004', 'background', null, '/cards/celebrate-004.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('celebrate-005', 'celebrate', '{"theme":"golden","palette":["#FFF6DC","#F2C14E","#B8860B"],"seed":1029470}'::jsonb, '{"font":"jua","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"top","panel":true}'::jsonb, false, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('celebrate-005', 'celebrate', '{"theme":"golden","palette":["#FFF6DC","#F2C14E","#B8860B"],"seed":1029470}'::jsonb, '{"font":"jua","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('celebrate-005', 'ko', '새 출발을 응원해요', '새로운 시작을 진심으로 축하합니다.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('celebrate-005', 'en', 'Congrats on Your New Start', 'Best wishes on your new beginning.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('celebrate-005', 'background', null, 'procedural:golden', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('celebrate-005', 'background', null, '/cards/celebrate-005.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
 insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('good-night-001', 'good-night', '{"theme":"night","palette":["#0F1E3D","#24407A","#F7E27E"],"seed":1037389}'::jsonb, '{"font":"noto-serif","titleSize":84,"bodySize":50,"color":"#FFFFFF","position":"center","panel":true}'::jsonb, true, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
@@ -1213,14 +1213,14 @@ insert into public.card_translations (card_id, language, title, body) values ('g
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
   values ('good-night-001', 'background', null, '/cards/good-night-001.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('good-night-002', 'good-night', '{"theme":"night","palette":["#1B1035","#3E2A78","#FFD27A"],"seed":1045308}'::jsonb, '{"font":"nanum-pen","titleSize":84,"bodySize":50,"color":"#FFFFFF","position":"bottom","panel":true}'::jsonb, true, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('good-night-002', 'good-night', '{"theme":"night","palette":["#1B1035","#3E2A78","#FFD27A"],"seed":1045308}'::jsonb, '{"font":"nanum-pen","titleSize":84,"bodySize":50,"color":"#FFFFFF","position":"center","panel":true}'::jsonb, true, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('good-night-002', 'ko', '편안한 밤', '하루의 피로가 모두 풀리길 바랍니다.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('good-night-002', 'en', 'A Peaceful Night', 'May all your tiredness melt away.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('good-night-002', 'background', null, 'procedural:night', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('good-night-002', 'background', null, '/cards/good-night-002.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
 insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('good-night-003', 'good-night', '{"theme":"night","palette":["#0F1E3D","#24407A","#F7E27E"],"seed":1053227}'::jsonb, '{"font":"noto-sans","titleSize":84,"bodySize":50,"color":"#FFFFFF","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
@@ -1229,34 +1229,34 @@ insert into public.card_translations (card_id, language, title, body) values ('g
 insert into public.card_translations (card_id, language, title, body) values ('good-night-003', 'en', 'Sweet Dreams', 'May the stars watch over your dreams.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('good-night-003', 'background', null, 'procedural:night', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('good-night-003', 'background', null, '/cards/good-night-003.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('good-night-004', 'good-night', '{"theme":"snow","palette":["#EAF4FF","#B8D8F8","#2C5F8A"],"seed":1061146}'::jsonb, '{"font":"gowun","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"top","panel":true}'::jsonb, false, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('good-night-004', 'good-night', '{"theme":"snow","palette":["#EAF4FF","#B8D8F8","#2C5F8A"],"seed":1061146}'::jsonb, '{"font":"gowun","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('good-night-004', 'ko', '포근한 밤 되세요', '따뜻한 이불 속에서 푹 쉬세요.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('good-night-004', 'en', 'Cozy Night', 'Rest well under a warm blanket.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('good-night-004', 'background', null, 'procedural:snow', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('good-night-004', 'background', null, '/cards/good-night-004.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('good-night-005', 'good-night', '{"theme":"night","palette":["#0F1E3D","#24407A","#F7E27E"],"seed":1069065}'::jsonb, '{"font":"jua","titleSize":84,"bodySize":50,"color":"#FFFFFF","position":"bottom","panel":true}'::jsonb, false, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('good-night-005', 'good-night', '{"theme":"night","palette":["#0F1E3D","#24407A","#F7E27E"],"seed":1069065}'::jsonb, '{"font":"jua","titleSize":84,"bodySize":50,"color":"#FFFFFF","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('good-night-005', 'ko', '내일 또 만나요', '좋은 꿈 꾸고 상쾌한 아침 맞이하세요.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('good-night-005', 'en', 'See You Tomorrow', 'Dream well and wake up refreshed.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('good-night-005', 'background', null, 'procedural:night', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('good-night-005', 'background', null, '/cards/good-night-005.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('seasons-001', 'seasons', '{"theme":"flowers","palette":["#FFE4EC","#F7A8C0","#E85D8A"],"seed":1076984}'::jsonb, '{"font":"noto-serif","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"bottom","panel":true}'::jsonb, true, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('seasons-001', 'seasons', '{"theme":"flowers","palette":["#FFE4EC","#F7A8C0","#E85D8A"],"seed":1076984}'::jsonb, '{"font":"noto-serif","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, true, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('seasons-001', 'ko', '따뜻한 봄날', '꽃향기 가득한 봄처럼 행복하세요.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('seasons-001', 'en', 'Hello, Spring', 'Be as happy as a spring full of flowers.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('seasons-001', 'background', null, 'procedural:flowers', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('seasons-001', 'background', null, '/cards/seasons-001.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
 insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('seasons-002', 'seasons', '{"theme":"sea","palette":["#D8F1FF","#7FC8F8","#2E86C1"],"seed":1084903}'::jsonb, '{"font":"nanum-pen","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, true, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
@@ -1265,7 +1265,7 @@ insert into public.card_translations (card_id, language, title, body) values ('s
 insert into public.card_translations (card_id, language, title, body) values ('seasons-002', 'en', 'Hello, Summer', 'Stay cool and healthy this summer.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('seasons-002', 'background', null, 'procedural:sea', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('seasons-002', 'background', null, '/cards/seasons-002.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
 insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('seasons-003', 'seasons', '{"theme":"leaves","palette":["#FFF4E0","#F2A65A","#C0392B"],"seed":1092822}'::jsonb, '{"font":"noto-sans","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
@@ -1276,13 +1276,13 @@ insert into public.card_translations (card_id, language, title, body) values ('s
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
   values ('seasons-003', 'background', null, '/cards/seasons-003.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('seasons-004', 'seasons', '{"theme":"snow","palette":["#EAF4FF","#B8D8F8","#2C5F8A"],"seed":1100741}'::jsonb, '{"font":"gowun","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"bottom","panel":true}'::jsonb, false, null, null)
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('seasons-004', 'seasons', '{"theme":"snow","palette":["#EAF4FF","#B8D8F8","#2C5F8A"],"seed":1100741}'::jsonb, '{"font":"gowun","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
   on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
 insert into public.card_translations (card_id, language, title, body) values ('seasons-004', 'ko', '포근한 겨울', '추운 날씨에 감기 조심하시고 따뜻하게 보내세요.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('seasons-004', 'en', 'Hello, Winter', 'Stay warm and healthy this winter.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('seasons-004', 'background', null, 'procedural:snow', 1080, 1080, 'procedural', 'placeholder', 'HelloCard365 procedural artwork (code-generated)', 'Replace with final licensed artwork')
+  values ('seasons-004', 'background', null, '/cards/seasons-004.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
 commit;

@@ -50,7 +50,7 @@
    ],
    "seed": 15838
   },
-  "image": null,
+  "image": "/cards/good-morning-002.webp",
   "text": {
    "ko": {
     "title": "상쾌한 아침이에요",
@@ -72,9 +72,9 @@
   "featured": true,
   "createdAt": "2026-12-03",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -89,7 +89,7 @@
    ],
    "seed": 23757
   },
-  "image": null,
+  "image": "/cards/good-morning-003.webp",
   "text": {
    "ko": {
     "title": "좋은 아침",
@@ -105,15 +105,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "top",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-04",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -128,7 +128,7 @@
    ],
    "seed": 31676
   },
-  "image": null,
+  "image": "/cards/good-morning-004.webp",
   "text": {
    "ko": {
     "title": "안녕하세요, 좋은 아침!",
@@ -144,15 +144,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "bottom",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-05",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -167,7 +167,7 @@
    ],
    "seed": 39595
   },
-  "image": null,
+  "image": "/cards/good-morning-005.webp",
   "text": {
    "ko": {
     "title": "오늘도 반가운 아침",
@@ -189,9 +189,9 @@
   "featured": false,
   "createdAt": "2026-12-06",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -206,7 +206,7 @@
    ],
    "seed": 47514
   },
-  "image": null,
+  "image": "/cards/good-morning-006.webp",
   "text": {
    "ko": {
     "title": "기분 좋은 아침입니다",
@@ -222,15 +222,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "top",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-07",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -245,7 +245,7 @@
    ],
    "seed": 55433
   },
-  "image": null,
+  "image": "/cards/good-morning-007.webp",
   "text": {
    "ko": {
     "title": "좋은 아침이에요",
@@ -261,15 +261,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "bottom",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-08",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -284,7 +284,7 @@
    ],
    "seed": 63352
   },
-  "image": null,
+  "image": "/cards/good-morning-008.webp",
   "text": {
    "ko": {
     "title": "햇살 좋은 아침",
@@ -306,9 +306,9 @@
   "featured": false,
   "createdAt": "2026-12-09",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -323,7 +323,7 @@
    ],
    "seed": 71271
   },
-  "image": null,
+  "image": "/cards/good-morning-009.webp",
   "text": {
    "ko": {
     "title": "좋은 아침입니다",
@@ -339,15 +339,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "top",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-10",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -362,7 +362,7 @@
    ],
    "seed": 79190
   },
-  "image": null,
+  "image": "/cards/good-morning-010.webp",
   "text": {
    "ko": {
     "title": "새로운 하루의 시작",
@@ -378,15 +378,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "bottom",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-11",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -401,7 +401,7 @@
    ],
    "seed": 87109
   },
-  "image": null,
+  "image": "/cards/good-morning-011.webp",
   "text": {
    "ko": {
     "title": "좋은 아침",
@@ -423,9 +423,9 @@
   "featured": false,
   "createdAt": "2026-12-12",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -440,7 +440,7 @@
    ],
    "seed": 95028
   },
-  "image": null,
+  "image": "/cards/good-morning-012.webp",
   "text": {
    "ko": {
     "title": "상쾌한 하루 되세요",
@@ -456,15 +456,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "top",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-13",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -479,7 +479,7 @@
    ],
    "seed": 102947
   },
-  "image": null,
+  "image": "/cards/good-morning-013.webp",
   "text": {
    "ko": {
     "title": "좋은 아침입니다",
@@ -495,15 +495,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "bottom",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-14",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -518,7 +518,7 @@
    ],
    "seed": 110866
   },
-  "image": null,
+  "image": "/cards/good-morning-014.webp",
   "text": {
    "ko": {
     "title": "아침 인사 드립니다",
@@ -540,9 +540,9 @@
   "featured": false,
   "createdAt": "2026-12-15",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -557,7 +557,7 @@
    ],
    "seed": 118785
   },
-  "image": null,
+  "image": "/cards/good-morning-015.webp",
   "text": {
    "ko": {
     "title": "좋은 아침이에요",
@@ -573,15 +573,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "top",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-16",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -596,7 +596,7 @@
    ],
    "seed": 126704
   },
-  "image": null,
+  "image": "/cards/good-morning-016.webp",
   "text": {
    "ko": {
     "title": "활기찬 아침",
@@ -612,15 +612,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "bottom",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-17",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -635,7 +635,7 @@
    ],
    "seed": 134623
   },
-  "image": null,
+  "image": "/cards/good-morning-017.webp",
   "text": {
    "ko": {
     "title": "좋은 아침입니다",
@@ -657,9 +657,9 @@
   "featured": false,
   "createdAt": "2026-12-18",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -674,7 +674,7 @@
    ],
    "seed": 142542
   },
-  "image": null,
+  "image": "/cards/good-morning-018.webp",
   "text": {
    "ko": {
     "title": "반가운 아침 인사",
@@ -690,15 +690,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "top",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-19",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -713,7 +713,7 @@
    ],
    "seed": 150461
   },
-  "image": null,
+  "image": "/cards/good-morning-019.webp",
   "text": {
    "ko": {
     "title": "좋은 아침",
@@ -729,15 +729,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "bottom",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-20",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -752,7 +752,7 @@
    ],
    "seed": 158380
   },
-  "image": null,
+  "image": "/cards/good-morning-020.webp",
   "text": {
    "ko": {
     "title": "맑은 아침입니다",
@@ -774,9 +774,9 @@
   "featured": false,
   "createdAt": "2026-12-21",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -791,7 +791,7 @@
    ],
    "seed": 166299
   },
-  "image": null,
+  "image": "/cards/good-morning-021.webp",
   "text": {
    "ko": {
     "title": "좋은 아침이에요",
@@ -807,15 +807,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "top",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-22",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -830,7 +830,7 @@
    ],
    "seed": 174218
   },
-  "image": null,
+  "image": "/cards/good-morning-022.webp",
   "text": {
    "ko": {
     "title": "포근한 아침",
@@ -846,15 +846,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "bottom",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-23",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -869,7 +869,7 @@
    ],
    "seed": 182137
   },
-  "image": null,
+  "image": "/cards/good-morning-023.webp",
   "text": {
    "ko": {
     "title": "좋은 아침입니다",
@@ -891,9 +891,9 @@
   "featured": false,
   "createdAt": "2026-12-24",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -908,7 +908,7 @@
    ],
    "seed": 190056
   },
-  "image": null,
+  "image": "/cards/good-morning-024.webp",
   "text": {
    "ko": {
     "title": "힘내세요, 좋은 아침!",
@@ -924,15 +924,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "top",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-25",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -947,7 +947,7 @@
    ],
    "seed": 197975
   },
-  "image": null,
+  "image": "/cards/good-morning-025.webp",
   "text": {
    "ko": {
     "title": "좋은 아침",
@@ -963,15 +963,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "bottom",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-26",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -986,7 +986,7 @@
    ],
    "seed": 205894
   },
-  "image": null,
+  "image": "/cards/good-morning-026.webp",
   "text": {
    "ko": {
     "title": "산뜻한 아침",
@@ -1008,9 +1008,9 @@
   "featured": false,
   "createdAt": "2026-12-27",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -1025,7 +1025,7 @@
    ],
    "seed": 213813
   },
-  "image": null,
+  "image": "/cards/good-morning-027.webp",
   "text": {
    "ko": {
     "title": "좋은 아침입니다",
@@ -1041,15 +1041,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "top",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-28",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -1064,7 +1064,7 @@
    ],
    "seed": 221732
   },
-  "image": null,
+  "image": "/cards/good-morning-028.webp",
   "text": {
    "ko": {
     "title": "평안한 아침",
@@ -1080,15 +1080,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "bottom",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-01",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -1103,7 +1103,7 @@
    ],
    "seed": 229651
   },
-  "image": null,
+  "image": "/cards/good-morning-029.webp",
   "text": {
    "ko": {
     "title": "좋은 아침이에요",
@@ -1125,9 +1125,9 @@
   "featured": false,
   "createdAt": "2026-12-02",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -1142,7 +1142,7 @@
    ],
    "seed": 237570
   },
-  "image": null,
+  "image": "/cards/good-morning-030.webp",
   "text": {
    "ko": {
     "title": "오늘도 좋은 아침",
@@ -1158,15 +1158,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "top",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-03",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -1181,7 +1181,7 @@
    ],
    "seed": 245489
   },
-  "image": null,
+  "image": "/cards/health-001.webp",
   "text": {
    "ko": {
     "title": "늘 건강하세요",
@@ -1197,15 +1197,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "bottom",
+   "position": "center",
    "panel": true
   },
   "featured": true,
   "createdAt": "2026-12-04",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -1220,7 +1220,7 @@
    ],
    "seed": 253408
   },
-  "image": null,
+  "image": "/cards/health-002.webp",
   "text": {
    "ko": {
     "title": "건강 기원",
@@ -1242,9 +1242,9 @@
   "featured": true,
   "createdAt": "2026-12-05",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -1259,7 +1259,7 @@
    ],
    "seed": 261327
   },
-  "image": null,
+  "image": "/cards/health-003.webp",
   "text": {
    "ko": {
     "title": "건강하게 지내세요",
@@ -1275,15 +1275,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "top",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-06",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -1298,7 +1298,7 @@
    ],
    "seed": 269246
   },
-  "image": null,
+  "image": "/cards/health-004.webp",
   "text": {
    "ko": {
     "title": "건강이 제일이에요",
@@ -1314,15 +1314,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "bottom",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-07",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -1337,7 +1337,7 @@
    ],
    "seed": 277165
   },
-  "image": null,
+  "image": "/cards/health-005.webp",
   "text": {
    "ko": {
     "title": "건강을 빕니다",
@@ -1359,9 +1359,9 @@
   "featured": false,
   "createdAt": "2026-12-08",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -1376,7 +1376,7 @@
    ],
    "seed": 285084
   },
-  "image": null,
+  "image": "/cards/health-006.webp",
   "text": {
    "ko": {
     "title": "오늘도 건강하게",
@@ -1392,15 +1392,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "top",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-09",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -1415,7 +1415,7 @@
    ],
    "seed": 293003
   },
-  "image": null,
+  "image": "/cards/health-007.webp",
   "text": {
    "ko": {
     "title": "건강하세요",
@@ -1431,15 +1431,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "bottom",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-10",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -1454,7 +1454,7 @@
    ],
    "seed": 300922
   },
-  "image": null,
+  "image": "/cards/health-008.webp",
   "text": {
    "ko": {
     "title": "환절기 건강 조심하세요",
@@ -1476,9 +1476,9 @@
   "featured": false,
   "createdAt": "2026-12-11",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -1493,7 +1493,7 @@
    ],
    "seed": 308841
   },
-  "image": null,
+  "image": "/cards/health-009.webp",
   "text": {
    "ko": {
     "title": "건강한 하루",
@@ -1509,15 +1509,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "top",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-12",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -1532,7 +1532,7 @@
    ],
    "seed": 316760
   },
-  "image": null,
+  "image": "/cards/health-010.webp",
   "text": {
    "ko": {
     "title": "무병장수하세요",
@@ -1548,15 +1548,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "bottom",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-13",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -1571,7 +1571,7 @@
    ],
    "seed": 324679
   },
-  "image": null,
+  "image": "/cards/health-011.webp",
   "text": {
    "ko": {
     "title": "건강 잘 챙기세요",
@@ -1593,9 +1593,9 @@
   "featured": false,
   "createdAt": "2026-12-14",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -1610,7 +1610,7 @@
    ],
    "seed": 332598
   },
-  "image": null,
+  "image": "/cards/health-012.webp",
   "text": {
    "ko": {
     "title": "튼튼한 하루",
@@ -1626,15 +1626,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "top",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-15",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -1649,7 +1649,7 @@
    ],
    "seed": 340517
   },
-  "image": null,
+  "image": "/cards/health-013.webp",
   "text": {
    "ko": {
     "title": "건강을 기원합니다",
@@ -1665,15 +1665,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "bottom",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-16",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -1688,7 +1688,7 @@
    ],
    "seed": 348436
   },
-  "image": null,
+  "image": "/cards/health-014.webp",
   "text": {
    "ko": {
     "title": "몸 건강히 지내세요",
@@ -1710,9 +1710,9 @@
   "featured": false,
   "createdAt": "2026-12-17",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -1727,7 +1727,7 @@
    ],
    "seed": 356355
   },
-  "image": null,
+  "image": "/cards/health-015.webp",
   "text": {
    "ko": {
     "title": "건강한 미소",
@@ -1743,15 +1743,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "top",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-18",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -1805,7 +1805,7 @@
    ],
    "seed": 372193
   },
-  "image": null,
+  "image": "/cards/happiness-002.webp",
   "text": {
    "ko": {
     "title": "행복한 하루",
@@ -1827,9 +1827,9 @@
   "featured": true,
   "createdAt": "2026-12-20",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -1844,7 +1844,7 @@
    ],
    "seed": 380112
   },
-  "image": null,
+  "image": "/cards/happiness-003.webp",
   "text": {
    "ko": {
     "title": "늘 행복하세요",
@@ -1860,15 +1860,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "top",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-21",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -1883,7 +1883,7 @@
    ],
    "seed": 388031
   },
-  "image": null,
+  "image": "/cards/happiness-004.webp",
   "text": {
    "ko": {
     "title": "행복 가득",
@@ -1899,15 +1899,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#FFFFFF",
-   "position": "bottom",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-22",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -1922,7 +1922,7 @@
    ],
    "seed": 395950
   },
-  "image": null,
+  "image": "/cards/happiness-005.webp",
   "text": {
    "ko": {
     "title": "기쁨 가득한 하루",
@@ -1944,9 +1944,9 @@
   "featured": false,
   "createdAt": "2026-12-23",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -1961,7 +1961,7 @@
    ],
    "seed": 403869
   },
-  "image": null,
+  "image": "/cards/happiness-006.webp",
   "text": {
    "ko": {
     "title": "행복을 전해요",
@@ -1977,15 +1977,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "top",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-24",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -2000,7 +2000,7 @@
    ],
    "seed": 411788
   },
-  "image": null,
+  "image": "/cards/happiness-007.webp",
   "text": {
    "ko": {
     "title": "오늘도 행복하게",
@@ -2016,15 +2016,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "bottom",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-25",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -2039,7 +2039,7 @@
    ],
    "seed": 419707
   },
-  "image": null,
+  "image": "/cards/happiness-008.webp",
   "text": {
    "ko": {
     "title": "행복한 순간들",
@@ -2061,9 +2061,9 @@
   "featured": false,
   "createdAt": "2026-12-26",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -2078,7 +2078,7 @@
    ],
    "seed": 427626
   },
-  "image": null,
+  "image": "/cards/happiness-009.webp",
   "text": {
    "ko": {
     "title": "행복이 함께하길",
@@ -2094,15 +2094,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "top",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-27",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -2117,7 +2117,7 @@
    ],
    "seed": 435545
   },
-  "image": null,
+  "image": "/cards/happiness-010.webp",
   "text": {
    "ko": {
     "title": "마음까지 행복하게",
@@ -2133,15 +2133,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "bottom",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-28",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -2156,7 +2156,7 @@
    ],
    "seed": 443464
   },
-  "image": null,
+  "image": "/cards/thanks-001.webp",
   "text": {
    "ko": {
     "title": "감사합니다",
@@ -2172,15 +2172,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "top",
+   "position": "center",
    "panel": true
   },
   "featured": true,
   "createdAt": "2026-12-01",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -2195,7 +2195,7 @@
    ],
    "seed": 451383
   },
-  "image": null,
+  "image": "/cards/thanks-002.webp",
   "text": {
    "ko": {
     "title": "고맙습니다",
@@ -2211,15 +2211,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "bottom",
+   "position": "center",
    "panel": true
   },
   "featured": true,
   "createdAt": "2026-12-02",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -2234,7 +2234,7 @@
    ],
    "seed": 459302
   },
-  "image": null,
+  "image": "/cards/thanks-003.webp",
   "text": {
    "ko": {
     "title": "감사한 마음",
@@ -2256,9 +2256,9 @@
   "featured": false,
   "createdAt": "2026-12-03",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -2273,7 +2273,7 @@
    ],
    "seed": 467221
   },
-  "image": null,
+  "image": "/cards/thanks-004.webp",
   "text": {
    "ko": {
     "title": "진심으로 감사드려요",
@@ -2289,15 +2289,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "top",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-04",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -2312,7 +2312,7 @@
    ],
    "seed": 475140
   },
-  "image": null,
+  "image": "/cards/thanks-005.webp",
   "text": {
    "ko": {
     "title": "언제나 고마워요",
@@ -2328,15 +2328,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "bottom",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-05",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -2351,7 +2351,7 @@
    ],
    "seed": 483059
   },
-  "image": null,
+  "image": "/cards/thanks-006.webp",
   "text": {
    "ko": {
     "title": "감사합니다",
@@ -2373,9 +2373,9 @@
   "featured": false,
   "createdAt": "2026-12-06",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -2390,7 +2390,7 @@
    ],
    "seed": 490978
   },
-  "image": null,
+  "image": "/cards/thanks-007.webp",
   "text": {
    "ko": {
     "title": "고마운 당신께",
@@ -2406,15 +2406,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "top",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-07",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -2429,7 +2429,7 @@
    ],
    "seed": 498897
   },
-  "image": null,
+  "image": "/cards/thanks-008.webp",
   "text": {
    "ko": {
     "title": "감사의 인사",
@@ -2445,15 +2445,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "bottom",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-08",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -2468,7 +2468,7 @@
    ],
    "seed": 506816
   },
-  "image": null,
+  "image": "/cards/thanks-009.webp",
   "text": {
    "ko": {
     "title": "늘 감사해요",
@@ -2490,9 +2490,9 @@
   "featured": false,
   "createdAt": "2026-12-09",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -2507,7 +2507,7 @@
    ],
    "seed": 514735
   },
-  "image": null,
+  "image": "/cards/thanks-010.webp",
   "text": {
    "ko": {
     "title": "감사한 하루",
@@ -2523,15 +2523,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "top",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-10",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -2585,7 +2585,7 @@
    ],
    "seed": 530573
   },
-  "image": null,
+  "image": "/cards/luck-002.webp",
   "text": {
    "ko": {
     "title": "행운 가득",
@@ -2601,15 +2601,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#FFFFFF",
-   "position": "top",
+   "position": "center",
    "panel": true
   },
   "featured": true,
   "createdAt": "2026-12-12",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -2624,7 +2624,7 @@
    ],
    "seed": 538492
   },
-  "image": null,
+  "image": "/cards/luck-003.webp",
   "text": {
    "ko": {
     "title": "대박 나세요",
@@ -2640,15 +2640,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "bottom",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-13",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -2663,7 +2663,7 @@
    ],
    "seed": 546411
   },
-  "image": null,
+  "image": "/cards/luck-004.webp",
   "text": {
    "ko": {
     "title": "좋은 일만 가득",
@@ -2685,9 +2685,9 @@
   "featured": false,
   "createdAt": "2026-12-14",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -2702,7 +2702,7 @@
    ],
    "seed": 554330
   },
-  "image": null,
+  "image": "/cards/luck-005.webp",
   "text": {
    "ko": {
     "title": "행운의 하루",
@@ -2718,15 +2718,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "top",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-15",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -2741,7 +2741,7 @@
    ],
    "seed": 562249
   },
-  "image": null,
+  "image": "/cards/luck-006.webp",
   "text": {
    "ko": {
     "title": "복 많이 받으세요",
@@ -2757,15 +2757,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "bottom",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-16",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -2780,7 +2780,7 @@
    ],
    "seed": 570168
   },
-  "image": null,
+  "image": "/cards/luck-007.webp",
   "text": {
    "ko": {
     "title": "황금빛 행운",
@@ -2802,9 +2802,9 @@
   "featured": false,
   "createdAt": "2026-12-17",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -2819,7 +2819,7 @@
    ],
    "seed": 578087
   },
-  "image": null,
+  "image": "/cards/luck-008.webp",
   "text": {
    "ko": {
     "title": "소원 성취하세요",
@@ -2835,15 +2835,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "top",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-18",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -2858,7 +2858,7 @@
    ],
    "seed": 586006
   },
-  "image": null,
+  "image": "/cards/luck-009.webp",
   "text": {
    "ko": {
     "title": "행운이 함께해요",
@@ -2874,15 +2874,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "bottom",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-19",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -2897,7 +2897,7 @@
    ],
    "seed": 593925
   },
-  "image": null,
+  "image": "/cards/luck-010.webp",
   "text": {
    "ko": {
     "title": "좋은 기운 보내요",
@@ -2919,9 +2919,9 @@
   "featured": false,
   "createdAt": "2026-12-20",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -2936,7 +2936,7 @@
    ],
    "seed": 601844
   },
-  "image": null,
+  "image": "/cards/evening-001.webp",
   "text": {
    "ko": {
     "title": "좋은 저녁입니다",
@@ -2952,15 +2952,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#FFFFFF",
-   "position": "bottom",
+   "position": "center",
    "panel": true
   },
   "featured": true,
   "createdAt": "2026-12-21",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -2975,7 +2975,7 @@
    ],
    "seed": 609763
   },
-  "image": null,
+  "image": "/cards/evening-002.webp",
   "text": {
    "ko": {
     "title": "편안한 밤 되세요",
@@ -2997,9 +2997,9 @@
   "featured": true,
   "createdAt": "2026-12-22",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -3014,7 +3014,7 @@
    ],
    "seed": 617682
   },
-  "image": null,
+  "image": "/cards/evening-003.webp",
   "text": {
    "ko": {
     "title": "좋은 밤",
@@ -3030,15 +3030,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "top",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-23",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -3053,7 +3053,7 @@
    ],
    "seed": 625601
   },
-  "image": null,
+  "image": "/cards/evening-004.webp",
   "text": {
    "ko": {
     "title": "수고하셨어요",
@@ -3069,15 +3069,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "bottom",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-24",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -3092,7 +3092,7 @@
    ],
    "seed": 633520
   },
-  "image": null,
+  "image": "/cards/evening-005.webp",
   "text": {
    "ko": {
     "title": "평안한 저녁",
@@ -3114,9 +3114,9 @@
   "featured": false,
   "createdAt": "2026-12-25",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -3131,7 +3131,7 @@
    ],
    "seed": 641439
   },
-  "image": null,
+  "image": "/cards/evening-006.webp",
   "text": {
    "ko": {
     "title": "잘 자요",
@@ -3147,15 +3147,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#FFFFFF",
-   "position": "top",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-26",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -3170,7 +3170,7 @@
    ],
    "seed": 649358
   },
-  "image": null,
+  "image": "/cards/evening-007.webp",
   "text": {
    "ko": {
     "title": "포근한 밤",
@@ -3186,15 +3186,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "bottom",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-27",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -3209,7 +3209,7 @@
    ],
    "seed": 657277
   },
-  "image": null,
+  "image": "/cards/evening-008.webp",
   "text": {
    "ko": {
     "title": "좋은 저녁이에요",
@@ -3231,9 +3231,9 @@
   "featured": false,
   "createdAt": "2026-12-28",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -3248,7 +3248,7 @@
    ],
    "seed": 665196
   },
-  "image": null,
+  "image": "/cards/evening-009.webp",
   "text": {
    "ko": {
     "title": "오늘도 고생 많았어요",
@@ -3264,15 +3264,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#FFFFFF",
-   "position": "top",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-01",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -3287,7 +3287,7 @@
    ],
    "seed": 673115
   },
-  "image": null,
+  "image": "/cards/evening-010.webp",
   "text": {
    "ko": {
     "title": "굿나잇",
@@ -3303,15 +3303,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#FFFFFF",
-   "position": "bottom",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-02",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -3365,7 +3365,7 @@
    ],
    "seed": 688953
   },
-  "image": null,
+  "image": "/cards/birthday-002.webp",
   "text": {
    "ko": {
     "title": "축하해요!",
@@ -3381,15 +3381,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "bottom",
+   "position": "center",
    "panel": true
   },
   "featured": true,
   "createdAt": "2026-12-04",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -3404,7 +3404,7 @@
    ],
    "seed": 696872
   },
-  "image": null,
+  "image": "/cards/birthday-003.webp",
   "text": {
    "ko": {
     "title": "생일 축하해요",
@@ -3426,9 +3426,9 @@
   "featured": false,
   "createdAt": "2026-12-05",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -3443,7 +3443,7 @@
    ],
    "seed": 704791
   },
-  "image": null,
+  "image": "/cards/birthday-004.webp",
   "text": {
    "ko": {
     "title": "진심으로 축하드립니다",
@@ -3459,15 +3459,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#FFFFFF",
-   "position": "top",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-06",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -3482,7 +3482,7 @@
    ],
    "seed": 712710
   },
-  "image": null,
+  "image": "/cards/birthday-005.webp",
   "text": {
    "ko": {
     "title": "행복한 생일",
@@ -3498,15 +3498,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "bottom",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-07",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -3521,7 +3521,7 @@
    ],
    "seed": 720629
   },
-  "image": null,
+  "image": "/cards/weekday-001.webp",
   "text": {
    "ko": {
     "title": "행복한 월요일",
@@ -3537,15 +3537,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "bottom",
+   "position": "center",
    "panel": true
   },
   "featured": true,
   "createdAt": "2026-12-08",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   },
   "weekday": 1
  },
@@ -3561,7 +3561,7 @@
    ],
    "seed": 728548
   },
-  "image": null,
+  "image": "/cards/weekday-002.webp",
   "text": {
    "ko": {
     "title": "힘찬 화요일",
@@ -3583,9 +3583,9 @@
   "featured": true,
   "createdAt": "2026-12-09",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   },
   "weekday": 2
  },
@@ -3601,7 +3601,7 @@
    ],
    "seed": 736467
   },
-  "image": null,
+  "image": "/cards/weekday-003.webp",
   "text": {
    "ko": {
     "title": "기분 좋은 수요일",
@@ -3617,15 +3617,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "top",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-10",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   },
   "weekday": 3
  },
@@ -3641,7 +3641,7 @@
    ],
    "seed": 744386
   },
-  "image": null,
+  "image": "/cards/weekday-004.webp",
   "text": {
    "ko": {
     "title": "즐거운 목요일",
@@ -3657,15 +3657,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "bottom",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-11",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   },
   "weekday": 4
  },
@@ -3681,7 +3681,7 @@
    ],
    "seed": 752305
   },
-  "image": null,
+  "image": "/cards/weekday-005.webp",
   "text": {
    "ko": {
     "title": "신나는 금요일",
@@ -3703,9 +3703,9 @@
   "featured": false,
   "createdAt": "2026-12-12",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   },
   "weekday": 5
  },
@@ -3721,7 +3721,7 @@
    ],
    "seed": 760224
   },
-  "image": null,
+  "image": "/cards/weekday-006.webp",
   "text": {
    "ko": {
     "title": "여유로운 토요일",
@@ -3737,15 +3737,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "top",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-13",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   },
   "weekday": 6
  },
@@ -3761,7 +3761,7 @@
    ],
    "seed": 768143
   },
-  "image": null,
+  "image": "/cards/weekday-007.webp",
   "text": {
    "ko": {
     "title": "행복한 일요일",
@@ -3777,15 +3777,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "bottom",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-14",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   },
   "weekday": 0
  },
@@ -3801,7 +3801,7 @@
    ],
    "seed": 776062
   },
-  "image": null,
+  "image": "/cards/season-001.webp",
   "text": {
    "ko": {
     "title": "새해 복 많이 받으세요",
@@ -3817,15 +3817,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "top",
+   "position": "center",
    "panel": true
   },
   "featured": true,
   "createdAt": "2026-12-15",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   },
   "occasion": "new-year"
  },
@@ -3841,7 +3841,7 @@
    ],
    "seed": 783981
   },
-  "image": null,
+  "image": "/cards/season-002.webp",
   "text": {
    "ko": {
     "title": "메리 크리스마스",
@@ -3857,15 +3857,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "bottom",
+   "position": "center",
    "panel": true
   },
   "featured": true,
   "createdAt": "2026-12-16",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   },
   "occasion": "christmas"
  },
@@ -3881,7 +3881,7 @@
    ],
    "seed": 791900
   },
-  "image": null,
+  "image": "/cards/season-003.webp",
   "text": {
    "ko": {
     "title": "즐거운 명절 보내세요",
@@ -3903,9 +3903,9 @@
   "featured": false,
   "createdAt": "2026-12-17",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   },
   "occasion": "holiday"
  },
@@ -3921,7 +3921,7 @@
    ],
    "seed": 799819
   },
-  "image": null,
+  "image": "/cards/good-day-001.webp",
   "text": {
    "ko": {
     "title": "좋은 하루 되세요",
@@ -3937,15 +3937,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "top",
+   "position": "center",
    "panel": true
   },
   "featured": true,
   "createdAt": "2026-12-02",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -3960,7 +3960,7 @@
    ],
    "seed": 807738
   },
-  "image": null,
+  "image": "/cards/good-day-002.webp",
   "text": {
    "ko": {
     "title": "멋진 하루",
@@ -3976,15 +3976,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "bottom",
+   "position": "center",
    "panel": true
   },
   "featured": true,
   "createdAt": "2026-12-02",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -3999,7 +3999,7 @@
    ],
    "seed": 815657
   },
-  "image": null,
+  "image": "/cards/good-day-003.webp",
   "text": {
    "ko": {
     "title": "즐거운 하루",
@@ -4021,9 +4021,9 @@
   "featured": false,
   "createdAt": "2026-12-02",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -4038,7 +4038,7 @@
    ],
    "seed": 823576
   },
-  "image": null,
+  "image": "/cards/good-day-004.webp",
   "text": {
    "ko": {
     "title": "편안한 하루",
@@ -4054,15 +4054,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "top",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-02",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -4077,7 +4077,7 @@
    ],
    "seed": 831495
   },
-  "image": null,
+  "image": "/cards/good-day-005.webp",
   "text": {
    "ko": {
     "title": "오늘도 화이팅",
@@ -4093,15 +4093,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "bottom",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-02",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -4116,7 +4116,7 @@
    ],
    "seed": 839414
   },
-  "image": null,
+  "image": "/cards/love-001.webp",
   "text": {
    "ko": {
     "title": "사랑해요",
@@ -4132,15 +4132,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "bottom",
+   "position": "center",
    "panel": true
   },
   "featured": true,
   "createdAt": "2026-12-02",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -4155,7 +4155,7 @@
    ],
    "seed": 847333
   },
-  "image": null,
+  "image": "/cards/love-002.webp",
   "text": {
    "ko": {
     "title": "사랑을 담아",
@@ -4177,9 +4177,9 @@
   "featured": true,
   "createdAt": "2026-12-02",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -4194,7 +4194,7 @@
    ],
    "seed": 855252
   },
-  "image": null,
+  "image": "/cards/love-003.webp",
   "text": {
    "ko": {
     "title": "보고 싶어요",
@@ -4210,15 +4210,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "top",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-02",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -4233,7 +4233,7 @@
    ],
    "seed": 863171
   },
-  "image": null,
+  "image": "/cards/love-004.webp",
   "text": {
    "ko": {
     "title": "소중한 당신",
@@ -4249,15 +4249,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "bottom",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-02",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -4272,7 +4272,7 @@
    ],
    "seed": 871090
   },
-  "image": null,
+  "image": "/cards/love-005.webp",
   "text": {
    "ko": {
     "title": "늘 고맙고 사랑해요",
@@ -4294,9 +4294,9 @@
   "featured": false,
   "createdAt": "2026-12-02",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -4311,7 +4311,7 @@
    ],
    "seed": 879009
   },
-  "image": null,
+  "image": "/cards/friendship-001.webp",
   "text": {
    "ko": {
     "title": "친구야, 고마워",
@@ -4333,9 +4333,9 @@
   "featured": true,
   "createdAt": "2026-12-02",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -4350,7 +4350,7 @@
    ],
    "seed": 886928
   },
-  "image": null,
+  "image": "/cards/friendship-002.webp",
   "text": {
    "ko": {
     "title": "우리 우정 영원히",
@@ -4366,15 +4366,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "top",
+   "position": "center",
    "panel": true
   },
   "featured": true,
   "createdAt": "2026-12-02",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -4389,7 +4389,7 @@
    ],
    "seed": 894847
   },
-  "image": null,
+  "image": "/cards/friendship-003.webp",
   "text": {
    "ko": {
     "title": "보고 싶다, 친구야",
@@ -4405,15 +4405,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "bottom",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-02",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -4428,7 +4428,7 @@
    ],
    "seed": 902766
   },
-  "image": null,
+  "image": "/cards/friendship-004.webp",
   "text": {
    "ko": {
     "title": "좋은 친구",
@@ -4450,9 +4450,9 @@
   "featured": false,
   "createdAt": "2026-12-02",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -4467,7 +4467,7 @@
    ],
    "seed": 910685
   },
-  "image": null,
+  "image": "/cards/friendship-005.webp",
   "text": {
    "ko": {
     "title": "친구에게",
@@ -4483,15 +4483,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "top",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-02",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -4506,7 +4506,7 @@
    ],
    "seed": 918604
   },
-  "image": null,
+  "image": "/cards/cheer-001.webp",
   "text": {
    "ko": {
     "title": "힘내세요!",
@@ -4522,15 +4522,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "top",
+   "position": "center",
    "panel": true
   },
   "featured": true,
   "createdAt": "2026-12-02",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -4545,7 +4545,7 @@
    ],
    "seed": 926523
   },
-  "image": null,
+  "image": "/cards/cheer-002.webp",
   "text": {
    "ko": {
     "title": "응원합니다",
@@ -4561,15 +4561,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "bottom",
+   "position": "center",
    "panel": true
   },
   "featured": true,
   "createdAt": "2026-12-02",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -4584,7 +4584,7 @@
    ],
    "seed": 934442
   },
-  "image": null,
+  "image": "/cards/cheer-003.webp",
   "text": {
    "ko": {
     "title": "조금만 더 힘내요",
@@ -4606,9 +4606,9 @@
   "featured": false,
   "createdAt": "2026-12-02",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -4623,7 +4623,7 @@
    ],
    "seed": 942361
   },
-  "image": null,
+  "image": "/cards/cheer-004.webp",
   "text": {
    "ko": {
     "title": "당신을 믿어요",
@@ -4639,15 +4639,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#FFFFFF",
-   "position": "top",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-02",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -4662,7 +4662,7 @@
    ],
    "seed": 950280
   },
-  "image": null,
+  "image": "/cards/cheer-005.webp",
   "text": {
    "ko": {
     "title": "파이팅!",
@@ -4678,15 +4678,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "bottom",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-02",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -4701,7 +4701,7 @@
    ],
    "seed": 958199
   },
-  "image": null,
+  "image": "/cards/comfort-001.webp",
   "text": {
    "ko": {
     "title": "괜찮아요",
@@ -4717,15 +4717,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "bottom",
+   "position": "center",
    "panel": true
   },
   "featured": true,
   "createdAt": "2026-12-02",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -4740,7 +4740,7 @@
    ],
    "seed": 966118
   },
-  "image": null,
+  "image": "/cards/comfort-002.webp",
   "text": {
    "ko": {
     "title": "토닥토닥",
@@ -4762,9 +4762,9 @@
   "featured": true,
   "createdAt": "2026-12-02",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -4779,7 +4779,7 @@
    ],
    "seed": 974037
   },
-  "image": null,
+  "image": "/cards/comfort-003.webp",
   "text": {
    "ko": {
     "title": "위로를 전해요",
@@ -4795,15 +4795,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "top",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-02",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -4818,7 +4818,7 @@
    ],
    "seed": 981956
   },
-  "image": null,
+  "image": "/cards/comfort-004.webp",
   "text": {
    "ko": {
     "title": "함께할게요",
@@ -4834,15 +4834,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "bottom",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-02",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -4857,7 +4857,7 @@
    ],
    "seed": 989875
   },
-  "image": null,
+  "image": "/cards/comfort-005.webp",
   "text": {
    "ko": {
     "title": "따뜻한 마음을",
@@ -4879,9 +4879,9 @@
   "featured": false,
   "createdAt": "2026-12-02",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -4896,7 +4896,7 @@
    ],
    "seed": 997794
   },
-  "image": null,
+  "image": "/cards/celebrate-001.webp",
   "text": {
    "ko": {
     "title": "축하합니다!",
@@ -4918,9 +4918,9 @@
   "featured": true,
   "createdAt": "2026-12-02",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -4935,7 +4935,7 @@
    ],
    "seed": 1005713
   },
-  "image": null,
+  "image": "/cards/celebrate-002.webp",
   "text": {
    "ko": {
     "title": "합격 축하해요",
@@ -4951,15 +4951,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#FFFFFF",
-   "position": "top",
+   "position": "center",
    "panel": true
   },
   "featured": true,
   "createdAt": "2026-12-02",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -4974,7 +4974,7 @@
    ],
    "seed": 1013632
   },
-  "image": null,
+  "image": "/cards/celebrate-003.webp",
   "text": {
    "ko": {
     "title": "결혼 축하합니다",
@@ -4990,15 +4990,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "bottom",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-02",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -5013,7 +5013,7 @@
    ],
    "seed": 1021551
   },
-  "image": null,
+  "image": "/cards/celebrate-004.webp",
   "text": {
    "ko": {
     "title": "결혼기념일 축하해요",
@@ -5035,9 +5035,9 @@
   "featured": false,
   "createdAt": "2026-12-02",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -5052,7 +5052,7 @@
    ],
    "seed": 1029470
   },
-  "image": null,
+  "image": "/cards/celebrate-005.webp",
   "text": {
    "ko": {
     "title": "새 출발을 응원해요",
@@ -5068,15 +5068,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "top",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-02",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -5130,7 +5130,7 @@
    ],
    "seed": 1045308
   },
-  "image": null,
+  "image": "/cards/good-night-002.webp",
   "text": {
    "ko": {
     "title": "편안한 밤",
@@ -5146,15 +5146,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#FFFFFF",
-   "position": "bottom",
+   "position": "center",
    "panel": true
   },
   "featured": true,
   "createdAt": "2026-12-02",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -5169,7 +5169,7 @@
    ],
    "seed": 1053227
   },
-  "image": null,
+  "image": "/cards/good-night-003.webp",
   "text": {
    "ko": {
     "title": "잘 자요",
@@ -5191,9 +5191,9 @@
   "featured": false,
   "createdAt": "2026-12-02",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -5208,7 +5208,7 @@
    ],
    "seed": 1061146
   },
-  "image": null,
+  "image": "/cards/good-night-004.webp",
   "text": {
    "ko": {
     "title": "포근한 밤 되세요",
@@ -5224,15 +5224,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "top",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-02",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -5247,7 +5247,7 @@
    ],
    "seed": 1069065
   },
-  "image": null,
+  "image": "/cards/good-night-005.webp",
   "text": {
    "ko": {
     "title": "내일 또 만나요",
@@ -5263,15 +5263,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#FFFFFF",
-   "position": "bottom",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-02",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   }
  },
  {
@@ -5286,7 +5286,7 @@
    ],
    "seed": 1076984
   },
-  "image": null,
+  "image": "/cards/seasons-001.webp",
   "text": {
    "ko": {
     "title": "따뜻한 봄날",
@@ -5302,15 +5302,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "bottom",
+   "position": "center",
    "panel": true
   },
   "featured": true,
   "createdAt": "2026-12-02",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   },
   "season": "spring"
  },
@@ -5326,7 +5326,7 @@
    ],
    "seed": 1084903
   },
-  "image": null,
+  "image": "/cards/seasons-002.webp",
   "text": {
    "ko": {
     "title": "시원한 여름",
@@ -5348,9 +5348,9 @@
   "featured": true,
   "createdAt": "2026-12-02",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   },
   "season": "summer"
  },
@@ -5406,7 +5406,7 @@
    ],
    "seed": 1100741
   },
-  "image": null,
+  "image": "/cards/seasons-004.webp",
   "text": {
    "ko": {
     "title": "포근한 겨울",
@@ -5422,15 +5422,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "bottom",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-02",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   },
   "season": "winter"
  }
