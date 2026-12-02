@@ -189,6 +189,95 @@ const EXTRA = {
   ],
 };
 
+// ── 2026-12-02 카드 확장: 200장으로 (기존 종류 추가분 + 쾌유·가족) ──
+const ADDED = {
+  happiness: [
+    ['웃음 가득', '당신의 웃음이 모두를 행복하게 해요.', 'Full of Smiles', 'Your smile makes everyone happy.'],
+    ['행복은 가까이에', '오늘 작은 행복을 꼭 찾으세요.', 'Happiness Is Near', 'Find a little happiness today.'],
+    ['행복 배달', '오늘의 행복을 당신께 배달합니다.', 'Happiness Delivery', 'Delivering today\'s happiness to you.'],
+  ],
+  birthday: [
+    ['생일 축하해, 친구야', '오늘 하루 주인공은 너야!', 'Happy Birthday, Friend', 'Today you are the star!'],
+    ['생신 축하드립니다', '늘 건강하시고 행복하세요.', 'Happy Birthday to You', 'Wishing you good health and happiness always.'],
+    ['특별한 오늘', '당신이 태어난 오늘이 정말 고마워요.', 'A Special Day', 'So grateful for the day you were born.'],
+    ['생일 축하해요', '케이크처럼 달콤한 한 해 되세요.', 'Happy Birthday', 'May your year be as sweet as cake.'],
+    ['즐거운 생일', '소원 빌고 촛불을 후~ 불어요!', 'Have a Fun Birthday', 'Make a wish and blow out the candles!'],
+  ],
+  weekday: [
+    ['월요일 화이팅', '이번 주도 좋은 일만 가득하길.', 'Monday Motivation', 'Wishing you a week full of good things.'],
+    ['화요일 인사', '오늘도 웃음 가득한 하루 되세요.', 'Tuesday Greetings', 'Have a day full of smiles.'],
+    ['수요일 응원', '벌써 한 주의 중간이에요. 힘내요!', 'Wednesday Cheers', 'Already midweek — keep it up!'],
+    ['목요일의 여유', '커피 한 잔과 함께 잠시 쉬어 가요.', 'Easy Thursday', 'Take a short break with a cup of coffee.'],
+    ['반가운 금요일', '즐거운 주말 계획 세우세요.', 'Hello, Friday', 'Time to plan a fun weekend.'],
+    ['행복한 토요일', '소중한 사람들과 즐거운 시간 보내세요.', 'Happy Saturday', 'Enjoy time with your loved ones.'],
+    ['평온한 일요일', '푹 쉬고 새로운 한 주를 준비해요.', 'Peaceful Sunday', 'Rest well and get ready for a new week.'],
+  ],
+  'good-day': [
+    ['반가운 하루', '좋은 일이 가득한 하루 되세요.', 'A Pleasant Day', 'May your day be full of good things.'],
+    ['웃는 하루', '오늘은 많이 웃는 날이 되길 바라요.', 'A Day of Smiles', 'May today bring you lots of laughter.'],
+    ['활기찬 하루', '힘차게 시작하고 기분 좋게 마무리하세요.', 'An Energetic Day', 'Start strong and finish happy.'],
+    ['빛나는 오늘', '당신의 오늘이 누구보다 빛나길.', 'A Shining Today', 'May your day shine brighter than ever.'],
+    ['감사한 하루', '소소한 행복에 감사하는 하루 되세요.', 'A Thankful Day', 'Enjoy the little joys of today.'],
+  ],
+  love: [
+    ['당신만 생각해요', '하루 종일 당신 생각뿐이에요.', 'Thinking of You', 'You are on my mind all day.'],
+    ['내 마음을 담아', '이 카드에 사랑을 가득 담았어요.', 'From My Heart', 'This card is filled with my love.'],
+    ['함께라서 행복해', '당신과 함께하는 모든 순간이 소중해요.', 'Happy Together', 'Every moment with you is precious.'],
+    ['사랑합니다', '오늘도, 내일도 변함없이.', 'I Love You', 'Today, tomorrow and always.'],
+    ['고마운 내 사람', '내 곁에 있어 줘서 고마워요.', 'My Dear One', 'Thank you for staying by my side.'],
+  ],
+  friendship: [
+    ['오랜만이야', '문득 네 생각이 나서 인사 보내.', 'Long Time No See', 'You crossed my mind, so I am saying hi.'],
+    ['최고의 친구', '너는 내 인생의 선물이야.', 'Best Friend', 'You are a gift in my life.'],
+    ['언제나 네 편', '무슨 일이 있어도 나는 네 편이야.', 'Always on Your Side', 'Whatever happens, I am with you.'],
+    ['친구야 힘내', '힘들 땐 언제든 연락해.', 'Chin Up, Friend', 'Call me anytime you need me.'],
+    ['함께 웃던 날들', '우리 추억처럼 행복한 하루 보내.', 'Days We Laughed', 'Have a day as happy as our memories.'],
+  ],
+  cheer: [
+    ['할 수 있어요', '한 걸음씩, 천천히 가도 괜찮아요.', 'You\'ve Got This', 'One step at a time is perfectly fine.'],
+    ['최고예요', '지금도 충분히 잘하고 있어요.', 'You\'re Amazing', 'You are already doing so well.'],
+    ['꿈을 응원해요', '당신의 꿈이 꼭 이루어지길.', 'Chasing Your Dreams', 'I hope your dreams come true.'],
+    ['오늘도 힘내요', '당신의 노력은 결코 헛되지 않아요.', 'Keep Going Today', 'Your effort will never be wasted.'],
+    ['시험 잘 보세요', '준비한 만큼 좋은 결과 있을 거예요.', 'Good Luck on Your Exam', 'Your preparation will pay off.'],
+  ],
+  comfort: [
+    ['힘든 시간도 지나가요', '곧 맑은 날이 올 거예요.', 'This Too Shall Pass', 'Brighter days are coming.'],
+    ['마음을 다해 위로해요', '깊은 슬픔에 위로를 전합니다.', 'With Deepest Sympathy', 'Sending comfort in your time of sorrow.'],
+    ['천천히 쉬어 가요', '오늘은 마음 편히 쉬세요.', 'Take Your Time', 'Let your heart rest today.'],
+    ['당신 곁에 있어요', '필요할 때 언제든 불러 주세요.', 'I\'m Here for You', 'Call me whenever you need me.'],
+    ['잘하고 있어요', '스스로를 조금 더 아껴 주세요.', 'You\'re Doing Fine', 'Be a little kinder to yourself.'],
+  ],
+  celebrate: [
+    ['졸업 축하해요', '새로운 꿈을 향한 출발을 응원해요.', 'Happy Graduation', 'Cheering you on toward new dreams.'],
+    ['승진 축하드립니다', '그동안의 노력이 인정받았네요.', 'Congrats on Your Promotion', 'Your hard work has been recognized.'],
+    ['출산 축하해요', '귀한 아기의 탄생을 진심으로 축하합니다.', 'Welcome, Little One', 'Congratulations on your precious baby.'],
+    ['개업 축하합니다', '번창하고 날로 발전하시길 바랍니다.', 'Congrats on Your Opening', 'Wishing you great success and growth.'],
+    ['입학 축하해요', '즐겁고 신나는 학교생활 되길.', 'Congrats on Starting School', 'Have a fun and exciting school life.'],
+  ],
+  'good-night': [
+    ['달콤한 꿈 꾸세요', '오늘 밤 행복한 꿈만 꾸시길.', 'Sweet Dreams', 'May only happy dreams visit you tonight.'],
+    ['고요한 밤', '마음까지 편안한 밤 되세요.', 'A Quiet Night', 'Have a night of peace and calm.'],
+    ['오늘도 수고했어요', '푹 자고 내일 웃으며 만나요.', 'You Did Well Today', 'Sleep tight and see you with a smile.'],
+    ['별이 빛나는 밤', '별빛처럼 반짝이는 꿈 꾸세요.', 'A Starry Night', 'Dream dreams that sparkle like stars.'],
+    ['굿나잇', '따뜻하고 포근한 밤 보내세요.', 'Good Night', 'Have a warm and cozy night.'],
+  ],
+  'get-well': [
+    ['쾌차하세요', '하루빨리 건강을 되찾으시길 바랍니다.', 'Get Well Soon', 'Hoping you feel better very soon.'],
+    ['빨리 나으세요', '푹 쉬시고 기운 내세요.', 'Feel Better Soon', 'Rest well and regain your strength.'],
+    ['회복을 기원해요', '건강한 모습으로 곧 만나요.', 'Wishing You a Speedy Recovery', 'See you healthy again soon.'],
+    ['힘내세요', '당신의 회복을 위해 기도합니다.', 'Stay Strong', 'Praying for your recovery.'],
+    ['건강하게 돌아와요', '모두가 당신을 기다리고 있어요.', 'Come Back Healthy', 'Everyone is waiting for you.'],
+  ],
+  family: [
+    ['사랑하는 엄마께', '낳아 주시고 길러 주셔서 감사합니다.', 'To My Dear Mom', 'Thank you for everything you have given me.'],
+    ['사랑하는 아빠께', '늘 든든한 버팀목이 되어 주셔서 고마워요.', 'To My Dear Dad', 'Thank you for always being my rock.'],
+    ['부모님 감사합니다', '부모님의 사랑에 늘 감사드립니다.', 'Thank You, Mom and Dad', 'Grateful for your endless love.'],
+    ['우리 가족 사랑해', '가족이 있어 언제나 든든해요.', 'I Love My Family', 'With my family, I always feel safe.'],
+    ['할머니 할아버지께', '오래오래 건강하게 곁에 계셔 주세요.', 'To Grandma and Grandpa', 'Please stay healthy and with us for many years.'],
+    ['사랑하는 우리 아이', '너는 우리의 가장 큰 기쁨이야.', 'To Our Dear Child', 'You are our greatest joy.'],
+  ],
+};
+
 const THEMES = {
   'good-morning': ['sunrise', 'coffee', 'flowers', 'nature', 'watercolor', 'sea'],
   health: ['nature', 'leaves', 'watercolor', 'sunrise', 'simple'],
@@ -207,6 +296,8 @@ const THEMES = {
   celebrate: ['cake', 'golden', 'flowers', 'hearts', 'golden'],
   'good-night': ['night', 'night', 'night', 'snow', 'night'],
   seasons: ['flowers', 'sea', 'leaves', 'snow'],
+  'get-well': ['nature', 'leaves', 'watercolor', 'sunrise', 'simple'],
+  family: ['flowers', 'hearts', 'watercolor', 'coffee', 'sunrise', 'hearts'],
 };
 const PALETTES = {
   sunrise: [['#FFB36B', '#FFDCA8', '#FF7E5F'], ['#F9D976', '#F39F86', '#E9A23B'], ['#FFC3A0', '#FFAFBD', '#FF8C6B']],
@@ -228,11 +319,19 @@ const PALETTES = {
 const FONTS = ['noto-sans', 'noto-serif', 'gowun', 'nanum-pen', 'jua'];
 const DARK_THEMES = new Set(['night']);
 
+// Card text in the other languages lives in scripts/card-i18n/<lang>.mjs (id → [title, body]).
+const I18N_LANGS = ['ja', 'zh', 'es', 'vi'];
+const I18N = {};
+for (const l of I18N_LANGS) I18N[l] = (await import(`./card-i18n/${l}.mjs`)).default;
+
 const cards = [];
+const perCat = {};
 let n = 0;
-for (const [category, list] of [...Object.entries(M), ...Object.entries(EXTRA)]) {
-  list.forEach((m, i) => {
+const groups = [['M', M], ['EXTRA', EXTRA], ['ADDED', ADDED]];
+for (const [group, data] of groups) for (const [category, list] of Object.entries(data)) {
+  list.forEach((m) => {
     n++;
+    const i = perCat[category] = (perCat[category] ?? -1) + 1; // index within the category across groups
     const themes = THEMES[category];
     const theme = themes[i % themes.length];
     const pals = PALETTES[theme];
@@ -240,15 +339,18 @@ for (const [category, list] of [...Object.entries(M), ...Object.entries(EXTRA)])
     const dark = DARK_THEMES.has(theme) || palette[0] === '#2B2116';
     const position = ['center', 'bottom', 'top'][(i + n) % 3];
     const id = `${category}-${String(i + 1).padStart(3, '0')}`;
+    const text = { ko: { title: m[0], body: m[1] }, en: { title: m[2], body: m[3] } };
+    for (const l of I18N_LANGS) {
+      const t = I18N[l][id];
+      if (!t) throw new Error(`Missing ${l} text for ${id}`);
+      text[l] = { title: t[0], body: t[1] };
+    }
     const card = {
       id,
       category,
       art: { theme, palette, seed: n * 7919 },
       image: null,
-      text: {
-        ko: { title: m[0], body: m[1] },
-        en: { title: m[2], body: m[3] },
-      },
+      text,
       layout: {
         font: FONTS[(i + n) % FONTS.length],
         titleSize: 84,
@@ -266,11 +368,11 @@ for (const [category, list] of [...Object.entries(M), ...Object.entries(EXTRA)])
     if (category === 'weekday') card.weekday = (i + 1) % 7; // 1=Mon ... 0=Sun (JS getDay)
     if (category === 'season') card.occasion = ['new-year', 'christmas', 'holiday'][i];
     if (category === 'seasons') card.season = ['spring', 'summer', 'autumn', 'winter'][i];
-    if (EXTRA[category]) card.createdAt = '2026-12-02';
+    if (group !== 'M') card.createdAt = '2026-12-02';
     cards.push(card);
   });
 }
-const initial = cards.filter((c) => M[c.category]).length;
+const initial = Object.values(M).reduce((a, l) => a + l.length, 0);
 if (initial !== 100) throw new Error(`Expected 100 initial cards, got ${initial}`);
 writeFileSync(OUT, JSON.stringify(cards, null, 1) + '\n');
 console.log(`Wrote ${cards.length} cards (initial ${initial} + added ${cards.length - initial})`);

@@ -20,6 +20,22 @@
    "en": {
     "title": "Good Morning!",
     "body": "Wishing you a beautiful and happy day."
+   },
+   "ja": {
+    "title": "おはようございます",
+    "body": "今日も元気で素敵な一日を。"
+   },
+   "zh": {
+    "title": "早上好",
+    "body": "祝你今天健康快乐，一切美好。"
+   },
+   "es": {
+    "title": "¡Buenos días!",
+    "body": "Que tengas un día hermoso y feliz."
+   },
+   "vi": {
+    "title": "Chào buổi sáng",
+    "body": "Chúc bạn một ngày khỏe mạnh và hạnh phúc."
    }
   },
   "layout": {
@@ -59,6 +75,22 @@
    "en": {
     "title": "Fresh Morning!",
     "body": "May your day feel as fresh as the morning air."
+   },
+   "ja": {
+    "title": "さわやかな朝",
+    "body": "朝の空気のように気持ちのいい一日を。"
+   },
+   "zh": {
+    "title": "清新的早晨",
+    "body": "愿你今天像早晨的空气一样清爽。"
+   },
+   "es": {
+    "title": "¡Qué mañana tan fresca!",
+    "body": "Que tu día sea tan fresco como el aire de la mañana."
+   },
+   "vi": {
+    "title": "Buổi sáng trong lành",
+    "body": "Chúc ngày mới của bạn tươi mát như không khí buổi sáng."
    }
   },
   "layout": {
@@ -98,6 +130,22 @@
    "en": {
     "title": "Good Morning",
     "body": "May warm sunshine fill your whole day."
+   },
+   "ja": {
+    "title": "おはよう",
+    "body": "あなたの一日が温かい日ざしでいっぱいになりますように。"
+   },
+   "zh": {
+    "title": "早安",
+    "body": "愿温暖的阳光洒满你的一天。"
+   },
+   "es": {
+    "title": "Buenos días",
+    "body": "Que el sol cálido llene todo tu día."
+   },
+   "vi": {
+    "title": "Chào buổi sáng",
+    "body": "Mong nắng ấm ngập tràn cả ngày của bạn."
    }
   },
   "layout": {
@@ -137,6 +185,22 @@
    "en": {
     "title": "Hello, Good Morning!",
     "body": "Have a day full of smiles."
+   },
+   "ja": {
+    "title": "おはようございます！",
+    "body": "笑顔あふれる一日になりますように。"
+   },
+   "zh": {
+    "title": "你好，早上好！",
+    "body": "愿你今天笑容满面。"
+   },
+   "es": {
+    "title": "¡Hola, buenos días!",
+    "body": "Que tengas un día lleno de sonrisas."
+   },
+   "vi": {
+    "title": "Xin chào, buổi sáng tốt lành!",
+    "body": "Chúc bạn một ngày tràn ngập nụ cười."
    }
   },
   "layout": {
@@ -176,6 +240,22 @@
    "en": {
     "title": "A Lovely Morning",
     "body": "Sending warm greetings to someone special."
+   },
+   "ja": {
+    "title": "うれしい朝",
+    "body": "大切なあなたに、温かいあいさつを届けます。"
+   },
+   "zh": {
+    "title": "美好的早晨",
+    "body": "把温暖的问候送给特别的你。"
+   },
+   "es": {
+    "title": "Una linda mañana",
+    "body": "Un saludo cariñoso para alguien especial."
+   },
+   "vi": {
+    "title": "Buổi sáng đáng yêu",
+    "body": "Gửi lời chào ấm áp đến người thật đặc biệt."
    }
   },
   "layout": {
@@ -215,6 +295,22 @@
    "en": {
     "title": "Happy Morning!",
     "body": "Wishing you nothing but good things today."
+   },
+   "ja": {
+    "title": "気持ちのいい朝",
+    "body": "今日はいいことばかりの一日になりますように。"
+   },
+   "zh": {
+    "title": "开心的早晨",
+    "body": "祝你今天好事连连。"
+   },
+   "es": {
+    "title": "¡Feliz mañana!",
+    "body": "Te deseo solo cosas buenas hoy."
+   },
+   "vi": {
+    "title": "Buổi sáng vui vẻ!",
+    "body": "Chúc hôm nay của bạn chỉ toàn điều tốt đẹp."
    }
   },
   "layout": {
@@ -254,6 +350,22 @@
    "en": {
     "title": "Good Morning",
     "body": "Enjoy your coffee and start the day with energy."
+   },
+   "ja": {
+    "title": "おはようございます",
+    "body": "コーヒーでひと息ついて、元気に一日をスタート。"
+   },
+   "zh": {
+    "title": "早上好",
+    "body": "喝杯咖啡，元气满满地开始新的一天。"
+   },
+   "es": {
+    "title": "Buenos días",
+    "body": "Disfruta tu café y empieza el día con energía."
+   },
+   "vi": {
+    "title": "Chào buổi sáng",
+    "body": "Thưởng thức tách cà phê và bắt đầu ngày mới đầy năng lượng."
    }
   },
   "layout": {
@@ -293,6 +405,22 @@
    "en": {
     "title": "Sunny Morning",
     "body": "Have a peaceful and joyful day."
+   },
+   "ja": {
+    "title": "晴れやかな朝",
+    "body": "今日も穏やかで楽しい一日を。"
+   },
+   "zh": {
+    "title": "阳光明媚的早晨",
+    "body": "祝你今天平安又愉快。"
+   },
+   "es": {
+    "title": "Mañana soleada",
+    "body": "Que tengas un día tranquilo y alegre."
+   },
+   "vi": {
+    "title": "Buổi sáng đầy nắng",
+    "body": "Chúc bạn một ngày bình an và vui vẻ."
    }
   },
   "layout": {
@@ -332,6 +460,22 @@
    "en": {
     "title": "Good Morning!",
     "body": "Your smile makes today brighter."
+   },
+   "ja": {
+    "title": "おはようございます",
+    "body": "あなたの笑顔が今日をもっと輝かせます。"
+   },
+   "zh": {
+    "title": "早上好！",
+    "body": "你的微笑让今天更加明亮。"
+   },
+   "es": {
+    "title": "¡Buenos días!",
+    "body": "Tu sonrisa hace que hoy brille más."
+   },
+   "vi": {
+    "title": "Chào buổi sáng!",
+    "body": "Nụ cười của bạn làm hôm nay rạng rỡ hơn."
    }
   },
   "layout": {
@@ -371,6 +515,22 @@
    "en": {
     "title": "A New Day Begins",
     "body": "A wonderful day is waiting for you."
+   },
+   "ja": {
+    "title": "新しい一日の始まり",
+    "body": "今日も素敵な一日が待っています。"
+   },
+   "zh": {
+    "title": "新的一天开始了",
+    "body": "美好的一天正在等着你。"
+   },
+   "es": {
+    "title": "Comienza un nuevo día",
+    "body": "Un día maravilloso te está esperando."
+   },
+   "vi": {
+    "title": "Ngày mới bắt đầu",
+    "body": "Một ngày tuyệt vời đang chờ đón bạn."
    }
   },
   "layout": {
@@ -410,6 +570,22 @@
    "en": {
     "title": "Good Morning",
     "body": "Take care of yourself and have a happy day."
+   },
+   "ja": {
+    "title": "おはよう",
+    "body": "体に気をつけて、幸せな一日を。"
+   },
+   "zh": {
+    "title": "早安",
+    "body": "照顾好自己，祝你今天幸福快乐。"
+   },
+   "es": {
+    "title": "Buenos días",
+    "body": "Cuídate mucho y que tengas un feliz día."
+   },
+   "vi": {
+    "title": "Chào buổi sáng",
+    "body": "Giữ gìn sức khỏe và có một ngày hạnh phúc nhé."
    }
   },
   "layout": {
@@ -449,6 +625,22 @@
    "en": {
     "title": "Have a Fresh Day",
     "body": "Cheering for you this morning."
+   },
+   "ja": {
+    "title": "さわやかな一日を",
+    "body": "今朝もあなたを応援しています。"
+   },
+   "zh": {
+    "title": "祝你清爽一整天",
+    "body": "今天早上也为你加油。"
+   },
+   "es": {
+    "title": "Que tengas un día fresco",
+    "body": "Esta mañana también te estoy animando."
+   },
+   "vi": {
+    "title": "Chúc ngày mới tươi vui",
+    "body": "Sáng nay mình vẫn luôn cổ vũ bạn."
    }
   },
   "layout": {
@@ -488,6 +680,22 @@
    "en": {
     "title": "Good Morning!",
     "body": "May your heart feel warm all day long."
+   },
+   "ja": {
+    "title": "おはようございます",
+    "body": "心まで温かくなる一日になりますように。"
+   },
+   "zh": {
+    "title": "早上好！",
+    "body": "愿你的心一整天都暖暖的。"
+   },
+   "es": {
+    "title": "¡Buenos días!",
+    "body": "Que tu corazón se sienta cálido todo el día."
+   },
+   "vi": {
+    "title": "Chào buổi sáng!",
+    "body": "Mong trái tim bạn ấm áp suốt cả ngày."
    }
   },
   "layout": {
@@ -527,6 +735,22 @@
    "en": {
     "title": "Morning Greetings",
     "body": "Let us begin today with a grateful heart."
+   },
+   "ja": {
+    "title": "朝のごあいさつ",
+    "body": "今日も感謝の気持ちで始めましょう。"
+   },
+   "zh": {
+    "title": "早安问候",
+    "body": "让我们怀着感恩的心开始今天。"
+   },
+   "es": {
+    "title": "Saludos matutinos",
+    "body": "Empecemos el día con un corazón agradecido."
+   },
+   "vi": {
+    "title": "Lời chào buổi sáng",
+    "body": "Cùng bắt đầu ngày mới với lòng biết ơn nhé."
    }
   },
   "layout": {
@@ -566,6 +790,22 @@
    "en": {
     "title": "Good Morning",
     "body": "May small joys add up to great happiness today."
+   },
+   "ja": {
+    "title": "おはようございます",
+    "body": "小さな幸せが集まって大きな喜びになりますように。"
+   },
+   "zh": {
+    "title": "早上好",
+    "body": "愿点滴小幸福汇聚成大大的快乐。"
+   },
+   "es": {
+    "title": "Buenos días",
+    "body": "Que las pequeñas alegrías se conviertan en gran felicidad."
+   },
+   "vi": {
+    "title": "Chào buổi sáng",
+    "body": "Mong những niềm vui nhỏ gom lại thành hạnh phúc lớn."
    }
   },
   "layout": {
@@ -605,6 +845,22 @@
    "en": {
     "title": "An Energetic Morning",
     "body": "Greet the day with a big smile."
+   },
+   "ja": {
+    "title": "元気な朝",
+    "body": "笑顔で今日を迎えましょう。"
+   },
+   "zh": {
+    "title": "活力满满的早晨",
+    "body": "用灿烂的笑容迎接今天。"
+   },
+   "es": {
+    "title": "Una mañana con energía",
+    "body": "Recibe el día con una gran sonrisa."
+   },
+   "vi": {
+    "title": "Buổi sáng tràn năng lượng",
+    "body": "Đón chào ngày mới bằng nụ cười thật tươi."
    }
   },
   "layout": {
@@ -644,6 +900,22 @@
    "en": {
     "title": "Good Morning!",
     "body": "Wishing you a safe and smooth day."
+   },
+   "ja": {
+    "title": "おはようございます",
+    "body": "今日も無事に過ごせますように。"
+   },
+   "zh": {
+    "title": "早上好！",
+    "body": "祝你今天平平安安、顺顺利利。"
+   },
+   "es": {
+    "title": "¡Buenos días!",
+    "body": "Que tengas un día tranquilo y sin contratiempos."
+   },
+   "vi": {
+    "title": "Chào buổi sáng!",
+    "body": "Chúc bạn một ngày bình an, suôn sẻ."
    }
   },
   "layout": {
@@ -683,6 +955,22 @@
    "en": {
     "title": "Morning Hello",
     "body": "Sending this greeting with warm thoughts of you."
+   },
+   "ja": {
+    "title": "朝のあいさつ",
+    "body": "会いたい気持ちを込めて、あいさつを送ります。"
+   },
+   "zh": {
+    "title": "早安，你好",
+    "body": "带着想念，送上一声问候。"
+   },
+   "es": {
+    "title": "Hola, buenos días",
+    "body": "Te mando este saludo pensando en ti con cariño."
+   },
+   "vi": {
+    "title": "Chào buổi sáng nhé",
+    "body": "Gửi lời chào kèm theo bao nhớ thương."
    }
   },
   "layout": {
@@ -722,6 +1010,22 @@
    "en": {
     "title": "Good Morning",
     "body": "May your day bloom like a flower."
+   },
+   "ja": {
+    "title": "おはよう",
+    "body": "花のように咲きほこる一日を。"
+   },
+   "zh": {
+    "title": "早安",
+    "body": "愿你的一天像花儿一样绽放。"
+   },
+   "es": {
+    "title": "Buenos días",
+    "body": "Que tu día florezca como una flor."
+   },
+   "vi": {
+    "title": "Chào buổi sáng",
+    "body": "Chúc ngày của bạn nở rộ như một đóa hoa."
    }
   },
   "layout": {
@@ -761,6 +1065,22 @@
    "en": {
     "title": "A Clear Morning",
     "body": "Step lightly into a joyful day."
+   },
+   "ja": {
+    "title": "澄んだ朝",
+    "body": "軽やかな足取りで楽しい一日を。"
+   },
+   "zh": {
+    "title": "晴朗的早晨",
+    "body": "迈着轻快的步伐，度过愉快的一天。"
+   },
+   "es": {
+    "title": "Una mañana clara",
+    "body": "Camina con paso ligero hacia un día alegre."
+   },
+   "vi": {
+    "title": "Buổi sáng trong xanh",
+    "body": "Bước chân nhẹ nhàng vào một ngày vui."
    }
   },
   "layout": {
@@ -800,6 +1120,22 @@
    "en": {
     "title": "Good Morning",
     "body": "I am so glad to have you in my life."
+   },
+   "ja": {
+    "title": "おはようございます",
+    "body": "あなたがいてくれて、本当にうれしいです。"
+   },
+   "zh": {
+    "title": "早上好",
+    "body": "有你在身边，真好。"
+   },
+   "es": {
+    "title": "Buenos días",
+    "body": "Me alegra mucho tenerte en mi vida."
+   },
+   "vi": {
+    "title": "Chào buổi sáng",
+    "body": "Thật vui vì có bạn trong cuộc đời mình."
    }
   },
   "layout": {
@@ -839,6 +1175,22 @@
    "en": {
     "title": "A Cozy Morning",
     "body": "Have a day as comforting as a warm cup of tea."
+   },
+   "ja": {
+    "title": "ほっこりした朝",
+    "body": "温かいお茶のようにほっとできる一日を。"
+   },
+   "zh": {
+    "title": "温馨的早晨",
+    "body": "愿你的一天像一杯热茶一样温暖舒心。"
+   },
+   "es": {
+    "title": "Una mañana acogedora",
+    "body": "Que tu día sea tan reconfortante como un té caliente."
+   },
+   "vi": {
+    "title": "Buổi sáng ấm áp",
+    "body": "Chúc một ngày dễ chịu như tách trà nóng."
    }
   },
   "layout": {
@@ -878,6 +1230,22 @@
    "en": {
     "title": "Good Morning!",
     "body": "May health and happiness always be with you."
+   },
+   "ja": {
+    "title": "おはようございます",
+    "body": "いつも健康と幸せがありますように。"
+   },
+   "zh": {
+    "title": "早上好！",
+    "body": "愿健康与幸福永远伴随着你。"
+   },
+   "es": {
+    "title": "¡Buenos días!",
+    "body": "Que la salud y la felicidad te acompañen siempre."
+   },
+   "vi": {
+    "title": "Chào buổi sáng!",
+    "body": "Mong sức khỏe và hạnh phúc luôn ở bên bạn."
    }
   },
   "layout": {
@@ -917,6 +1285,22 @@
    "en": {
     "title": "Good Morning, You Can Do It!",
     "body": "You will do great today."
+   },
+   "ja": {
+    "title": "おはよう、がんばって！",
+    "body": "今日もきっとうまくいきますよ。"
+   },
+   "zh": {
+    "title": "早安，加油！",
+    "body": "今天你一定会很棒。"
+   },
+   "es": {
+    "title": "¡Buenos días, tú puedes!",
+    "body": "Hoy te va a ir muy bien."
+   },
+   "vi": {
+    "title": "Chào buổi sáng, cố lên!",
+    "body": "Hôm nay bạn sẽ làm thật tốt."
    }
   },
   "layout": {
@@ -956,6 +1340,22 @@
    "en": {
     "title": "Good Morning",
     "body": "Have a day overflowing with gratitude and joy."
+   },
+   "ja": {
+    "title": "おはよう",
+    "body": "感謝と喜びがあふれる一日を。"
+   },
+   "zh": {
+    "title": "早安",
+    "body": "愿你的一天充满感恩与喜悦。"
+   },
+   "es": {
+    "title": "Buenos días",
+    "body": "Que tengas un día lleno de gratitud y alegría."
+   },
+   "vi": {
+    "title": "Chào buổi sáng",
+    "body": "Chúc một ngày tràn đầy biết ơn và niềm vui."
    }
   },
   "layout": {
@@ -995,6 +1395,22 @@
    "en": {
     "title": "A Bright Morning",
     "body": "Enjoy good times with good people."
+   },
+   "ja": {
+    "title": "すがすがしい朝",
+    "body": "素敵な人たちと楽しい時間を過ごしてね。"
+   },
+   "zh": {
+    "title": "明亮的早晨",
+    "body": "和好朋友一起享受美好时光吧。"
+   },
+   "es": {
+    "title": "Una mañana luminosa",
+    "body": "Disfruta buenos momentos con buena gente."
+   },
+   "vi": {
+    "title": "Buổi sáng tươi sáng",
+    "body": "Tận hưởng những phút giây vui bên người thân yêu."
    }
   },
   "layout": {
@@ -1034,6 +1450,22 @@
    "en": {
     "title": "Good Morning!",
     "body": "May today's sunshine light up your way."
+   },
+   "ja": {
+    "title": "おはようございます",
+    "body": "今日の日ざしがあなたを明るく照らしますように。"
+   },
+   "zh": {
+    "title": "早上好！",
+    "body": "愿今天的阳光照亮你的路。"
+   },
+   "es": {
+    "title": "¡Buenos días!",
+    "body": "Que el sol de hoy ilumine tu camino."
+   },
+   "vi": {
+    "title": "Chào buổi sáng!",
+    "body": "Mong nắng hôm nay soi sáng con đường của bạn."
    }
   },
   "layout": {
@@ -1073,6 +1505,22 @@
    "en": {
     "title": "A Peaceful Morning",
     "body": "Wishing you peace of body and mind today."
+   },
+   "ja": {
+    "title": "穏やかな朝",
+    "body": "心も体もゆったりした一日を。"
+   },
+   "zh": {
+    "title": "平静的早晨",
+    "body": "祝你今天身心舒畅。"
+   },
+   "es": {
+    "title": "Una mañana en paz",
+    "body": "Te deseo paz de cuerpo y mente hoy."
+   },
+   "vi": {
+    "title": "Buổi sáng bình yên",
+    "body": "Chúc thân an, tâm an trong ngày hôm nay."
    }
   },
   "layout": {
@@ -1112,6 +1560,22 @@
    "en": {
     "title": "Good Morning",
     "body": "Have a lucky and cheerful day."
+   },
+   "ja": {
+    "title": "おはようございます",
+    "body": "幸運に恵まれる楽しい一日を。"
+   },
+   "zh": {
+    "title": "早上好",
+    "body": "祝你今天好运连连、心情愉快。"
+   },
+   "es": {
+    "title": "Buenos días",
+    "body": "Que tengas un día alegre y con mucha suerte."
+   },
+   "vi": {
+    "title": "Chào buổi sáng",
+    "body": "Chúc một ngày may mắn và vui tươi."
    }
   },
   "layout": {
@@ -1151,6 +1615,22 @@
    "en": {
     "title": "Another Good Morning",
     "body": "Greeting you with love today."
+   },
+   "ja": {
+    "title": "今日もおはよう",
+    "body": "愛を込めてあいさつします。"
+   },
+   "zh": {
+    "title": "今天也早安",
+    "body": "满怀爱意向你问好。"
+   },
+   "es": {
+    "title": "Otro buen día",
+    "body": "Te saludo con cariño hoy."
+   },
+   "vi": {
+    "title": "Lại một buổi sáng đẹp",
+    "body": "Gửi bạn lời chào đầy yêu thương."
    }
   },
   "layout": {
@@ -1190,6 +1670,22 @@
    "en": {
     "title": "Stay Healthy",
     "body": "Good health is the greatest happiness."
+   },
+   "ja": {
+    "title": "いつまでもお元気で",
+    "body": "健康こそいちばんの幸せです。"
+   },
+   "zh": {
+    "title": "身体健康",
+    "body": "健康就是最大的幸福。"
+   },
+   "es": {
+    "title": "Mucha salud",
+    "body": "La buena salud es la mayor felicidad."
+   },
+   "vi": {
+    "title": "Luôn khỏe mạnh nhé",
+    "body": "Sức khỏe là hạnh phúc lớn nhất."
    }
   },
   "layout": {
@@ -1229,6 +1725,22 @@
    "en": {
     "title": "Wishing You Health",
     "body": "Stay well and healthy today."
+   },
+   "ja": {
+    "title": "健康を願って",
+    "body": "今日も元気に過ごしてくださいね。"
+   },
+   "zh": {
+    "title": "祝你健康",
+    "body": "今天也要好好的，健健康康。"
+   },
+   "es": {
+    "title": "Te deseo salud",
+    "body": "Que estés bien y con salud hoy."
+   },
+   "vi": {
+    "title": "Chúc bạn khỏe mạnh",
+    "body": "Hôm nay cũng khỏe mạnh, bình an nhé."
    }
   },
   "layout": {
@@ -1268,6 +1780,22 @@
    "en": {
     "title": "Be Well",
     "body": "Strong in body, calm in mind."
+   },
+   "ja": {
+    "title": "お元気で",
+    "body": "体は丈夫に、心は穏やかに。"
+   },
+   "zh": {
+    "title": "保重身体",
+    "body": "身体强健，心情平和。"
+   },
+   "es": {
+    "title": "Que estés bien",
+    "body": "Cuerpo fuerte, mente tranquila."
+   },
+   "vi": {
+    "title": "Mạnh khỏe nhé",
+    "body": "Thân thể khỏe mạnh, tâm hồn thư thái."
    }
   },
   "layout": {
@@ -1307,6 +1835,22 @@
    "en": {
     "title": "Health Comes First",
     "body": "Eat well and rest well."
+   },
+   "ja": {
+    "title": "健康第一",
+    "body": "しっかり食べて、ゆっくり休んでね。"
+   },
+   "zh": {
+    "title": "健康第一",
+    "body": "好好吃饭，好好休息。"
+   },
+   "es": {
+    "title": "Primero la salud",
+    "body": "Come bien y descansa bien."
+   },
+   "vi": {
+    "title": "Sức khỏe là trên hết",
+    "body": "Ăn uống đầy đủ và nghỉ ngơi thật tốt."
    }
   },
   "layout": {
@@ -1346,6 +1890,22 @@
    "en": {
     "title": "Wishing You Good Health",
     "body": "May you always be lively and healthy."
+   },
+   "ja": {
+    "title": "ご健康をお祈りします",
+    "body": "いつも元気で健やかでありますように。"
+   },
+   "zh": {
+    "title": "祝您身体健康",
+    "body": "愿你永远精神饱满、身体健康。"
+   },
+   "es": {
+    "title": "Te deseo buena salud",
+    "body": "Que siempre estés lleno de vida y salud."
+   },
+   "vi": {
+    "title": "Chúc sức khỏe dồi dào",
+    "body": "Mong bạn luôn tràn đầy sức sống."
    }
   },
   "layout": {
@@ -1385,6 +1945,22 @@
    "en": {
     "title": "Healthy Today",
     "body": "Enjoy a light walk and a refreshing day."
+   },
+   "ja": {
+    "title": "今日も元気に",
+    "body": "軽いお散歩で気持ちのいい一日を。"
+   },
+   "zh": {
+    "title": "今天也健康",
+    "body": "散散步，享受清爽的一天。"
+   },
+   "es": {
+    "title": "Saludable hoy",
+    "body": "Disfruta un paseo y un día refrescante."
+   },
+   "vi": {
+    "title": "Khỏe mạnh hôm nay",
+    "body": "Đi dạo nhẹ nhàng và tận hưởng ngày tươi mát."
    }
   },
   "layout": {
@@ -1424,6 +2000,22 @@
    "en": {
     "title": "Be Healthy",
     "body": "Always praying for your good health."
+   },
+   "ja": {
+    "title": "お体を大切に",
+    "body": "いつもあなたの健康を祈っています。"
+   },
+   "zh": {
+    "title": "愿你健康",
+    "body": "一直为你的健康祈祷。"
+   },
+   "es": {
+    "title": "Cuídate mucho",
+    "body": "Siempre rezo por tu buena salud."
+   },
+   "vi": {
+    "title": "Giữ gìn sức khỏe",
+    "body": "Luôn cầu chúc bạn khỏe mạnh."
    }
   },
   "layout": {
@@ -1463,6 +2055,22 @@
    "en": {
     "title": "Take Care This Season",
     "body": "Dress warmly and stay well."
+   },
+   "ja": {
+    "title": "季節の変わり目です",
+    "body": "暖かくして、風邪に気をつけてね。"
+   },
+   "zh": {
+    "title": "换季注意身体",
+    "body": "多穿点衣服，小心着凉。"
+   },
+   "es": {
+    "title": "Cuídate en este cambio de clima",
+    "body": "Abrígate bien y no te resfríes."
+   },
+   "vi": {
+    "title": "Giao mùa giữ sức khỏe",
+    "body": "Mặc ấm và cẩn thận cảm lạnh nhé."
    }
   },
   "layout": {
@@ -1502,6 +2110,22 @@
    "en": {
     "title": "A Healthy Day",
     "body": "Drink plenty of water and take care."
+   },
+   "ja": {
+    "title": "健康な一日",
+    "body": "お水をたくさん飲んで、体をいたわってね。"
+   },
+   "zh": {
+    "title": "健康的一天",
+    "body": "多喝水，照顾好自己。"
+   },
+   "es": {
+    "title": "Un día saludable",
+    "body": "Toma mucha agua y cuídate."
+   },
+   "vi": {
+    "title": "Một ngày khỏe mạnh",
+    "body": "Uống nhiều nước và chăm sóc bản thân nhé."
    }
   },
   "layout": {
@@ -1541,6 +2165,22 @@
    "en": {
     "title": "Long and Healthy Life",
     "body": "Let us stay healthy together for many years."
+   },
+   "ja": {
+    "title": "いつまでも元気に",
+    "body": "これからもずっと元気で一緒にいましょう。"
+   },
+   "zh": {
+    "title": "健康长寿",
+    "body": "让我们健健康康，一起走过很多年。"
+   },
+   "es": {
+    "title": "Larga vida con salud",
+    "body": "Sigamos sanos y juntos por muchos años."
+   },
+   "vi": {
+    "title": "Sống lâu, sống khỏe",
+    "body": "Cùng nhau khỏe mạnh thật nhiều năm nữa nhé."
    }
   },
   "layout": {
@@ -1580,6 +2220,22 @@
    "en": {
     "title": "Take Good Care",
     "body": "Do not overdo it — have a relaxing day."
+   },
+   "ja": {
+    "title": "ご自愛ください",
+    "body": "無理をせず、ゆったりした一日を。"
+   },
+   "zh": {
+    "title": "好好照顾自己",
+    "body": "别太累了，轻松度过今天吧。"
+   },
+   "es": {
+    "title": "Cuídate mucho",
+    "body": "No te esfuerces de más; ten un día tranquilo."
+   },
+   "vi": {
+    "title": "Chăm sóc bản thân nhé",
+    "body": "Đừng làm việc quá sức, hãy thư thả hôm nay."
    }
   },
   "layout": {
@@ -1619,6 +2275,22 @@
    "en": {
     "title": "A Strong Day",
     "body": "Laughter is the best medicine."
+   },
+   "ja": {
+    "title": "元気な一日",
+    "body": "笑いはいちばんの薬です。"
+   },
+   "zh": {
+    "title": "强健的一天",
+    "body": "笑是最好的良药。"
+   },
+   "es": {
+    "title": "Un día con fuerza",
+    "body": "La risa es la mejor medicina."
+   },
+   "vi": {
+    "title": "Một ngày khỏe khoắn",
+    "body": "Tiếng cười là liều thuốc tốt nhất."
    }
   },
   "layout": {
@@ -1658,6 +2330,22 @@
    "en": {
     "title": "Wishing You Wellness",
     "body": "May you grow healthier day by day."
+   },
+   "ja": {
+    "title": "健康を祈って",
+    "body": "一日一日、もっと元気になりますように。"
+   },
+   "zh": {
+    "title": "祝你安康",
+    "body": "愿你一天比一天更健康。"
+   },
+   "es": {
+    "title": "Te deseo bienestar",
+    "body": "Que cada día estés más sano."
+   },
+   "vi": {
+    "title": "Chúc bạn an khang",
+    "body": "Mong bạn mỗi ngày một khỏe hơn."
    }
   },
   "layout": {
@@ -1697,6 +2385,22 @@
    "en": {
     "title": "Stay Well",
     "body": "Missing you and wishing you good health."
+   },
+   "ja": {
+    "title": "元気でいてね",
+    "body": "会いたい気持ちを込めて、健康を祈ります。"
+   },
+   "zh": {
+    "title": "保重哦",
+    "body": "想念你，也祝你身体健康。"
+   },
+   "es": {
+    "title": "Que estés bien",
+    "body": "Te extraño y te deseo mucha salud."
+   },
+   "vi": {
+    "title": "Giữ sức khỏe nhé",
+    "body": "Nhớ bạn và chúc bạn luôn khỏe mạnh."
    }
   },
   "layout": {
@@ -1736,6 +2440,22 @@
    "en": {
     "title": "A Healthy Smile",
     "body": "Have a day full of healthy laughter."
+   },
+   "ja": {
+    "title": "元気な笑顔",
+    "body": "明るい笑い声でいっぱいの一日を。"
+   },
+   "zh": {
+    "title": "健康的笑容",
+    "body": "愿你今天充满健康的笑声。"
+   },
+   "es": {
+    "title": "Una sonrisa sana",
+    "body": "Que tengas un día lleno de risas."
+   },
+   "vi": {
+    "title": "Nụ cười khỏe mạnh",
+    "body": "Chúc một ngày ngập tràn tiếng cười."
    }
   },
   "layout": {
@@ -1775,6 +2495,22 @@
    "en": {
     "title": "Be Happy",
     "body": "May your day be filled with happiness."
+   },
+   "ja": {
+    "title": "幸せな一日を",
+    "body": "今日一日が幸せでいっぱいになりますように。"
+   },
+   "zh": {
+    "title": "祝你幸福",
+    "body": "愿你今天充满幸福。"
+   },
+   "es": {
+    "title": "Sé feliz",
+    "body": "Que tu día esté lleno de felicidad."
+   },
+   "vi": {
+    "title": "Hạnh phúc nhé",
+    "body": "Chúc ngày của bạn ngập tràn hạnh phúc."
    }
   },
   "layout": {
@@ -1814,6 +2550,22 @@
    "en": {
     "title": "A Happy Day",
     "body": "Find reasons to smile in little things."
+   },
+   "ja": {
+    "title": "ハッピーな一日",
+    "body": "小さなことにも笑顔になれる一日を。"
+   },
+   "zh": {
+    "title": "快乐的一天",
+    "body": "愿你在小事中也能找到微笑。"
+   },
+   "es": {
+    "title": "Un día feliz",
+    "body": "Encuentra motivos para sonreír en las cosas pequeñas."
+   },
+   "vi": {
+    "title": "Một ngày hạnh phúc",
+    "body": "Hãy mỉm cười cả với những điều nhỏ bé."
    }
   },
   "layout": {
@@ -1853,6 +2605,22 @@
    "en": {
     "title": "Always Be Happy",
     "body": "Sincerely cheering for your happiness."
+   },
+   "ja": {
+    "title": "いつも幸せに",
+    "body": "あなたの幸せを心から応援しています。"
+   },
+   "zh": {
+    "title": "永远幸福",
+    "body": "真心为你的幸福加油。"
+   },
+   "es": {
+    "title": "Siempre feliz",
+    "body": "De corazón deseo tu felicidad."
+   },
+   "vi": {
+    "title": "Luôn hạnh phúc nhé",
+    "body": "Thật lòng mong bạn luôn hạnh phúc."
    }
   },
   "layout": {
@@ -1892,6 +2660,22 @@
    "en": {
     "title": "Full of Happiness",
     "body": "May good things come your way, one after another."
+   },
+   "ja": {
+    "title": "幸せいっぱい",
+    "body": "いいことが次々とやってきますように。"
+   },
+   "zh": {
+    "title": "满满的幸福",
+    "body": "愿好事一件接一件地来到你身边。"
+   },
+   "es": {
+    "title": "Lleno de felicidad",
+    "body": "Que las cosas buenas lleguen una tras otra."
+   },
+   "vi": {
+    "title": "Ngập tràn hạnh phúc",
+    "body": "Mong điều tốt lành nối tiếp nhau đến với bạn."
    }
   },
   "layout": {
@@ -1931,6 +2715,22 @@
    "en": {
     "title": "A Joyful Day",
     "body": "Have a day that delights your heart."
+   },
+   "ja": {
+    "title": "喜びあふれる一日",
+    "body": "心がはずむ一日になりますように。"
+   },
+   "zh": {
+    "title": "喜悦的一天",
+    "body": "愿你今天心情愉悦。"
+   },
+   "es": {
+    "title": "Un día alegre",
+    "body": "Que tengas un día que alegre tu corazón."
+   },
+   "vi": {
+    "title": "Một ngày vui vẻ",
+    "body": "Chúc bạn một ngày thật vui trong lòng."
    }
   },
   "layout": {
@@ -1970,6 +2770,22 @@
    "en": {
     "title": "Sending Happiness",
     "body": "Sending a little happiness with this card."
+   },
+   "ja": {
+    "title": "幸せを届けます",
+    "body": "このカードに小さな幸せを込めて。"
+   },
+   "zh": {
+    "title": "送你幸福",
+    "body": "这张卡片里装着一份小小的幸福。"
+   },
+   "es": {
+    "title": "Te envío felicidad",
+    "body": "Con esta tarjeta va un poquito de felicidad."
+   },
+   "vi": {
+    "title": "Gửi bạn hạnh phúc",
+    "body": "Gửi kèm tấm thiệp này một chút hạnh phúc."
    }
   },
   "layout": {
@@ -2009,6 +2825,22 @@
    "en": {
     "title": "Happy Today",
     "body": "May laughter bloom all day long."
+   },
+   "ja": {
+    "title": "今日も幸せに",
+    "body": "笑顔の花が咲く一日を。"
+   },
+   "zh": {
+    "title": "今天也幸福",
+    "body": "愿笑容整天绽放。"
+   },
+   "es": {
+    "title": "Feliz hoy",
+    "body": "Que la risa florezca todo el día."
+   },
+   "vi": {
+    "title": "Hôm nay thật vui",
+    "body": "Mong tiếng cười nở rộ suốt cả ngày."
    }
   },
   "layout": {
@@ -2048,6 +2880,22 @@
    "en": {
     "title": "Happy Moments",
     "body": "Enjoy every precious moment."
+   },
+   "ja": {
+    "title": "幸せなひととき",
+    "body": "大切な瞬間を思いきり楽しんでね。"
+   },
+   "zh": {
+    "title": "幸福时光",
+    "body": "尽情享受每一个珍贵的瞬间。"
+   },
+   "es": {
+    "title": "Momentos felices",
+    "body": "Disfruta cada momento especial."
+   },
+   "vi": {
+    "title": "Khoảnh khắc hạnh phúc",
+    "body": "Hãy tận hưởng từng khoảnh khắc quý giá."
    }
   },
   "layout": {
@@ -2087,6 +2935,22 @@
    "en": {
     "title": "Happiness Be With You",
     "body": "May happiness always stay by your side."
+   },
+   "ja": {
+    "title": "幸せがそばに",
+    "body": "いつもあなたのそばに幸せがありますように。"
+   },
+   "zh": {
+    "title": "幸福常伴",
+    "body": "愿幸福永远留在你身边。"
+   },
+   "es": {
+    "title": "Que la felicidad te acompañe",
+    "body": "Que la felicidad siempre esté a tu lado."
+   },
+   "vi": {
+    "title": "Hạnh phúc bên bạn",
+    "body": "Mong hạnh phúc luôn ở bên bạn."
    }
   },
   "layout": {
@@ -2126,6 +2990,22 @@
    "en": {
     "title": "Happy at Heart",
     "body": "May warmth reach your heart today."
+   },
+   "ja": {
+    "title": "心まで幸せに",
+    "body": "温かい気持ちが届く一日を。"
+   },
+   "zh": {
+    "title": "幸福在心",
+    "body": "愿温暖今天抵达你的心。"
+   },
+   "es": {
+    "title": "Feliz de corazón",
+    "body": "Que el cariño llegue hoy a tu corazón."
+   },
+   "vi": {
+    "title": "Hạnh phúc từ trái tim",
+    "body": "Mong sự ấm áp chạm đến trái tim bạn hôm nay."
    }
   },
   "layout": {
@@ -2165,6 +3045,22 @@
    "en": {
     "title": "Thank You",
     "body": "Thank you for always being there."
+   },
+   "ja": {
+    "title": "ありがとうございます",
+    "body": "いつもそばにいてくれて、ありがとう。"
+   },
+   "zh": {
+    "title": "谢谢你",
+    "body": "谢谢你一直在我身边。"
+   },
+   "es": {
+    "title": "Gracias",
+    "body": "Gracias por estar siempre ahí."
+   },
+   "vi": {
+    "title": "Cảm ơn bạn",
+    "body": "Cảm ơn vì đã luôn ở bên."
    }
   },
   "layout": {
@@ -2204,6 +3100,22 @@
    "en": {
     "title": "Thanks So Much",
     "body": "Because of you, I am happy today."
+   },
+   "ja": {
+    "title": "本当にありがとう",
+    "body": "あなたのおかげで今日も幸せです。"
+   },
+   "zh": {
+    "title": "非常感谢",
+    "body": "因为有你，我今天很幸福。"
+   },
+   "es": {
+    "title": "Muchas gracias",
+    "body": "Gracias a ti, hoy soy feliz."
+   },
+   "vi": {
+    "title": "Cảm ơn rất nhiều",
+    "body": "Nhờ có bạn, hôm nay mình thật hạnh phúc."
    }
   },
   "layout": {
@@ -2243,6 +3155,22 @@
    "en": {
     "title": "With Gratitude",
     "body": "Grateful for all the love you have given."
+   },
+   "ja": {
+    "title": "感謝を込めて",
+    "body": "たくさんの愛をありがとうございます。"
+   },
+   "zh": {
+    "title": "心怀感激",
+    "body": "感谢你给予的所有爱。"
+   },
+   "es": {
+    "title": "Con gratitud",
+    "body": "Agradezco todo el cariño que me has dado."
+   },
+   "vi": {
+    "title": "Với lòng biết ơn",
+    "body": "Biết ơn tất cả tình yêu thương bạn dành cho mình."
    }
   },
   "layout": {
@@ -2282,6 +3210,22 @@
    "en": {
     "title": "Heartfelt Thanks",
     "body": "I will never forget your kindness."
+   },
+   "ja": {
+    "title": "心から感謝します",
+    "body": "あなたの優しさを忘れません。"
+   },
+   "zh": {
+    "title": "衷心感谢",
+    "body": "你的善意我永远不会忘记。"
+   },
+   "es": {
+    "title": "Gracias de corazón",
+    "body": "Nunca olvidaré tu bondad."
+   },
+   "vi": {
+    "title": "Chân thành cảm ơn",
+    "body": "Mình sẽ không bao giờ quên lòng tốt của bạn."
    }
   },
   "layout": {
@@ -2321,6 +3265,22 @@
    "en": {
     "title": "Always Grateful",
     "body": "Thank you for being with me."
+   },
+   "ja": {
+    "title": "いつもありがとう",
+    "body": "一緒にいてくれて感謝しています。"
+   },
+   "zh": {
+    "title": "一直感谢你",
+    "body": "谢谢你陪伴着我。"
+   },
+   "es": {
+    "title": "Siempre agradecido",
+    "body": "Gracias por estar conmigo."
+   },
+   "vi": {
+    "title": "Luôn biết ơn",
+    "body": "Cảm ơn vì đã đồng hành cùng mình."
    }
   },
   "layout": {
@@ -2360,6 +3320,22 @@
    "en": {
     "title": "Thank You",
     "body": "May today be full of things to be thankful for."
+   },
+   "ja": {
+    "title": "ありがとうございます",
+    "body": "今日も感謝したくなることでいっぱいの一日を。"
+   },
+   "zh": {
+    "title": "谢谢",
+    "body": "愿你今天处处都有值得感恩的事。"
+   },
+   "es": {
+    "title": "Gracias",
+    "body": "Que hoy tengas muchos motivos para agradecer."
+   },
+   "vi": {
+    "title": "Cảm ơn",
+    "body": "Chúc hôm nay có thật nhiều điều để biết ơn."
    }
   },
   "layout": {
@@ -2399,6 +3375,22 @@
    "en": {
     "title": "To Someone Special",
     "body": "You are a wonderful gift to me."
+   },
+   "ja": {
+    "title": "大切なあなたへ",
+    "body": "あなたは私にとって素敵な贈り物です。"
+   },
+   "zh": {
+    "title": "致特别的你",
+    "body": "你是我生命中美好的礼物。"
+   },
+   "es": {
+    "title": "Para alguien especial",
+    "body": "Eres un regalo maravilloso para mí."
+   },
+   "vi": {
+    "title": "Gửi người đặc biệt",
+    "body": "Bạn là món quà tuyệt vời đối với mình."
    }
   },
   "layout": {
@@ -2438,6 +3430,22 @@
    "en": {
     "title": "A Note of Thanks",
     "body": "A small card with a big thank you."
+   },
+   "ja": {
+    "title": "お礼のごあいさつ",
+    "body": "小さなカードに大きなありがとうを。"
+   },
+   "zh": {
+    "title": "感谢的问候",
+    "body": "小小卡片，大大的谢意。"
+   },
+   "es": {
+    "title": "Una nota de agradecimiento",
+    "body": "Una tarjeta pequeña con un gran gracias."
+   },
+   "vi": {
+    "title": "Lời cảm ơn",
+    "body": "Tấm thiệp nhỏ với lời cảm ơn thật lớn."
    }
   },
   "layout": {
@@ -2477,6 +3485,22 @@
    "en": {
     "title": "Always Thankful",
     "body": "Thank you for your constant support."
+   },
+   "ja": {
+    "title": "いつも感謝しています",
+    "body": "変わらない応援をありがとう。"
+   },
+   "zh": {
+    "title": "永远感恩",
+    "body": "谢谢你一直以来的支持。"
+   },
+   "es": {
+    "title": "Siempre gracias",
+    "body": "Gracias por tu apoyo constante."
+   },
+   "vi": {
+    "title": "Luôn cảm ơn bạn",
+    "body": "Cảm ơn sự ủng hộ không đổi của bạn."
    }
   },
   "layout": {
@@ -2516,6 +3540,22 @@
    "en": {
     "title": "A Grateful Day",
     "body": "A grateful heart invites happiness."
+   },
+   "ja": {
+    "title": "感謝の一日",
+    "body": "感謝の心が幸せを呼びます。"
+   },
+   "zh": {
+    "title": "感恩的一天",
+    "body": "感恩的心会带来幸福。"
+   },
+   "es": {
+    "title": "Un día de gratitud",
+    "body": "Un corazón agradecido atrae la felicidad."
+   },
+   "vi": {
+    "title": "Một ngày biết ơn",
+    "body": "Lòng biết ơn mang hạnh phúc đến."
    }
   },
   "layout": {
@@ -2555,6 +3595,22 @@
    "en": {
     "title": "Good Luck",
     "body": "Hoping good news finds you today."
+   },
+   "ja": {
+    "title": "幸運を祈ります",
+    "body": "今日、うれしい知らせが届きますように。"
+   },
+   "zh": {
+    "title": "祝你好运",
+    "body": "愿今天有好消息找到你。"
+   },
+   "es": {
+    "title": "Buena suerte",
+    "body": "Ojalá te lleguen buenas noticias hoy."
+   },
+   "vi": {
+    "title": "Chúc may mắn",
+    "body": "Mong tin vui sẽ đến với bạn hôm nay."
    }
   },
   "layout": {
@@ -2594,6 +3650,22 @@
    "en": {
     "title": "Full of Luck",
     "body": "May luck be with you like a four-leaf clover."
+   },
+   "ja": {
+    "title": "幸運いっぱい",
+    "body": "四つ葉のクローバーのように幸運がありますように。"
+   },
+   "zh": {
+    "title": "好运满满",
+    "body": "愿好运像四叶草一样伴随你。"
+   },
+   "es": {
+    "title": "Mucha suerte",
+    "body": "Que la suerte te acompañe como un trébol de cuatro hojas."
+   },
+   "vi": {
+    "title": "Ngập tràn may mắn",
+    "body": "Mong may mắn bên bạn như cỏ bốn lá."
    }
   },
   "layout": {
@@ -2633,6 +3705,22 @@
    "en": {
     "title": "Wishing You Success",
     "body": "May everything you do go well."
+   },
+   "ja": {
+    "title": "成功を祈って",
+    "body": "なさることすべてがうまくいきますように。"
+   },
+   "zh": {
+    "title": "祝你成功",
+    "body": "愿你做的每件事都顺顺利利。"
+   },
+   "es": {
+    "title": "Te deseo éxito",
+    "body": "Que todo lo que hagas salga bien."
+   },
+   "vi": {
+    "title": "Chúc thành công",
+    "body": "Mong mọi việc bạn làm đều suôn sẻ."
    }
   },
   "layout": {
@@ -2672,6 +3760,22 @@
    "en": {
     "title": "Only Good Things",
     "body": "Have a day overflowing with blessings."
+   },
+   "ja": {
+    "title": "いいことばかり",
+    "body": "福があふれる一日を。"
+   },
+   "zh": {
+    "title": "好事连连",
+    "body": "祝你今天福气满满。"
+   },
+   "es": {
+    "title": "Solo cosas buenas",
+    "body": "Que tengas un día lleno de bendiciones."
+   },
+   "vi": {
+    "title": "Toàn điều tốt đẹp",
+    "body": "Chúc một ngày ngập tràn phúc lành."
    }
   },
   "layout": {
@@ -2711,6 +3815,22 @@
    "en": {
     "title": "A Lucky Day",
     "body": "May a happy surprise come your way."
+   },
+   "ja": {
+    "title": "ラッキーな一日",
+    "body": "思いがけない喜びが訪れますように。"
+   },
+   "zh": {
+    "title": "幸运的一天",
+    "body": "愿意外的惊喜来到你身边。"
+   },
+   "es": {
+    "title": "Un día de suerte",
+    "body": "Que te llegue una linda sorpresa."
+   },
+   "vi": {
+    "title": "Một ngày may mắn",
+    "body": "Mong một niềm vui bất ngờ sẽ đến với bạn."
    }
   },
   "layout": {
@@ -2750,6 +3870,22 @@
    "en": {
     "title": "Many Blessings",
     "body": "May health and luck always be with you."
+   },
+   "ja": {
+    "title": "たくさんの福を",
+    "body": "健康と幸運がいつもありますように。"
+   },
+   "zh": {
+    "title": "福气多多",
+    "body": "愿健康和好运永远伴随你。"
+   },
+   "es": {
+    "title": "Muchas bendiciones",
+    "body": "Que la salud y la suerte te acompañen siempre."
+   },
+   "vi": {
+    "title": "Vạn sự như ý",
+    "body": "Mong sức khỏe và may mắn luôn bên bạn."
    }
   },
   "layout": {
@@ -2789,6 +3925,22 @@
    "en": {
     "title": "Golden Luck",
     "body": "Sending sparkling luck your way."
+   },
+   "ja": {
+    "title": "黄金の幸運",
+    "body": "きらきら輝く幸運をあなたに。"
+   },
+   "zh": {
+    "title": "金色好运",
+    "body": "把闪闪发光的好运送给你。"
+   },
+   "es": {
+    "title": "Suerte dorada",
+    "body": "Te envío una suerte brillante."
+   },
+   "vi": {
+    "title": "May mắn vàng",
+    "body": "Gửi đến bạn may mắn lấp lánh."
    }
   },
   "layout": {
@@ -2828,6 +3980,22 @@
    "en": {
     "title": "May Your Wishes Come True",
     "body": "May all your wishes come true."
+   },
+   "ja": {
+    "title": "願いが叶いますように",
+    "body": "あなたの願いがすべて叶いますように。"
+   },
+   "zh": {
+    "title": "心想事成",
+    "body": "愿你所有的愿望都能实现。"
+   },
+   "es": {
+    "title": "Que se cumplan tus deseos",
+    "body": "Que todos tus deseos se hagan realidad."
+   },
+   "vi": {
+    "title": "Ước gì được nấy",
+    "body": "Mong mọi điều ước của bạn thành hiện thực."
    }
   },
   "layout": {
@@ -2867,6 +4035,22 @@
    "en": {
     "title": "Luck Is With You",
     "body": "Feel the good energy today."
+   },
+   "ja": {
+    "title": "幸運がついています",
+    "body": "今日もいい運気を受け取ってね。"
+   },
+   "zh": {
+    "title": "好运相伴",
+    "body": "今天也收下满满的好运气吧。"
+   },
+   "es": {
+    "title": "La suerte está contigo",
+    "body": "Siente la buena energía hoy."
+   },
+   "vi": {
+    "title": "May mắn bên bạn",
+    "body": "Hôm nay hãy đón nhận năng lượng tốt nhé."
    }
   },
   "layout": {
@@ -2906,6 +4090,22 @@
    "en": {
     "title": "Sending Good Vibes",
     "body": "Sending lucky vibes to you."
+   },
+   "ja": {
+    "title": "いい運気を送ります",
+    "body": "あなたに幸運のパワーを送ります。"
+   },
+   "zh": {
+    "title": "送你好运气",
+    "body": "把幸运的能量送给你。"
+   },
+   "es": {
+    "title": "Buenas vibras",
+    "body": "Te mando buenas vibras y mucha suerte."
+   },
+   "vi": {
+    "title": "Gửi năng lượng tích cực",
+    "body": "Gửi bạn thật nhiều may mắn."
    }
   },
   "layout": {
@@ -2945,6 +4145,22 @@
    "en": {
     "title": "Good Evening",
     "body": "You worked hard today — well done."
+   },
+   "ja": {
+    "title": "こんばんは",
+    "body": "今日も一日お疲れさまでした。"
+   },
+   "zh": {
+    "title": "晚上好",
+    "body": "今天辛苦了。"
+   },
+   "es": {
+    "title": "Buenas tardes",
+    "body": "Trabajaste mucho hoy; ¡bien hecho!"
+   },
+   "vi": {
+    "title": "Chào buổi tối",
+    "body": "Hôm nay bạn đã vất vả rồi."
    }
   },
   "layout": {
@@ -2984,6 +4200,22 @@
    "en": {
     "title": "Have a Restful Night",
     "body": "Sweet and cozy dreams to you."
+   },
+   "ja": {
+    "title": "ゆっくり休んでね",
+    "body": "ふんわり甘い夢を見てください。"
+   },
+   "zh": {
+    "title": "祝你好好休息",
+    "body": "做个温馨甜美的梦。"
+   },
+   "es": {
+    "title": "Que descanses",
+    "body": "Dulces y acogedores sueños para ti."
+   },
+   "vi": {
+    "title": "Chúc ngủ ngon",
+    "body": "Chúc bạn những giấc mơ ngọt ngào, ấm áp."
    }
   },
   "layout": {
@@ -3023,6 +4255,22 @@
    "en": {
     "title": "Good Night",
     "body": "Let go of today's tiredness."
+   },
+   "ja": {
+    "title": "おやすみなさい",
+    "body": "今日の疲れはすっきり忘れてね。"
+   },
+   "zh": {
+    "title": "晚安",
+    "body": "把今天的疲惫统统放下吧。"
+   },
+   "es": {
+    "title": "Buenas noches",
+    "body": "Deja ir el cansancio de hoy."
+   },
+   "vi": {
+    "title": "Chúc ngủ ngon",
+    "body": "Hãy gác lại mệt mỏi của hôm nay nhé."
    }
   },
   "layout": {
@@ -3062,6 +4310,22 @@
    "en": {
     "title": "Well Done Today",
     "body": "Enjoy a warm and relaxing evening."
+   },
+   "ja": {
+    "title": "お疲れさまでした",
+    "body": "温かい夜のひとときを。"
+   },
+   "zh": {
+    "title": "辛苦了",
+    "body": "享受一个温暖放松的夜晚。"
+   },
+   "es": {
+    "title": "Buen trabajo hoy",
+    "body": "Disfruta una tarde cálida y relajada."
+   },
+   "vi": {
+    "title": "Hôm nay vất vả rồi",
+    "body": "Tận hưởng buổi tối ấm áp, thư thái nhé."
    }
   },
   "layout": {
@@ -3101,6 +4365,22 @@
    "en": {
     "title": "A Peaceful Evening",
     "body": "Have a happy evening with your family."
+   },
+   "ja": {
+    "title": "穏やかな夜",
+    "body": "ご家族と幸せな夜をお過ごしください。"
+   },
+   "zh": {
+    "title": "宁静的夜晚",
+    "body": "祝你和家人度过一个幸福的夜晚。"
+   },
+   "es": {
+    "title": "Una tarde tranquila",
+    "body": "Que pases una feliz tarde en familia."
+   },
+   "vi": {
+    "title": "Buổi tối bình yên",
+    "body": "Chúc bạn buổi tối hạnh phúc bên gia đình."
    }
   },
   "layout": {
@@ -3140,6 +4420,22 @@
    "en": {
     "title": "Sleep Well",
     "body": "Another good day awaits tomorrow."
+   },
+   "ja": {
+    "title": "おやすみ",
+    "body": "明日も素敵な一日が待っています。"
+   },
+   "zh": {
+    "title": "睡个好觉",
+    "body": "明天还有美好的一天在等你。"
+   },
+   "es": {
+    "title": "Que duermas bien",
+    "body": "Mañana te espera otro buen día."
+   },
+   "vi": {
+    "title": "Ngủ ngon nhé",
+    "body": "Ngày mai lại là một ngày tốt đẹp."
    }
   },
   "layout": {
@@ -3179,6 +4475,22 @@
    "en": {
     "title": "A Cozy Night",
     "body": "Dream dreams as bright as the stars."
+   },
+   "ja": {
+    "title": "ほっこりした夜",
+    "body": "星のように輝く夢を見てね。"
+   },
+   "zh": {
+    "title": "温馨的夜",
+    "body": "做一个像星星一样闪亮的梦。"
+   },
+   "es": {
+    "title": "Una noche acogedora",
+    "body": "Que sueñes sueños tan brillantes como las estrellas."
+   },
+   "vi": {
+    "title": "Đêm ấm áp",
+    "body": "Chúc bạn mơ những giấc mơ sáng như sao."
    }
   },
   "layout": {
@@ -3218,6 +4530,22 @@
    "en": {
     "title": "Good Evening",
     "body": "Enjoy a tasty dinner and rest well."
+   },
+   "ja": {
+    "title": "こんばんは",
+    "body": "おいしい夕食を食べて、ゆっくり休んでね。"
+   },
+   "zh": {
+    "title": "晚上好",
+    "body": "吃顿美味的晚餐，好好休息。"
+   },
+   "es": {
+    "title": "Buenas noches",
+    "body": "Disfruta una rica cena y descansa bien."
+   },
+   "vi": {
+    "title": "Chào buổi tối",
+    "body": "Ăn tối thật ngon và nghỉ ngơi thật tốt nhé."
    }
   },
   "layout": {
@@ -3257,6 +4585,22 @@
    "en": {
     "title": "You Did Great Today",
     "body": "Rest easy and recharge for tomorrow."
+   },
+   "ja": {
+    "title": "今日もお疲れさま",
+    "body": "ゆっくり休んで、明日もがんばろう。"
+   },
+   "zh": {
+    "title": "今天你真棒",
+    "body": "好好休息，为明天充电。"
+   },
+   "es": {
+    "title": "Hoy lo hiciste genial",
+    "body": "Descansa y recarga energía para mañana."
+   },
+   "vi": {
+    "title": "Hôm nay bạn giỏi lắm",
+    "body": "Nghỉ ngơi và nạp năng lượng cho ngày mai nhé."
    }
   },
   "layout": {
@@ -3296,6 +4640,22 @@
    "en": {
     "title": "Good Night",
     "body": "May the moonlight watch over your night."
+   },
+   "ja": {
+    "title": "グッドナイト",
+    "body": "月の光があなたの夜を見守りますように。"
+   },
+   "zh": {
+    "title": "晚安",
+    "body": "愿月光守护你的夜晚。"
+   },
+   "es": {
+    "title": "Buenas noches",
+    "body": "Que la luz de la luna cuide tu noche."
+   },
+   "vi": {
+    "title": "Chúc ngủ ngon",
+    "body": "Mong ánh trăng canh giữ giấc ngủ của bạn."
    }
   },
   "layout": {
@@ -3335,6 +4695,22 @@
    "en": {
     "title": "Happy Birthday!",
     "body": "Thank you for being born. Have a wonderful birthday!"
+   },
+   "ja": {
+    "title": "お誕生日おめでとう",
+    "body": "生まれてきてくれてありがとう。素敵な誕生日を！"
+   },
+   "zh": {
+    "title": "生日快乐",
+    "body": "谢谢你来到这个世界，祝你生日快乐！"
+   },
+   "es": {
+    "title": "¡Feliz cumpleaños!",
+    "body": "Gracias por existir. ¡Que pases un cumpleaños maravilloso!"
+   },
+   "vi": {
+    "title": "Chúc mừng sinh nhật",
+    "body": "Cảm ơn vì bạn đã đến với thế giới này. Sinh nhật thật vui nhé!"
    }
   },
   "layout": {
@@ -3374,6 +4750,22 @@
    "en": {
     "title": "Congratulations!",
     "body": "Today is the most special day in the world."
+   },
+   "ja": {
+    "title": "おめでとう！",
+    "body": "今日は世界でいちばん特別な日です。"
+   },
+   "zh": {
+    "title": "恭喜你！",
+    "body": "今天是世界上最特别的日子。"
+   },
+   "es": {
+    "title": "¡Felicidades!",
+    "body": "Hoy es el día más especial del mundo."
+   },
+   "vi": {
+    "title": "Chúc mừng!",
+    "body": "Hôm nay là ngày đặc biệt nhất trên đời."
    }
   },
   "layout": {
@@ -3413,6 +4805,22 @@
    "en": {
     "title": "Happy Birthday",
     "body": "Wishing you a healthy and happy year ahead."
+   },
+   "ja": {
+    "title": "お誕生日おめでとう",
+    "body": "この一年も健康で幸せでありますように。"
+   },
+   "zh": {
+    "title": "生日快乐",
+    "body": "祝你新的一年健康快乐。"
+   },
+   "es": {
+    "title": "Feliz cumpleaños",
+    "body": "Te deseo un año lleno de salud y felicidad."
+   },
+   "vi": {
+    "title": "Chúc mừng sinh nhật",
+    "body": "Chúc tuổi mới khỏe mạnh và hạnh phúc."
    }
   },
   "layout": {
@@ -3452,6 +4860,22 @@
    "en": {
     "title": "Warmest Congratulations",
     "body": "May your day be full of joy."
+   },
+   "ja": {
+    "title": "心からおめでとう",
+    "body": "うれしいことでいっぱいの一日を。"
+   },
+   "zh": {
+    "title": "衷心祝贺",
+    "body": "愿你今天充满喜悦。"
+   },
+   "es": {
+    "title": "Muchas felicidades",
+    "body": "Que tu día esté lleno de alegría."
+   },
+   "vi": {
+    "title": "Chân thành chúc mừng",
+    "body": "Chúc ngày của bạn ngập tràn niềm vui."
    }
   },
   "layout": {
@@ -3491,6 +4915,22 @@
    "en": {
     "title": "Happy Birthday",
     "body": "May all your dreams come true."
+   },
+   "ja": {
+    "title": "ハッピーバースデー",
+    "body": "あなたの夢がすべて叶いますように。"
+   },
+   "zh": {
+    "title": "生日快乐",
+    "body": "愿你所有的梦想都能实现。"
+   },
+   "es": {
+    "title": "Feliz cumpleaños",
+    "body": "Que todos tus sueños se hagan realidad."
+   },
+   "vi": {
+    "title": "Sinh nhật vui vẻ",
+    "body": "Mong mọi ước mơ của bạn thành hiện thực."
    }
   },
   "layout": {
@@ -3530,6 +4970,22 @@
    "en": {
     "title": "Happy Monday",
     "body": "A fresh week — let us start strong!"
+   },
+   "ja": {
+    "title": "ハッピーな月曜日",
+    "body": "新しい一週間、元気にスタート！"
+   },
+   "zh": {
+    "title": "周一快乐",
+    "body": "新的一周，元气满满地出发吧！"
+   },
+   "es": {
+    "title": "Feliz lunes",
+    "body": "Una nueva semana: ¡empecemos con fuerza!"
+   },
+   "vi": {
+    "title": "Thứ Hai vui vẻ",
+    "body": "Tuần mới rồi, cùng khởi đầu thật mạnh mẽ nhé!"
    }
   },
   "layout": {
@@ -3570,6 +5026,22 @@
    "en": {
     "title": "Terrific Tuesday",
     "body": "Have an energetic Tuesday."
+   },
+   "ja": {
+    "title": "元気な火曜日",
+    "body": "今日も活き活きと過ごしてね。"
+   },
+   "zh": {
+    "title": "活力周二",
+    "body": "今天也要活力满满。"
+   },
+   "es": {
+    "title": "Martes con energía",
+    "body": "Que tengas un martes lleno de energía."
+   },
+   "vi": {
+    "title": "Thứ Ba năng động",
+    "body": "Chúc bạn một ngày thứ Ba tràn đầy năng lượng."
    }
   },
   "layout": {
@@ -3610,6 +5082,22 @@
    "en": {
     "title": "Wonderful Wednesday",
     "body": "Halfway there — keep going!"
+   },
+   "ja": {
+    "title": "気持ちのいい水曜日",
+    "body": "一週間の折り返し、もう少しがんばろう。"
+   },
+   "zh": {
+    "title": "美好的周三",
+    "body": "一周过半，再加把劲！"
+   },
+   "es": {
+    "title": "Maravilloso miércoles",
+    "body": "Ya vamos a mitad de semana, ¡sigue así!"
+   },
+   "vi": {
+    "title": "Thứ Tư tuyệt vời",
+    "body": "Đã qua nửa tuần rồi, cố lên nhé!"
    }
   },
   "layout": {
@@ -3650,6 +5138,22 @@
    "en": {
     "title": "Thankful Thursday",
     "body": "The weekend is getting closer."
+   },
+   "ja": {
+    "title": "楽しい木曜日",
+    "body": "週末がもうすぐそこです。"
+   },
+   "zh": {
+    "title": "愉快的周四",
+    "body": "周末越来越近了。"
+   },
+   "es": {
+    "title": "Feliz jueves",
+    "body": "El fin de semana está cada vez más cerca."
+   },
+   "vi": {
+    "title": "Thứ Năm vui vẻ",
+    "body": "Cuối tuần đang đến gần rồi."
    }
   },
   "layout": {
@@ -3690,6 +5194,22 @@
    "en": {
     "title": "Happy Friday",
     "body": "Great job this week!"
+   },
+   "ja": {
+    "title": "わくわく金曜日",
+    "body": "一週間お疲れさまでした！"
+   },
+   "zh": {
+    "title": "开心的周五",
+    "body": "这一周辛苦了！"
+   },
+   "es": {
+    "title": "¡Feliz viernes!",
+    "body": "¡Buen trabajo esta semana!"
+   },
+   "vi": {
+    "title": "Thứ Sáu vui vẻ",
+    "body": "Một tuần làm việc tuyệt vời!"
    }
   },
   "layout": {
@@ -3730,6 +5250,22 @@
    "en": {
     "title": "Relaxing Saturday",
     "body": "Enjoy a relaxing weekend."
+   },
+   "ja": {
+    "title": "ゆったり土曜日",
+    "body": "のんびり楽しい週末を。"
+   },
+   "zh": {
+    "title": "悠闲的周六",
+    "body": "祝你周末轻松愉快。"
+   },
+   "es": {
+    "title": "Sábado de descanso",
+    "body": "Disfruta un fin de semana relajado."
+   },
+   "vi": {
+    "title": "Thứ Bảy thư thái",
+    "body": "Chúc bạn cuối tuần thật thư giãn."
    }
   },
   "layout": {
@@ -3770,6 +5306,22 @@
    "en": {
     "title": "Happy Sunday",
     "body": "Recharge and enjoy your Sunday."
+   },
+   "ja": {
+    "title": "幸せな日曜日",
+    "body": "たっぷり充電できる日曜日を。"
+   },
+   "zh": {
+    "title": "幸福的周日",
+    "body": "好好充电，享受周日。"
+   },
+   "es": {
+    "title": "Feliz domingo",
+    "body": "Recarga energía y disfruta tu domingo."
+   },
+   "vi": {
+    "title": "Chủ Nhật hạnh phúc",
+    "body": "Nạp lại năng lượng và tận hưởng Chủ Nhật nhé."
    }
   },
   "layout": {
@@ -3810,6 +5362,22 @@
    "en": {
     "title": "Happy New Year",
     "body": "Wishing you health and happiness in the new year."
+   },
+   "ja": {
+    "title": "あけましておめでとう",
+    "body": "新しい年も健康と幸せに恵まれますように。"
+   },
+   "zh": {
+    "title": "新年快乐",
+    "body": "祝你新的一年健康幸福。"
+   },
+   "es": {
+    "title": "Feliz Año Nuevo",
+    "body": "Te deseo salud y felicidad en el nuevo año."
+   },
+   "vi": {
+    "title": "Chúc mừng năm mới",
+    "body": "Chúc năm mới an khang, hạnh phúc."
    }
   },
   "layout": {
@@ -3850,6 +5418,22 @@
    "en": {
     "title": "Merry Christmas",
     "body": "Wishing you a warm and joyful Christmas."
+   },
+   "ja": {
+    "title": "メリークリスマス",
+    "body": "温かく楽しいクリスマスを。"
+   },
+   "zh": {
+    "title": "圣诞快乐",
+    "body": "祝你度过一个温暖快乐的圣诞节。"
+   },
+   "es": {
+    "title": "Feliz Navidad",
+    "body": "Que pases una Navidad cálida y llena de alegría."
+   },
+   "vi": {
+    "title": "Giáng sinh an lành",
+    "body": "Chúc bạn một mùa Giáng sinh ấm áp và vui vẻ."
    }
   },
   "layout": {
@@ -3890,6 +5474,22 @@
    "en": {
     "title": "Happy Holidays",
     "body": "Enjoy a joyful holiday with your family."
+   },
+   "ja": {
+    "title": "楽しい休日を",
+    "body": "ご家族と楽しく豊かな休日をお過ごしください。"
+   },
+   "zh": {
+    "title": "节日快乐",
+    "body": "祝你和家人团圆美满，节日快乐。"
+   },
+   "es": {
+    "title": "Felices fiestas",
+    "body": "Disfruta unas fiestas alegres en familia."
+   },
+   "vi": {
+    "title": "Chúc lễ vui vẻ",
+    "body": "Chúc bạn kỳ nghỉ lễ sum vầy, đầm ấm bên gia đình."
    }
   },
   "layout": {
@@ -3930,6 +5530,22 @@
    "en": {
     "title": "Have a Good Day",
     "body": "May your day be full of smiles."
+   },
+   "ja": {
+    "title": "良い一日を",
+    "body": "今日も笑顔いっぱいの一日を。"
+   },
+   "zh": {
+    "title": "祝你今天愉快",
+    "body": "愿你今天笑容满面。"
+   },
+   "es": {
+    "title": "Que tengas un buen día",
+    "body": "Que tu día esté lleno de sonrisas."
+   },
+   "vi": {
+    "title": "Chúc một ngày tốt lành",
+    "body": "Chúc ngày của bạn tràn ngập nụ cười."
    }
   },
   "layout": {
@@ -3969,6 +5585,22 @@
    "en": {
     "title": "A Wonderful Day",
     "body": "May your day shine bright."
+   },
+   "ja": {
+    "title": "素敵な一日",
+    "body": "あなたの一日がきらきら輝きますように。"
+   },
+   "zh": {
+    "title": "美好的一天",
+    "body": "愿你的一天闪闪发光。"
+   },
+   "es": {
+    "title": "Un día maravilloso",
+    "body": "Que tu día brille mucho."
+   },
+   "vi": {
+    "title": "Một ngày tuyệt vời",
+    "body": "Mong ngày của bạn thật rạng rỡ."
    }
   },
   "layout": {
@@ -4008,6 +5640,22 @@
    "en": {
     "title": "A Joyful Day",
     "body": "May good things find you one by one."
+   },
+   "ja": {
+    "title": "楽しい一日",
+    "body": "いいことがひとつずつ訪れる一日を。"
+   },
+   "zh": {
+    "title": "快乐的一天",
+    "body": "愿好事一件件来找你。"
+   },
+   "es": {
+    "title": "Un día alegre",
+    "body": "Que las cosas buenas te encuentren una a una."
+   },
+   "vi": {
+    "title": "Một ngày vui vẻ",
+    "body": "Mong điều tốt lành lần lượt tìm đến bạn."
    }
   },
   "layout": {
@@ -4047,6 +5695,22 @@
    "en": {
     "title": "A Relaxing Day",
     "body": "Take it easy and enjoy your day."
+   },
+   "ja": {
+    "title": "のんびりした一日",
+    "body": "心ゆくまでくつろげる一日を。"
+   },
+   "zh": {
+    "title": "轻松的一天",
+    "body": "放轻松，享受今天吧。"
+   },
+   "es": {
+    "title": "Un día tranquilo",
+    "body": "Tómalo con calma y disfruta tu día."
+   },
+   "vi": {
+    "title": "Một ngày thư thả",
+    "body": "Cứ thong thả và tận hưởng ngày hôm nay nhé."
    }
   },
   "layout": {
@@ -4086,6 +5750,22 @@
    "en": {
     "title": "You Got This Today",
     "body": "Have a great day and smile tonight."
+   },
+   "ja": {
+    "title": "今日もファイト",
+    "body": "良い一日を過ごして、夜は笑顔で会おうね。"
+   },
+   "zh": {
+    "title": "今天也加油",
+    "body": "祝你今天顺利，晚上笑着见面。"
+   },
+   "es": {
+    "title": "¡Hoy puedes con todo!",
+    "body": "Que tengas un gran día y sonrías esta noche."
+   },
+   "vi": {
+    "title": "Hôm nay cố lên nhé",
+    "body": "Chúc một ngày thuận lợi, tối gặp lại với nụ cười."
    }
   },
   "layout": {
@@ -4125,6 +5805,22 @@
    "en": {
     "title": "I Love You",
     "body": "You are always on my mind."
+   },
+   "ja": {
+    "title": "愛しています",
+    "body": "いつもあなたのことを想っています。"
+   },
+   "zh": {
+    "title": "我爱你",
+    "body": "我一直都在想着你。"
+   },
+   "es": {
+    "title": "Te quiero",
+    "body": "Siempre estás en mis pensamientos."
+   },
+   "vi": {
+    "title": "Yêu bạn thật nhiều",
+    "body": "Bạn luôn ở trong tâm trí mình."
    }
   },
   "layout": {
@@ -4164,6 +5860,22 @@
    "en": {
     "title": "With Love",
     "body": "Every day is happy because of you."
+   },
+   "ja": {
+    "title": "愛を込めて",
+    "body": "あなたがいるから、毎日が幸せです。"
+   },
+   "zh": {
+    "title": "满怀爱意",
+    "body": "因为有你，每天都很幸福。"
+   },
+   "es": {
+    "title": "Con amor",
+    "body": "Cada día es feliz gracias a ti."
+   },
+   "vi": {
+    "title": "Gửi trọn yêu thương",
+    "body": "Mỗi ngày đều hạnh phúc vì có bạn."
    }
   },
   "layout": {
@@ -4203,6 +5915,22 @@
    "en": {
     "title": "I Miss You",
     "body": "I miss you so much today."
+   },
+   "ja": {
+    "title": "会いたいな",
+    "body": "今日もあなたにとても会いたいです。"
+   },
+   "zh": {
+    "title": "好想你",
+    "body": "今天也非常想你。"
+   },
+   "es": {
+    "title": "Te extraño",
+    "body": "Hoy te extraño muchísimo."
+   },
+   "vi": {
+    "title": "Nhớ bạn",
+    "body": "Hôm nay mình nhớ bạn thật nhiều."
    }
   },
   "layout": {
@@ -4242,6 +5970,22 @@
    "en": {
     "title": "My Dearest",
     "body": "You are my greatest happiness."
+   },
+   "ja": {
+    "title": "大切なあなた",
+    "body": "あなたは私のいちばんの幸せです。"
+   },
+   "zh": {
+    "title": "我最爱的你",
+    "body": "你是我最大的幸福。"
+   },
+   "es": {
+    "title": "Mi amor",
+    "body": "Eres mi mayor felicidad."
+   },
+   "vi": {
+    "title": "Người thương",
+    "body": "Bạn là hạnh phúc lớn nhất của mình."
    }
   },
   "layout": {
@@ -4281,6 +6025,22 @@
    "en": {
     "title": "Thank You, My Love",
     "body": "Thank you for being by my side."
+   },
+   "ja": {
+    "title": "いつもありがとう、大好き",
+    "body": "そばにいてくれて本当にありがとう。"
+   },
+   "zh": {
+    "title": "谢谢你，亲爱的",
+    "body": "谢谢你一直在我身边。"
+   },
+   "es": {
+    "title": "Gracias, mi amor",
+    "body": "Gracias por estar a mi lado."
+   },
+   "vi": {
+    "title": "Cảm ơn người thương",
+    "body": "Cảm ơn vì đã luôn ở bên mình."
    }
   },
   "layout": {
@@ -4320,6 +6080,22 @@
    "en": {
     "title": "Thank You, Friend",
     "body": "I am grateful you are always there."
+   },
+   "ja": {
+    "title": "ありがとう、友よ",
+    "body": "いつもそばにいてくれて心強いよ。"
+   },
+   "zh": {
+    "title": "谢谢你，朋友",
+    "body": "有你一直在身边，我很安心。"
+   },
+   "es": {
+    "title": "Gracias, amigo",
+    "body": "Qué bueno que siempre estás ahí."
+   },
+   "vi": {
+    "title": "Cảm ơn nhé, bạn",
+    "body": "Có bạn luôn bên cạnh, mình thấy thật vững lòng."
    }
   },
   "layout": {
@@ -4359,6 +6135,22 @@
    "en": {
     "title": "Friends Forever",
     "body": "An old friend is the best gift."
+   },
+   "ja": {
+    "title": "友情よ永遠に",
+    "body": "古い友達は最高の贈り物。"
+   },
+   "zh": {
+    "title": "友谊长存",
+    "body": "老朋友是最好的礼物。"
+   },
+   "es": {
+    "title": "Amigos para siempre",
+    "body": "Un viejo amigo es el mejor regalo."
+   },
+   "vi": {
+    "title": "Bạn bè mãi mãi",
+    "body": "Bạn cũ là món quà quý nhất."
    }
   },
   "layout": {
@@ -4398,6 +6190,22 @@
    "en": {
     "title": "Miss You, Friend",
     "body": "Let us catch up over tea soon."
+   },
+   "ja": {
+    "title": "会いたいな",
+    "body": "近いうちにお茶しようね。"
+   },
+   "zh": {
+    "title": "想你了，朋友",
+    "body": "改天一起喝杯茶吧。"
+   },
+   "es": {
+    "title": "Te extraño, amigo",
+    "body": "Tomemos un café pronto."
+   },
+   "vi": {
+    "title": "Nhớ bạn quá",
+    "body": "Sớm hẹn nhau đi uống trà nhé."
    }
   },
   "layout": {
@@ -4437,6 +6245,22 @@
    "en": {
     "title": "Good Friends",
     "body": "With you, there is always a reason to smile."
+   },
+   "ja": {
+    "title": "いい友達",
+    "body": "君と一緒だと、笑うことがたくさんあるよ。"
+   },
+   "zh": {
+    "title": "好朋友",
+    "body": "和你在一起，总有开心的事。"
+   },
+   "es": {
+    "title": "Buenos amigos",
+    "body": "Contigo siempre hay motivos para sonreír."
+   },
+   "vi": {
+    "title": "Bạn tốt",
+    "body": "Bên bạn lúc nào cũng có chuyện để cười."
    }
   },
   "layout": {
@@ -4476,6 +6300,22 @@
    "en": {
     "title": "To My Friend",
     "body": "Wishing you a happy day today."
+   },
+   "ja": {
+    "title": "友達へ",
+    "body": "今日も幸せな一日になりますように。"
+   },
+   "zh": {
+    "title": "致我的朋友",
+    "body": "祝你今天过得开心。"
+   },
+   "es": {
+    "title": "Para mi amigo",
+    "body": "Que tengas un día feliz."
+   },
+   "vi": {
+    "title": "Gửi bạn của mình",
+    "body": "Chúc bạn hôm nay thật vui."
    }
   },
   "layout": {
@@ -4515,6 +6355,22 @@
    "en": {
     "title": "You Can Do It!",
     "body": "I believe in you."
+   },
+   "ja": {
+    "title": "がんばって！",
+    "body": "あなたならきっとできます。"
+   },
+   "zh": {
+    "title": "加油！",
+    "body": "我相信你一定能做到。"
+   },
+   "es": {
+    "title": "¡Tú puedes!",
+    "body": "Creo en ti."
+   },
+   "vi": {
+    "title": "Cố lên!",
+    "body": "Mình tin bạn làm được."
    }
   },
   "layout": {
@@ -4554,6 +6410,22 @@
    "en": {
     "title": "Cheering for You",
     "body": "I support every step you take."
+   },
+   "ja": {
+    "title": "応援しています",
+    "body": "あなたのすべての挑戦を応援しています。"
+   },
+   "zh": {
+    "title": "为你加油",
+    "body": "支持你的每一次挑战。"
+   },
+   "es": {
+    "title": "Te apoyo",
+    "body": "Te apoyo en cada paso que das."
+   },
+   "vi": {
+    "title": "Luôn cổ vũ bạn",
+    "body": "Ủng hộ bạn trong mọi thử thách."
    }
   },
   "layout": {
@@ -4593,6 +6465,22 @@
    "en": {
     "title": "Hang In There",
     "body": "Better days are coming soon."
+   },
+   "ja": {
+    "title": "あと少しがんばろう",
+    "body": "きっといい日がやってきます。"
+   },
+   "zh": {
+    "title": "再坚持一下",
+    "body": "好日子很快就会来。"
+   },
+   "es": {
+    "title": "Aguanta un poco más",
+    "body": "Vienen días mejores."
+   },
+   "vi": {
+    "title": "Cố thêm chút nữa",
+    "body": "Những ngày tốt đẹp sắp đến rồi."
    }
   },
   "layout": {
@@ -4632,6 +6520,22 @@
    "en": {
     "title": "I Believe in You",
     "body": "Just keep going — you are doing great."
+   },
+   "ja": {
+    "title": "あなたを信じています",
+    "body": "今のままで十分ですよ。"
+   },
+   "zh": {
+    "title": "我相信你",
+    "body": "就这样继续努力，你已经很棒了。"
+   },
+   "es": {
+    "title": "Creo en ti",
+    "body": "Sigue así, lo estás haciendo genial."
+   },
+   "vi": {
+    "title": "Mình tin bạn",
+    "body": "Cứ tiếp tục như vậy, bạn đang làm rất tốt."
    }
   },
   "layout": {
@@ -4671,6 +6575,22 @@
    "en": {
     "title": "Go for It!",
     "body": "Keep reaching for your dreams!"
+   },
+   "ja": {
+    "title": "ファイト！",
+    "body": "今日も夢に向かって！"
+   },
+   "zh": {
+    "title": "冲啊！",
+    "body": "今天也朝着梦想前进！"
+   },
+   "es": {
+    "title": "¡Adelante!",
+    "body": "¡Sigue persiguiendo tus sueños!"
+   },
+   "vi": {
+    "title": "Tiến lên!",
+    "body": "Hôm nay cũng hướng tới ước mơ nhé!"
    }
   },
   "layout": {
@@ -4710,6 +6630,22 @@
    "en": {
     "title": "It Will Be Okay",
     "body": "Hard days pass. I am here for you."
+   },
+   "ja": {
+    "title": "大丈夫だよ",
+    "body": "つらい日もきっと過ぎていく。そばにいるよ。"
+   },
+   "zh": {
+    "title": "会好起来的",
+    "body": "难熬的日子总会过去，我在你身边。"
+   },
+   "es": {
+    "title": "Todo estará bien",
+    "body": "Los días difíciles pasan. Estoy aquí para ti."
+   },
+   "vi": {
+    "title": "Sẽ ổn thôi",
+    "body": "Ngày khó khăn rồi sẽ qua. Mình luôn ở đây."
    }
   },
   "layout": {
@@ -4749,6 +6685,22 @@
    "en": {
     "title": "There, There",
     "body": "You did so well today."
+   },
+   "ja": {
+    "title": "よしよし",
+    "body": "今日は本当によくがんばったね。"
+   },
+   "zh": {
+    "title": "抱抱你",
+    "body": "今天你真的很努力了。"
+   },
+   "es": {
+    "title": "Ya, ya",
+    "body": "Hoy lo hiciste muy bien."
+   },
+   "vi": {
+    "title": "Vỗ về bạn",
+    "body": "Hôm nay bạn đã cố gắng nhiều rồi."
    }
   },
   "layout": {
@@ -4788,6 +6740,22 @@
    "en": {
     "title": "Sending Comfort",
     "body": "I hope your heart feels a little lighter."
+   },
+   "ja": {
+    "title": "なぐさめを込めて",
+    "body": "少しでも心が軽くなりますように。"
+   },
+   "zh": {
+    "title": "送上安慰",
+    "body": "希望你的心能轻松一些。"
+   },
+   "es": {
+    "title": "Te envío consuelo",
+    "body": "Ojalá tu corazón se sienta un poco más ligero."
+   },
+   "vi": {
+    "title": "Gửi lời an ủi",
+    "body": "Mong lòng bạn nhẹ nhõm hơn một chút."
    }
   },
   "layout": {
@@ -4827,6 +6795,22 @@
    "en": {
     "title": "You Are Not Alone",
     "body": "I am always here to listen."
+   },
+   "ja": {
+    "title": "ひとりじゃないよ",
+    "body": "いつでも話を聞くからね。"
+   },
+   "zh": {
+    "title": "你并不孤单",
+    "body": "我随时愿意听你说。"
+   },
+   "es": {
+    "title": "No estás solo",
+    "body": "Siempre estoy aquí para escucharte."
+   },
+   "vi": {
+    "title": "Bạn không một mình",
+    "body": "Mình luôn sẵn sàng lắng nghe."
    }
   },
   "layout": {
@@ -4866,6 +6850,22 @@
    "en": {
     "title": "Thinking of You",
     "body": "Keeping you in my thoughts and prayers."
+   },
+   "ja": {
+    "title": "あなたを想って",
+    "body": "あなたのために祈っています。"
+   },
+   "zh": {
+    "title": "想着你",
+    "body": "我会一直为你祈祷。"
+   },
+   "es": {
+    "title": "Pienso en ti",
+    "body": "Te tengo presente en mis pensamientos y oraciones."
+   },
+   "vi": {
+    "title": "Nghĩ về bạn",
+    "body": "Mình luôn cầu nguyện cho bạn."
    }
   },
   "layout": {
@@ -4905,6 +6905,22 @@
    "en": {
     "title": "Congratulations!",
     "body": "What wonderful news — congratulations!"
+   },
+   "ja": {
+    "title": "おめでとうございます！",
+    "body": "とてもうれしい知らせです。心からおめでとう。"
+   },
+   "zh": {
+    "title": "恭喜！",
+    "body": "真是好消息，衷心祝贺你。"
+   },
+   "es": {
+    "title": "¡Felicidades!",
+    "body": "¡Qué gran noticia! Te felicito de corazón."
+   },
+   "vi": {
+    "title": "Chúc mừng!",
+    "body": "Tin vui quá! Chân thành chúc mừng bạn."
    }
   },
   "layout": {
@@ -4944,6 +6960,22 @@
    "en": {
     "title": "Congrats on Passing",
     "body": "All your hard work paid off."
+   },
+   "ja": {
+    "title": "合格おめでとう",
+    "body": "これまでの努力が実りましたね。"
+   },
+   "zh": {
+    "title": "恭喜通过",
+    "body": "你的努力终于有了回报。"
+   },
+   "es": {
+    "title": "¡Felicidades por aprobar!",
+    "body": "Todo tu esfuerzo valió la pena."
+   },
+   "vi": {
+    "title": "Chúc mừng thi đỗ",
+    "body": "Bao nỗ lực đã được đền đáp."
    }
   },
   "layout": {
@@ -4983,6 +7015,22 @@
    "en": {
     "title": "Happy Wedding",
     "body": "Wishing you a lifetime of happiness together."
+   },
+   "ja": {
+    "title": "ご結婚おめでとう",
+    "body": "おふたりの未来が幸せでいっぱいになりますように。"
+   },
+   "zh": {
+    "title": "新婚快乐",
+    "body": "祝你们白头偕老，幸福美满。"
+   },
+   "es": {
+    "title": "¡Felicidades por la boda!",
+    "body": "Les deseo toda una vida de felicidad juntos."
+   },
+   "vi": {
+    "title": "Chúc mừng hạnh phúc",
+    "body": "Chúc hai bạn trăm năm hạnh phúc."
    }
   },
   "layout": {
@@ -5022,6 +7070,22 @@
    "en": {
     "title": "Happy Anniversary",
     "body": "May the years ahead be even happier."
+   },
+   "ja": {
+    "title": "結婚記念日おめでとう",
+    "body": "これからもっと幸せな日々が続きますように。"
+   },
+   "zh": {
+    "title": "结婚纪念日快乐",
+    "body": "愿未来的日子更加幸福。"
+   },
+   "es": {
+    "title": "Feliz aniversario",
+    "body": "Que los años que vienen sean aún más felices."
+   },
+   "vi": {
+    "title": "Chúc mừng kỷ niệm ngày cưới",
+    "body": "Mong những năm tháng tới còn hạnh phúc hơn."
    }
   },
   "layout": {
@@ -5061,6 +7125,22 @@
    "en": {
     "title": "Congrats on Your New Start",
     "body": "Best wishes on your new beginning."
+   },
+   "ja": {
+    "title": "新しい門出を応援します",
+    "body": "新たなスタートを心から祝福します。"
+   },
+   "zh": {
+    "title": "祝贺新的开始",
+    "body": "真心祝福你的新起点。"
+   },
+   "es": {
+    "title": "Por tu nuevo comienzo",
+    "body": "Mis mejores deseos en esta nueva etapa."
+   },
+   "vi": {
+    "title": "Chúc khởi đầu mới",
+    "body": "Chân thành chúc mừng khởi đầu mới của bạn."
    }
   },
   "layout": {
@@ -5100,6 +7180,22 @@
    "en": {
     "title": "Good Night",
     "body": "Sleep well and have sweet dreams."
+   },
+   "ja": {
+    "title": "おやすみなさい",
+    "body": "今夜はぐっすり眠って、幸せな夢を。"
+   },
+   "zh": {
+    "title": "晚安",
+    "body": "今晚睡个好觉，做个甜美的梦。"
+   },
+   "es": {
+    "title": "Buenas noches",
+    "body": "Que duermas bien y tengas dulces sueños."
+   },
+   "vi": {
+    "title": "Chúc ngủ ngon",
+    "body": "Ngủ thật ngon và mơ những giấc mơ đẹp nhé."
    }
   },
   "layout": {
@@ -5139,6 +7235,22 @@
    "en": {
     "title": "A Peaceful Night",
     "body": "May all your tiredness melt away."
+   },
+   "ja": {
+    "title": "穏やかな夜",
+    "body": "一日の疲れがすっかり取れますように。"
+   },
+   "zh": {
+    "title": "安宁的夜晚",
+    "body": "愿一天的疲惫都消散。"
+   },
+   "es": {
+    "title": "Una noche tranquila",
+    "body": "Que se te pase todo el cansancio."
+   },
+   "vi": {
+    "title": "Đêm bình yên",
+    "body": "Mong mọi mệt mỏi đều tan biến."
    }
   },
   "layout": {
@@ -5178,6 +7290,22 @@
    "en": {
     "title": "Sweet Dreams",
     "body": "May the stars watch over your dreams."
+   },
+   "ja": {
+    "title": "おやすみ",
+    "body": "星の光があなたの夢を見守ってくれますよ。"
+   },
+   "zh": {
+    "title": "好梦",
+    "body": "星光会守护你的梦。"
+   },
+   "es": {
+    "title": "Dulces sueños",
+    "body": "Que las estrellas cuiden tus sueños."
+   },
+   "vi": {
+    "title": "Mơ đẹp nhé",
+    "body": "Những vì sao sẽ canh giữ giấc mơ của bạn."
    }
   },
   "layout": {
@@ -5217,6 +7345,22 @@
    "en": {
     "title": "Cozy Night",
     "body": "Rest well under a warm blanket."
+   },
+   "ja": {
+    "title": "ぬくぬくの夜を",
+    "body": "温かいお布団でゆっくり休んでね。"
+   },
+   "zh": {
+    "title": "温暖的夜",
+    "body": "盖好被子，好好休息。"
+   },
+   "es": {
+    "title": "Noche acogedora",
+    "body": "Descansa bien bajo una manta calentita."
+   },
+   "vi": {
+    "title": "Đêm ấm áp",
+    "body": "Đắp chăn ấm và nghỉ ngơi thật tốt nhé."
    }
   },
   "layout": {
@@ -5256,6 +7400,22 @@
    "en": {
     "title": "See You Tomorrow",
     "body": "Dream well and wake up refreshed."
+   },
+   "ja": {
+    "title": "また明日ね",
+    "body": "いい夢を見て、さわやかな朝を迎えてね。"
+   },
+   "zh": {
+    "title": "明天见",
+    "body": "做个好梦，迎接清爽的早晨。"
+   },
+   "es": {
+    "title": "Hasta mañana",
+    "body": "Que sueñes bonito y despiertes renovado."
+   },
+   "vi": {
+    "title": "Mai gặp lại nhé",
+    "body": "Mơ đẹp và thức dậy thật sảng khoái."
    }
   },
   "layout": {
@@ -5295,6 +7455,22 @@
    "en": {
     "title": "Hello, Spring",
     "body": "Be as happy as a spring full of flowers."
+   },
+   "ja": {
+    "title": "あたたかな春",
+    "body": "花の香りいっぱいの春のように幸せに。"
+   },
+   "zh": {
+    "title": "温暖的春天",
+    "body": "愿你像花香满溢的春天一样幸福。"
+   },
+   "es": {
+    "title": "Hola, primavera",
+    "body": "Sé tan feliz como una primavera llena de flores."
+   },
+   "vi": {
+    "title": "Mùa xuân ấm áp",
+    "body": "Chúc bạn hạnh phúc như mùa xuân ngập hương hoa."
    }
   },
   "layout": {
@@ -5335,6 +7511,22 @@
    "en": {
     "title": "Hello, Summer",
     "body": "Stay cool and healthy this summer."
+   },
+   "ja": {
+    "title": "さわやかな夏",
+    "body": "暑さに気をつけて、涼しく過ごしてね。"
+   },
+   "zh": {
+    "title": "清凉的夏天",
+    "body": "注意防暑，祝你夏天清凉健康。"
+   },
+   "es": {
+    "title": "Hola, verano",
+    "body": "Mantente fresco y saludable este verano."
+   },
+   "vi": {
+    "title": "Mùa hè mát mẻ",
+    "body": "Giữ gìn sức khỏe và mát mẻ suốt mùa hè nhé."
    }
   },
   "layout": {
@@ -5375,6 +7567,22 @@
    "en": {
     "title": "Hello, Autumn",
     "body": "Wishing you a rich and beautiful autumn."
+   },
+   "ja": {
+    "title": "実りの秋",
+    "body": "高く青い空のように、心も豊かな秋を。"
+   },
+   "zh": {
+    "title": "丰收的秋天",
+    "body": "愿你的秋天像蓝天一样开阔美好。"
+   },
+   "es": {
+    "title": "Hola, otoño",
+    "body": "Te deseo un otoño hermoso y lleno de abundancia."
+   },
+   "vi": {
+    "title": "Mùa thu đầy đặn",
+    "body": "Chúc một mùa thu đẹp và đủ đầy."
    }
   },
   "layout": {
@@ -5415,6 +7623,22 @@
    "en": {
     "title": "Hello, Winter",
     "body": "Stay warm and healthy this winter."
+   },
+   "ja": {
+    "title": "ぬくもりの冬",
+    "body": "寒さに負けず、暖かくしてお過ごしください。"
+   },
+   "zh": {
+    "title": "温暖的冬天",
+    "body": "天冷了，注意保暖，小心感冒。"
+   },
+   "es": {
+    "title": "Hola, invierno",
+    "body": "Abrígate y cuídate mucho este invierno."
+   },
+   "vi": {
+    "title": "Mùa đông ấm áp",
+    "body": "Trời lạnh rồi, nhớ giữ ấm và cẩn thận cảm cúm nhé."
    }
   },
   "layout": {
@@ -5433,5 +7657,3367 @@
    "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   },
   "season": "winter"
+ },
+ {
+  "id": "happiness-011",
+  "category": "happiness",
+  "art": {
+   "theme": "flowers",
+   "palette": [
+    "#FFF1D6",
+    "#FFC857",
+    "#F28C8C"
+   ],
+   "seed": 1108660
+  },
+  "image": "/cards/happiness-003.webp",
+  "text": {
+   "ko": {
+    "title": "웃음 가득",
+    "body": "당신의 웃음이 모두를 행복하게 해요."
+   },
+   "en": {
+    "title": "Full of Smiles",
+    "body": "Your smile makes everyone happy."
+   },
+   "ja": {
+    "title": "笑顔いっぱい",
+    "body": "あなたの笑顔がみんなを幸せにします。"
+   },
+   "zh": {
+    "title": "笑容满满",
+    "body": "你的笑容让大家都很幸福。"
+   },
+   "es": {
+    "title": "Lleno de sonrisas",
+    "body": "Tu sonrisa hace felices a todos."
+   },
+   "vi": {
+    "title": "Ngập tràn nụ cười",
+    "body": "Nụ cười của bạn làm mọi người hạnh phúc."
+   }
+  },
+  "layout": {
+   "font": "noto-sans",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+  }
+ },
+ {
+  "id": "happiness-012",
+  "category": "happiness",
+  "art": {
+   "theme": "hearts",
+   "palette": [
+    "#FFE8EE",
+    "#FF8FAB",
+    "#E63E6D"
+   ],
+   "seed": 1116579
+  },
+  "image": "/cards/happiness-004.webp",
+  "text": {
+   "ko": {
+    "title": "행복은 가까이에",
+    "body": "오늘 작은 행복을 꼭 찾으세요."
+   },
+   "en": {
+    "title": "Happiness Is Near",
+    "body": "Find a little happiness today."
+   },
+   "ja": {
+    "title": "幸せはすぐそこに",
+    "body": "今日、小さな幸せを見つけてね。"
+   },
+   "zh": {
+    "title": "幸福就在身边",
+    "body": "今天一定要找到一点小幸福。"
+   },
+   "es": {
+    "title": "La felicidad está cerca",
+    "body": "Hoy busca un poquito de felicidad."
+   },
+   "vi": {
+    "title": "Hạnh phúc ở gần thôi",
+    "body": "Hôm nay hãy tìm một niềm vui nhỏ nhé."
+   }
+  },
+  "layout": {
+   "font": "gowun",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+  }
+ },
+ {
+  "id": "happiness-013",
+  "category": "happiness",
+  "art": {
+   "theme": "watercolor",
+   "palette": [
+    "#FDF2E9",
+    "#F8C8A8",
+    "#A8D8EA"
+   ],
+   "seed": 1124498
+  },
+  "image": "/cards/happiness-001.webp",
+  "text": {
+   "ko": {
+    "title": "행복 배달",
+    "body": "오늘의 행복을 당신께 배달합니다."
+   },
+   "en": {
+    "title": "Happiness Delivery",
+    "body": "Delivering today's happiness to you."
+   },
+   "ja": {
+    "title": "幸せのお届け",
+    "body": "今日の幸せをあなたにお届けします。"
+   },
+   "zh": {
+    "title": "幸福快递",
+    "body": "把今天的幸福送到你手中。"
+   },
+   "es": {
+    "title": "Felicidad a domicilio",
+    "body": "Te entrego la felicidad de hoy."
+   },
+   "vi": {
+    "title": "Giao hạnh phúc",
+    "body": "Gửi đến bạn hạnh phúc của ngày hôm nay."
+   }
+  },
+  "layout": {
+   "font": "jua",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+  }
+ },
+ {
+  "id": "birthday-006",
+  "category": "birthday",
+  "art": {
+   "theme": "cake",
+   "palette": [
+    "#FFF8E1",
+    "#FFCC80",
+    "#4FC3F7"
+   ],
+   "seed": 1132417
+  },
+  "image": "/cards/birthday-003.webp",
+  "text": {
+   "ko": {
+    "title": "생일 축하해, 친구야",
+    "body": "오늘 하루 주인공은 너야!"
+   },
+   "en": {
+    "title": "Happy Birthday, Friend",
+    "body": "Today you are the star!"
+   },
+   "ja": {
+    "title": "誕生日おめでとう！",
+    "body": "今日の主役はあなたです！"
+   },
+   "zh": {
+    "title": "朋友，生日快乐",
+    "body": "今天你就是主角！"
+   },
+   "es": {
+    "title": "¡Feliz cumple, amigo!",
+    "body": "¡Hoy tú eres la estrella!"
+   },
+   "vi": {
+    "title": "Sinh nhật vui nhé, bạn!",
+    "body": "Hôm nay bạn là nhân vật chính!"
+   }
+  },
+  "layout": {
+   "font": "nanum-pen",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+  }
+ },
+ {
+  "id": "birthday-007",
+  "category": "birthday",
+  "art": {
+   "theme": "hearts",
+   "palette": [
+    "#FFE8EE",
+    "#FF8FAB",
+    "#E63E6D"
+   ],
+   "seed": 1140336
+  },
+  "image": "/cards/birthday-001.webp",
+  "text": {
+   "ko": {
+    "title": "생신 축하드립니다",
+    "body": "늘 건강하시고 행복하세요."
+   },
+   "en": {
+    "title": "Happy Birthday to You",
+    "body": "Wishing you good health and happiness always."
+   },
+   "ja": {
+    "title": "お誕生日おめでとうございます",
+    "body": "いつまでもお元気で、お幸せに。"
+   },
+   "zh": {
+    "title": "祝您生日快乐",
+    "body": "祝您身体健康，幸福安康。"
+   },
+   "es": {
+    "title": "Feliz cumpleaños",
+    "body": "Le deseo salud y felicidad siempre."
+   },
+   "vi": {
+    "title": "Chúc mừng sinh nhật",
+    "body": "Kính chúc luôn mạnh khỏe và hạnh phúc."
+   }
+  },
+  "layout": {
+   "font": "noto-sans",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+  }
+ },
+ {
+  "id": "birthday-008",
+  "category": "birthday",
+  "art": {
+   "theme": "cake",
+   "palette": [
+    "#FFF8E1",
+    "#FFCC80",
+    "#4FC3F7"
+   ],
+   "seed": 1148255
+  },
+  "image": "/cards/birthday-002.webp",
+  "text": {
+   "ko": {
+    "title": "특별한 오늘",
+    "body": "당신이 태어난 오늘이 정말 고마워요."
+   },
+   "en": {
+    "title": "A Special Day",
+    "body": "So grateful for the day you were born."
+   },
+   "ja": {
+    "title": "特別な今日",
+    "body": "あなたが生まれた今日に感謝しています。"
+   },
+   "zh": {
+    "title": "特别的今天",
+    "body": "很感谢你在这一天出生。"
+   },
+   "es": {
+    "title": "Un día especial",
+    "body": "Qué alegría que hayas nacido un día como hoy."
+   },
+   "vi": {
+    "title": "Một ngày đặc biệt",
+    "body": "Thật biết ơn vì bạn đã ra đời vào ngày này."
+   }
+  },
+  "layout": {
+   "font": "gowun",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+  }
+ },
+ {
+  "id": "birthday-009",
+  "category": "birthday",
+  "art": {
+   "theme": "golden",
+   "palette": [
+    "#FFF6DC",
+    "#F2C14E",
+    "#B8860B"
+   ],
+   "seed": 1156174
+  },
+  "image": "/cards/birthday-003.webp",
+  "text": {
+   "ko": {
+    "title": "생일 축하해요",
+    "body": "케이크처럼 달콤한 한 해 되세요."
+   },
+   "en": {
+    "title": "Happy Birthday",
+    "body": "May your year be as sweet as cake."
+   },
+   "ja": {
+    "title": "お誕生日おめでとう",
+    "body": "ケーキのように甘い一年になりますように。"
+   },
+   "zh": {
+    "title": "生日快乐",
+    "body": "愿你的这一年像蛋糕一样甜。"
+   },
+   "es": {
+    "title": "Feliz cumpleaños",
+    "body": "Que tu año sea tan dulce como un pastel."
+   },
+   "vi": {
+    "title": "Chúc mừng sinh nhật",
+    "body": "Chúc tuổi mới ngọt ngào như chiếc bánh kem."
+   }
+  },
+  "layout": {
+   "font": "jua",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+  }
+ },
+ {
+  "id": "birthday-010",
+  "category": "birthday",
+  "art": {
+   "theme": "flowers",
+   "palette": [
+    "#FFE4EC",
+    "#F7A8C0",
+    "#E85D8A"
+   ],
+   "seed": 1164093
+  },
+  "image": "/cards/birthday-001.webp",
+  "text": {
+   "ko": {
+    "title": "즐거운 생일",
+    "body": "소원 빌고 촛불을 후~ 불어요!"
+   },
+   "en": {
+    "title": "Have a Fun Birthday",
+    "body": "Make a wish and blow out the candles!"
+   },
+   "ja": {
+    "title": "楽しい誕生日を",
+    "body": "願いごとをして、ろうそくをふーっと！"
+   },
+   "zh": {
+    "title": "开心过生日",
+    "body": "许个愿，吹灭蜡烛吧！"
+   },
+   "es": {
+    "title": "¡Que lo disfrutes!",
+    "body": "¡Pide un deseo y sopla las velas!"
+   },
+   "vi": {
+    "title": "Sinh nhật thật vui",
+    "body": "Ước một điều và thổi nến nào!"
+   }
+  },
+  "layout": {
+   "font": "noto-serif",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+  }
+ },
+ {
+  "id": "weekday-008",
+  "category": "weekday",
+  "art": {
+   "theme": "sunrise",
+   "palette": [
+    "#F9D976",
+    "#F39F86",
+    "#E9A23B"
+   ],
+   "seed": 1172012
+  },
+  "image": "/cards/weekday-002.webp",
+  "text": {
+   "ko": {
+    "title": "월요일 화이팅",
+    "body": "이번 주도 좋은 일만 가득하길."
+   },
+   "en": {
+    "title": "Monday Motivation",
+    "body": "Wishing you a week full of good things."
+   },
+   "ja": {
+    "title": "月曜日もがんばろう",
+    "body": "今週もいいことがたくさんありますように。"
+   },
+   "zh": {
+    "title": "周一加油",
+    "body": "愿这一周好事多多。"
+   },
+   "es": {
+    "title": "Lunes con ánimo",
+    "body": "Te deseo una semana llena de cosas buenas."
+   },
+   "vi": {
+    "title": "Thứ Hai cố lên",
+    "body": "Chúc một tuần ngập tràn điều tốt đẹp."
+   }
+  },
+  "layout": {
+   "font": "noto-sans",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+  },
+  "weekday": 1
+ },
+ {
+  "id": "weekday-009",
+  "category": "weekday",
+  "art": {
+   "theme": "coffee",
+   "palette": [
+    "#F3E3CF",
+    "#C69C6D",
+    "#7B4A2A"
+   ],
+   "seed": 1179931
+  },
+  "image": "/cards/weekday-001.webp",
+  "text": {
+   "ko": {
+    "title": "화요일 인사",
+    "body": "오늘도 웃음 가득한 하루 되세요."
+   },
+   "en": {
+    "title": "Tuesday Greetings",
+    "body": "Have a day full of smiles."
+   },
+   "ja": {
+    "title": "火曜日のあいさつ",
+    "body": "今日も笑顔あふれる一日を。"
+   },
+   "zh": {
+    "title": "周二问候",
+    "body": "祝你今天笑容满满。"
+   },
+   "es": {
+    "title": "Saludos de martes",
+    "body": "Que tengas un día lleno de sonrisas."
+   },
+   "vi": {
+    "title": "Chào thứ Ba",
+    "body": "Chúc một ngày tràn ngập nụ cười."
+   }
+  },
+  "layout": {
+   "font": "gowun",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+  },
+  "weekday": 2
+ },
+ {
+  "id": "weekday-010",
+  "category": "weekday",
+  "art": {
+   "theme": "flowers",
+   "palette": [
+    "#FFE4EC",
+    "#F7A8C0",
+    "#E85D8A"
+   ],
+   "seed": 1187850
+  },
+  "image": "/cards/weekday-002.webp",
+  "text": {
+   "ko": {
+    "title": "수요일 응원",
+    "body": "벌써 한 주의 중간이에요. 힘내요!"
+   },
+   "en": {
+    "title": "Wednesday Cheers",
+    "body": "Already midweek — keep it up!"
+   },
+   "ja": {
+    "title": "水曜日の応援",
+    "body": "もう週の半分です。がんばって！"
+   },
+   "zh": {
+    "title": "周三加油",
+    "body": "已经到一周的中间了，加油！"
+   },
+   "es": {
+    "title": "Ánimo, es miércoles",
+    "body": "Ya es mitad de semana, ¡tú puedes!"
+   },
+   "vi": {
+    "title": "Cổ vũ thứ Tư",
+    "body": "Đã giữa tuần rồi, cố lên nào!"
+   }
+  },
+  "layout": {
+   "font": "jua",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+  },
+  "weekday": 3
+ },
+ {
+  "id": "weekday-011",
+  "category": "weekday",
+  "art": {
+   "theme": "clover",
+   "palette": [
+    "#EAF8E6",
+    "#6BBF59",
+    "#2E7D32"
+   ],
+   "seed": 1195769
+  },
+  "image": "/cards/weekday-001.webp",
+  "text": {
+   "ko": {
+    "title": "목요일의 여유",
+    "body": "커피 한 잔과 함께 잠시 쉬어 가요."
+   },
+   "en": {
+    "title": "Easy Thursday",
+    "body": "Take a short break with a cup of coffee."
+   },
+   "ja": {
+    "title": "ひと息つく木曜日",
+    "body": "コーヒーを片手に少し休憩しましょう。"
+   },
+   "zh": {
+    "title": "悠闲的周四",
+    "body": "来杯咖啡，稍微休息一下吧。"
+   },
+   "es": {
+    "title": "Jueves tranquilo",
+    "body": "Tómate un descanso con un café."
+   },
+   "vi": {
+    "title": "Thứ Năm thong thả",
+    "body": "Nghỉ tay một chút với tách cà phê nhé."
+   }
+  },
+  "layout": {
+   "font": "noto-serif",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+  },
+  "weekday": 4
+ },
+ {
+  "id": "weekday-012",
+  "category": "weekday",
+  "art": {
+   "theme": "golden",
+   "palette": [
+    "#2B2116",
+    "#E9A23B",
+    "#FFD27A"
+   ],
+   "seed": 1203688
+  },
+  "image": "/cards/weekday-002.webp",
+  "text": {
+   "ko": {
+    "title": "반가운 금요일",
+    "body": "즐거운 주말 계획 세우세요."
+   },
+   "en": {
+    "title": "Hello, Friday",
+    "body": "Time to plan a fun weekend."
+   },
+   "ja": {
+    "title": "うれしい金曜日",
+    "body": "楽しい週末の計画を立ててね。"
+   },
+   "zh": {
+    "title": "你好，周五",
+    "body": "计划一个快乐的周末吧。"
+   },
+   "es": {
+    "title": "Hola, viernes",
+    "body": "Es hora de planear un fin de semana divertido."
+   },
+   "vi": {
+    "title": "Chào thứ Sáu",
+    "body": "Lên kế hoạch cho một cuối tuần vui nào."
+   }
+  },
+  "layout": {
+   "font": "nanum-pen",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+  },
+  "weekday": 5
+ },
+ {
+  "id": "weekday-013",
+  "category": "weekday",
+  "art": {
+   "theme": "animal",
+   "palette": [
+    "#FFF5E6",
+    "#F4B183",
+    "#8B5E3C"
+   ],
+   "seed": 1211607
+  },
+  "image": "/cards/weekday-001.webp",
+  "text": {
+   "ko": {
+    "title": "행복한 토요일",
+    "body": "소중한 사람들과 즐거운 시간 보내세요."
+   },
+   "en": {
+    "title": "Happy Saturday",
+    "body": "Enjoy time with your loved ones."
+   },
+   "ja": {
+    "title": "ハッピーな土曜日",
+    "body": "大切な人と楽しい時間を。"
+   },
+   "zh": {
+    "title": "快乐的周六",
+    "body": "和心爱的人一起享受美好时光。"
+   },
+   "es": {
+    "title": "Feliz sábado",
+    "body": "Disfruta el tiempo con tus seres queridos."
+   },
+   "vi": {
+    "title": "Thứ Bảy hạnh phúc",
+    "body": "Tận hưởng thời gian bên người thân yêu nhé."
+   }
+  },
+  "layout": {
+   "font": "noto-sans",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+  },
+  "weekday": 6
+ },
+ {
+  "id": "weekday-014",
+  "category": "weekday",
+  "art": {
+   "theme": "nature",
+   "palette": [
+    "#D7ECFF",
+    "#8FC1E8",
+    "#4E8C5E"
+   ],
+   "seed": 1219526
+  },
+  "image": "/cards/weekday-002.webp",
+  "text": {
+   "ko": {
+    "title": "평온한 일요일",
+    "body": "푹 쉬고 새로운 한 주를 준비해요."
+   },
+   "en": {
+    "title": "Peaceful Sunday",
+    "body": "Rest well and get ready for a new week."
+   },
+   "ja": {
+    "title": "穏やかな日曜日",
+    "body": "ゆっくり休んで、新しい一週間に備えましょう。"
+   },
+   "zh": {
+    "title": "平静的周日",
+    "body": "好好休息，迎接新的一周。"
+   },
+   "es": {
+    "title": "Domingo en paz",
+    "body": "Descansa bien y prepárate para una nueva semana."
+   },
+   "vi": {
+    "title": "Chủ Nhật bình yên",
+    "body": "Nghỉ ngơi thật tốt để đón tuần mới."
+   }
+  },
+  "layout": {
+   "font": "gowun",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+  },
+  "weekday": 0
+ },
+ {
+  "id": "good-day-006",
+  "category": "good-day",
+  "art": {
+   "theme": "sunrise",
+   "palette": [
+    "#FFC3A0",
+    "#FFAFBD",
+    "#FF8C6B"
+   ],
+   "seed": 1227445
+  },
+  "image": "/cards/good-day-002.webp",
+  "text": {
+   "ko": {
+    "title": "반가운 하루",
+    "body": "좋은 일이 가득한 하루 되세요."
+   },
+   "en": {
+    "title": "A Pleasant Day",
+    "body": "May your day be full of good things."
+   },
+   "ja": {
+    "title": "うれしい一日",
+    "body": "いいことでいっぱいの一日を。"
+   },
+   "zh": {
+    "title": "愉快的一天",
+    "body": "愿你今天好事多多。"
+   },
+   "es": {
+    "title": "Un día agradable",
+    "body": "Que tu día esté lleno de cosas buenas."
+   },
+   "vi": {
+    "title": "Một ngày dễ chịu",
+    "body": "Chúc ngày của bạn đầy ắp điều tốt đẹp."
+   }
+  },
+  "layout": {
+   "font": "noto-sans",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+  }
+ },
+ {
+  "id": "good-day-007",
+  "category": "good-day",
+  "art": {
+   "theme": "flowers",
+   "palette": [
+    "#FFE4EC",
+    "#F7A8C0",
+    "#E85D8A"
+   ],
+   "seed": 1235364
+  },
+  "image": "/cards/good-day-001.webp",
+  "text": {
+   "ko": {
+    "title": "웃는 하루",
+    "body": "오늘은 많이 웃는 날이 되길 바라요."
+   },
+   "en": {
+    "title": "A Day of Smiles",
+    "body": "May today bring you lots of laughter."
+   },
+   "ja": {
+    "title": "笑顔の一日",
+    "body": "今日はたくさん笑える日になりますように。"
+   },
+   "zh": {
+    "title": "微笑的一天",
+    "body": "愿今天给你带来很多欢笑。"
+   },
+   "es": {
+    "title": "Un día de sonrisas",
+    "body": "Que hoy te traiga muchas risas."
+   },
+   "vi": {
+    "title": "Một ngày rạng rỡ nụ cười",
+    "body": "Mong hôm nay mang đến cho bạn thật nhiều tiếng cười."
+   }
+  },
+  "layout": {
+   "font": "gowun",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+  }
+ },
+ {
+  "id": "good-day-008",
+  "category": "good-day",
+  "art": {
+   "theme": "watercolor",
+   "palette": [
+    "#F4F1FF",
+    "#C7B8F5",
+    "#F9C6D3"
+   ],
+   "seed": 1243283
+  },
+  "image": "/cards/good-day-002.webp",
+  "text": {
+   "ko": {
+    "title": "활기찬 하루",
+    "body": "힘차게 시작하고 기분 좋게 마무리하세요."
+   },
+   "en": {
+    "title": "An Energetic Day",
+    "body": "Start strong and finish happy."
+   },
+   "ja": {
+    "title": "元気な一日",
+    "body": "元気にスタートして、気持ちよく締めくくってね。"
+   },
+   "zh": {
+    "title": "活力的一天",
+    "body": "元气满满地开始，开开心心地结束。"
+   },
+   "es": {
+    "title": "Un día con energía",
+    "body": "Empieza con fuerza y termina feliz."
+   },
+   "vi": {
+    "title": "Một ngày năng động",
+    "body": "Khởi đầu mạnh mẽ, kết thúc vui vẻ."
+   }
+  },
+  "layout": {
+   "font": "jua",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+  }
+ },
+ {
+  "id": "good-day-009",
+  "category": "good-day",
+  "art": {
+   "theme": "nature",
+   "palette": [
+    "#CDEFD8",
+    "#7CC49A",
+    "#3E8E63"
+   ],
+   "seed": 1251202
+  },
+  "image": "/cards/good-day-001.webp",
+  "text": {
+   "ko": {
+    "title": "빛나는 오늘",
+    "body": "당신의 오늘이 누구보다 빛나길."
+   },
+   "en": {
+    "title": "A Shining Today",
+    "body": "May your day shine brighter than ever."
+   },
+   "ja": {
+    "title": "輝く今日",
+    "body": "あなたの今日が誰よりも輝きますように。"
+   },
+   "zh": {
+    "title": "闪耀的今天",
+    "body": "愿你的今天比任何时候都闪耀。"
+   },
+   "es": {
+    "title": "Un hoy brillante",
+    "body": "Que tu día brille más que nunca."
+   },
+   "vi": {
+    "title": "Hôm nay rực rỡ",
+    "body": "Mong hôm nay của bạn tỏa sáng hơn bao giờ hết."
+   }
+  },
+  "layout": {
+   "font": "noto-serif",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+  }
+ },
+ {
+  "id": "good-day-010",
+  "category": "good-day",
+  "art": {
+   "theme": "golden",
+   "palette": [
+    "#2B2116",
+    "#E9A23B",
+    "#FFD27A"
+   ],
+   "seed": 1259121
+  },
+  "image": "/cards/good-day-002.webp",
+  "text": {
+   "ko": {
+    "title": "감사한 하루",
+    "body": "소소한 행복에 감사하는 하루 되세요."
+   },
+   "en": {
+    "title": "A Thankful Day",
+    "body": "Enjoy the little joys of today."
+   },
+   "ja": {
+    "title": "感謝の一日",
+    "body": "ささやかな幸せに感謝する一日を。"
+   },
+   "zh": {
+    "title": "感恩的一天",
+    "body": "珍惜今天的小小幸福。"
+   },
+   "es": {
+    "title": "Un día para agradecer",
+    "body": "Disfruta las pequeñas alegrías de hoy."
+   },
+   "vi": {
+    "title": "Một ngày biết ơn",
+    "body": "Trân trọng những niềm vui nhỏ của hôm nay."
+   }
+  },
+  "layout": {
+   "font": "nanum-pen",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+  }
+ },
+ {
+  "id": "love-006",
+  "category": "love",
+  "art": {
+   "theme": "hearts",
+   "palette": [
+    "#FFE8EE",
+    "#FF8FAB",
+    "#E63E6D"
+   ],
+   "seed": 1267040
+  },
+  "image": "/cards/love-002.webp",
+  "text": {
+   "ko": {
+    "title": "당신만 생각해요",
+    "body": "하루 종일 당신 생각뿐이에요."
+   },
+   "en": {
+    "title": "Thinking of You",
+    "body": "You are on my mind all day."
+   },
+   "ja": {
+    "title": "あなたのことばかり",
+    "body": "一日中、あなたのことを考えています。"
+   },
+   "zh": {
+    "title": "想你",
+    "body": "一整天脑海里都是你。"
+   },
+   "es": {
+    "title": "Pienso en ti",
+    "body": "Estás en mi mente todo el día."
+   },
+   "vi": {
+    "title": "Nghĩ về bạn",
+    "body": "Cả ngày mình chỉ nghĩ về bạn."
+   }
+  },
+  "layout": {
+   "font": "noto-sans",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+  }
+ },
+ {
+  "id": "love-007",
+  "category": "love",
+  "art": {
+   "theme": "flowers",
+   "palette": [
+    "#FFE4EC",
+    "#F7A8C0",
+    "#E85D8A"
+   ],
+   "seed": 1274959
+  },
+  "image": "/cards/love-001.webp",
+  "text": {
+   "ko": {
+    "title": "내 마음을 담아",
+    "body": "이 카드에 사랑을 가득 담았어요."
+   },
+   "en": {
+    "title": "From My Heart",
+    "body": "This card is filled with my love."
+   },
+   "ja": {
+    "title": "私の気持ちを込めて",
+    "body": "このカードに愛をいっぱい込めました。"
+   },
+   "zh": {
+    "title": "用心送给你",
+    "body": "这张卡片装满了我的爱。"
+   },
+   "es": {
+    "title": "De todo corazón",
+    "body": "Esta tarjeta va llena de mi amor."
+   },
+   "vi": {
+    "title": "Từ trái tim mình",
+    "body": "Tấm thiệp này chứa đầy yêu thương của mình."
+   }
+  },
+  "layout": {
+   "font": "gowun",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+  }
+ },
+ {
+  "id": "love-008",
+  "category": "love",
+  "art": {
+   "theme": "hearts",
+   "palette": [
+    "#FFE8EE",
+    "#FF8FAB",
+    "#E63E6D"
+   ],
+   "seed": 1282878
+  },
+  "image": "/cards/love-002.webp",
+  "text": {
+   "ko": {
+    "title": "함께라서 행복해",
+    "body": "당신과 함께하는 모든 순간이 소중해요."
+   },
+   "en": {
+    "title": "Happy Together",
+    "body": "Every moment with you is precious."
+   },
+   "ja": {
+    "title": "一緒だから幸せ",
+    "body": "あなたと過ごすすべての時間が宝物です。"
+   },
+   "zh": {
+    "title": "在一起真幸福",
+    "body": "和你在一起的每一刻都很珍贵。"
+   },
+   "es": {
+    "title": "Felices juntos",
+    "body": "Cada momento contigo es un tesoro."
+   },
+   "vi": {
+    "title": "Hạnh phúc bên nhau",
+    "body": "Mỗi phút giây bên bạn đều quý giá."
+   }
+  },
+  "layout": {
+   "font": "jua",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+  }
+ },
+ {
+  "id": "love-009",
+  "category": "love",
+  "art": {
+   "theme": "watercolor",
+   "palette": [
+    "#EFFAF4",
+    "#A8E6CF",
+    "#FFD3B6"
+   ],
+   "seed": 1290797
+  },
+  "image": "/cards/love-001.webp",
+  "text": {
+   "ko": {
+    "title": "사랑합니다",
+    "body": "오늘도, 내일도 변함없이."
+   },
+   "en": {
+    "title": "I Love You",
+    "body": "Today, tomorrow and always."
+   },
+   "ja": {
+    "title": "愛しています",
+    "body": "今日も明日も、ずっと変わらずに。"
+   },
+   "zh": {
+    "title": "我爱你",
+    "body": "今天、明天，永远不变。"
+   },
+   "es": {
+    "title": "Te amo",
+    "body": "Hoy, mañana y siempre."
+   },
+   "vi": {
+    "title": "Yêu thương mãi mãi",
+    "body": "Hôm nay, ngày mai và mãi mãi."
+   }
+  },
+  "layout": {
+   "font": "noto-serif",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+  }
+ },
+ {
+  "id": "love-010",
+  "category": "love",
+  "art": {
+   "theme": "hearts",
+   "palette": [
+    "#FFE8EE",
+    "#FF8FAB",
+    "#E63E6D"
+   ],
+   "seed": 1298716
+  },
+  "image": "/cards/love-002.webp",
+  "text": {
+   "ko": {
+    "title": "고마운 내 사람",
+    "body": "내 곁에 있어 줘서 고마워요."
+   },
+   "en": {
+    "title": "My Dear One",
+    "body": "Thank you for staying by my side."
+   },
+   "ja": {
+    "title": "大切な人へ",
+    "body": "そばにいてくれてありがとう。"
+   },
+   "zh": {
+    "title": "亲爱的人",
+    "body": "谢谢你留在我身边。"
+   },
+   "es": {
+    "title": "Mi persona favorita",
+    "body": "Gracias por quedarte a mi lado."
+   },
+   "vi": {
+    "title": "Người thân yêu",
+    "body": "Cảm ơn vì đã ở lại bên mình."
+   }
+  },
+  "layout": {
+   "font": "nanum-pen",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+  }
+ },
+ {
+  "id": "friendship-006",
+  "category": "friendship",
+  "art": {
+   "theme": "flowers",
+   "palette": [
+    "#EEE6FF",
+    "#B79CFF",
+    "#F6A6C9"
+   ],
+   "seed": 1306635
+  },
+  "image": "/cards/friendship-002.webp",
+  "text": {
+   "ko": {
+    "title": "오랜만이야",
+    "body": "문득 네 생각이 나서 인사 보내."
+   },
+   "en": {
+    "title": "Long Time No See",
+    "body": "You crossed my mind, so I am saying hi."
+   },
+   "ja": {
+    "title": "久しぶり",
+    "body": "ふと君のことを思い出して、あいさつを送るよ。"
+   },
+   "zh": {
+    "title": "好久不见",
+    "body": "突然想起你，来打个招呼。"
+   },
+   "es": {
+    "title": "¡Cuánto tiempo!",
+    "body": "Me acordé de ti y quise saludarte."
+   },
+   "vi": {
+    "title": "Lâu rồi không gặp",
+    "body": "Chợt nhớ đến bạn nên gửi lời chào."
+   }
+  },
+  "layout": {
+   "font": "noto-sans",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+  }
+ },
+ {
+  "id": "friendship-007",
+  "category": "friendship",
+  "art": {
+   "theme": "animal",
+   "palette": [
+    "#FFF5E6",
+    "#F4B183",
+    "#8B5E3C"
+   ],
+   "seed": 1314554
+  },
+  "image": "/cards/friendship-001.webp",
+  "text": {
+   "ko": {
+    "title": "최고의 친구",
+    "body": "너는 내 인생의 선물이야."
+   },
+   "en": {
+    "title": "Best Friend",
+    "body": "You are a gift in my life."
+   },
+   "ja": {
+    "title": "最高の友達",
+    "body": "君は人生の贈り物だよ。"
+   },
+   "zh": {
+    "title": "最好的朋友",
+    "body": "你是我人生中的礼物。"
+   },
+   "es": {
+    "title": "Mejor amigo",
+    "body": "Eres un regalo en mi vida."
+   },
+   "vi": {
+    "title": "Bạn thân nhất",
+    "body": "Bạn là món quà của cuộc đời mình."
+   }
+  },
+  "layout": {
+   "font": "gowun",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+  }
+ },
+ {
+  "id": "friendship-008",
+  "category": "friendship",
+  "art": {
+   "theme": "coffee",
+   "palette": [
+    "#FBEBD9",
+    "#D9A97A",
+    "#6E4127"
+   ],
+   "seed": 1322473
+  },
+  "image": "/cards/friendship-002.webp",
+  "text": {
+   "ko": {
+    "title": "언제나 네 편",
+    "body": "무슨 일이 있어도 나는 네 편이야."
+   },
+   "en": {
+    "title": "Always on Your Side",
+    "body": "Whatever happens, I am with you."
+   },
+   "ja": {
+    "title": "いつも味方だよ",
+    "body": "何があっても、私は君の味方。"
+   },
+   "zh": {
+    "title": "永远支持你",
+    "body": "无论发生什么，我都站在你这边。"
+   },
+   "es": {
+    "title": "Siempre de tu lado",
+    "body": "Pase lo que pase, cuentas conmigo."
+   },
+   "vi": {
+    "title": "Luôn về phía bạn",
+    "body": "Dù có chuyện gì, mình vẫn luôn ở bên bạn."
+   }
+  },
+  "layout": {
+   "font": "jua",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+  }
+ },
+ {
+  "id": "friendship-009",
+  "category": "friendship",
+  "art": {
+   "theme": "watercolor",
+   "palette": [
+    "#EFFAF4",
+    "#A8E6CF",
+    "#FFD3B6"
+   ],
+   "seed": 1330392
+  },
+  "image": "/cards/friendship-001.webp",
+  "text": {
+   "ko": {
+    "title": "친구야 힘내",
+    "body": "힘들 땐 언제든 연락해."
+   },
+   "en": {
+    "title": "Chin Up, Friend",
+    "body": "Call me anytime you need me."
+   },
+   "ja": {
+    "title": "元気出して",
+    "body": "つらいときはいつでも連絡してね。"
+   },
+   "zh": {
+    "title": "朋友，加油",
+    "body": "难过的时候随时找我。"
+   },
+   "es": {
+    "title": "Ánimo, amigo",
+    "body": "Llámame cuando me necesites."
+   },
+   "vi": {
+    "title": "Cố lên nhé, bạn",
+    "body": "Lúc nào khó khăn cứ gọi cho mình."
+   }
+  },
+  "layout": {
+   "font": "noto-serif",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+  }
+ },
+ {
+  "id": "friendship-010",
+  "category": "friendship",
+  "art": {
+   "theme": "nature",
+   "palette": [
+    "#D7ECFF",
+    "#8FC1E8",
+    "#4E8C5E"
+   ],
+   "seed": 1338311
+  },
+  "image": "/cards/friendship-002.webp",
+  "text": {
+   "ko": {
+    "title": "함께 웃던 날들",
+    "body": "우리 추억처럼 행복한 하루 보내."
+   },
+   "en": {
+    "title": "Days We Laughed",
+    "body": "Have a day as happy as our memories."
+   },
+   "ja": {
+    "title": "一緒に笑った日々",
+    "body": "私たちの思い出のように幸せな一日を。"
+   },
+   "zh": {
+    "title": "一起欢笑的日子",
+    "body": "祝你今天像我们的回忆一样快乐。"
+   },
+   "es": {
+    "title": "Días de risas",
+    "body": "Que tu día sea tan feliz como nuestros recuerdos."
+   },
+   "vi": {
+    "title": "Những ngày cùng cười",
+    "body": "Chúc bạn một ngày vui như kỷ niệm của chúng mình."
+   }
+  },
+  "layout": {
+   "font": "nanum-pen",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+  }
+ },
+ {
+  "id": "cheer-006",
+  "category": "cheer",
+  "art": {
+   "theme": "golden",
+   "palette": [
+    "#2B2116",
+    "#E9A23B",
+    "#FFD27A"
+   ],
+   "seed": 1346230
+  },
+  "image": "/cards/cheer-002.webp",
+  "text": {
+   "ko": {
+    "title": "할 수 있어요",
+    "body": "한 걸음씩, 천천히 가도 괜찮아요."
+   },
+   "en": {
+    "title": "You've Got This",
+    "body": "One step at a time is perfectly fine."
+   },
+   "ja": {
+    "title": "きっとできる",
+    "body": "一歩ずつ、ゆっくりで大丈夫。"
+   },
+   "zh": {
+    "title": "你可以的",
+    "body": "一步一步慢慢来，没关系。"
+   },
+   "es": {
+    "title": "Lo vas a lograr",
+    "body": "Paso a paso está perfecto."
+   },
+   "vi": {
+    "title": "Bạn làm được mà",
+    "body": "Từng bước một, chậm cũng không sao."
+   }
+  },
+  "layout": {
+   "font": "noto-sans",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+  }
+ },
+ {
+  "id": "cheer-007",
+  "category": "cheer",
+  "art": {
+   "theme": "sunrise",
+   "palette": [
+    "#FFB36B",
+    "#FFDCA8",
+    "#FF7E5F"
+   ],
+   "seed": 1354149
+  },
+  "image": "/cards/cheer-001.webp",
+  "text": {
+   "ko": {
+    "title": "최고예요",
+    "body": "지금도 충분히 잘하고 있어요."
+   },
+   "en": {
+    "title": "You're Amazing",
+    "body": "You are already doing so well."
+   },
+   "ja": {
+    "title": "最高です",
+    "body": "今でも十分よくがんばっています。"
+   },
+   "zh": {
+    "title": "你最棒",
+    "body": "你现在已经做得很好了。"
+   },
+   "es": {
+    "title": "Eres increíble",
+    "body": "Ya lo estás haciendo muy bien."
+   },
+   "vi": {
+    "title": "Bạn tuyệt lắm",
+    "body": "Bây giờ bạn đã làm rất tốt rồi."
+   }
+  },
+  "layout": {
+   "font": "gowun",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+  }
+ },
+ {
+  "id": "cheer-008",
+  "category": "cheer",
+  "art": {
+   "theme": "clover",
+   "palette": [
+    "#F3FBEF",
+    "#8ED16F",
+    "#3B8F2F"
+   ],
+   "seed": 1362068
+  },
+  "image": "/cards/cheer-002.webp",
+  "text": {
+   "ko": {
+    "title": "꿈을 응원해요",
+    "body": "당신의 꿈이 꼭 이루어지길."
+   },
+   "en": {
+    "title": "Chasing Your Dreams",
+    "body": "I hope your dreams come true."
+   },
+   "ja": {
+    "title": "夢を応援しています",
+    "body": "あなたの夢がきっと叶いますように。"
+   },
+   "zh": {
+    "title": "为你的梦想加油",
+    "body": "愿你的梦想一定实现。"
+   },
+   "es": {
+    "title": "Persigue tus sueños",
+    "body": "Ojalá tus sueños se hagan realidad."
+   },
+   "vi": {
+    "title": "Cổ vũ ước mơ của bạn",
+    "body": "Mong ước mơ của bạn nhất định thành hiện thực."
+   }
+  },
+  "layout": {
+   "font": "jua",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+  }
+ },
+ {
+  "id": "cheer-009",
+  "category": "cheer",
+  "art": {
+   "theme": "golden",
+   "palette": [
+    "#FFF6DC",
+    "#F2C14E",
+    "#B8860B"
+   ],
+   "seed": 1369987
+  },
+  "image": "/cards/cheer-001.webp",
+  "text": {
+   "ko": {
+    "title": "오늘도 힘내요",
+    "body": "당신의 노력은 결코 헛되지 않아요."
+   },
+   "en": {
+    "title": "Keep Going Today",
+    "body": "Your effort will never be wasted."
+   },
+   "ja": {
+    "title": "今日もがんばって",
+    "body": "あなたの努力は決して無駄になりません。"
+   },
+   "zh": {
+    "title": "今天也加油",
+    "body": "你的努力绝不会白费。"
+   },
+   "es": {
+    "title": "Ánimo hoy también",
+    "body": "Tu esfuerzo nunca será en vano."
+   },
+   "vi": {
+    "title": "Hôm nay cũng cố lên",
+    "body": "Nỗ lực của bạn sẽ không bao giờ uổng phí."
+   }
+  },
+  "layout": {
+   "font": "noto-serif",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+  }
+ },
+ {
+  "id": "cheer-010",
+  "category": "cheer",
+  "art": {
+   "theme": "sunrise",
+   "palette": [
+    "#FFB36B",
+    "#FFDCA8",
+    "#FF7E5F"
+   ],
+   "seed": 1377906
+  },
+  "image": "/cards/cheer-002.webp",
+  "text": {
+   "ko": {
+    "title": "시험 잘 보세요",
+    "body": "준비한 만큼 좋은 결과 있을 거예요."
+   },
+   "en": {
+    "title": "Good Luck on Your Exam",
+    "body": "Your preparation will pay off."
+   },
+   "ja": {
+    "title": "試験がんばって",
+    "body": "準備した分だけ、きっといい結果が出ますよ。"
+   },
+   "zh": {
+    "title": "考试顺利",
+    "body": "付出多少努力，就会有多好的结果。"
+   },
+   "es": {
+    "title": "Suerte en tu examen",
+    "body": "Tu preparación dará frutos."
+   },
+   "vi": {
+    "title": "Thi tốt nhé",
+    "body": "Bạn đã chuẩn bị kỹ, kết quả sẽ thật tốt."
+   }
+  },
+  "layout": {
+   "font": "nanum-pen",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+  }
+ },
+ {
+  "id": "comfort-006",
+  "category": "comfort",
+  "art": {
+   "theme": "watercolor",
+   "palette": [
+    "#EFFAF4",
+    "#A8E6CF",
+    "#FFD3B6"
+   ],
+   "seed": 1385825
+  },
+  "image": "/cards/comfort-002.webp",
+  "text": {
+   "ko": {
+    "title": "힘든 시간도 지나가요",
+    "body": "곧 맑은 날이 올 거예요."
+   },
+   "en": {
+    "title": "This Too Shall Pass",
+    "body": "Brighter days are coming."
+   },
+   "ja": {
+    "title": "つらい時もきっと過ぎる",
+    "body": "もうすぐ晴れた日が来ますよ。"
+   },
+   "zh": {
+    "title": "一切都会过去",
+    "body": "晴朗的日子很快就会到来。"
+   },
+   "es": {
+    "title": "Esto también pasará",
+    "body": "Vienen días más luminosos."
+   },
+   "vi": {
+    "title": "Rồi mọi chuyện sẽ qua",
+    "body": "Những ngày tươi sáng sắp đến."
+   }
+  },
+  "layout": {
+   "font": "noto-sans",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+  }
+ },
+ {
+  "id": "comfort-007",
+  "category": "comfort",
+  "art": {
+   "theme": "nature",
+   "palette": [
+    "#CDEFD8",
+    "#7CC49A",
+    "#3E8E63"
+   ],
+   "seed": 1393744
+  },
+  "image": "/cards/comfort-001.webp",
+  "text": {
+   "ko": {
+    "title": "마음을 다해 위로해요",
+    "body": "깊은 슬픔에 위로를 전합니다."
+   },
+   "en": {
+    "title": "With Deepest Sympathy",
+    "body": "Sending comfort in your time of sorrow."
+   },
+   "ja": {
+    "title": "心よりお悔やみ申し上げます",
+    "body": "深い悲しみの中にいるあなたに、慰めを。"
+   },
+   "zh": {
+    "title": "深表哀悼",
+    "body": "在你悲伤的时刻，送上真心的安慰。"
+   },
+   "es": {
+    "title": "Mi más sentido pésame",
+    "body": "Te acompaño en este momento de dolor."
+   },
+   "vi": {
+    "title": "Xin chia buồn sâu sắc",
+    "body": "Gửi lời an ủi trong lúc bạn đau buồn."
+   }
+  },
+  "layout": {
+   "font": "gowun",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+  }
+ },
+ {
+  "id": "comfort-008",
+  "category": "comfort",
+  "art": {
+   "theme": "simple",
+   "palette": [
+    "#FFF8F0",
+    "#D8B48A",
+    "#8B5E3C"
+   ],
+   "seed": 1401663
+  },
+  "image": "/cards/comfort-002.webp",
+  "text": {
+   "ko": {
+    "title": "천천히 쉬어 가요",
+    "body": "오늘은 마음 편히 쉬세요."
+   },
+   "en": {
+    "title": "Take Your Time",
+    "body": "Let your heart rest today."
+   },
+   "ja": {
+    "title": "ゆっくり休んでね",
+    "body": "今日は心をゆったり休めてください。"
+   },
+   "zh": {
+    "title": "慢慢来",
+    "body": "今天就让心好好休息吧。"
+   },
+   "es": {
+    "title": "Tómate tu tiempo",
+    "body": "Deja descansar tu corazón hoy."
+   },
+   "vi": {
+    "title": "Cứ thong thả thôi",
+    "body": "Hôm nay hãy để lòng mình nghỉ ngơi."
+   }
+  },
+  "layout": {
+   "font": "jua",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+  }
+ },
+ {
+  "id": "comfort-009",
+  "category": "comfort",
+  "art": {
+   "theme": "sea",
+   "palette": [
+    "#D8F1FF",
+    "#7FC8F8",
+    "#2E86C1"
+   ],
+   "seed": 1409582
+  },
+  "image": "/cards/comfort-001.webp",
+  "text": {
+   "ko": {
+    "title": "당신 곁에 있어요",
+    "body": "필요할 때 언제든 불러 주세요."
+   },
+   "en": {
+    "title": "I'm Here for You",
+    "body": "Call me whenever you need me."
+   },
+   "ja": {
+    "title": "そばにいるよ",
+    "body": "必要なときはいつでも呼んでね。"
+   },
+   "zh": {
+    "title": "我在你身边",
+    "body": "需要的时候随时叫我。"
+   },
+   "es": {
+    "title": "Aquí estoy para ti",
+    "body": "Llámame cuando me necesites."
+   },
+   "vi": {
+    "title": "Mình ở đây",
+    "body": "Cần gì cứ gọi mình bất cứ lúc nào."
+   }
+  },
+  "layout": {
+   "font": "noto-serif",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+  }
+ },
+ {
+  "id": "comfort-010",
+  "category": "comfort",
+  "art": {
+   "theme": "watercolor",
+   "palette": [
+    "#FDF2E9",
+    "#F8C8A8",
+    "#A8D8EA"
+   ],
+   "seed": 1417501
+  },
+  "image": "/cards/comfort-002.webp",
+  "text": {
+   "ko": {
+    "title": "잘하고 있어요",
+    "body": "스스로를 조금 더 아껴 주세요."
+   },
+   "en": {
+    "title": "You're Doing Fine",
+    "body": "Be a little kinder to yourself."
+   },
+   "ja": {
+    "title": "よくがんばってるよ",
+    "body": "自分をもう少しいたわってあげてね。"
+   },
+   "zh": {
+    "title": "你做得很好",
+    "body": "对自己好一点吧。"
+   },
+   "es": {
+    "title": "Lo estás haciendo bien",
+    "body": "Sé un poquito más amable contigo."
+   },
+   "vi": {
+    "title": "Bạn đang làm tốt lắm",
+    "body": "Hãy thương bản thân mình thêm một chút."
+   }
+  },
+  "layout": {
+   "font": "nanum-pen",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+  }
+ },
+ {
+  "id": "celebrate-006",
+  "category": "celebrate",
+  "art": {
+   "theme": "cake",
+   "palette": [
+    "#FFF8E1",
+    "#FFCC80",
+    "#4FC3F7"
+   ],
+   "seed": 1425420
+  },
+  "image": "/cards/celebrate-002.webp",
+  "text": {
+   "ko": {
+    "title": "졸업 축하해요",
+    "body": "새로운 꿈을 향한 출발을 응원해요."
+   },
+   "en": {
+    "title": "Happy Graduation",
+    "body": "Cheering you on toward new dreams."
+   },
+   "ja": {
+    "title": "卒業おめでとう",
+    "body": "新しい夢への出発を応援しています。"
+   },
+   "zh": {
+    "title": "毕业快乐",
+    "body": "为你迈向新梦想的出发加油。"
+   },
+   "es": {
+    "title": "Feliz graduación",
+    "body": "Te animo en el camino hacia nuevos sueños."
+   },
+   "vi": {
+    "title": "Chúc mừng tốt nghiệp",
+    "body": "Cổ vũ bạn trên hành trình đến ước mơ mới."
+   }
+  },
+  "layout": {
+   "font": "noto-sans",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+  }
+ },
+ {
+  "id": "celebrate-007",
+  "category": "celebrate",
+  "art": {
+   "theme": "golden",
+   "palette": [
+    "#FFF6DC",
+    "#F2C14E",
+    "#B8860B"
+   ],
+   "seed": 1433339
+  },
+  "image": "/cards/celebrate-001.webp",
+  "text": {
+   "ko": {
+    "title": "승진 축하드립니다",
+    "body": "그동안의 노력이 인정받았네요."
+   },
+   "en": {
+    "title": "Congrats on Your Promotion",
+    "body": "Your hard work has been recognized."
+   },
+   "ja": {
+    "title": "ご昇進おめでとうございます",
+    "body": "これまでの努力が認められましたね。"
+   },
+   "zh": {
+    "title": "恭喜升职",
+    "body": "你的努力得到了认可。"
+   },
+   "es": {
+    "title": "Felicidades por el ascenso",
+    "body": "Tu esfuerzo ha sido reconocido."
+   },
+   "vi": {
+    "title": "Chúc mừng thăng chức",
+    "body": "Nỗ lực của bạn đã được ghi nhận."
+   }
+  },
+  "layout": {
+   "font": "gowun",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+  }
+ },
+ {
+  "id": "celebrate-008",
+  "category": "celebrate",
+  "art": {
+   "theme": "flowers",
+   "palette": [
+    "#FFF1D6",
+    "#FFC857",
+    "#F28C8C"
+   ],
+   "seed": 1441258
+  },
+  "image": "/cards/celebrate-002.webp",
+  "text": {
+   "ko": {
+    "title": "출산 축하해요",
+    "body": "귀한 아기의 탄생을 진심으로 축하합니다."
+   },
+   "en": {
+    "title": "Welcome, Little One",
+    "body": "Congratulations on your precious baby."
+   },
+   "ja": {
+    "title": "ご出産おめでとう",
+    "body": "大切な赤ちゃんの誕生を心からお祝いします。"
+   },
+   "zh": {
+    "title": "恭喜喜得贵子",
+    "body": "衷心祝贺宝宝平安降生。"
+   },
+   "es": {
+    "title": "Bienvenido, bebé",
+    "body": "Felicidades por la llegada de su precioso bebé."
+   },
+   "vi": {
+    "title": "Chào mừng em bé",
+    "body": "Chúc mừng gia đình đón thiên thần nhỏ."
+   }
+  },
+  "layout": {
+   "font": "jua",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+  }
+ },
+ {
+  "id": "celebrate-009",
+  "category": "celebrate",
+  "art": {
+   "theme": "hearts",
+   "palette": [
+    "#FFE8EE",
+    "#FF8FAB",
+    "#E63E6D"
+   ],
+   "seed": 1449177
+  },
+  "image": "/cards/celebrate-001.webp",
+  "text": {
+   "ko": {
+    "title": "개업 축하합니다",
+    "body": "번창하고 날로 발전하시길 바랍니다."
+   },
+   "en": {
+    "title": "Congrats on Your Opening",
+    "body": "Wishing you great success and growth."
+   },
+   "ja": {
+    "title": "開業おめでとうございます",
+    "body": "ますますのご繁栄をお祈りします。"
+   },
+   "zh": {
+    "title": "开业大吉",
+    "body": "祝生意兴隆，蒸蒸日上。"
+   },
+   "es": {
+    "title": "Felicidades por la apertura",
+    "body": "Les deseo mucho éxito y crecimiento."
+   },
+   "vi": {
+    "title": "Chúc mừng khai trương",
+    "body": "Chúc làm ăn phát đạt, ngày càng thịnh vượng."
+   }
+  },
+  "layout": {
+   "font": "noto-serif",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+  }
+ },
+ {
+  "id": "celebrate-010",
+  "category": "celebrate",
+  "art": {
+   "theme": "golden",
+   "palette": [
+    "#2B2116",
+    "#E9A23B",
+    "#FFD27A"
+   ],
+   "seed": 1457096
+  },
+  "image": "/cards/celebrate-002.webp",
+  "text": {
+   "ko": {
+    "title": "입학 축하해요",
+    "body": "즐겁고 신나는 학교생활 되길."
+   },
+   "en": {
+    "title": "Congrats on Starting School",
+    "body": "Have a fun and exciting school life."
+   },
+   "ja": {
+    "title": "入学おめでとう",
+    "body": "楽しくわくわくする学校生活を。"
+   },
+   "zh": {
+    "title": "恭喜入学",
+    "body": "祝你校园生活快乐又精彩。"
+   },
+   "es": {
+    "title": "¡A la escuela!",
+    "body": "Que tengas una vida escolar divertida y emocionante."
+   },
+   "vi": {
+    "title": "Chúc mừng nhập học",
+    "body": "Chúc con có những ngày đi học vui vẻ."
+   }
+  },
+  "layout": {
+   "font": "nanum-pen",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+  }
+ },
+ {
+  "id": "good-night-006",
+  "category": "good-night",
+  "art": {
+   "theme": "night",
+   "palette": [
+    "#1B1035",
+    "#3E2A78",
+    "#FFD27A"
+   ],
+   "seed": 1465015
+  },
+  "image": "/cards/good-night-003.webp",
+  "text": {
+   "ko": {
+    "title": "달콤한 꿈 꾸세요",
+    "body": "오늘 밤 행복한 꿈만 꾸시길."
+   },
+   "en": {
+    "title": "Sweet Dreams",
+    "body": "May only happy dreams visit you tonight."
+   },
+   "ja": {
+    "title": "甘い夢を",
+    "body": "今夜は幸せな夢だけを見られますように。"
+   },
+   "zh": {
+    "title": "甜蜜的梦",
+    "body": "愿今晚只有幸福的梦。"
+   },
+   "es": {
+    "title": "Dulces sueños",
+    "body": "Que esta noche solo tengas sueños felices."
+   },
+   "vi": {
+    "title": "Giấc mơ ngọt ngào",
+    "body": "Mong đêm nay chỉ có những giấc mơ hạnh phúc."
+   }
+  },
+  "layout": {
+   "font": "noto-sans",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+  }
+ },
+ {
+  "id": "good-night-007",
+  "category": "good-night",
+  "art": {
+   "theme": "night",
+   "palette": [
+    "#0F1E3D",
+    "#24407A",
+    "#F7E27E"
+   ],
+   "seed": 1472934
+  },
+  "image": "/cards/good-night-001.webp",
+  "text": {
+   "ko": {
+    "title": "고요한 밤",
+    "body": "마음까지 편안한 밤 되세요."
+   },
+   "en": {
+    "title": "A Quiet Night",
+    "body": "Have a night of peace and calm."
+   },
+   "ja": {
+    "title": "静かな夜",
+    "body": "心まで安らぐ夜を。"
+   },
+   "zh": {
+    "title": "宁静的夜",
+    "body": "祝你度过一个平静安详的夜晚。"
+   },
+   "es": {
+    "title": "Una noche serena",
+    "body": "Que tengas una noche de paz y calma."
+   },
+   "vi": {
+    "title": "Đêm tĩnh lặng",
+    "body": "Chúc một đêm bình yên, thư thái."
+   }
+  },
+  "layout": {
+   "font": "gowun",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+  }
+ },
+ {
+  "id": "good-night-008",
+  "category": "good-night",
+  "art": {
+   "theme": "night",
+   "palette": [
+    "#1B1035",
+    "#3E2A78",
+    "#FFD27A"
+   ],
+   "seed": 1480853
+  },
+  "image": "/cards/good-night-002.webp",
+  "text": {
+   "ko": {
+    "title": "오늘도 수고했어요",
+    "body": "푹 자고 내일 웃으며 만나요."
+   },
+   "en": {
+    "title": "You Did Well Today",
+    "body": "Sleep tight and see you with a smile."
+   },
+   "ja": {
+    "title": "今日もお疲れさま",
+    "body": "ぐっすり眠って、明日笑顔で会おうね。"
+   },
+   "zh": {
+    "title": "今天辛苦了",
+    "body": "好好睡一觉，明天笑着见。"
+   },
+   "es": {
+    "title": "Hoy lo hiciste bien",
+    "body": "Duerme bien y nos vemos con una sonrisa."
+   },
+   "vi": {
+    "title": "Hôm nay vất vả rồi",
+    "body": "Ngủ ngon và mai gặp lại với nụ cười nhé."
+   }
+  },
+  "layout": {
+   "font": "jua",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+  }
+ },
+ {
+  "id": "good-night-009",
+  "category": "good-night",
+  "art": {
+   "theme": "snow",
+   "palette": [
+    "#EAF4FF",
+    "#B8D8F8",
+    "#2C5F8A"
+   ],
+   "seed": 1488772
+  },
+  "image": "/cards/good-night-003.webp",
+  "text": {
+   "ko": {
+    "title": "별이 빛나는 밤",
+    "body": "별빛처럼 반짝이는 꿈 꾸세요."
+   },
+   "en": {
+    "title": "A Starry Night",
+    "body": "Dream dreams that sparkle like stars."
+   },
+   "ja": {
+    "title": "星の輝く夜",
+    "body": "星のようにきらめく夢を見てね。"
+   },
+   "zh": {
+    "title": "星光闪耀的夜",
+    "body": "做一个像星星一样闪亮的梦。"
+   },
+   "es": {
+    "title": "Noche estrellada",
+    "body": "Que sueñes sueños que brillen como estrellas."
+   },
+   "vi": {
+    "title": "Đêm đầy sao",
+    "body": "Chúc bạn mơ những giấc mơ lấp lánh như sao."
+   }
+  },
+  "layout": {
+   "font": "noto-serif",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+  }
+ },
+ {
+  "id": "good-night-010",
+  "category": "good-night",
+  "art": {
+   "theme": "night",
+   "palette": [
+    "#1B1035",
+    "#3E2A78",
+    "#FFD27A"
+   ],
+   "seed": 1496691
+  },
+  "image": "/cards/good-night-001.webp",
+  "text": {
+   "ko": {
+    "title": "굿나잇",
+    "body": "따뜻하고 포근한 밤 보내세요."
+   },
+   "en": {
+    "title": "Good Night",
+    "body": "Have a warm and cozy night."
+   },
+   "ja": {
+    "title": "グッドナイト",
+    "body": "温かく心地よい夜を。"
+   },
+   "zh": {
+    "title": "晚安",
+    "body": "祝你度过一个温暖舒适的夜晚。"
+   },
+   "es": {
+    "title": "Buenas noches",
+    "body": "Que pases una noche cálida y acogedora."
+   },
+   "vi": {
+    "title": "Chúc ngủ ngon",
+    "body": "Chúc một đêm ấm áp và dễ chịu."
+   }
+  },
+  "layout": {
+   "font": "nanum-pen",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+  }
+ },
+ {
+  "id": "get-well-001",
+  "category": "get-well",
+  "art": {
+   "theme": "nature",
+   "palette": [
+    "#CDEFD8",
+    "#7CC49A",
+    "#3E8E63"
+   ],
+   "seed": 1504610
+  },
+  "image": "/cards/health-001.webp",
+  "text": {
+   "ko": {
+    "title": "쾌차하세요",
+    "body": "하루빨리 건강을 되찾으시길 바랍니다."
+   },
+   "en": {
+    "title": "Get Well Soon",
+    "body": "Hoping you feel better very soon."
+   },
+   "ja": {
+    "title": "早く良くなりますように",
+    "body": "一日も早いご回復をお祈りしています。"
+   },
+   "zh": {
+    "title": "早日康复",
+    "body": "希望你尽快恢复健康。"
+   },
+   "es": {
+    "title": "Que te mejores pronto",
+    "body": "Espero que te recuperes muy pronto."
+   },
+   "vi": {
+    "title": "Mau khỏe nhé",
+    "body": "Mong bạn sớm bình phục."
+   }
+  },
+  "layout": {
+   "font": "noto-sans",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": true,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+  }
+ },
+ {
+  "id": "get-well-002",
+  "category": "get-well",
+  "art": {
+   "theme": "leaves",
+   "palette": [
+    "#EAF7E5",
+    "#8BC34A",
+    "#4C8C2B"
+   ],
+   "seed": 1512529
+  },
+  "image": "/cards/health-002.webp",
+  "text": {
+   "ko": {
+    "title": "빨리 나으세요",
+    "body": "푹 쉬시고 기운 내세요."
+   },
+   "en": {
+    "title": "Feel Better Soon",
+    "body": "Rest well and regain your strength."
+   },
+   "ja": {
+    "title": "早く治ってね",
+    "body": "ゆっくり休んで、元気を取り戻してね。"
+   },
+   "zh": {
+    "title": "快点好起来",
+    "body": "好好休息，早日恢复元气。"
+   },
+   "es": {
+    "title": "Mejórate pronto",
+    "body": "Descansa mucho y recupera tus fuerzas."
+   },
+   "vi": {
+    "title": "Mau lành bệnh nhé",
+    "body": "Nghỉ ngơi thật nhiều để lấy lại sức nhé."
+   }
+  },
+  "layout": {
+   "font": "gowun",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": true,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+  }
+ },
+ {
+  "id": "get-well-003",
+  "category": "get-well",
+  "art": {
+   "theme": "watercolor",
+   "palette": [
+    "#EFFAF4",
+    "#A8E6CF",
+    "#FFD3B6"
+   ],
+   "seed": 1520448
+  },
+  "image": "/cards/health-003.webp",
+  "text": {
+   "ko": {
+    "title": "회복을 기원해요",
+    "body": "건강한 모습으로 곧 만나요."
+   },
+   "en": {
+    "title": "Wishing You a Speedy Recovery",
+    "body": "See you healthy again soon."
+   },
+   "ja": {
+    "title": "ご回復をお祈りします",
+    "body": "元気な姿でまた会いましょう。"
+   },
+   "zh": {
+    "title": "祝你康复",
+    "body": "期待很快再见到健康的你。"
+   },
+   "es": {
+    "title": "Pronta recuperación",
+    "body": "Espero verte sano muy pronto."
+   },
+   "vi": {
+    "title": "Chúc sớm bình phục",
+    "body": "Mong sớm gặp lại bạn khỏe mạnh."
+   }
+  },
+  "layout": {
+   "font": "jua",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+  }
+ },
+ {
+  "id": "get-well-004",
+  "category": "get-well",
+  "art": {
+   "theme": "sunrise",
+   "palette": [
+    "#FFB36B",
+    "#FFDCA8",
+    "#FF7E5F"
+   ],
+   "seed": 1528367
+  },
+  "image": "/cards/comfort-001.webp",
+  "text": {
+   "ko": {
+    "title": "힘내세요",
+    "body": "당신의 회복을 위해 기도합니다."
+   },
+   "en": {
+    "title": "Stay Strong",
+    "body": "Praying for your recovery."
+   },
+   "ja": {
+    "title": "がんばってね",
+    "body": "あなたの回復を祈っています。"
+   },
+   "zh": {
+    "title": "加油",
+    "body": "我在为你的康复祈祷。"
+   },
+   "es": {
+    "title": "Mucha fuerza",
+    "body": "Rezo por tu recuperación."
+   },
+   "vi": {
+    "title": "Cố lên nhé",
+    "body": "Mình cầu mong bạn mau khỏe lại."
+   }
+  },
+  "layout": {
+   "font": "noto-serif",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+  }
+ },
+ {
+  "id": "get-well-005",
+  "category": "get-well",
+  "art": {
+   "theme": "simple",
+   "palette": [
+    "#FFFCF5",
+    "#E9A23B",
+    "#B9761A"
+   ],
+   "seed": 1536286
+  },
+  "image": "/cards/comfort-002.webp",
+  "text": {
+   "ko": {
+    "title": "건강하게 돌아와요",
+    "body": "모두가 당신을 기다리고 있어요."
+   },
+   "en": {
+    "title": "Come Back Healthy",
+    "body": "Everyone is waiting for you."
+   },
+   "ja": {
+    "title": "元気に戻ってきてね",
+    "body": "みんながあなたを待っています。"
+   },
+   "zh": {
+    "title": "健康归来",
+    "body": "大家都在等着你。"
+   },
+   "es": {
+    "title": "Vuelve con salud",
+    "body": "Todos te estamos esperando."
+   },
+   "vi": {
+    "title": "Khỏe mạnh trở lại nhé",
+    "body": "Mọi người đều đang chờ bạn."
+   }
+  },
+  "layout": {
+   "font": "nanum-pen",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+  }
+ },
+ {
+  "id": "family-001",
+  "category": "family",
+  "art": {
+   "theme": "flowers",
+   "palette": [
+    "#FFE4EC",
+    "#F7A8C0",
+    "#E85D8A"
+   ],
+   "seed": 1544205
+  },
+  "image": "/cards/thanks-001.webp",
+  "text": {
+   "ko": {
+    "title": "사랑하는 엄마께",
+    "body": "낳아 주시고 길러 주셔서 감사합니다."
+   },
+   "en": {
+    "title": "To My Dear Mom",
+    "body": "Thank you for everything you have given me."
+   },
+   "ja": {
+    "title": "大好きなお母さんへ",
+    "body": "育ててくれて、本当にありがとう。"
+   },
+   "zh": {
+    "title": "致亲爱的妈妈",
+    "body": "谢谢您给予我的一切。"
+   },
+   "es": {
+    "title": "Para mi querida mamá",
+    "body": "Gracias por todo lo que me has dado."
+   },
+   "vi": {
+    "title": "Gửi mẹ yêu",
+    "body": "Cảm ơn mẹ vì tất cả những gì mẹ đã dành cho con."
+   }
+  },
+  "layout": {
+   "font": "noto-sans",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": true,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+  }
+ },
+ {
+  "id": "family-002",
+  "category": "family",
+  "art": {
+   "theme": "hearts",
+   "palette": [
+    "#FFE8EE",
+    "#FF8FAB",
+    "#E63E6D"
+   ],
+   "seed": 1552124
+  },
+  "image": "/cards/thanks-002.webp",
+  "text": {
+   "ko": {
+    "title": "사랑하는 아빠께",
+    "body": "늘 든든한 버팀목이 되어 주셔서 고마워요."
+   },
+   "en": {
+    "title": "To My Dear Dad",
+    "body": "Thank you for always being my rock."
+   },
+   "ja": {
+    "title": "大好きなお父さんへ",
+    "body": "いつも頼もしい支えでいてくれてありがとう。"
+   },
+   "zh": {
+    "title": "致亲爱的爸爸",
+    "body": "谢谢您一直是我坚强的依靠。"
+   },
+   "es": {
+    "title": "Para mi querido papá",
+    "body": "Gracias por ser siempre mi apoyo."
+   },
+   "vi": {
+    "title": "Gửi bố yêu",
+    "body": "Cảm ơn bố vì luôn là chỗ dựa vững chắc của con."
+   }
+  },
+  "layout": {
+   "font": "gowun",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": true,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+  }
+ },
+ {
+  "id": "family-003",
+  "category": "family",
+  "art": {
+   "theme": "watercolor",
+   "palette": [
+    "#EFFAF4",
+    "#A8E6CF",
+    "#FFD3B6"
+   ],
+   "seed": 1560043
+  },
+  "image": "/cards/happiness-001.webp",
+  "text": {
+   "ko": {
+    "title": "부모님 감사합니다",
+    "body": "부모님의 사랑에 늘 감사드립니다."
+   },
+   "en": {
+    "title": "Thank You, Mom and Dad",
+    "body": "Grateful for your endless love."
+   },
+   "ja": {
+    "title": "お父さん、お母さん、ありがとう",
+    "body": "たくさんの愛にいつも感謝しています。"
+   },
+   "zh": {
+    "title": "谢谢爸爸妈妈",
+    "body": "感谢你们无尽的爱。"
+   },
+   "es": {
+    "title": "Gracias, mamá y papá",
+    "body": "Agradezco su amor infinito."
+   },
+   "vi": {
+    "title": "Cảm ơn bố mẹ",
+    "body": "Con biết ơn tình yêu vô bờ của bố mẹ."
+   }
+  },
+  "layout": {
+   "font": "jua",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+  }
+ },
+ {
+  "id": "family-004",
+  "category": "family",
+  "art": {
+   "theme": "coffee",
+   "palette": [
+    "#FBEBD9",
+    "#D9A97A",
+    "#6E4127"
+   ],
+   "seed": 1567962
+  },
+  "image": "/cards/happiness-002.webp",
+  "text": {
+   "ko": {
+    "title": "우리 가족 사랑해",
+    "body": "가족이 있어 언제나 든든해요."
+   },
+   "en": {
+    "title": "I Love My Family",
+    "body": "With my family, I always feel safe."
+   },
+   "ja": {
+    "title": "家族が大好き",
+    "body": "家族がいるから、いつも心強いです。"
+   },
+   "zh": {
+    "title": "我爱我的家",
+    "body": "有家人在，我永远安心。"
+   },
+   "es": {
+    "title": "Quiero a mi familia",
+    "body": "Con mi familia siempre me siento seguro."
+   },
+   "vi": {
+    "title": "Yêu gia đình mình",
+    "body": "Có gia đình, mình luôn thấy bình yên."
+   }
+  },
+  "layout": {
+   "font": "noto-serif",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+  }
+ },
+ {
+  "id": "family-005",
+  "category": "family",
+  "art": {
+   "theme": "sunrise",
+   "palette": [
+    "#F9D976",
+    "#F39F86",
+    "#E9A23B"
+   ],
+   "seed": 1575881
+  },
+  "image": "/cards/happiness-003.webp",
+  "text": {
+   "ko": {
+    "title": "할머니 할아버지께",
+    "body": "오래오래 건강하게 곁에 계셔 주세요."
+   },
+   "en": {
+    "title": "To Grandma and Grandpa",
+    "body": "Please stay healthy and with us for many years."
+   },
+   "ja": {
+    "title": "おじいちゃん、おばあちゃんへ",
+    "body": "いつまでも元気でそばにいてね。"
+   },
+   "zh": {
+    "title": "致爷爷奶奶",
+    "body": "愿您健康长寿，一直陪伴我们。"
+   },
+   "es": {
+    "title": "Para los abuelos",
+    "body": "Sigan sanos y con nosotros por muchos años."
+   },
+   "vi": {
+    "title": "Gửi ông bà",
+    "body": "Chúc ông bà mạnh khỏe, sống lâu bên con cháu."
+   }
+  },
+  "layout": {
+   "font": "nanum-pen",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+  }
+ },
+ {
+  "id": "family-006",
+  "category": "family",
+  "art": {
+   "theme": "hearts",
+   "palette": [
+    "#FFE8EE",
+    "#FF8FAB",
+    "#E63E6D"
+   ],
+   "seed": 1583800
+  },
+  "image": "/cards/happiness-004.webp",
+  "text": {
+   "ko": {
+    "title": "사랑하는 우리 아이",
+    "body": "너는 우리의 가장 큰 기쁨이야."
+   },
+   "en": {
+    "title": "To Our Dear Child",
+    "body": "You are our greatest joy."
+   },
+   "ja": {
+    "title": "大切なわが子へ",
+    "body": "あなたは私たちのいちばんの喜びです。"
+   },
+   "zh": {
+    "title": "致亲爱的孩子",
+    "body": "你是我们最大的快乐。"
+   },
+   "es": {
+    "title": "Para nuestro hijo querido",
+    "body": "Eres nuestra mayor alegría."
+   },
+   "vi": {
+    "title": "Gửi con yêu",
+    "body": "Con là niềm vui lớn nhất của bố mẹ."
+   }
+  },
+  "layout": {
+   "font": "noto-sans",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+  }
  }
 ]

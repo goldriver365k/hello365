@@ -5,7 +5,11 @@
   "order": 1,
   "name": {
    "ko": "좋은 아침",
-   "en": "Good Morning"
+   "en": "Good Morning",
+   "ja": "おはよう",
+   "zh": "早上好",
+   "es": "Buenos días",
+   "vi": "Chào buổi sáng"
   },
   "seo": {
    "ko": {
@@ -15,6 +19,22 @@
    "en": {
     "title": "Good Morning Images & Cards — Free Morning Wishes",
     "description": "Free good morning images, cards and messages you can share on WhatsApp, Facebook and Telegram in one tap."
+   },
+   "ja": {
+    "title": "おはよう画像・朝のあいさつカード（無料）",
+    "description": "スマホからすぐ送れる、無料のおはよう画像と朝のあいさつメッセージ。毎朝新しいカードを届けましょう。"
+   },
+   "zh": {
+    "title": "早上好图片 · 免费早安问候卡",
+    "description": "免费的早安图片和问候语，一键分享到WhatsApp、Facebook等应用。每天送上新的早安卡片。"
+   },
+   "es": {
+    "title": "Imágenes de buenos días y tarjetas gratis",
+    "description": "Imágenes, tarjetas y frases de buenos días gratis para compartir por WhatsApp, Facebook y Telegram con un toque."
+   },
+   "vi": {
+    "title": "Ảnh chào buổi sáng · Thiệp chào buổi sáng miễn phí",
+    "description": "Ảnh và lời chào buổi sáng miễn phí, gửi ngay qua Messenger, WhatsApp và nhiều ứng dụng khác chỉ với một chạm."
    }
   },
   "emoji": "sunrise"
@@ -25,7 +45,11 @@
   "order": 2,
   "name": {
    "ko": "좋은 하루",
-   "en": "Good Day"
+   "en": "Good Day",
+   "ja": "良い一日を",
+   "zh": "祝你愉快",
+   "es": "Buen día",
+   "vi": "Ngày tốt lành"
   },
   "seo": {
    "ko": {
@@ -35,6 +59,22 @@
    "en": {
     "title": "Have a Good Day Images — Free Daily Wishes",
     "description": "Free \"have a good day\" cards and daily wishes to share in one tap."
+   },
+   "ja": {
+    "title": "良い一日をの画像・毎日のあいさつ",
+    "description": "「良い一日を」を伝える無料カード。家族や友だちに毎日の気持ちを届けましょう。"
+   },
+   "zh": {
+    "title": "祝你今天愉快图片 · 每日问候",
+    "description": "免费的“祝你今天愉快”问候卡，把每天的好心情送给家人朋友。"
+   },
+   "es": {
+    "title": "Imágenes de que tengas un buen día — gratis",
+    "description": "Tarjetas gratis para desear un buen día a tu familia y amigos."
+   },
+   "vi": {
+    "title": "Ảnh chúc một ngày tốt lành · Lời chúc mỗi ngày",
+    "description": "Thiệp chúc một ngày tốt lành miễn phí gửi đến gia đình và bạn bè."
    }
   },
   "emoji": "sun-face"
@@ -45,7 +85,11 @@
   "order": 3,
   "name": {
    "ko": "건강 기원",
-   "en": "Health"
+   "en": "Health",
+   "ja": "健康",
+   "zh": "健康",
+   "es": "Salud",
+   "vi": "Sức khỏe"
   },
   "seo": {
    "ko": {
@@ -55,6 +99,22 @@
    "en": {
     "title": "Stay Healthy Wishes — Health Greeting Cards",
     "description": "Free get-well and stay-healthy greeting cards to share with family and friends."
+   },
+   "ja": {
+    "title": "健康を願うカード・お見舞いメッセージ",
+    "description": "「お元気で」「ご自愛ください」など、健康を願う無料のあいさつカード。"
+   },
+   "zh": {
+    "title": "祝你健康 · 健康祝福卡",
+    "description": "免费的健康祝福卡片，送上“身体健康”“保重身体”的温暖问候。"
+   },
+   "es": {
+    "title": "Tarjetas para desear salud — mensajes gratis",
+    "description": "Tarjetas gratis para desear salud y bienestar a tus seres queridos."
+   },
+   "vi": {
+    "title": "Thiệp chúc sức khỏe miễn phí",
+    "description": "Thiệp chúc sức khỏe, lời hỏi thăm ấm áp gửi đến người thân yêu."
    }
   },
   "emoji": "herb"
@@ -65,7 +125,11 @@
   "order": 4,
   "name": {
    "ko": "행복 기원",
-   "en": "Happiness"
+   "en": "Happiness",
+   "ja": "幸せ",
+   "zh": "幸福",
+   "es": "Felicidad",
+   "vi": "Hạnh phúc"
   },
   "seo": {
    "ko": {
@@ -75,6 +139,22 @@
    "en": {
     "title": "Happy Day Images — Happiness Greeting Cards",
     "description": "Free happy day images and wishes to brighten someone's day."
+   },
+   "ja": {
+    "title": "幸せを願うカード・ハッピーな一日",
+    "description": "幸せな一日を願う、無料のあいさつカードとメッセージ。"
+   },
+   "zh": {
+    "title": "幸福快乐图片 · 幸福祝福卡",
+    "description": "免费的幸福祝福卡，祝你今天开心快乐。"
+   },
+   "es": {
+    "title": "Imágenes de feliz día — tarjetas de felicidad",
+    "description": "Tarjetas gratis para desear felicidad y alegría cada día."
+   },
+   "vi": {
+    "title": "Ảnh chúc hạnh phúc · Thiệp vui vẻ",
+    "description": "Thiệp chúc hạnh phúc, một ngày vui vẻ miễn phí."
    }
   },
   "emoji": "smile"
@@ -85,7 +165,11 @@
   "order": 5,
   "name": {
    "ko": "감사 인사",
-   "en": "Thank You"
+   "en": "Thank You",
+   "ja": "ありがとう",
+   "zh": "感谢",
+   "es": "Gracias",
+   "vi": "Cảm ơn"
   },
   "seo": {
    "ko": {
@@ -95,6 +179,22 @@
    "en": {
     "title": "Thank You Cards — Free Gratitude Greetings",
     "description": "Free thank you cards and messages to show your gratitude."
+   },
+   "ja": {
+    "title": "ありがとうカード・感謝のメッセージ（無料）",
+    "description": "「ありがとう」を伝える無料の感謝カード。心からの気持ちを届けましょう。"
+   },
+   "zh": {
+    "title": "感谢卡 · 免费感恩问候",
+    "description": "免费感谢卡片，表达你的感恩与谢意。"
+   },
+   "es": {
+    "title": "Tarjetas de agradecimiento gratis",
+    "description": "Tarjetas de gracias gratis para expresar tu gratitud de corazón."
+   },
+   "vi": {
+    "title": "Thiệp cảm ơn miễn phí",
+    "description": "Thiệp cảm ơn miễn phí để gửi lời tri ân chân thành."
    }
   },
   "emoji": "folded-hands"
@@ -105,7 +205,11 @@
   "order": 6,
   "name": {
    "ko": "행운 기원",
-   "en": "Good Luck"
+   "en": "Good Luck",
+   "ja": "幸運",
+   "zh": "好运",
+   "es": "Buena suerte",
+   "vi": "May mắn"
   },
   "seo": {
    "ko": {
@@ -115,6 +219,22 @@
    "en": {
     "title": "Good Luck Wishes — Lucky Greeting Cards",
     "description": "Free good luck cards with four-leaf clovers and golden wishes."
+   },
+   "ja": {
+    "title": "幸運を祈るカード・開運メッセージ",
+    "description": "幸運や成功を祈る、無料のあいさつカード。"
+   },
+   "zh": {
+    "title": "好运祝福 · 幸运问候卡",
+    "description": "免费的好运祝福卡，祝你心想事成、好运连连。"
+   },
+   "es": {
+    "title": "Tarjetas de buena suerte gratis",
+    "description": "Tarjetas gratis para desear buena suerte y éxito."
+   },
+   "vi": {
+    "title": "Thiệp chúc may mắn miễn phí",
+    "description": "Thiệp chúc may mắn, thành công, vạn sự như ý."
    }
   },
   "emoji": "clover"
@@ -125,7 +245,11 @@
   "order": 7,
   "name": {
    "ko": "사랑",
-   "en": "Love"
+   "en": "Love",
+   "ja": "愛",
+   "zh": "爱情",
+   "es": "Amor",
+   "vi": "Tình yêu"
   },
   "seo": {
    "ko": {
@@ -135,6 +259,22 @@
    "en": {
     "title": "Love Greeting Cards — Free I Love You Images",
     "description": "Free love and miss-you cards to send to someone special."
+   },
+   "ja": {
+    "title": "愛を伝えるカード・大好きのメッセージ",
+    "description": "「愛してる」「会いたい」を伝える無料のラブカード。"
+   },
+   "zh": {
+    "title": "爱的问候卡 · 我爱你图片",
+    "description": "免费的爱情卡片，向心爱的人说“我爱你”。"
+   },
+   "es": {
+    "title": "Tarjetas de amor — imágenes de te quiero gratis",
+    "description": "Tarjetas de amor gratis para decir te quiero."
+   },
+   "vi": {
+    "title": "Thiệp tình yêu · Ảnh yêu thương miễn phí",
+    "description": "Thiệp tình yêu miễn phí để gửi lời yêu thương."
    }
   },
   "emoji": "heart"
@@ -145,7 +285,11 @@
   "order": 8,
   "name": {
    "ko": "우정",
-   "en": "Friendship"
+   "en": "Friendship",
+   "ja": "友情",
+   "zh": "友谊",
+   "es": "Amistad",
+   "vi": "Tình bạn"
   },
   "seo": {
    "ko": {
@@ -155,6 +299,22 @@
    "en": {
     "title": "Friendship Cards — Free Messages for Friends",
     "description": "Free friendship greeting cards to thank and cheer your friends."
+   },
+   "ja": {
+    "title": "友だちへのカード・友情のメッセージ",
+    "description": "大切な友だちに送る、無料の友情カード。"
+   },
+   "zh": {
+    "title": "友谊卡 · 给朋友的问候",
+    "description": "免费的友谊卡片，送给你最好的朋友。"
+   },
+   "es": {
+    "title": "Tarjetas de amistad — mensajes para amigos",
+    "description": "Tarjetas gratis para tus amigos de siempre."
+   },
+   "vi": {
+    "title": "Thiệp tình bạn · Lời nhắn cho bạn bè",
+    "description": "Thiệp tình bạn miễn phí gửi đến những người bạn thân."
    }
   },
   "emoji": "handshake"
@@ -165,7 +325,11 @@
   "order": 9,
   "name": {
    "ko": "응원",
-   "en": "Cheer Up"
+   "en": "Cheer Up",
+   "ja": "応援",
+   "zh": "加油",
+   "es": "Ánimo",
+   "vi": "Cổ vũ"
   },
   "seo": {
    "ko": {
@@ -175,6 +339,22 @@
    "en": {
     "title": "Cheer Up Cards — Free Encouragement Messages",
     "description": "Free you-can-do-it and encouragement cards."
+   },
+   "ja": {
+    "title": "応援メッセージ・がんばれカード",
+    "description": "「がんばって」を伝える無料の応援カード。"
+   },
+   "zh": {
+    "title": "加油卡 · 鼓励的话",
+    "description": "免费的加油鼓励卡，为你在乎的人打气。"
+   },
+   "es": {
+    "title": "Tarjetas de ánimo — mensajes de aliento",
+    "description": "Tarjetas gratis para animar y dar fuerzas."
+   },
+   "vi": {
+    "title": "Thiệp cổ vũ · Lời động viên",
+    "description": "Thiệp cổ vũ, động viên miễn phí."
    }
   },
   "emoji": "megaphone"
@@ -185,7 +365,11 @@
   "order": 10,
   "name": {
    "ko": "위로",
-   "en": "Comfort"
+   "en": "Comfort",
+   "ja": "なぐさめ",
+   "zh": "安慰",
+   "es": "Consuelo",
+   "vi": "An ủi"
   },
   "seo": {
    "ko": {
@@ -195,6 +379,22 @@
    "en": {
     "title": "Comfort & Sympathy Cards — Free Messages",
     "description": "Free thinking-of-you and comfort cards for hard days."
+   },
+   "ja": {
+    "title": "なぐさめ・お悔やみのカード",
+    "description": "つらいときに寄り添う、無料のなぐさめカード。"
+   },
+   "zh": {
+    "title": "安慰卡 · 慰问的话",
+    "description": "免费的安慰与慰问卡片，在难过时陪伴对方。"
+   },
+   "es": {
+    "title": "Tarjetas de consuelo y condolencias",
+    "description": "Tarjetas gratis de consuelo y apoyo en momentos difíciles."
+   },
+   "vi": {
+    "title": "Thiệp an ủi, chia buồn",
+    "description": "Thiệp an ủi, chia buồn miễn phí."
    }
   },
   "emoji": "hug"
@@ -205,7 +405,11 @@
   "order": 11,
   "name": {
    "ko": "생일",
-   "en": "Birthday"
+   "en": "Birthday",
+   "ja": "誕生日",
+   "zh": "生日",
+   "es": "Cumpleaños",
+   "vi": "Sinh nhật"
   },
   "seo": {
    "ko": {
@@ -215,6 +419,22 @@
    "en": {
     "title": "Birthday Greeting Cards — Free Happy Birthday Images",
     "description": "Free birthday greeting cards and congratulation messages."
+   },
+   "ja": {
+    "title": "誕生日カード・ハッピーバースデー画像（無料）",
+    "description": "無料の誕生日カードとお祝いメッセージ。すぐに送れます。"
+   },
+   "zh": {
+    "title": "生日贺卡 · 生日快乐图片",
+    "description": "免费的生日贺卡和生日快乐图片，马上就能发送。"
+   },
+   "es": {
+    "title": "Tarjetas de cumpleaños — imágenes de feliz cumpleaños",
+    "description": "Tarjetas e imágenes de feliz cumpleaños gratis."
+   },
+   "vi": {
+    "title": "Thiệp sinh nhật · Ảnh chúc mừng sinh nhật",
+    "description": "Thiệp và ảnh chúc mừng sinh nhật miễn phí."
    }
   },
   "emoji": "cake"
@@ -225,7 +445,11 @@
   "order": 12,
   "name": {
    "ko": "축하",
-   "en": "Celebrate"
+   "en": "Celebrate",
+   "ja": "お祝い",
+   "zh": "祝贺",
+   "es": "Felicidades",
+   "vi": "Chúc mừng"
   },
   "seo": {
    "ko": {
@@ -235,6 +459,22 @@
    "en": {
     "title": "Congratulations Cards — Free Celebration Images",
     "description": "Free congratulation cards for weddings, anniversaries and achievements."
+   },
+   "ja": {
+    "title": "お祝いカード・おめでとうメッセージ",
+    "description": "合格・結婚・卒業など、無料のお祝いカード。"
+   },
+   "zh": {
+    "title": "祝贺卡 · 恭喜图片",
+    "description": "免费的祝贺卡片：升学、结婚、毕业、开业等。"
+   },
+   "es": {
+    "title": "Tarjetas de felicitación gratis",
+    "description": "Tarjetas gratis para bodas, graduaciones, ascensos y más."
+   },
+   "vi": {
+    "title": "Thiệp chúc mừng miễn phí",
+    "description": "Thiệp chúc mừng: cưới hỏi, tốt nghiệp, thăng chức, khai trương."
    }
   },
   "emoji": "confetti"
@@ -245,7 +485,11 @@
   "order": 13,
   "name": {
    "ko": "저녁 인사",
-   "en": "Good Evening"
+   "en": "Good Evening",
+   "ja": "こんばんは",
+   "zh": "晚上好",
+   "es": "Buenas tardes",
+   "vi": "Chào buổi tối"
   },
   "seo": {
    "ko": {
@@ -255,6 +499,22 @@
    "en": {
     "title": "Good Night Images — Evening Greeting Cards",
     "description": "Free good evening and good night images to end the day warmly."
+   },
+   "ja": {
+    "title": "こんばんは・夜のあいさつカード",
+    "description": "一日の終わりに送る、無料の夜のあいさつカード。"
+   },
+   "zh": {
+    "title": "晚上好图片 · 晚间问候卡",
+    "description": "免费的晚上好问候卡，一天结束时送上关怀。"
+   },
+   "es": {
+    "title": "Imágenes de buenas tardes y noches",
+    "description": "Tarjetas gratis para saludar al final del día."
+   },
+   "vi": {
+    "title": "Ảnh chào buổi tối · Thiệp buổi tối",
+    "description": "Thiệp chào buổi tối miễn phí gửi lời hỏi thăm cuối ngày."
    }
   },
   "emoji": "moon"
@@ -265,7 +525,11 @@
   "order": 14,
   "name": {
    "ko": "좋은 밤",
-   "en": "Good Night"
+   "en": "Good Night",
+   "ja": "おやすみ",
+   "zh": "晚安",
+   "es": "Buenas noches",
+   "vi": "Chúc ngủ ngon"
   },
   "seo": {
    "ko": {
@@ -275,6 +539,22 @@
    "en": {
     "title": "Good Night Images — Free Sweet Dreams Cards",
     "description": "Free good night images and sweet dreams wishes."
+   },
+   "ja": {
+    "title": "おやすみ画像・おやすみカード（無料）",
+    "description": "無料のおやすみ画像とメッセージ。いい夢を届けましょう。"
+   },
+   "zh": {
+    "title": "晚安图片 · 晚安卡片",
+    "description": "免费的晚安图片和祝福，送上甜美的梦。"
+   },
+   "es": {
+    "title": "Imágenes de buenas noches — dulces sueños",
+    "description": "Imágenes y tarjetas de buenas noches gratis."
+   },
+   "vi": {
+    "title": "Ảnh chúc ngủ ngon miễn phí",
+    "description": "Ảnh và thiệp chúc ngủ ngon, mơ đẹp miễn phí."
    }
   },
   "emoji": "night"
@@ -285,7 +565,11 @@
   "order": 15,
   "name": {
    "ko": "요일별 인사",
-   "en": "Days of the Week"
+   "en": "Days of the Week",
+   "ja": "曜日のあいさつ",
+   "zh": "每周问候",
+   "es": "Días de la semana",
+   "vi": "Lời chào theo thứ"
   },
   "seo": {
    "ko": {
@@ -295,6 +579,22 @@
    "en": {
     "title": "Daily Greetings for Every Day of the Week",
     "description": "Happy Monday to Happy Sunday — daily wishes for each day of the week."
+   },
+   "ja": {
+    "title": "曜日ごとのあいさつカード",
+    "description": "月曜日から日曜日まで、曜日ごとの無料あいさつカード。"
+   },
+   "zh": {
+    "title": "每周七天问候卡",
+    "description": "从周一到周日，每天都有免费的问候卡。"
+   },
+   "es": {
+    "title": "Saludos para cada día de la semana",
+    "description": "Tarjetas gratis de lunes a domingo."
+   },
+   "vi": {
+    "title": "Lời chào cho mỗi ngày trong tuần",
+    "description": "Thiệp chào từ thứ Hai đến Chủ Nhật miễn phí."
    }
   },
   "emoji": "calendar"
@@ -305,7 +605,11 @@
   "order": 16,
   "name": {
    "ko": "계절별 인사",
-   "en": "Seasonal Greetings"
+   "en": "Seasonal Greetings",
+   "ja": "季節のあいさつ",
+   "zh": "四季问候",
+   "es": "Estaciones",
+   "vi": "Bốn mùa"
   },
   "seo": {
    "ko": {
@@ -315,6 +619,22 @@
    "en": {
     "title": "Seasonal Greeting Cards — Spring to Winter",
     "description": "Free seasonal greetings for spring, summer, autumn and winter."
+   },
+   "ja": {
+    "title": "季節のあいさつカード（春夏秋冬）",
+    "description": "春・夏・秋・冬の季節のあいさつカード。"
+   },
+   "zh": {
+    "title": "四季问候卡 · 春夏秋冬",
+    "description": "免费的春夏秋冬季节问候卡。"
+   },
+   "es": {
+    "title": "Tarjetas de temporada — de primavera a invierno",
+    "description": "Tarjetas gratis para cada estación del año."
+   },
+   "vi": {
+    "title": "Thiệp chào bốn mùa xuân hạ thu đông",
+    "description": "Thiệp chào theo mùa miễn phí."
    }
   },
   "emoji": "leaf"
@@ -325,7 +645,11 @@
   "order": 17,
   "name": {
    "ko": "명절·기념일",
-   "en": "Holidays"
+   "en": "Holidays",
+   "ja": "年末年始・行事",
+   "zh": "节日",
+   "es": "Fiestas",
+   "vi": "Lễ tết"
   },
   "seo": {
    "ko": {
@@ -335,8 +659,104 @@
    "en": {
     "title": "Holiday Greeting Cards — New Year & Christmas",
     "description": "Free New Year, Christmas and holiday greeting cards."
+   },
+   "ja": {
+    "title": "年賀状・クリスマスカード（無料）",
+    "description": "新年・クリスマス・休日のあいさつカード。"
+   },
+   "zh": {
+    "title": "节日贺卡 · 新年与圣诞",
+    "description": "免费的新年、圣诞和节日问候卡。"
+   },
+   "es": {
+    "title": "Tarjetas de fiestas — Año Nuevo y Navidad",
+    "description": "Tarjetas gratis de Año Nuevo, Navidad y fiestas."
+   },
+   "vi": {
+    "title": "Thiệp năm mới, Giáng sinh, ngày lễ",
+    "description": "Thiệp chúc mừng năm mới, Giáng sinh và ngày lễ miễn phí."
    }
   },
   "emoji": "party"
+ },
+ {
+  "id": "get-well",
+  "icon": "💐",
+  "emoji": "bouquet",
+  "order": 18,
+  "name": {
+   "ko": "쾌유 기원",
+   "en": "Get Well",
+   "ja": "お見舞い",
+   "zh": "早日康复",
+   "es": "Que te mejores",
+   "vi": "Mau khỏe"
+  },
+  "seo": {
+   "ko": {
+    "title": "쾌유 기원 카드 · 빠른 회복 인사말",
+    "description": "아픈 가족·친구에게 보내는 무료 쾌유 기원 카드와 위로 인사말."
+   },
+   "en": {
+    "title": "Get Well Soon Cards — Free Recovery Wishes",
+    "description": "Free get well soon cards and messages for family and friends."
+   },
+   "ja": {
+    "title": "お見舞いカード・早く良くなってねのメッセージ",
+    "description": "病気やけがの家族・友だちに送る、無料のお見舞いカード。"
+   },
+   "zh": {
+    "title": "早日康复卡 · 慰问祝福",
+    "description": "送给生病的家人朋友的免费早日康复祝福卡。"
+   },
+   "es": {
+    "title": "Tarjetas de pronta recuperación gratis",
+    "description": "Tarjetas gratis para desear que alguien se mejore pronto."
+   },
+   "vi": {
+    "title": "Thiệp chúc mau khỏe, sớm bình phục",
+    "description": "Thiệp chúc mau khỏe miễn phí gửi người thân, bạn bè."
+   }
+  }
+ },
+ {
+  "id": "family",
+  "icon": "💌",
+  "emoji": "love-letter",
+  "order": 19,
+  "name": {
+   "ko": "가족·부모님",
+   "en": "Family",
+   "ja": "家族へ",
+   "zh": "家人",
+   "es": "Familia",
+   "vi": "Gia đình"
+  },
+  "seo": {
+   "ko": {
+    "title": "부모님·가족 인사카드 · 어버이날 카드",
+    "description": "엄마·아빠·할머니·할아버지·우리 아이에게 보내는 무료 가족 인사카드."
+   },
+   "en": {
+    "title": "Family Cards — Free Messages for Mom, Dad & Grandparents",
+    "description": "Free greeting cards for mom, dad, grandparents and children."
+   },
+   "ja": {
+    "title": "家族へのカード・母の日・父の日メッセージ",
+    "description": "お母さん・お父さん・祖父母・子どもに送る、無料の家族カード。"
+   },
+   "zh": {
+    "title": "给家人的问候卡 · 母亲节父亲节",
+    "description": "送给妈妈、爸爸、爷爷奶奶和孩子的免费家庭问候卡。"
+   },
+   "es": {
+    "title": "Tarjetas para la familia — mamá, papá y abuelos",
+    "description": "Tarjetas gratis para mamá, papá, abuelos e hijos."
+   },
+   "vi": {
+    "title": "Thiệp gia đình · Gửi bố mẹ, ông bà",
+    "description": "Thiệp miễn phí gửi bố mẹ, ông bà và con cái."
+   }
+  }
  }
 ]
