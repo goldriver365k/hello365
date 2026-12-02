@@ -10,7 +10,7 @@ export default {
         dawn: { DEFAULT: '#FFE2A8', light: '#FFF3DA' }, // hero morning glow // DEFAULT = brand (backgrounds, borders); dark = text & white-text buttons (WCAG AA)
         ink: '#333333',
         free: { DEFAULT: '#1F6B45', dark: '#174F33' },
-        receive: { DEFAULT: '#96600D', dark: '#7A4E0A' },
+        receive: { DEFAULT: '#A8590B', dark: '#8A4B0C' }, // clear honey (white text 5.1:1); hover 6.8:1
         send: { DEFAULT: '#2F5D8A', dark: '#234769' },
       },
       fontFamily: {
