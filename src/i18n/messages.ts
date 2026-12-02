@@ -85,7 +85,7 @@ const ko = {
     message: '오늘의 인사카드를 보내드려요 💌',
     iosSaveHint: '아이폰: 이미지를 길게 눌러 "사진 앱에 저장"을 선택하세요.',
     video: '움직이는 카드(영상)로 보내기',
-    videoMaking: '움직이는 카드를 만들고 있어요… (4초)',
+    videoMaking: '움직이는 카드를 만들고 있어요… (5초)',
     videoSaved: '움직이는 카드 영상을 저장했어요',
     videoNote: '메신저에 따라 영상이 사진처럼 보이지 않을 수 있어요. 받는 분 화면에서는 동영상으로 재생됩니다.',
     motionOn: '움직임 켜기',
@@ -306,7 +306,7 @@ const en: Messages = {
     linkOnly: 'This app receives a link. To include the image, save it first and attach it.',
     message: "Here's a greeting card for you today 💌",
     iosSaveHint: 'iPhone: press and hold the image, then choose "Save to Photos".',
-    video: 'Send as moving card (video)', videoMaking: 'Making your moving card… (4 seconds)', videoSaved: 'Moving card video saved',
+    video: 'Send as moving card (video)', videoMaking: 'Making your moving card… (5 seconds)', videoSaved: 'Moving card video saved',
     videoNote: 'Some messengers show it as a short video rather than a picture.', motionOn: 'Turn motion on', motionOff: 'Turn motion off',
   },
   favorites: {

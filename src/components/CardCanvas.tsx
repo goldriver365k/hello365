@@ -1,8 +1,11 @@
 import { useEffect, useRef, useState } from 'react';
-import { renderCard } from '../lib/compose';
-import { CardEffect, effectFor } from '../lib/effects';
+import { renderCard, renderCardLayers } from '../lib/compose';
+import { CardEffect, drawAnimatedFrame, effectFor } from '../lib/effects';
 import { useMotionPref } from '../lib/motionPref';
 import type { CardEdits, GreetingCard, Lang } from '../lib/types';
+
+export const textPosOf = (card: GreetingCard, edits?: CardEdits) =>
+  edits?.textOffset ? (edits.textOffset.y < 400 ? 'top' : edits.textOffset.y > 700 ? 'bottom' : 'center') : (edits?.position ?? card.layout.position);
 
 /**
  * Renders a card to a <canvas>. Lazy: draws only when scrolled into view.
@@ -47,27 +50,30 @@ export function CardCanvas({
 
   const kind = effectFor(card.art.theme, card.category);
   const runFx = animated && motionOn && onScreen && kind !== 'none';
+  // Animated view: background → effect → text, so bold motion never hides the greeting.
   useEffect(() => {
     const c = fxRef.current;
     if (!runFx || !c) return;
-    const px = Math.min(size, 540);
-    c.width = px; c.height = px;
+    const px = Math.min(size, 600);
+    let raf = 0, cancelled = false;
     const ctx = c.getContext('2d')!;
-    const fx = new CardEffect(kind, card.art.seed);
-    let raf = 0, last = performance.now(), acc = 0;
-    const frame = (now: number) => {
+    void renderCardLayers(card, lang, edits, px).then((layers) => {
+      if (cancelled) return;
+      c.width = px; c.height = px;
+      const fx = new CardEffect(kind, card.art.seed, textPosOf(card, edits));
+      let last = performance.now(), acc = 0;
+      const frame = (now: number) => {
+        raf = requestAnimationFrame(frame);
+        const dt = now - last; last = now; acc += dt;
+        if (acc < 33 || document.hidden) return; // ~30 fps
+        drawAnimatedFrame(ctx, px, layers, fx, Math.min(acc, 100));
+        acc = 0;
+      };
       raf = requestAnimationFrame(frame);
-      const dt = now - last; last = now; acc += dt;
-      if (acc < 33 || document.hidden) return; // ~30 fps
-      ctx.setTransform(1, 0, 0, 1, 0, 0);
-      ctx.clearRect(0, 0, px, px);
-      ctx.setTransform(px / 1080, 0, 0, px / 1080, 0, 0);
-      fx.draw(ctx, Math.min(acc, 100));
-      acc = 0;
-    };
-    raf = requestAnimationFrame(frame);
-    return () => { cancelAnimationFrame(raf); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.clearRect(0, 0, px, px); };
-  }, [runFx, kind, card.art.seed, size]);
+    });
+    return () => { cancelled = true; cancelAnimationFrame(raf); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.clearRect(0, 0, c.width, c.height); };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [runFx, kind, card.id, lang, editsKey, size]);
 
   return (
     <div className={`relative overflow-hidden rounded-2xl ${className}`}>

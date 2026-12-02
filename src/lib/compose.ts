@@ -215,7 +215,7 @@ export async function renderCard(
   lang: Lang,
   edits: CardEdits = {},
   size = CARD_SIZE,
-  opts: { watermark?: boolean; text?: boolean; stickers?: boolean } = {},
+  opts: { watermark?: boolean; text?: boolean; stickers?: boolean; background?: boolean } = {},
 ) {
   const bgCard = backgroundCard(card, edits);
   const text = opts.text !== false ? await measureText(card, lang, edits) : null;
@@ -232,7 +232,8 @@ export async function renderCard(
   const ctx = canvas.getContext('2d')!;
   ctx.setTransform(size / CARD_SIZE, 0, 0, size / CARD_SIZE, 0, 0);
   ctx.clearRect(0, 0, CARD_SIZE, CARD_SIZE);
-  if (bg) ctx.drawImage(bg, 0, 0, CARD_SIZE, CARD_SIZE);
+  if (opts.background === false) { /* transparent foreground layer */ }
+  else if (bg) ctx.drawImage(bg, 0, 0, CARD_SIZE, CARD_SIZE);
   else drawArt(ctx, bgCard.art.theme, bgCard.art.palette, bgCard.art.seed, edits.textOffset ? (edits.textOffset.y < 400 ? 'top' : 'center') : (edits.position ?? card.layout.position));
 
   for (const { s, img } of stickers) if (img) ctx.drawImage(img, s.x - s.size / 2, s.y - s.size / 2, s.size, s.size);
@@ -267,4 +268,18 @@ export async function composeCardFile(card: GreetingCard, lang: Lang, edits: Car
   await renderCard(canvas, card, lang, edits, CARD_SIZE);
   const blob = await canvasToBlob(canvas, 'image/png');
   return new File([blob], `HelloCard365-${card.id}.png`, { type: 'image/png' });
+}
+
+/**
+ * Two layers for animated cards: the effect is drawn BETWEEN them, so motion can be bold
+ * while the greeting text (and stickers, brand mark) always stays crisp on top.
+ */
+export async function renderCardLayers(card: GreetingCard, lang: Lang, edits: CardEdits = {}, size = 540) {
+  const bg = document.createElement('canvas');
+  const fg = document.createElement('canvas');
+  await Promise.all([
+    renderCard(bg, card, lang, edits, size, { text: false, stickers: false, watermark: false }),
+    renderCard(fg, card, lang, edits, size, { background: false }),
+  ]);
+  return { bg, fg };
 }

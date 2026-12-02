@@ -2,12 +2,13 @@ import { useState } from 'react';
 import { Clapperboard, Send } from 'lucide-react';
 import { useI18n } from '../i18n/I18nProvider';
 import { CHANNEL_ORDER, canShareFiles, downloadFile, isIOS, kakaoConfigured, shareCard, type ShareChannel } from '../lib/share';
-import { composeCardFile, renderCard } from '../lib/compose';
+import { composeCardFile, renderCardLayers } from '../lib/compose';
 import { effectFor, recordCardVideo, videoRecordingSupported } from '../lib/effects';
 import { recordCardEvent } from '../lib/settings';
 import { track } from '../lib/analytics';
 import type { CardEdits, GreetingCard } from '../lib/types';
 import { ChannelIcon } from './BrandIcons';
+import { textPosOf } from './CardCanvas';
 import { useToast } from './Toast';
 
 const LINK_ONLY: ShareChannel[] = ['whatsapp', 'facebook', 'messenger', 'telegram', 'email', 'sms'];
@@ -38,9 +39,8 @@ export function ShareSheet({ card, edits }: { card: GreetingCard; edits: CardEdi
     setBusy('video');
     toast(t.share.videoMaking);
     try {
-      const still = document.createElement('canvas');
-      await renderCard(still, card, lang, edits, 720);
-      const file = await recordCardVideo(still, effect, card.art.seed);
+      const layers = await renderCardLayers(card, lang, edits, 720);
+      const file = await recordCardVideo(layers, effect, card.art.seed, textPosOf(card, edits));
       track('share_click', { channel: 'video', card_id: card.id, category: card.category, lang });
       recordCardEvent(card.id, 'shares');
       if (navigator.canShare?.({ files: [file] })) await navigator.share({ files: [file], text: t.share.message });
