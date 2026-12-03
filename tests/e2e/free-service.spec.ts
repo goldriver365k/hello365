@@ -208,3 +208,11 @@ test('senior readability: body ≥18px and primary buttons ≥48px tall', async 
   const nav = (await bottom.isVisible()) ? await bottom.boundingBox() : await page.locator('nav[aria-label=main] a').first().boundingBox();
   expect(nav!.height).toBeGreaterThanOrEqual(48);
 });
+
+test('unknown page shows a not-found page with its own title and two ways out', async ({ page }) => {
+  await page.goto('/ko/nonexistent-page/');
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('페이지를 찾을 수 없습니다');
+  await expect(page).toHaveTitle(/페이지를 찾을 수 없습니다/);
+  await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', /noindex/);
+  await expect(page.getByRole('link', { name: '전체 카드 보기' })).toBeVisible();
+});

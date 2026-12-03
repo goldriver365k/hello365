@@ -63,12 +63,13 @@ export function CardListPage({ all = false }: { all?: boolean }) {
   const shown = Math.min(cards.length, first + (page - 1) * STEP);
   const moreHref = (() => { const p = new URLSearchParams(params); p.set('page', String(page + 1)); return `?${p}`; })();
 
+  const missing = !all && !cat;
   useHead({
-    title: cat ? cat.seo[lang].title : LOCALES[lang].cards[0],
-    description: cat ? cat.seo[lang].description : LOCALES[lang].cards[1],
-    lang, path: `/${lang}/${cat ? cat.id : 'cards'}/`,
+    title: missing ? t.notFound.title : cat ? cat.seo[lang].title : LOCALES[lang].cards[0],
+    description: missing ? undefined : cat ? cat.seo[lang].description : LOCALES[lang].cards[1],
+    lang, path: `/${lang}/${cat ? cat.id : 'cards'}/`, noindex: missing,
   });
-  if (!all && !cat) return <NotFoundPage />;
+  if (missing) return <NotFoundPage />;
 
   return (
     <div className="space-y-6">

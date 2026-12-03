@@ -34,9 +34,9 @@ export function CardPage() {
   const cat = card ? categoryById(card.category) : undefined;
 
   useHead({
-    title: card ? `${card.text[lang].title} — ${cat?.name[lang] ?? ''}` : t.card.notFound,
+    title: card ? `${card.text[lang].title} — ${cat?.name[lang] ?? ''}` : t.notFound.title,
     description: card ? `${card.text[lang].body} ${LOCALES[lang].cardSuffix}` : undefined,
-    lang, path: `/${lang}/card/${id}/`,
+    lang, path: `/${lang}/card/${id}/`, noindex: !card,
   });
   useEffect(() => { if (card) recordCardEvent(card.id, 'views'); }, [card]);
   if (!card) return <NotFoundPage />;
