@@ -41,7 +41,7 @@ function Header() {
   return (
     <header className="sticky top-0 z-40 border-b border-sun-light/80 bg-cream/90 backdrop-blur-md">
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-2 px-3 py-2 min-[400px]:px-4">
-        <Link to={path()} aria-label="HelloCard365 home" className="flex min-h-touch items-center"><Logo compact /></Link>
+        <Link to={path()} aria-label="HelloCard365 home" className="flex min-h-touch shrink-0 items-center"><Logo compact /></Link>
         <nav aria-label="main" className={`hidden items-center gap-1 ${NAV_FROM[lang] ?? 'xl:flex'}`}>
           {([['', t.nav.home, Home], ['cards/', t.nav.all, LayoutGrid], ['favorites/', t.nav.favorites, Heart], ['guide/', t.nav.guide, BookOpen]] as const).map(([to, l, Icon]) => (
             <NavLink key={to} to={path(to)} end={to === ''}

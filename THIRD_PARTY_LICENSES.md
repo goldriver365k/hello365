@@ -54,4 +54,6 @@ Only selected files are bundled (no full asset libraries).
 
 ## Brand logo
 
-The HelloCard365 logo (infinity loop with rising cards, `public/favicon.svg`, `public/brand/logo.svg`, `src/components/Logo.tsx`) was provided by the site owner on 2026-12-03 and redrawn as SVG for this site. All rights belong to the owner.
+| Montserrat (Bold, subset of the letters in "hellocard365.com") — https://github.com/JulietaUla/Montserrat via @fontsource/montserrat 5.3.0 | SIL Open Font License 1.1 | Logo wordmark | `public/fonts/montserrat-logo-700.woff2` |
+
+The HelloCard365 logo (infinity loop with rising cards, `public/favicon.svg`, `public/brand/logo.svg`, `src/components/Logo.tsx`) was provided by the site owner on 2026-12-03. The gold mark is cut out of the owner's artwork (`public/brand/mark.webp`/`.png`); the wordmark uses Montserrat Bold. All rights to the logo belong to the owner.

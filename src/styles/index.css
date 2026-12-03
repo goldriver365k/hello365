@@ -2,6 +2,9 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Logo wordmark only: Montserrat Bold subset (OFL), the letters of "hellocard365.com" — 4.5 KB. */
+@font-face { font-family: 'HC Logo'; src: url('/fonts/montserrat-logo-700.woff2') format('woff2'); font-weight: 700; font-display: swap; }
+
 @layer base {
   html { font-size: 18px; -webkit-text-size-adjust: 100%; }
   /* UI text: Pretendard for ko/en; languages whose letters it lacks keep their Noto family (no mixed fonts inside a word). */

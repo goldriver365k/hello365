@@ -3,14 +3,17 @@
 import { chromium } from 'playwright';
 import { readFileSync, mkdirSync } from 'node:fs';
 
-const mark = readFileSync(new URL('../public/favicon.svg', import.meta.url), 'utf8');
+// The owner's logo mark (233×188, transparent PNG cut out from the supplied artwork).
+const markSrc = `data:image/png;base64,${readFileSync(new URL('../public/brand/mark.png', import.meta.url)).toString('base64')}`;
+const mark = `<svg viewBox="0 0 233 233" xmlns="http://www.w3.org/2000/svg"><image y="22" width="233" height="188" href="${markSrc}"/></svg>`;
+const logoFont = `data:font/woff2;base64,${readFileSync(new URL('../public/fonts/montserrat-logo-700.woff2', import.meta.url)).toString('base64')}`;
 mkdirSync(new URL('../public/icons/', import.meta.url), { recursive: true });
 const browser = await chromium.launch();
 const page = await browser.newPage();
 
 async function shot(html, w, h, out) {
   await page.setViewportSize({ width: w, height: h });
-  await page.setContent(`<!doctype html><html><head><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@700;800&display=swap" rel="stylesheet"><style>html,body{margin:0;width:${w}px;height:${h}px;overflow:hidden}</style></head><body>${html}</body></html>`);
+  await page.setContent(`<!doctype html><html><head><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@700;800&display=swap" rel="stylesheet"><style>@font-face{font-family:'HC Logo';src:url(${logoFont}) format('woff2');font-weight:700}html,body{margin:0;width:${w}px;height:${h}px;overflow:hidden}</style></head><body>${html}</body></html>`);
   await page.waitForTimeout(400);
   await page.screenshot({ path: new URL(`../public/${out}`, import.meta.url).pathname, omitBackground: false });
 }
@@ -24,7 +27,7 @@ await shot(icon(Math.round(512 * 0.2), '#FFF2D6')(512), 512, 512, 'icons/icon-ma
 await shot(
   `<div style="width:1200px;height:630px;background:linear-gradient(160deg,#FFE3B3,#FFFCF5 55%,#F5E5C8);display:flex;align-items:center;justify-content:center;gap:48px;font-family:'Noto Sans KR',sans-serif">
      <div style="width:260px;height:260px">${mark.replace('<svg ', '<svg width="100%" height="100%" ')}</div>
-     <div><div style="font-size:96px;font-weight:600;color:#1C3557;letter-spacing:-1px">hellocard<span style="color:#B98B3E">365</span></div>
+     <div><div style="font-family:'HC Logo';font-size:92px;font-weight:700;color:#1B3354;letter-spacing:-2px">hellocard<span style="color:#B9924E">365</span></div>
      <div style="font-size:40px;color:#5B4A33;margin-top:12px">Share a little happiness, every day.</div>
      <div style="font-size:40px;color:#5B4A33;margin-top:6px">매일 전하는 작은 인사, 커지는 행복.</div></div></div>`,
   1200, 630, 'og-image.png');
