@@ -23,9 +23,10 @@ test('home shows today card, 3 services, 27 categories without errors', async ({
   await expect(page.getByText('인사카드 보내기').first()).toBeVisible();
   await expect(page.getByText('가입 없이 무료', { exact: true })).toBeVisible();
   await expect(page.getByText('가입 후 무료', { exact: true })).toHaveCount(2);
-  await expect(page.locator('#home-cats li')).toHaveCount(8);
-  await page.getByRole('button', { name: '인사 종류 27개 모두 보기' }).click();
   await expect(page.locator('#home-cats li')).toHaveCount(27);
+  // Order: categories, then "what would you like to do?", then popular cards.
+  const tops = await Promise.all(['#cat-title', '#svc-title', '#popular-title'].map((s) => page.locator(s).evaluate((e) => e.getBoundingClientRect().top)));
+  expect(tops[0]).toBeLessThan(tops[1]); expect(tops[1]).toBeLessThan(tops[2]);
   await expect.poll(() => canvasHasContent(page, 'canvas')).toBeGreaterThan(20);
   // Each card appears at most once on the home page.
   const hrefs = await page.locator('main a[href*="/card/"][data-testid=card-thumb]').evaluateAll((as) => as.map((a) => a.getAttribute('href')));
@@ -58,7 +59,7 @@ for (const [lang, today, send] of [
     await expect(page.locator('html')).toHaveAttribute('lang', lang);
     await expect(page.getByRole('heading', { name: today })).toBeVisible();
     await expect(page.getByText(send).first()).toBeVisible();
-    await expect(page.locator('#home-cats li')).toHaveCount(8);
+    await expect(page.locator('#home-cats li')).toHaveCount(27);
     await page.goto(`/${lang}/card/family-001/`);
     await expect.poll(() => canvasHasContent(page, 'canvas')).toBeGreaterThan(20);
     expect(errors).toEqual([]);
@@ -104,6 +105,7 @@ test('all cards: first chunk only, "show more" link, sort and search kept in the
   await expect(page).toHaveURL(/sort=name/);
   await page.getByTestId('list-search').fill('크리스마스');
   await expect(page).toHaveURL(/q=/);
+  await expect.poll(() => page.getByTestId('card-thumb').count()).toBeLessThan(first);
   const n = await page.getByTestId('card-thumb').count();
   expect(n).toBeGreaterThan(0);
   await page.reload();

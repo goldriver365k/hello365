@@ -22,7 +22,7 @@ import { AdSlot } from '../components/AdSlot';
 import type { GreetingCard } from '../lib/types';
 
 export function HomePage() {
-  const { t, lang, path, f } = useI18n();
+  const { t, lang, path } = useI18n();
   const { userId } = useAuth();
   const fav = useFavorites(userId);
   const toast = useToast();
@@ -56,8 +56,6 @@ export function HomePage() {
     cards: take(occ.flatMap((c) => CARDS.filter((card) => card.category === c.id)), 16), seeAll: path(`${occ[0].id}/`),
   } : { id: 'season', title: t.popular.season, emoji: 'leaf', cards: take(seasonalCards(CARDS, new Date(), 24), 12) };
   const popular = take([...byIds(popularIds), ...CARDS.filter((c) => c.featured), ...weekdayCards(CARDS), ...CARDS], 8);
-  const [allCats, setAllCats] = useState(false);
-  const cats = allCats ? CATEGORIES : CATEGORIES.slice(0, 8);
 
   async function onSave() {
     const r = await shareCard('save', today, lang, {}, t.share.message);
@@ -110,7 +108,7 @@ export function HomePage() {
       <section aria-labelledby="cat-title" className={panel}>
         <h2 id="cat-title" className={`mb-5 ${h2}`}>{t.categories.title}</h2>
         <ul className="grid grid-cols-4 gap-2 sm:gap-3 lg:grid-cols-8" role="list" id="home-cats">
-          {cats.map((c) => (
+          {CATEGORIES.map((c) => (
             <li key={c.id}>
               <Link to={path(`${c.id}/`)} className="group flex min-h-[104px] flex-col items-center justify-center gap-1.5 rounded-[20px] border border-sun-light/70 bg-white p-1.5 text-center shadow-sm transition-colors hover:border-sun hover:bg-sun-light/40">
                 <Emoji name={c.emoji} size={44} className="transition-transform duration-200 motion-safe:group-hover:scale-110" />
@@ -119,24 +117,9 @@ export function HomePage() {
             </li>
           ))}
         </ul>
-        <button type="button" onClick={() => setAllCats((v) => !v)} aria-expanded={allCats} aria-controls="home-cats"
-          className="mx-auto mt-5 flex min-h-[56px] items-center gap-2 rounded-full border-2 border-sun-light bg-white px-6 text-[18px] font-bold hover:border-sun">
-          {allCats ? t.home.lessCats : f(t.home.allCats, { n: CATEGORIES.length })}
-          <ChevronRight size={22} aria-hidden="true" className={`transition-transform ${allCats ? '-rotate-90' : 'rotate-90'}`} />
-        </button>
       </section>
 
-      <section aria-labelledby="popular-title">
-        <div className="mb-5 flex items-center justify-between gap-2">
-          <h2 id="popular-title" className={`flex items-center gap-2 ${h2}`}><Emoji name="star" size={36} />{t.popular.popular}</h2>
-          <Link to={path('cards/?sort=popular')} className="flex min-h-touch shrink-0 items-center rounded-full px-3 text-[18px] font-semibold text-sun-deep hover:bg-sun-light">{t.popular.seeAll}</Link>
-        </div>
-        <CardGrid cards={popular} />
-      </section>
-
-      <AdSlot slot="home_mid" />
-
-      <section aria-labelledby="svc-title" className={panel}>
+      <section aria-labelledby="svc-title">
         <h2 id="svc-title" className={`mb-5 ${h2}`}>{t.services.title}</h2>
         <div className="grid gap-4 md:grid-cols-3">
           {services.map(({ to, s, emoji, fg, Icon }) => (
@@ -151,6 +134,17 @@ export function HomePage() {
           ))}
         </div>
       </section>
+
+      <section aria-labelledby="popular-title">
+        <div className="mb-5 flex items-center justify-between gap-2">
+          <h2 id="popular-title" className={`flex items-center gap-2 ${h2}`}><Emoji name="star" size={36} />{t.popular.popular}</h2>
+          <Link to={path('cards/?sort=popular')} className="flex min-h-touch shrink-0 items-center rounded-full px-3 text-[18px] font-semibold text-sun-deep hover:bg-sun-light">{t.popular.seeAll}</Link>
+        </div>
+        <CardGrid cards={popular} />
+      </section>
+
+      <AdSlot slot="home_mid" />
+
     </div>
   );
 }
