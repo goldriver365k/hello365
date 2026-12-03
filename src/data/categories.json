@@ -1378,5 +1378,125 @@
     "description": "การ์ดฟรีสำหรับขอบคุณคุณครู"
    }
   }
+ },
+ {
+  "id": "christmas",
+  "icon": "🎄",
+  "emoji": "christmas-tree",
+  "order": 24,
+  "name": {
+   "ko": "크리스마스",
+   "en": "Christmas",
+   "ja": "クリスマス",
+   "zh": "圣诞节",
+   "es": "Navidad",
+   "vi": "Giáng sinh",
+   "pt": "Natal",
+   "id": "Natal",
+   "fr": "Noël",
+   "th": "คริสต์มาส"
+  },
+  "seo": {
+   "ko": {
+    "title": "크리스마스 카드 · 메리 크리스마스 인사",
+    "description": "고급스러운 무료 크리스마스 카드와 성탄 인사말. 가족·친구에게 바로 보내세요."
+   },
+   "en": {
+    "title": "Christmas Cards — Free Merry Christmas Greetings",
+    "description": "Elegant free Christmas cards and holiday wishes to share with family and friends."
+   },
+   "ja": {
+    "title": "クリスマスカード・メリークリスマス（無料）",
+    "description": "上品な無料クリスマスカードとメッセージ。"
+   },
+   "zh": {
+    "title": "圣诞贺卡 · 圣诞快乐祝福",
+    "description": "精美的免费圣诞贺卡和祝福语。"
+   },
+   "es": {
+    "title": "Tarjetas de Navidad — Feliz Navidad gratis",
+    "description": "Elegantes tarjetas de Navidad gratis para familia y amigos."
+   },
+   "vi": {
+    "title": "Thiệp Giáng sinh miễn phí",
+    "description": "Thiệp Giáng sinh sang trọng, miễn phí gửi người thân."
+   },
+   "pt": {
+    "title": "Cartões de Natal — Feliz Natal grátis",
+    "description": "Cartões de Natal elegantes e grátis para família e amigos."
+   },
+   "id": {
+    "title": "Kartu Natal — ucapan Selamat Natal gratis",
+    "description": "Kartu Natal elegan dan gratis untuk keluarga dan teman."
+   },
+   "fr": {
+    "title": "Cartes de Noël — Joyeux Noël gratuites",
+    "description": "Élégantes cartes de Noël gratuites pour vos proches."
+   },
+   "th": {
+    "title": "การ์ดคริสต์มาส · สุขสันต์วันคริสต์มาส",
+    "description": "การ์ดคริสต์มาสสวยหรูฟรีสำหรับครอบครัวและเพื่อน"
+   }
+  }
+ },
+ {
+  "id": "new-year",
+  "icon": "🐑",
+  "emoji": "ewe",
+  "order": 25,
+  "name": {
+   "ko": "새해",
+   "en": "New Year",
+   "ja": "新年",
+   "zh": "新年",
+   "es": "Año Nuevo",
+   "vi": "Năm mới",
+   "pt": "Ano Novo",
+   "id": "Tahun Baru",
+   "fr": "Nouvel An",
+   "th": "ปีใหม่"
+  },
+  "seo": {
+   "ko": {
+    "title": "2027 새해 카드 · 정미년 붉은 양의 해",
+    "description": "2027년 정미년 붉은 양의 해 새해 인사카드와 덕담. 무료로 바로 보내세요."
+   },
+   "en": {
+    "title": "New Year 2027 Cards — Year of the Fire Goat",
+    "description": "Free New Year 2027 cards for the Year of the Fire Goat."
+   },
+   "ja": {
+    "title": "2027年 年賀カード・未年（ひつじ年）",
+    "description": "2027年 未年の無料年賀カード。"
+   },
+   "zh": {
+    "title": "2027新年贺卡 · 丁未羊年",
+    "description": "2027丁未羊年免费新年贺卡与祝福。"
+   },
+   "es": {
+    "title": "Tarjetas de Año Nuevo 2027 — Año de la Cabra de Fuego",
+    "description": "Tarjetas gratis de Año Nuevo 2027, Año de la Cabra de Fuego."
+   },
+   "vi": {
+    "title": "Thiệp chúc mừng năm mới 2027 · Năm Đinh Mùi",
+    "description": "Thiệp năm mới 2027 Đinh Mùi miễn phí."
+   },
+   "pt": {
+    "title": "Cartões de Ano Novo 2027 — Ano da Cabra de Fogo",
+    "description": "Cartões grátis de Ano Novo 2027, Ano da Cabra de Fogo."
+   },
+   "id": {
+    "title": "Kartu Tahun Baru 2027 — Tahun Kambing Api",
+    "description": "Kartu Tahun Baru 2027 gratis, Tahun Kambing Api."
+   },
+   "fr": {
+    "title": "Cartes de vœux 2027 — Année de la Chèvre de Feu",
+    "description": "Cartes de vœux gratuites 2027, année de la Chèvre de Feu."
+   },
+   "th": {
+    "title": "การ์ดปีใหม่ 2027 · ปีมะแม",
+    "description": "การ์ดอวยพรปีใหม่ 2027 ปีมะแมฟรี"
+   }
+  }
  }
 ]

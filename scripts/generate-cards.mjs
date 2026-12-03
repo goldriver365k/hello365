@@ -446,6 +446,40 @@ const ADDED2 = {
   ],
 };
 
+// ── 2026-12-03 크리스마스 · 2027 정미년(붉은 양의 해) 새해 카드 ──
+const ADDED3 = {
+  christmas: [
+    ['메리 크리스마스', '따뜻하고 행복한 성탄절 보내세요.', 'Merry Christmas', 'Wishing you a warm and joyful Christmas.'],
+    ['성탄을 축하합니다', '사랑과 평화가 가득한 크리스마스 되세요.', 'Season\'s Greetings', 'May your Christmas be full of love and peace.'],
+    ['행복한 크리스마스', '소중한 사람들과 즐거운 시간 보내세요.', 'Happy Christmas', 'Enjoy wonderful moments with your loved ones.'],
+    ['따뜻한 성탄절', '당신의 마음에 따뜻한 불빛이 가득하길.', 'A Warm Christmas', 'May your heart glow with warm light.'],
+    ['메리 크리스마스', '올 한 해 정말 고마웠어요.', 'Merry Christmas', 'Thank you for everything this year.'],
+    ['축복의 크리스마스', '당신의 가정에 축복이 함께하길.', 'A Blessed Christmas', 'Blessings to you and your home.'],
+    ['화이트 크리스마스', '하얀 눈처럼 깨끗한 행복이 내리길.', 'White Christmas', 'May pure happiness fall like snow.'],
+    ['크리스마스 선물', '당신은 내게 가장 큰 선물이에요.', 'A Christmas Gift', 'You are the best gift to me.'],
+    ['별빛 크리스마스', '반짝이는 별처럼 빛나는 성탄 되세요.', 'A Starlit Christmas', 'May your Christmas sparkle like the stars.'],
+    ['사랑 가득 크리스마스', '사랑하는 마음을 담아 보냅니다.', 'Christmas with Love', 'Sending this with all my love.'],
+    ['즐거운 성탄 연휴', '편안하고 즐거운 연휴 보내세요.', 'Happy Holidays', 'Have a relaxing and joyful holiday.'],
+    ['메리 크리스마스 & 해피 뉴 이어', '행복한 성탄과 희망찬 새해 되세요.', 'Merry Christmas & Happy New Year', 'A happy Christmas and a hopeful new year.'],
+  ],
+  'new-year': [
+    ['새해 복 많이 받으세요', '2027년 정미년, 붉은 양의 해에 행복 가득하세요.', 'Happy New Year 2027', 'Wishing you happiness in the Year of the Fire Goat.'],
+    ['붉은 양의 해', '정미년 새해, 하시는 일마다 술술 풀리길.', 'Year of the Fire Goat', 'May everything go smoothly for you this year.'],
+    ['근하신년', '새해에도 건강과 행운이 함께하시길 바랍니다.', 'With New Year Wishes', 'Wishing you health and good fortune in the new year.'],
+    ['희망찬 새해', '붉은 해처럼 힘차게 떠오르는 한 해 되세요.', 'A Hopeful New Year', 'May your year rise as bright as the morning sun.'],
+    ['2027 새해 인사', '온화한 양처럼 평화로운 한 해 되세요.', 'New Year Greetings 2027', 'May your year be as peaceful as a gentle lamb.'],
+    ['복 많이 받으세요', '정미년에도 가족 모두 건강하세요.', 'Many Blessings', 'Good health to your whole family in the new year.'],
+    ['새해 소원', '바라는 모든 꿈이 이루어지는 한 해 되세요.', 'New Year Wishes', 'May all your dreams come true this year.'],
+    ['붉은 양이 행운을', '붉은 양이 당신께 행운을 가져다주길.', 'The Red Goat Brings Luck', 'May the red goat bring you good luck.'],
+    ['새해에도 함께해요', '지난해 고마웠어요. 올해도 잘 부탁해요.', 'Together in the New Year', 'Thank you for last year — here is to this one.'],
+    ['부모님, 새해 복 많이 받으세요', '정미년에도 늘 건강하시고 행복하세요.', 'Happy New Year, Mom and Dad', 'Stay healthy and happy in the new year.'],
+    ['해피 뉴 이어', '웃음과 기쁨이 가득한 2027년 되세요.', 'Happy New Year', 'Wishing you a 2027 full of laughter and joy.'],
+    ['새해 첫날', '새해 첫 햇살처럼 반짝이는 하루 되세요.', 'New Year\'s Day', 'May your first day shine like the year\'s first sunrise.'],
+    ['만사형통', '정미년 한 해, 모든 일이 뜻대로 되시길.', 'May All Go Well', 'May everything go your way this year.'],
+    ['따뜻한 새해', '양털처럼 포근하고 따뜻한 한 해 되세요.', 'A Warm New Year', 'May your year be as cozy as soft wool.'],
+  ],
+};
+
 const THEMES = {
   'good-morning': ['sunrise', 'coffee', 'flowers', 'nature', 'watercolor', 'sea'],
   health: ['nature', 'leaves', 'watercolor', 'sunrise', 'simple'],
@@ -470,6 +504,8 @@ const THEMES = {
   chuseok: ['golden', 'night', 'leaves', 'golden'],
   'parents-day': ['flowers', 'hearts', 'flowers', 'watercolor'],
   'teachers-day': ['flowers', 'watercolor', 'nature', 'simple'],
+  christmas: ['snow', 'golden', 'snow', 'golden'],
+  'new-year': ['golden', 'sunrise', 'golden', 'flowers'],
 };
 const PALETTES = {
   sunrise: [['#FFB36B', '#FFDCA8', '#FF7E5F'], ['#F9D976', '#F39F86', '#E9A23B'], ['#FFC3A0', '#FFAFBD', '#FF8C6B']],
@@ -505,7 +541,7 @@ for (const l of I18N_LANGS) {
 const cards = [];
 const perCat = {};
 let n = 0;
-const groups = [['M', M], ['EXTRA', EXTRA], ['ADDED', ADDED], ['ADDED2', ADDED2]];
+const groups = [['M', M], ['EXTRA', EXTRA], ['ADDED', ADDED], ['ADDED2', ADDED2], ['ADDED3', ADDED3]];
 for (const [group, data] of groups) for (const [category, list] of Object.entries(data)) {
   list.forEach((m) => {
     n++;
@@ -546,7 +582,7 @@ for (const [group, data] of groups) for (const [category, list] of Object.entrie
     if (category === 'weekday') card.weekday = (i + 1) % 7; // 1=Mon ... 0=Sun (JS getDay)
     if (category === 'season') card.occasion = ['new-year', 'christmas', 'holiday'][i];
     if (category === 'seasons') card.season = ['spring', 'summer', 'autumn', 'winter'][i % 4];
-    if (['lunar-new-year', 'chuseok', 'parents-day', 'teachers-day'].includes(category)) card.occasion = category;
+    if (['lunar-new-year', 'chuseok', 'parents-day', 'teachers-day', 'christmas', 'new-year'].includes(category)) card.occasion = category;
     if (group !== 'M') card.createdAt = '2026-12-02';
     cards.push(card);
   });

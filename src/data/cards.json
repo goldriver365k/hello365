@@ -22919,5 +22919,1877 @@
    "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   },
   "season": "winter"
+ },
+ {
+  "id": "christmas-001",
+  "category": "christmas",
+  "art": {
+   "theme": "snow",
+   "palette": [
+    "#EAF4FF",
+    "#B8D8F8",
+    "#2C5F8A"
+   ],
+   "seed": 2557837
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "메리 크리스마스",
+    "body": "따뜻하고 행복한 성탄절 보내세요."
+   },
+   "en": {
+    "title": "Merry Christmas",
+    "body": "Wishing you a warm and joyful Christmas."
+   },
+   "ja": {
+    "title": "メリークリスマス",
+    "body": "温かく幸せなクリスマスを。"
+   },
+   "zh": {
+    "title": "圣诞快乐",
+    "body": "祝你度过一个温暖幸福的圣诞节。"
+   },
+   "es": {
+    "title": "Feliz Navidad",
+    "body": "Te deseo una Navidad cálida y feliz."
+   },
+   "vi": {
+    "title": "Giáng sinh an lành",
+    "body": "Chúc bạn một mùa Giáng sinh ấm áp và hạnh phúc."
+   },
+   "pt": {
+    "title": "Feliz Natal",
+    "body": "Desejo um Natal acolhedor e feliz."
+   },
+   "id": {
+    "title": "Selamat Natal",
+    "body": "Semoga Natalmu hangat dan bahagia."
+   },
+   "fr": {
+    "title": "Joyeux Noël",
+    "body": "Je vous souhaite un Noël chaleureux et heureux."
+   },
+   "th": {
+    "title": "สุขสันต์วันคริสต์มาส",
+    "body": "ขอให้คริสต์มาสนี้อบอุ่นและมีความสุข"
+   }
+  },
+  "layout": {
+   "font": "nanum-pen",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "top",
+   "panel": true
+  },
+  "featured": true,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  },
+  "occasion": "christmas"
+ },
+ {
+  "id": "christmas-002",
+  "category": "christmas",
+  "art": {
+   "theme": "golden",
+   "palette": [
+    "#2B2116",
+    "#E9A23B",
+    "#FFD27A"
+   ],
+   "seed": 2565756
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "성탄을 축하합니다",
+    "body": "사랑과 평화가 가득한 크리스마스 되세요."
+   },
+   "en": {
+    "title": "Season's Greetings",
+    "body": "May your Christmas be full of love and peace."
+   },
+   "ja": {
+    "title": "クリスマスおめでとう",
+    "body": "愛と平和に満ちたクリスマスになりますように。"
+   },
+   "zh": {
+    "title": "恭贺圣诞",
+    "body": "愿你的圣诞节充满爱与平安。"
+   },
+   "es": {
+    "title": "Felices fiestas navideñas",
+    "body": "Que tu Navidad esté llena de amor y paz."
+   },
+   "vi": {
+    "title": "Mừng Chúa Giáng sinh",
+    "body": "Chúc Giáng sinh tràn đầy yêu thương và bình an."
+   },
+   "pt": {
+    "title": "Boas festas de Natal",
+    "body": "Que seu Natal seja cheio de amor e paz."
+   },
+   "id": {
+    "title": "Selamat Hari Natal",
+    "body": "Semoga Natalmu penuh cinta dan damai."
+   },
+   "fr": {
+    "title": "Bonnes fêtes de Noël",
+    "body": "Que votre Noël soit rempli d’amour et de paix."
+   },
+   "th": {
+    "title": "เมอร์รี่คริสต์มาส",
+    "body": "ขอให้คริสต์มาสเต็มไปด้วยความรักและความสงบสุข"
+   }
+  },
+  "layout": {
+   "font": "noto-sans",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#FFFFFF",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": true,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  },
+  "occasion": "christmas"
+ },
+ {
+  "id": "christmas-003",
+  "category": "christmas",
+  "art": {
+   "theme": "snow",
+   "palette": [
+    "#EAF4FF",
+    "#B8D8F8",
+    "#2C5F8A"
+   ],
+   "seed": 2573675
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "행복한 크리스마스",
+    "body": "소중한 사람들과 즐거운 시간 보내세요."
+   },
+   "en": {
+    "title": "Happy Christmas",
+    "body": "Enjoy wonderful moments with your loved ones."
+   },
+   "ja": {
+    "title": "ハッピークリスマス",
+    "body": "大切な人と楽しい時間を過ごしてね。"
+   },
+   "zh": {
+    "title": "快乐圣诞",
+    "body": "和心爱的人共度美好时光。"
+   },
+   "es": {
+    "title": "Feliz Navidad",
+    "body": "Disfruta momentos maravillosos con tus seres queridos."
+   },
+   "vi": {
+    "title": "Giáng sinh vui vẻ",
+    "body": "Tận hưởng những phút giây tuyệt vời bên người thân yêu."
+   },
+   "pt": {
+    "title": "Feliz Natal",
+    "body": "Aproveite momentos lindos com quem você ama."
+   },
+   "id": {
+    "title": "Natal yang bahagia",
+    "body": "Nikmati momen indah bersama orang tersayang."
+   },
+   "fr": {
+    "title": "Joyeux Noël",
+    "body": "Profitez de beaux moments avec vos proches."
+   },
+   "th": {
+    "title": "คริสต์มาสแสนสุข",
+    "body": "ใช้เวลาดีๆ กับคนที่รักนะ"
+   }
+  },
+  "layout": {
+   "font": "gowun",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  },
+  "occasion": "christmas"
+ },
+ {
+  "id": "christmas-004",
+  "category": "christmas",
+  "art": {
+   "theme": "golden",
+   "palette": [
+    "#2B2116",
+    "#E9A23B",
+    "#FFD27A"
+   ],
+   "seed": 2581594
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "따뜻한 성탄절",
+    "body": "당신의 마음에 따뜻한 불빛이 가득하길."
+   },
+   "en": {
+    "title": "A Warm Christmas",
+    "body": "May your heart glow with warm light."
+   },
+   "ja": {
+    "title": "温かいクリスマス",
+    "body": "あなたの心が温かな灯りで満たされますように。"
+   },
+   "zh": {
+    "title": "温暖的圣诞",
+    "body": "愿温暖的灯光照亮你的心。"
+   },
+   "es": {
+    "title": "Una Navidad cálida",
+    "body": "Que tu corazón brille con una luz cálida."
+   },
+   "vi": {
+    "title": "Giáng sinh ấm áp",
+    "body": "Mong trái tim bạn ngập tràn ánh sáng ấm áp."
+   },
+   "pt": {
+    "title": "Um Natal acolhedor",
+    "body": "Que seu coração brilhe com uma luz quentinha."
+   },
+   "id": {
+    "title": "Natal yang hangat",
+    "body": "Semoga hatimu bersinar dengan cahaya hangat."
+   },
+   "fr": {
+    "title": "Un Noël chaleureux",
+    "body": "Que votre cœur brille d’une douce lumière."
+   },
+   "th": {
+    "title": "คริสต์มาสอบอุ่น",
+    "body": "ขอให้ใจคุณสว่างด้วยแสงไฟอบอุ่น"
+   }
+  },
+  "layout": {
+   "font": "jua",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#FFFFFF",
+   "position": "top",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  },
+  "occasion": "christmas"
+ },
+ {
+  "id": "christmas-005",
+  "category": "christmas",
+  "art": {
+   "theme": "snow",
+   "palette": [
+    "#EAF4FF",
+    "#B8D8F8",
+    "#2C5F8A"
+   ],
+   "seed": 2589513
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "메리 크리스마스",
+    "body": "올 한 해 정말 고마웠어요."
+   },
+   "en": {
+    "title": "Merry Christmas",
+    "body": "Thank you for everything this year."
+   },
+   "ja": {
+    "title": "メリークリスマス",
+    "body": "今年も本当にありがとう。"
+   },
+   "zh": {
+    "title": "圣诞快乐",
+    "body": "谢谢你这一年的陪伴。"
+   },
+   "es": {
+    "title": "Feliz Navidad",
+    "body": "Gracias por todo este año."
+   },
+   "vi": {
+    "title": "Giáng sinh an lành",
+    "body": "Cảm ơn bạn vì tất cả trong năm qua."
+   },
+   "pt": {
+    "title": "Feliz Natal",
+    "body": "Obrigado por tudo neste ano."
+   },
+   "id": {
+    "title": "Selamat Natal",
+    "body": "Terima kasih untuk semuanya tahun ini."
+   },
+   "fr": {
+    "title": "Joyeux Noël",
+    "body": "Merci pour tout cette année."
+   },
+   "th": {
+    "title": "สุขสันต์วันคริสต์มาส",
+    "body": "ขอบคุณสำหรับทุกอย่างในปีนี้"
+   }
+  },
+  "layout": {
+   "font": "noto-serif",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  },
+  "occasion": "christmas"
+ },
+ {
+  "id": "christmas-006",
+  "category": "christmas",
+  "art": {
+   "theme": "golden",
+   "palette": [
+    "#2B2116",
+    "#E9A23B",
+    "#FFD27A"
+   ],
+   "seed": 2597432
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "축복의 크리스마스",
+    "body": "당신의 가정에 축복이 함께하길."
+   },
+   "en": {
+    "title": "A Blessed Christmas",
+    "body": "Blessings to you and your home."
+   },
+   "ja": {
+    "title": "祝福のクリスマス",
+    "body": "ご家族に祝福がありますように。"
+   },
+   "zh": {
+    "title": "蒙福的圣诞",
+    "body": "愿祝福与你的家人同在。"
+   },
+   "es": {
+    "title": "Una Navidad bendecida",
+    "body": "Bendiciones para ti y tu hogar."
+   },
+   "vi": {
+    "title": "Giáng sinh hồng phúc",
+    "body": "Chúc gia đình bạn tràn đầy phước lành."
+   },
+   "pt": {
+    "title": "Um Natal abençoado",
+    "body": "Bênçãos para você e sua casa."
+   },
+   "id": {
+    "title": "Natal penuh berkah",
+    "body": "Berkat untukmu dan keluargamu."
+   },
+   "fr": {
+    "title": "Un Noël béni",
+    "body": "Bénédictions à vous et à votre foyer."
+   },
+   "th": {
+    "title": "คริสต์มาสแห่งพร",
+    "body": "ขอพรให้คุณและครอบครัว"
+   }
+  },
+  "layout": {
+   "font": "nanum-pen",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#FFFFFF",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  },
+  "occasion": "christmas"
+ },
+ {
+  "id": "christmas-007",
+  "category": "christmas",
+  "art": {
+   "theme": "snow",
+   "palette": [
+    "#EAF4FF",
+    "#B8D8F8",
+    "#2C5F8A"
+   ],
+   "seed": 2605351
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "화이트 크리스마스",
+    "body": "하얀 눈처럼 깨끗한 행복이 내리길."
+   },
+   "en": {
+    "title": "White Christmas",
+    "body": "May pure happiness fall like snow."
+   },
+   "ja": {
+    "title": "ホワイトクリスマス",
+    "body": "白い雪のように清らかな幸せが降りますように。"
+   },
+   "zh": {
+    "title": "白色圣诞",
+    "body": "愿洁白的幸福像雪花一样飘落。"
+   },
+   "es": {
+    "title": "Blanca Navidad",
+    "body": "Que la felicidad caiga pura como la nieve."
+   },
+   "vi": {
+    "title": "Giáng sinh trắng",
+    "body": "Mong hạnh phúc trong trẻo rơi như tuyết."
+   },
+   "pt": {
+    "title": "Natal branco",
+    "body": "Que a felicidade caia pura como a neve."
+   },
+   "id": {
+    "title": "Natal putih",
+    "body": "Semoga kebahagiaan turun seputih salju."
+   },
+   "fr": {
+    "title": "Noël blanc",
+    "body": "Que le bonheur tombe pur comme la neige."
+   },
+   "th": {
+    "title": "ไวท์คริสต์มาส",
+    "body": "ขอให้ความสุขบริสุทธิ์โปรยลงมาเหมือนหิมะ"
+   }
+  },
+  "layout": {
+   "font": "noto-sans",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "top",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  },
+  "occasion": "christmas"
+ },
+ {
+  "id": "christmas-008",
+  "category": "christmas",
+  "art": {
+   "theme": "golden",
+   "palette": [
+    "#2B2116",
+    "#E9A23B",
+    "#FFD27A"
+   ],
+   "seed": 2613270
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "크리스마스 선물",
+    "body": "당신은 내게 가장 큰 선물이에요."
+   },
+   "en": {
+    "title": "A Christmas Gift",
+    "body": "You are the best gift to me."
+   },
+   "ja": {
+    "title": "クリスマスの贈り物",
+    "body": "あなたは私にとって最高の贈り物です。"
+   },
+   "zh": {
+    "title": "圣诞礼物",
+    "body": "你是我最好的礼物。"
+   },
+   "es": {
+    "title": "Un regalo de Navidad",
+    "body": "Tú eres mi mejor regalo."
+   },
+   "vi": {
+    "title": "Món quà Giáng sinh",
+    "body": "Bạn là món quà quý nhất của mình."
+   },
+   "pt": {
+    "title": "Um presente de Natal",
+    "body": "Você é o meu melhor presente."
+   },
+   "id": {
+    "title": "Hadiah Natal",
+    "body": "Kamu adalah hadiah terbaikku."
+   },
+   "fr": {
+    "title": "Un cadeau de Noël",
+    "body": "Tu es mon plus beau cadeau."
+   },
+   "th": {
+    "title": "ของขวัญคริสต์มาส",
+    "body": "คุณคือของขวัญที่ดีที่สุดของฉัน"
+   }
+  },
+  "layout": {
+   "font": "gowun",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#FFFFFF",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  },
+  "occasion": "christmas"
+ },
+ {
+  "id": "christmas-009",
+  "category": "christmas",
+  "art": {
+   "theme": "snow",
+   "palette": [
+    "#EAF4FF",
+    "#B8D8F8",
+    "#2C5F8A"
+   ],
+   "seed": 2621189
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "별빛 크리스마스",
+    "body": "반짝이는 별처럼 빛나는 성탄 되세요."
+   },
+   "en": {
+    "title": "A Starlit Christmas",
+    "body": "May your Christmas sparkle like the stars."
+   },
+   "ja": {
+    "title": "星降るクリスマス",
+    "body": "きらめく星のように輝くクリスマスを。"
+   },
+   "zh": {
+    "title": "星光圣诞",
+    "body": "愿你的圣诞像星星一样闪耀。"
+   },
+   "es": {
+    "title": "Navidad estrellada",
+    "body": "Que tu Navidad brille como las estrellas."
+   },
+   "vi": {
+    "title": "Giáng sinh lấp lánh",
+    "body": "Chúc Giáng sinh rực rỡ như những vì sao."
+   },
+   "pt": {
+    "title": "Natal estrelado",
+    "body": "Que seu Natal brilhe como as estrelas."
+   },
+   "id": {
+    "title": "Natal berbintang",
+    "body": "Semoga Natalmu berkilau seperti bintang."
+   },
+   "fr": {
+    "title": "Noël étoilé",
+    "body": "Que votre Noël brille comme les étoiles."
+   },
+   "th": {
+    "title": "คริสต์มาสแสงดาว",
+    "body": "ขอให้คริสต์มาสระยิบระยับเหมือนดวงดาว"
+   }
+  },
+  "layout": {
+   "font": "jua",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  },
+  "occasion": "christmas"
+ },
+ {
+  "id": "christmas-010",
+  "category": "christmas",
+  "art": {
+   "theme": "golden",
+   "palette": [
+    "#2B2116",
+    "#E9A23B",
+    "#FFD27A"
+   ],
+   "seed": 2629108
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "사랑 가득 크리스마스",
+    "body": "사랑하는 마음을 담아 보냅니다."
+   },
+   "en": {
+    "title": "Christmas with Love",
+    "body": "Sending this with all my love."
+   },
+   "ja": {
+    "title": "愛を込めてメリークリスマス",
+    "body": "大好きな気持ちを込めて送ります。"
+   },
+   "zh": {
+    "title": "满怀爱意的圣诞",
+    "body": "带着满满的爱送给你。"
+   },
+   "es": {
+    "title": "Navidad con amor",
+    "body": "Te lo envío con todo mi cariño."
+   },
+   "vi": {
+    "title": "Giáng sinh yêu thương",
+    "body": "Gửi bạn với tất cả yêu thương."
+   },
+   "pt": {
+    "title": "Natal com amor",
+    "body": "Envio com todo o meu carinho."
+   },
+   "id": {
+    "title": "Natal penuh cinta",
+    "body": "Kukirim dengan sepenuh hati."
+   },
+   "fr": {
+    "title": "Noël avec amour",
+    "body": "Envoyé avec tout mon amour."
+   },
+   "th": {
+    "title": "คริสต์มาสด้วยรัก",
+    "body": "ส่งให้ด้วยความรักทั้งหมด"
+   }
+  },
+  "layout": {
+   "font": "noto-serif",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#FFFFFF",
+   "position": "top",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  },
+  "occasion": "christmas"
+ },
+ {
+  "id": "christmas-011",
+  "category": "christmas",
+  "art": {
+   "theme": "snow",
+   "palette": [
+    "#EAF4FF",
+    "#B8D8F8",
+    "#2C5F8A"
+   ],
+   "seed": 2637027
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "즐거운 성탄 연휴",
+    "body": "편안하고 즐거운 연휴 보내세요."
+   },
+   "en": {
+    "title": "Happy Holidays",
+    "body": "Have a relaxing and joyful holiday."
+   },
+   "ja": {
+    "title": "楽しい年末年始を",
+    "body": "ゆったりと楽しい休日をお過ごしください。"
+   },
+   "zh": {
+    "title": "假期愉快",
+    "body": "祝你假期轻松愉快。"
+   },
+   "es": {
+    "title": "Felices fiestas",
+    "body": "Que tengas unas fiestas tranquilas y alegres."
+   },
+   "vi": {
+    "title": "Chúc kỳ nghỉ vui vẻ",
+    "body": "Chúc bạn kỳ nghỉ thư thái và vui tươi."
+   },
+   "pt": {
+    "title": "Boas festas",
+    "body": "Tenha festas tranquilas e alegres."
+   },
+   "id": {
+    "title": "Selamat berlibur",
+    "body": "Semoga liburanmu santai dan menyenangkan."
+   },
+   "fr": {
+    "title": "Joyeuses fêtes",
+    "body": "Passez des fêtes reposantes et joyeuses."
+   },
+   "th": {
+    "title": "สุขสันต์วันหยุด",
+    "body": "ขอให้วันหยุดผ่อนคลายและสนุกสนาน"
+   }
+  },
+  "layout": {
+   "font": "nanum-pen",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  },
+  "occasion": "christmas"
+ },
+ {
+  "id": "christmas-012",
+  "category": "christmas",
+  "art": {
+   "theme": "golden",
+   "palette": [
+    "#2B2116",
+    "#E9A23B",
+    "#FFD27A"
+   ],
+   "seed": 2644946
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "메리 크리스마스 & 해피 뉴 이어",
+    "body": "행복한 성탄과 희망찬 새해 되세요."
+   },
+   "en": {
+    "title": "Merry Christmas & Happy New Year",
+    "body": "A happy Christmas and a hopeful new year."
+   },
+   "ja": {
+    "title": "メリークリスマス＆よいお年を",
+    "body": "幸せなクリスマスと希望あふれる新年を。"
+   },
+   "zh": {
+    "title": "圣诞快乐，新年快乐",
+    "body": "祝你圣诞幸福，新年充满希望。"
+   },
+   "es": {
+    "title": "Feliz Navidad y próspero Año Nuevo",
+    "body": "Una Navidad feliz y un año nuevo lleno de esperanza."
+   },
+   "vi": {
+    "title": "Giáng sinh an lành & Năm mới hạnh phúc",
+    "body": "Chúc Giáng sinh hạnh phúc và năm mới tràn đầy hy vọng."
+   },
+   "pt": {
+    "title": "Feliz Natal e Próspero Ano Novo",
+    "body": "Um Natal feliz e um ano novo cheio de esperança."
+   },
+   "id": {
+    "title": "Selamat Natal & Tahun Baru",
+    "body": "Natal yang bahagia dan tahun baru yang penuh harapan."
+   },
+   "fr": {
+    "title": "Joyeux Noël et bonne année",
+    "body": "Un Noël heureux et une nouvelle année pleine d’espoir."
+   },
+   "th": {
+    "title": "สุขสันต์วันคริสต์มาสและปีใหม่",
+    "body": "ขอให้มีความสุขในวันคริสต์มาสและปีใหม่ที่เต็มไปด้วยความหวัง"
+   }
+  },
+  "layout": {
+   "font": "noto-sans",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#FFFFFF",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  },
+  "occasion": "christmas"
+ },
+ {
+  "id": "new-year-001",
+  "category": "new-year",
+  "art": {
+   "theme": "golden",
+   "palette": [
+    "#FFF6DC",
+    "#F2C14E",
+    "#B8860B"
+   ],
+   "seed": 2652865
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "새해 복 많이 받으세요",
+    "body": "2027년 정미년, 붉은 양의 해에 행복 가득하세요."
+   },
+   "en": {
+    "title": "Happy New Year 2027",
+    "body": "Wishing you happiness in the Year of the Fire Goat."
+   },
+   "ja": {
+    "title": "あけましておめでとう",
+    "body": "2027年、未年（ひつじ年）が幸せでいっぱいになりますように。"
+   },
+   "zh": {
+    "title": "新年快乐",
+    "body": "2027丁未年，祝你在羊年里幸福满满。"
+   },
+   "es": {
+    "title": "Feliz Año Nuevo 2027",
+    "body": "Te deseo felicidad en el Año de la Cabra de Fuego."
+   },
+   "vi": {
+    "title": "Chúc mừng năm mới 2027",
+    "body": "Chúc năm Đinh Mùi ngập tràn hạnh phúc."
+   },
+   "pt": {
+    "title": "Feliz Ano Novo 2027",
+    "body": "Desejo felicidade no Ano da Cabra de Fogo."
+   },
+   "id": {
+    "title": "Selamat Tahun Baru 2027",
+    "body": "Semoga bahagia di Tahun Kambing Api."
+   },
+   "fr": {
+    "title": "Bonne année 2027",
+    "body": "Plein de bonheur pour l’année de la Chèvre de Feu."
+   },
+   "th": {
+    "title": "สวัสดีปีใหม่ 2027",
+    "body": "ขอให้มีความสุขในปีมะแม ปีแพะไฟ"
+   }
+  },
+  "layout": {
+   "font": "noto-sans",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "top",
+   "panel": true
+  },
+  "featured": true,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  },
+  "occasion": "new-year"
+ },
+ {
+  "id": "new-year-002",
+  "category": "new-year",
+  "art": {
+   "theme": "sunrise",
+   "palette": [
+    "#F9D976",
+    "#F39F86",
+    "#E9A23B"
+   ],
+   "seed": 2660784
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "붉은 양의 해",
+    "body": "정미년 새해, 하시는 일마다 술술 풀리길."
+   },
+   "en": {
+    "title": "Year of the Fire Goat",
+    "body": "May everything go smoothly for you this year."
+   },
+   "ja": {
+    "title": "赤いひつじの年",
+    "body": "新しい年、すべてが順調に進みますように。"
+   },
+   "zh": {
+    "title": "红羊之年",
+    "body": "丁未新年，愿你万事顺遂。"
+   },
+   "es": {
+    "title": "Año de la Cabra de Fuego",
+    "body": "Que todo te salga bien este año."
+   },
+   "vi": {
+    "title": "Năm Mùi đỏ",
+    "body": "Chúc năm mới mọi việc hanh thông."
+   },
+   "pt": {
+    "title": "Ano da Cabra de Fogo",
+    "body": "Que tudo dê certo para você neste ano."
+   },
+   "id": {
+    "title": "Tahun Kambing Api",
+    "body": "Semoga semua urusanmu lancar tahun ini."
+   },
+   "fr": {
+    "title": "Année de la Chèvre de Feu",
+    "body": "Que tout se passe bien pour vous cette année."
+   },
+   "th": {
+    "title": "ปีแพะแดง",
+    "body": "ขอให้ทุกเรื่องราบรื่นในปีใหม่นี้"
+   }
+  },
+  "layout": {
+   "font": "gowun",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": true,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  },
+  "occasion": "new-year"
+ },
+ {
+  "id": "new-year-003",
+  "category": "new-year",
+  "art": {
+   "theme": "golden",
+   "palette": [
+    "#FFF6DC",
+    "#F2C14E",
+    "#B8860B"
+   ],
+   "seed": 2668703
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "근하신년",
+    "body": "새해에도 건강과 행운이 함께하시길 바랍니다."
+   },
+   "en": {
+    "title": "With New Year Wishes",
+    "body": "Wishing you health and good fortune in the new year."
+   },
+   "ja": {
+    "title": "謹賀新年",
+    "body": "新年も健康と幸運に恵まれますように。"
+   },
+   "zh": {
+    "title": "恭贺新禧",
+    "body": "祝你新年健康、好运常伴。"
+   },
+   "es": {
+    "title": "Mis mejores deseos para el nuevo año",
+    "body": "Salud y buena fortuna en el año nuevo."
+   },
+   "vi": {
+    "title": "Cung chúc tân xuân",
+    "body": "Chúc năm mới sức khỏe và may mắn."
+   },
+   "pt": {
+    "title": "Votos de Ano Novo",
+    "body": "Saúde e boa sorte no ano novo."
+   },
+   "id": {
+    "title": "Selamat Tahun Baru",
+    "body": "Semoga sehat dan beruntung di tahun yang baru."
+   },
+   "fr": {
+    "title": "Meilleurs vœux",
+    "body": "Santé et bonne fortune pour la nouvelle année."
+   },
+   "th": {
+    "title": "สวัสดีปีใหม่",
+    "body": "ขอให้สุขภาพดีและโชคดีในปีใหม่"
+   }
+  },
+  "layout": {
+   "font": "jua",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  },
+  "occasion": "new-year"
+ },
+ {
+  "id": "new-year-004",
+  "category": "new-year",
+  "art": {
+   "theme": "flowers",
+   "palette": [
+    "#FFE4EC",
+    "#F7A8C0",
+    "#E85D8A"
+   ],
+   "seed": 2676622
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "희망찬 새해",
+    "body": "붉은 해처럼 힘차게 떠오르는 한 해 되세요."
+   },
+   "en": {
+    "title": "A Hopeful New Year",
+    "body": "May your year rise as bright as the morning sun."
+   },
+   "ja": {
+    "title": "希望あふれる新年",
+    "body": "朝日のように力強く輝く一年に。"
+   },
+   "zh": {
+    "title": "充满希望的新年",
+    "body": "愿你的一年像朝阳一样蒸蒸日上。"
+   },
+   "es": {
+    "title": "Un año lleno de esperanza",
+    "body": "Que tu año brille como el sol de la mañana."
+   },
+   "vi": {
+    "title": "Năm mới tràn đầy hy vọng",
+    "body": "Chúc một năm rực rỡ như mặt trời buổi sớm."
+   },
+   "pt": {
+    "title": "Um ano de esperança",
+    "body": "Que seu ano brilhe como o sol da manhã."
+   },
+   "id": {
+    "title": "Tahun baru penuh harapan",
+    "body": "Semoga tahunmu bersinar seperti mentari pagi."
+   },
+   "fr": {
+    "title": "Une année pleine d’espoir",
+    "body": "Que votre année brille comme le soleil du matin."
+   },
+   "th": {
+    "title": "ปีใหม่แห่งความหวัง",
+    "body": "ขอให้ปีนี้สดใสเหมือนแสงตะวันยามเช้า"
+   }
+  },
+  "layout": {
+   "font": "noto-serif",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "top",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  },
+  "occasion": "new-year"
+ },
+ {
+  "id": "new-year-005",
+  "category": "new-year",
+  "art": {
+   "theme": "golden",
+   "palette": [
+    "#FFF6DC",
+    "#F2C14E",
+    "#B8860B"
+   ],
+   "seed": 2684541
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "2027 새해 인사",
+    "body": "온화한 양처럼 평화로운 한 해 되세요."
+   },
+   "en": {
+    "title": "New Year Greetings 2027",
+    "body": "May your year be as peaceful as a gentle lamb."
+   },
+   "ja": {
+    "title": "2027年 新年のごあいさつ",
+    "body": "おだやかなひつじのように平和な一年を。"
+   },
+   "zh": {
+    "title": "2027新年问候",
+    "body": "愿你的一年像温顺的小羊一样平和。"
+   },
+   "es": {
+    "title": "Saludos de Año Nuevo 2027",
+    "body": "Que tu año sea tan tranquilo como un corderito."
+   },
+   "vi": {
+    "title": "Lời chào năm mới 2027",
+    "body": "Chúc một năm bình yên như chú dê hiền lành."
+   },
+   "pt": {
+    "title": "Saudações de Ano Novo 2027",
+    "body": "Que seu ano seja tranquilo como um cordeirinho."
+   },
+   "id": {
+    "title": "Salam Tahun Baru 2027",
+    "body": "Semoga tahunmu damai seperti anak domba."
+   },
+   "fr": {
+    "title": "Vœux 2027",
+    "body": "Que votre année soit paisible comme un agneau."
+   },
+   "th": {
+    "title": "คำอวยพรปีใหม่ 2027",
+    "body": "ขอให้ปีนี้สงบสุขเหมือนลูกแกะที่อ่อนโยน"
+   }
+  },
+  "layout": {
+   "font": "nanum-pen",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  },
+  "occasion": "new-year"
+ },
+ {
+  "id": "new-year-006",
+  "category": "new-year",
+  "art": {
+   "theme": "sunrise",
+   "palette": [
+    "#FFC3A0",
+    "#FFAFBD",
+    "#FF8C6B"
+   ],
+   "seed": 2692460
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "복 많이 받으세요",
+    "body": "정미년에도 가족 모두 건강하세요."
+   },
+   "en": {
+    "title": "Many Blessings",
+    "body": "Good health to your whole family in the new year."
+   },
+   "ja": {
+    "title": "良いお年を",
+    "body": "今年もご家族みなさまお元気で。"
+   },
+   "zh": {
+    "title": "福气满满",
+    "body": "祝全家新年身体健康。"
+   },
+   "es": {
+    "title": "Muchas bendiciones",
+    "body": "Salud para toda tu familia en el año nuevo."
+   },
+   "vi": {
+    "title": "Vạn sự như ý",
+    "body": "Chúc cả nhà năm mới mạnh khỏe."
+   },
+   "pt": {
+    "title": "Muitas bênçãos",
+    "body": "Saúde para toda a família no ano novo."
+   },
+   "id": {
+    "title": "Penuh berkah",
+    "body": "Semoga seluruh keluarga sehat di tahun baru."
+   },
+   "fr": {
+    "title": "Tous mes vœux",
+    "body": "Bonne santé à toute la famille pour la nouvelle année."
+   },
+   "th": {
+    "title": "ขอให้มีโชค",
+    "body": "ขอให้ทุกคนในครอบครัวแข็งแรงในปีใหม่"
+   }
+  },
+  "layout": {
+   "font": "noto-sans",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  },
+  "occasion": "new-year"
+ },
+ {
+  "id": "new-year-007",
+  "category": "new-year",
+  "art": {
+   "theme": "golden",
+   "palette": [
+    "#FFF6DC",
+    "#F2C14E",
+    "#B8860B"
+   ],
+   "seed": 2700379
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "새해 소원",
+    "body": "바라는 모든 꿈이 이루어지는 한 해 되세요."
+   },
+   "en": {
+    "title": "New Year Wishes",
+    "body": "May all your dreams come true this year."
+   },
+   "ja": {
+    "title": "新年の願い",
+    "body": "夢がすべて叶う一年になりますように。"
+   },
+   "zh": {
+    "title": "新年心愿",
+    "body": "愿你所有的梦想都能实现。"
+   },
+   "es": {
+    "title": "Deseos de Año Nuevo",
+    "body": "Que todos tus sueños se cumplan este año."
+   },
+   "vi": {
+    "title": "Ước nguyện năm mới",
+    "body": "Chúc mọi ước mơ của bạn thành hiện thực."
+   },
+   "pt": {
+    "title": "Desejos de Ano Novo",
+    "body": "Que todos os seus sonhos se realizem este ano."
+   },
+   "id": {
+    "title": "Harapan tahun baru",
+    "body": "Semoga semua impianmu terwujud tahun ini."
+   },
+   "fr": {
+    "title": "Vœux de nouvel an",
+    "body": "Que tous vos rêves se réalisent cette année."
+   },
+   "th": {
+    "title": "คำอธิษฐานปีใหม่",
+    "body": "ขอให้ทุกความฝันเป็นจริงในปีนี้"
+   }
+  },
+  "layout": {
+   "font": "gowun",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "top",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  },
+  "occasion": "new-year"
+ },
+ {
+  "id": "new-year-008",
+  "category": "new-year",
+  "art": {
+   "theme": "flowers",
+   "palette": [
+    "#FFF1D6",
+    "#FFC857",
+    "#F28C8C"
+   ],
+   "seed": 2708298
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "붉은 양이 행운을",
+    "body": "붉은 양이 당신께 행운을 가져다주길."
+   },
+   "en": {
+    "title": "The Red Goat Brings Luck",
+    "body": "May the red goat bring you good luck."
+   },
+   "ja": {
+    "title": "赤いひつじが幸運を",
+    "body": "赤いひつじがあなたに幸運を運びますように。"
+   },
+   "zh": {
+    "title": "红羊送福",
+    "body": "愿红羊为你带来好运。"
+   },
+   "es": {
+    "title": "La cabra roja trae suerte",
+    "body": "Que la cabra roja te traiga buena suerte."
+   },
+   "vi": {
+    "title": "Dê đỏ mang may mắn",
+    "body": "Mong chú dê đỏ mang may mắn đến cho bạn."
+   },
+   "pt": {
+    "title": "A cabra vermelha traz sorte",
+    "body": "Que a cabra vermelha traga boa sorte para você."
+   },
+   "id": {
+    "title": "Kambing merah membawa keberuntungan",
+    "body": "Semoga kambing merah membawa keberuntungan untukmu."
+   },
+   "fr": {
+    "title": "La chèvre rouge porte bonheur",
+    "body": "Que la chèvre rouge vous apporte de la chance."
+   },
+   "th": {
+    "title": "แพะแดงนำโชค",
+    "body": "ขอให้แพะแดงนำโชคมาให้คุณ"
+   }
+  },
+  "layout": {
+   "font": "jua",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  },
+  "occasion": "new-year"
+ },
+ {
+  "id": "new-year-009",
+  "category": "new-year",
+  "art": {
+   "theme": "golden",
+   "palette": [
+    "#FFF6DC",
+    "#F2C14E",
+    "#B8860B"
+   ],
+   "seed": 2716217
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "새해에도 함께해요",
+    "body": "지난해 고마웠어요. 올해도 잘 부탁해요."
+   },
+   "en": {
+    "title": "Together in the New Year",
+    "body": "Thank you for last year — here is to this one."
+   },
+   "ja": {
+    "title": "今年もよろしく",
+    "body": "昨年はありがとう。今年もよろしくお願いします。"
+   },
+   "zh": {
+    "title": "新的一年也在一起",
+    "body": "谢谢你去年的陪伴，今年也请多关照。"
+   },
+   "es": {
+    "title": "Juntos en el nuevo año",
+    "body": "Gracias por el año pasado; brindemos por este."
+   },
+   "vi": {
+    "title": "Năm mới lại bên nhau",
+    "body": "Cảm ơn năm qua, năm nay cũng mong được đồng hành."
+   },
+   "pt": {
+    "title": "Juntos no ano novo",
+    "body": "Obrigado pelo ano passado; a mais um ano juntos."
+   },
+   "id": {
+    "title": "Bersama di tahun baru",
+    "body": "Terima kasih untuk tahun lalu, mari bersama lagi tahun ini."
+   },
+   "fr": {
+    "title": "Ensemble pour la nouvelle année",
+    "body": "Merci pour l’an dernier ; à cette nouvelle année ensemble."
+   },
+   "th": {
+    "title": "ปีใหม่ก็อยู่ด้วยกันนะ",
+    "body": "ขอบคุณสำหรับปีที่ผ่านมา ปีนี้ก็ฝากตัวด้วยนะ"
+   }
+  },
+  "layout": {
+   "font": "noto-serif",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  },
+  "occasion": "new-year"
+ },
+ {
+  "id": "new-year-010",
+  "category": "new-year",
+  "art": {
+   "theme": "sunrise",
+   "palette": [
+    "#FFB36B",
+    "#FFDCA8",
+    "#FF7E5F"
+   ],
+   "seed": 2724136
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "부모님, 새해 복 많이 받으세요",
+    "body": "정미년에도 늘 건강하시고 행복하세요."
+   },
+   "en": {
+    "title": "Happy New Year, Mom and Dad",
+    "body": "Stay healthy and happy in the new year."
+   },
+   "ja": {
+    "title": "お父さん、お母さん、あけましておめでとう",
+    "body": "今年もいつまでも元気で幸せに。"
+   },
+   "zh": {
+    "title": "爸妈，新年快乐",
+    "body": "祝你们新的一年健康快乐。"
+   },
+   "es": {
+    "title": "Feliz Año Nuevo, mamá y papá",
+    "body": "Sigan sanos y felices en el año nuevo."
+   },
+   "vi": {
+    "title": "Chúc bố mẹ năm mới",
+    "body": "Chúc bố mẹ năm mới luôn khỏe mạnh, hạnh phúc."
+   },
+   "pt": {
+    "title": "Feliz Ano Novo, mãe e pai",
+    "body": "Fiquem sempre com saúde e felizes no ano novo."
+   },
+   "id": {
+    "title": "Selamat tahun baru, Ayah dan Ibu",
+    "body": "Semoga selalu sehat dan bahagia di tahun baru."
+   },
+   "fr": {
+    "title": "Bonne année, maman et papa",
+    "body": "Restez en bonne santé et heureux cette année."
+   },
+   "th": {
+    "title": "สวัสดีปีใหม่พ่อแม่",
+    "body": "ขอให้พ่อแม่แข็งแรงและมีความสุขในปีใหม่"
+   }
+  },
+  "layout": {
+   "font": "nanum-pen",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "top",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  },
+  "occasion": "new-year"
+ },
+ {
+  "id": "new-year-011",
+  "category": "new-year",
+  "art": {
+   "theme": "golden",
+   "palette": [
+    "#FFF6DC",
+    "#F2C14E",
+    "#B8860B"
+   ],
+   "seed": 2732055
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "해피 뉴 이어",
+    "body": "웃음과 기쁨이 가득한 2027년 되세요."
+   },
+   "en": {
+    "title": "Happy New Year",
+    "body": "Wishing you a 2027 full of laughter and joy."
+   },
+   "ja": {
+    "title": "ハッピーニューイヤー",
+    "body": "笑顔と喜びあふれる2027年を。"
+   },
+   "zh": {
+    "title": "新年快乐",
+    "body": "祝你2027年充满欢笑与喜悦。"
+   },
+   "es": {
+    "title": "Feliz Año Nuevo",
+    "body": "Te deseo un 2027 lleno de risas y alegría."
+   },
+   "vi": {
+    "title": "Happy New Year",
+    "body": "Chúc năm 2027 ngập tràn tiếng cười và niềm vui."
+   },
+   "pt": {
+    "title": "Feliz Ano Novo",
+    "body": "Desejo um 2027 cheio de risadas e alegria."
+   },
+   "id": {
+    "title": "Happy New Year",
+    "body": "Semoga 2027 penuh tawa dan sukacita."
+   },
+   "fr": {
+    "title": "Bonne année",
+    "body": "Je vous souhaite une année 2027 pleine de rires et de joie."
+   },
+   "th": {
+    "title": "แฮปปี้นิวเยียร์",
+    "body": "ขอให้ปี 2027 เต็มไปด้วยเสียงหัวเราะและความสุข"
+   }
+  },
+  "layout": {
+   "font": "noto-sans",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  },
+  "occasion": "new-year"
+ },
+ {
+  "id": "new-year-012",
+  "category": "new-year",
+  "art": {
+   "theme": "flowers",
+   "palette": [
+    "#EEE6FF",
+    "#B79CFF",
+    "#F6A6C9"
+   ],
+   "seed": 2739974
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "새해 첫날",
+    "body": "새해 첫 햇살처럼 반짝이는 하루 되세요."
+   },
+   "en": {
+    "title": "New Year's Day",
+    "body": "May your first day shine like the year's first sunrise."
+   },
+   "ja": {
+    "title": "元日",
+    "body": "初日の出のように輝く一日を。"
+   },
+   "zh": {
+    "title": "元旦快乐",
+    "body": "愿你的第一天像新年第一缕阳光一样闪耀。"
+   },
+   "es": {
+    "title": "Día de Año Nuevo",
+    "body": "Que tu primer día brille como el primer amanecer del año."
+   },
+   "vi": {
+    "title": "Ngày đầu năm mới",
+    "body": "Chúc ngày đầu tiên rạng rỡ như ánh bình minh đầu năm."
+   },
+   "pt": {
+    "title": "Primeiro dia do ano",
+    "body": "Que seu primeiro dia brilhe como o primeiro nascer do sol do ano."
+   },
+   "id": {
+    "title": "Hari pertama tahun baru",
+    "body": "Semoga hari pertamamu bersinar seperti matahari pertama tahun ini."
+   },
+   "fr": {
+    "title": "Jour de l’An",
+    "body": "Que votre premier jour brille comme le premier lever de soleil."
+   },
+   "th": {
+    "title": "วันขึ้นปีใหม่",
+    "body": "ขอให้วันแรกสดใสเหมือนแสงแรกของปี"
+   }
+  },
+  "layout": {
+   "font": "gowun",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  },
+  "occasion": "new-year"
+ },
+ {
+  "id": "new-year-013",
+  "category": "new-year",
+  "art": {
+   "theme": "golden",
+   "palette": [
+    "#FFF6DC",
+    "#F2C14E",
+    "#B8860B"
+   ],
+   "seed": 2747893
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "만사형통",
+    "body": "정미년 한 해, 모든 일이 뜻대로 되시길."
+   },
+   "en": {
+    "title": "May All Go Well",
+    "body": "May everything go your way this year."
+   },
+   "ja": {
+    "title": "万事順調",
+    "body": "今年一年、すべてが思いどおりになりますように。"
+   },
+   "zh": {
+    "title": "万事如意",
+    "body": "祝你丁未年事事顺心。"
+   },
+   "es": {
+    "title": "Que todo vaya bien",
+    "body": "Que este año todo salga como deseas."
+   },
+   "vi": {
+    "title": "Mọi sự hanh thông",
+    "body": "Chúc năm Đinh Mùi mọi việc như ý."
+   },
+   "pt": {
+    "title": "Que tudo dê certo",
+    "body": "Que tudo saia como você deseja neste ano."
+   },
+   "id": {
+    "title": "Semua lancar",
+    "body": "Semoga semua berjalan sesuai harapan tahun ini."
+   },
+   "fr": {
+    "title": "Que tout aille bien",
+    "body": "Que tout se passe comme vous le souhaitez cette année."
+   },
+   "th": {
+    "title": "ราบรื่นทุกประการ",
+    "body": "ขอให้ทุกอย่างเป็นไปตามที่หวังในปีนี้"
+   }
+  },
+  "layout": {
+   "font": "jua",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "top",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  },
+  "occasion": "new-year"
+ },
+ {
+  "id": "new-year-014",
+  "category": "new-year",
+  "art": {
+   "theme": "sunrise",
+   "palette": [
+    "#F9D976",
+    "#F39F86",
+    "#E9A23B"
+   ],
+   "seed": 2755812
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "따뜻한 새해",
+    "body": "양털처럼 포근하고 따뜻한 한 해 되세요."
+   },
+   "en": {
+    "title": "A Warm New Year",
+    "body": "May your year be as cozy as soft wool."
+   },
+   "ja": {
+    "title": "温かい新年",
+    "body": "羊毛のようにふんわり温かな一年を。"
+   },
+   "zh": {
+    "title": "温暖的新年",
+    "body": "愿你的一年像羊毛一样柔软温暖。"
+   },
+   "es": {
+    "title": "Un Año Nuevo cálido",
+    "body": "Que tu año sea tan acogedor como la lana suave."
+   },
+   "vi": {
+    "title": "Năm mới ấm áp",
+    "body": "Chúc một năm êm ái, ấm áp như lông cừu."
+   },
+   "pt": {
+    "title": "Um Ano Novo aconchegante",
+    "body": "Que seu ano seja macio e quentinho como lã."
+   },
+   "id": {
+    "title": "Tahun baru yang hangat",
+    "body": "Semoga tahunmu selembut dan sehangat bulu domba."
+   },
+   "fr": {
+    "title": "Une année douce et chaleureuse",
+    "body": "Que votre année soit douce comme la laine."
+   },
+   "th": {
+    "title": "ปีใหม่อบอุ่น",
+    "body": "ขอให้ปีนี้นุ่มนวลและอบอุ่นเหมือนขนแกะ"
+   }
+  },
+  "layout": {
+   "font": "noto-serif",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  },
+  "occasion": "new-year"
  }
 ]
