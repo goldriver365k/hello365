@@ -14,14 +14,14 @@ export const LEGAL_FALLBACK_NOTE: Record<Extra, string> = {
 };
 
 export const DRAFT_NOTE_EXTRA: Record<Extra, string> = {
-  ja: '※ この文書はサービス開始前の草案です。有料・自動配信機能の運用前に法的確認を経て確定します。',
-  zh: '※ 本文件为上线前草案，将在付费及自动发送功能上线前经法律审核后确定。',
-  es: '※ Este es un borrador previo al lanzamiento. Se finalizará tras una revisión legal antes de activar las funciones de pago y automáticas.',
-  vi: '※ Đây là bản nháp trước khi ra mắt. Sẽ được hoàn thiện sau khi rà soát pháp lý trước khi mở tính năng trả phí và gửi tự động.',
-  pt: '※ Este é um rascunho anterior ao lançamento. Será finalizado após revisão jurídica, antes de liberar os recursos pagos e automáticos.',
-  id: '※ Ini adalah draf sebelum peluncuran. Akan difinalkan setelah tinjauan hukum sebelum fitur berbayar dan otomatis dibuka.',
-  fr: '※ Ceci est une version provisoire avant le lancement. Elle sera finalisée après relecture juridique, avant l’ouverture des fonctions payantes et automatiques.',
-  th: '※ นี่คือฉบับร่างก่อนเปิดให้บริการ จะสรุปหลังการตรวจสอบทางกฎหมายก่อนเปิดฟีเจอร์แบบชำระเงินและการส่งอัตโนมัติ',
+  ja: '※ この文書はサービス開始前の草案です。自動配信機能の運用前に法的確認を経て確定します。',
+  zh: '※ 本文件为上线前草案，将在自动发送功能上线前经法律审核后确定。',
+  es: '※ Este es un borrador previo al lanzamiento. Se finalizará tras una revisión legal antes de activar los envíos automáticos.',
+  vi: '※ Đây là bản nháp trước khi ra mắt. Sẽ được hoàn thiện sau khi rà soát pháp lý trước khi mở tính năng gửi tự động.',
+  pt: '※ Este é um rascunho anterior ao lançamento. Será finalizado após revisão jurídica, antes de liberar os envios automáticos.',
+  id: '※ Ini adalah draf sebelum peluncuran. Akan difinalkan setelah tinjauan hukum sebelum pengiriman otomatis dibuka.',
+  fr: '※ Ceci est une version provisoire avant le lancement. Elle sera finalisée après relecture juridique, avant l’ouverture des envois automatiques.',
+  th: '※ นี่คือฉบับร่างก่อนเปิดให้บริการ จะสรุปหลังการตรวจสอบทางกฎหมายก่อนเปิดการส่งอัตโนมัติ',
 };
 
 export const DOCS_EXTRA: Record<'about' | 'guide', Partial<Record<Extra, Doc>>> = {

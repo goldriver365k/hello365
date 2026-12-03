@@ -4,17 +4,18 @@ import type { Lang } from '../lib/types';
 import { NotFoundPage } from './NotFoundPage';
 import { DOCS_EXTRA, DRAFT_NOTE_EXTRA, LEGAL_FALLBACK_NOTE } from './infoDocsI18n';
 import { DOCS_EXTRA2 } from './infoDocsI18n2';
+import { LEGAL_DOCS } from './legalDocsI18n';
 
 const CONTACT = 'goldriver365@gmail.com';
 type Doc = { title: string; description: string; sections: [string, string[]][]; draft?: boolean };
 
 const DRAFT_NOTE: Record<Lang, string> = {
   ...DRAFT_NOTE_EXTRA,
-  ko: '※ 본 문서는 서비스 출시 전 초안입니다. 결제·자동 발송 기능 운영 전 법률 검토 후 확정됩니다.',
-  en: '※ This is a pre-launch draft. It will be finalized after legal review before paid and automated features go live.',
+  ko: '※ 본 문서는 서비스 출시 전 초안입니다. 자동 발송 기능 운영 전 법률 검토 후 확정됩니다.',
+  en: '※ This is a pre-launch draft. It will be finalized after legal review before automated delivery goes live.',
 };
 
-// ko/en for every page; ja/zh/es/vi for about & guide. Missing languages fall back to English with a notice.
+// ko/en originals here; the other 8 languages come from infoDocsI18n(2) and legalDocsI18n. A missing language falls back to English with a notice.
 export const DOCS: Record<string, Partial<Record<Lang, Doc>>> = {
   about: {
     ko: { title: '서비스 소개', description: 'HelloCard365(매일인사365)는 가족·친구에게 매일 따뜻한 인사를 전하는 글로벌 인사카드 서비스입니다.', sections: [
@@ -49,9 +50,9 @@ export const DOCS: Record<string, Partial<Record<Lang, Doc>>> = {
   },
   privacy: {
     ko: { title: '개인정보처리방침', description: 'HelloCard365 개인정보처리방침', draft: true, sections: [
-      ['1. 수집하는 개인정보', ['비회원: 개인정보를 수집하지 않습니다. 즐겨찾기·언어 설정은 이용자 기기(LocalStorage)에만 저장됩니다.', '회원: 이메일 주소, 이름 또는 닉네임, 이용 언어, 국가, 시간대, 약관 동의 기록.', '자동 발송 이용 시: 회원이 등록한 받는 사람의 이름, 이메일 등 연락 채널, 생일·기념일(선택), 수신 동의 기록.', '결제 시: 결제대행사가 결제 정보를 처리하며 HelloCard365는 카드번호 등 금융정보를 저장하지 않습니다.']],
-      ['2. 이용 목적', ['회원 식별, 인사카드 자동 발송, 구독 관리, 고객 문의 응대, 서비스 개선을 위한 통계(개인 식별 정보 제외).']],
-      ['3. 보관 기간', ['회원 탈퇴 시 지체 없이 삭제합니다. 단, 관계 법령에 따라 보관이 필요한 결제 기록은 해당 기간 동안 보관합니다.', '발송 기록은 최근 일정 기간(기본 90일)만 보관합니다.']],
+      ['1. 수집하는 개인정보', ['비회원: 개인정보를 수집하지 않습니다. 즐겨찾기·언어 설정은 이용자 기기(LocalStorage)에만 저장됩니다.', '회원: 이메일 주소, 이름 또는 닉네임, 이용 언어, 국가, 시간대, 약관 동의 기록.', '자동 발송 이용 시: 회원이 등록한 받는 사람의 이름, 이메일 등 연락 채널, 생일·기념일(선택), 수신 동의 기록.']],
+      ['2. 이용 목적', ['회원 식별, 인사카드 자동 발송, 수신 설정 관리, 고객 문의 응대, 서비스 개선을 위한 통계(개인 식별 정보 제외).']],
+      ['3. 보관 기간', ['회원 탈퇴 시 지체 없이 삭제합니다. 단, 관계 법령에 따라 보관이 필요한 기록은 해당 기간 동안 보관합니다.', '발송 기록은 최근 일정 기간(기본 90일)만 보관합니다.']],
       ['4. 받는 사람 정보', ['받는 사람 정보는 인사카드 발송 목적 외에 사용하지 않으며, 받는 사람이 동의한 경우에만 자동 발송합니다. 받는 사람은 언제든지 수신을 거부할 수 있습니다.', '인사카드 수신 동의와 광고성 정보 수신 동의는 별도로 관리합니다.']],
       ['5. 처리 위탁 및 국외 이전', ['클라우드 데이터베이스(Supabase), 이메일 발송(Resend 등), 웹 호스팅(Netlify), Telegram 봇·웹 푸시(연결한 경우), 방문 통계(Google Analytics, 동의 시), 광고(Google AdSense, 동의 시)를 이용합니다. 실제 위탁사와 이전 국가는 서비스 운영 전 확정하여 고지합니다.']],
       ['5-1. 광고 및 쿠키', ['서비스를 무료로 운영하기 위해 광고를 표시할 수 있습니다. 분석·광고 쿠키는 이용자가 동의한 경우에만 사용하며, 거부해도 모든 기능을 이용할 수 있습니다.', '회원 이메일, 받는 사람 정보, 인사말 내용은 광고·분석 서비스에 제공하지 않습니다.']],
@@ -59,9 +60,9 @@ export const DOCS: Record<string, Partial<Record<Lang, Doc>>> = {
       ['7. 문의', [`개인정보 관련 문의: ${CONTACT}`]],
     ] },
     en: { title: 'Privacy Policy', description: 'HelloCard365 Privacy Policy', draft: true, sections: [
-      ['1. Information we collect', ['Guests: none. Favorites and language are stored only on your device (LocalStorage).', 'Members: email, name or nickname, language, country, time zone and consent records.', 'Scheduled sending: recipient names and contact channel you register, optional birthdays, and recipient consent records.', 'Payments: handled by the payment provider. We never store card numbers.']],
-      ['2. Purpose', ['Account identification, scheduled card delivery, subscription management, support, and aggregate statistics without personal identifiers.']],
-      ['3. Retention', ['Deleted promptly when you close your account, except payment records that law requires us to keep.', 'Delivery logs are kept for a limited period (default 90 days).']],
+      ['1. Information we collect', ['Guests: none. Favorites and language are stored only on your device (LocalStorage).', 'Members: email, name or nickname, language, country, time zone and consent records.', 'Scheduled sending: recipient names and contact channel you register, optional birthdays, and recipient consent records.']],
+      ['2. Purpose', ['Account identification, scheduled card delivery, delivery settings, support, and aggregate statistics without personal identifiers.']],
+      ['3. Retention', ['Deleted promptly when you close your account, except records that law requires us to keep.', 'Delivery logs are kept for a limited period (default 90 days).']],
       ['4. Recipient data', ['Used only to deliver greeting cards and only after the recipient agrees. Recipients can unsubscribe anytime. Greeting consent and marketing consent are managed separately.']],
       ['5. Processors', ['Supabase (database), an email provider such as Resend, Netlify (hosting), Telegram bot and web push (if you connect them), Google Analytics and Google AdSense (only with consent). The final list will be published before launch.']],
       ['5-1. Ads and cookies', ['We may show ads to keep the service free. Analytics and ad cookies are used only with your consent; everything works if you decline.', 'Member emails, recipient details and message text are never shared with ad or analytics services.']],
@@ -89,16 +90,16 @@ export const DOCS: Record<string, Partial<Record<Lang, Doc>>> = {
   },
   copyright: {
     ko: { title: '저작권 안내', description: 'HelloCard365 인사카드 이미지 저작권 안내', sections: [
-      ['인사카드 이미지', ['HelloCard365의 인사카드 배경은 자체 제작 이미지, 상업적 이용이 허용된 이미지 및 적법하게 이용할 수 있는 AI 생성 이미지만 사용합니다.', '현재 표시되는 일부 카드는 코드로 생성한 임시 디자인이며 정식 이미지로 교체될 예정입니다.']],
+      ['인사카드 이미지', ['HelloCard365의 인사카드 배경은 상업적 이용이 허용된 AI 생성 이미지(Canva)와 자체 제작 이미지 등 적법하게 이용할 수 있는 이미지만 사용합니다.', '카드 배경에는 글자가 없으며, 인사말은 이용자가 바꿀 수 있도록 따로 얹습니다.']],
       ['개인적인 이용', ['인사카드는 가족·친구에게 보내는 개인적·비상업적 목적으로 자유롭게 공유할 수 있습니다. 카드 이미지를 판매하거나 상업적으로 재배포할 수 없습니다.']],
-      ['글꼴', ['Noto Sans KR·JP·SC, Noto Serif KR·JP·SC, Noto Sans, Noto Serif, Gowun Dodum, Nanum Pen Script, Jua 등 SIL Open Font License 글꼴을 사용합니다.']],
+      ['글꼴', ['Pretendard, Noto Sans·Noto Serif(한국어·일본어·중국어·태국어 등), Gowun Dodum, Nanum Pen Script, Jua 등 SIL Open Font License 글꼴을 사용합니다.']],
       ['이모티콘·아이콘', ['이모티콘: Microsoft Fluent Emoji (MIT 라이선스). 아이콘: Lucide (ISC), Simple Icons (CC0). 카카오톡·WhatsApp·Facebook·Messenger·Telegram 로고는 각 회사의 상표이며, 해당 서비스로 공유하는 버튼을 표시하는 데에만 사용합니다.']],
       ['권리 침해 신고', [`저작권 관련 문의: ${CONTACT}`]],
     ] },
     en: { title: 'Copyright', description: 'Copyright information for HelloCard365 greeting cards', sections: [
-      ['Card images', ['HelloCard365 uses only original artwork, commercially licensed images and lawfully usable AI-generated images.', 'Some cards currently show temporary code-generated designs that will be replaced with final artwork.']],
+      ['Card images', ['HelloCard365 uses only lawfully usable images: AI-generated images licensed for commercial use (Canva) and original artwork.', 'Backgrounds contain no text; the greeting is placed on top so you can change it.']],
       ['Personal use', ['You may freely share cards for personal, non-commercial purposes. Selling or commercially redistributing card images is not permitted.']],
-      ['Fonts', ['Fonts are licensed under the SIL Open Font License (Noto Sans KR/JP/SC, Noto Serif KR/JP/SC, Noto Sans, Noto Serif, Gowun Dodum, Nanum Pen Script, Jua).']],
+      ['Fonts', ['Fonts are licensed under the SIL Open Font License (Pretendard, Noto Sans and Noto Serif for Korean, Japanese, Chinese, Thai and Latin, Gowun Dodum, Nanum Pen Script, Jua).']],
       ['Emoji & icons', ['Emoji: Microsoft Fluent Emoji (MIT). Icons: Lucide (ISC), Simple Icons (CC0). KakaoTalk, WhatsApp, Facebook, Messenger and Telegram logos are trademarks of their owners, used only to label share buttons.']],
       ['Reports', [CONTACT]],
     ] },
@@ -109,6 +110,9 @@ Object.assign(DOCS.about, DOCS_EXTRA.about);
 Object.assign(DOCS.guide, DOCS_EXTRA.guide);
 Object.assign(DOCS.about, DOCS_EXTRA2.about as unknown as Partial<Record<Lang, Doc>>);
 Object.assign(DOCS.guide, DOCS_EXTRA2.guide as unknown as Partial<Record<Lang, Doc>>);
+Object.assign(DOCS.privacy, LEGAL_DOCS.privacy);
+Object.assign(DOCS.terms, LEGAL_DOCS.terms);
+Object.assign(DOCS.copyright, LEGAL_DOCS.copyright);
 
 export function InfoPage({ doc }: { doc: keyof typeof DOCS }) {
   const { lang } = useI18n();
