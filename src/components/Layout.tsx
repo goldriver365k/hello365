@@ -60,7 +60,7 @@ function Header() {
             {userId ? <User size={20} aria-hidden="true" /> : <LogIn size={20} aria-hidden="true" />}{userId ? t.nav.my : t.nav.login}
           </Link>
           <button type="button" aria-expanded={open} aria-controls="main-menu" onClick={() => setOpen((v) => !v)} aria-label={t.nav.menu}
-            className="flex min-h-touch min-w-touch items-center justify-center gap-1 whitespace-nowrap rounded-xl bg-free px-3 text-lg font-bold text-white shadow-sm transition-colors hover:bg-free-dark">
+            className="flex min-h-touch min-w-touch items-center justify-center gap-1 whitespace-nowrap rounded-[14px] border-2 border-sun-light bg-white px-3 text-[18px] font-bold text-ink transition-colors hover:border-sun">
             {open ? <X size={24} aria-hidden="true" /> : <Menu size={24} aria-hidden="true" />}<span className="hidden sm:inline">{t.nav.menu}</span>
           </button>
         </div>
