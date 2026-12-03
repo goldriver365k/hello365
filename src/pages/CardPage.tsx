@@ -50,10 +50,12 @@ export function CardPage() {
       {/* Mobile order: card → how to send → tools. Desktop: card + tools on the left, sending on the right. */}
       <div className="grid gap-6 md:grid-cols-2 md:items-start">
         <div className="md:col-start-1 md:row-start-1">
-          <CardCanvas card={card} lang={lang} edits={edits} eager animated size={720} alt={`${text.title} — ${text.body}`} className="!rounded-[20px] shadow-[0_18px_40px_rgba(120,80,20,0.2)]" />
-          <div className="mt-3 flex flex-wrap items-baseline justify-between gap-x-3">
-            <h1 className="text-[22px] font-bold leading-[1.35] [overflow-wrap:anywhere] [word-break:keep-all]">{text.title}</h1>
-            {cat && <Link to={path(`${cat.id}/`)} className="inline-flex min-h-touch min-w-touch items-center justify-center rounded-full px-2 text-[15px] font-semibold text-sun-deep underline-offset-4 hover:underline">{cat.name[lang]}</Link>}
+          <div className="rounded-[24px] border border-[rgba(120,80,20,0.10)] bg-white p-2 shadow-[0_10px_30px_rgba(120,80,20,0.14)]">
+            <CardCanvas card={card} lang={lang} edits={edits} eager animated size={720} alt={`${text.title} — ${text.body}`} className="!rounded-[18px]" />
+          </div>
+          <div className="mt-3 flex flex-wrap items-center justify-between gap-x-3 gap-y-1">
+            <h1 className="min-w-0 text-[24px] font-bold leading-[1.3] tracking-[-0.02em] sm:text-[28px] [overflow-wrap:anywhere] [word-break:keep-all]">{text.title}</h1>
+            {cat && <Link to={path(`${cat.id}/`)} className="inline-flex min-h-touch min-w-touch items-center justify-center rounded-full border border-sun-light bg-white px-4 text-[18px] font-semibold text-sun-deep transition-colors duration-150 hover:border-sun">{cat.name[lang]}</Link>}
           </div>
         </div>
         <div className="md:col-start-2 md:row-span-2 md:row-start-1 md:sticky md:top-24"><ShareSheet card={card} edits={edits} /></div>
