@@ -45,8 +45,8 @@ export default {
   "Chúc bạn kỳ nghỉ thư thái và vui tươi."
  ],
  "christmas-012": [
-  "Giáng sinh an lành & Năm mới hạnh phúc",
-  "Chúc Giáng sinh hạnh phúc và năm mới tràn đầy hy vọng."
+  "Đêm Giáng sinh an lành",
+  "Chúc bạn một đêm Giáng sinh bình yên và ấm áp."
  ],
  "new-year-001": [
   "Chúc mừng năm mới 2027",

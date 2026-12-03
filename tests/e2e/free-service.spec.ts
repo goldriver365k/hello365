@@ -46,6 +46,17 @@ test('home search goes to all cards with the query; "make your own" opens the ed
   await expect(page.getByRole('textbox').first()).toBeVisible();
 });
 
+test('December home: Christmas and New Year are separate rows with only their own cards', async ({ page }) => {
+  await page.clock.setFixedTime(new Date('2026-12-10T10:00:00'));
+  await page.goto('/ko/');
+  for (const [id, name] of [['christmas', '크리스마스'], ['new-year', '새해']]) {
+    await expect(page.locator(`#season-${id}-title`)).toHaveText(name);
+    const hrefs = await page.locator(`#season-${id} a[data-testid=card-thumb]`).evaluateAll((as) => as.map((a) => a.getAttribute('href')));
+    expect(hrefs.length).toBeGreaterThan(0);
+    for (const h of hrefs) expect(h).toContain(`/card/${id}-`);
+  }
+});
+
 test('English home uses English copy', async ({ page }) => {
   await page.goto('/en/');
   await expect(page.getByText('Send a Greeting Card')).toBeVisible();

@@ -45,8 +45,8 @@ export default {
   "Que tengas unas fiestas tranquilas y alegres."
  ],
  "christmas-012": [
-  "Feliz Navidad y próspero Año Nuevo",
-  "Una Navidad feliz y un año nuevo lleno de esperanza."
+  "Noche de paz navideña",
+  "Que tengas una Nochebuena tranquila y llena de paz."
  ],
  "new-year-001": [
   "Feliz Año Nuevo 2027",
