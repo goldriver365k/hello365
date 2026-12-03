@@ -13,6 +13,7 @@ export const ja: Messages = {
     receive: { title: '毎日受け取る', tag: '無料・登録後に利用', desc: '好きな時間に、毎日新しいカードが届きます。' },
     send: { title: '毎日送る', tag: '無料・登録後に利用', desc: '大切な人に毎日温かいあいさつを送りましょう。' },
   },
+  home: { heroTitle: '毎日のあいさつを、カードで', allCats: 'あいさつの種類 {n}個をすべて見る', lessCats: '閉じる' },
   notFound: { title: 'ページが見つかりません', desc: 'ページが移動したか、存在しません。下からカードを選んでください。', all: 'すべてのカードを見る' },
   list: { search: 'カード名や文面で探す', sort: '並び替え', sortDefault: '標準の順番', sortPopular: '人気順', sortNew: '新着順', sortName: '五十音順', more: 'もっと見る', shown: '{n} / {total}枚', empty: '「{q}」に合うカードがありません。すべてのカードをご覧ください。', reset: 'すべてのカードを見る' },
   categories: { title: 'あいさつの種類', all: 'すべて', count: '{n}枚' },
@@ -49,7 +50,7 @@ export const ja: Messages = {
     videoNote: 'メッセンジャーによっては写真ではなく短い動画として表示されます。', motionOn: '動きをオン', motionOff: '動きをオフ',
   },
   favorites: {
-    title: 'お気に入り', empty: 'まだお気に入りがありません。カードの ♡ をタップしてください。',
+    title: 'お気に入り', empty: 'まだお気に入りがありません。カードの ♡ をタップしてください。', emptyHint: 'カード画像の右上の ♡ をタップすると、ここに集まります。', browse: 'すべてのカードを見る', suggest: 'こんなカードはいかがですか？', loginKeep: 'ログインすると、ほかの端末でもお気に入りが残ります。',
     localNote: '登録しない場合、お気に入りはこの端末にだけ保存され、ブラウザのデータを消すと消えることがあります。',
     import: 'この端末のお気に入り{n}件をアカウントに取り込む', imported: 'お気に入りをアカウントに取り込みました',
   },

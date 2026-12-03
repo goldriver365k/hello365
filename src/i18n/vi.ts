@@ -13,6 +13,7 @@ export const vi: Messages = {
     receive: { title: 'Nhận mỗi ngày', tag: 'Đăng ký miễn phí', desc: 'Nhận một tấm thiệp mới mỗi ngày vào giờ bạn chọn.' },
     send: { title: 'Gửi mỗi ngày', tag: 'Đăng ký miễn phí', desc: 'Gửi lời chào ấm áp đến người thân yêu mỗi ngày.' },
   },
+  home: { heroTitle: 'Lời chào mỗi ngày, gửi bằng thiệp', allCats: 'Xem cả {n} loại lời chào', lessCats: 'Thu gọn' },
   notFound: { title: 'Không tìm thấy trang', desc: 'Trang này đã đổi địa chỉ hoặc không tồn tại. Hãy chọn một tấm thiệp bên dưới.', all: 'Xem tất cả thiệp' },
   list: { search: 'Tìm theo tên hoặc lời chào', sort: 'Sắp xếp', sortDefault: 'Thứ tự mặc định', sortPopular: 'Phổ biến nhất', sortNew: 'Mới nhất', sortName: 'Theo tên A–Z', more: 'Xem thêm thiệp', shown: '{n} / {total} thiệp', empty: 'Không có thiệp nào khớp với “{q}”. Hãy xem tất cả thiệp.', reset: 'Xem tất cả thiệp' },
   categories: { title: 'Chọn loại lời chào', all: 'Tất cả', count: '{n} thiệp' },
@@ -49,7 +50,7 @@ export const vi: Messages = {
     videoNote: 'Một số ứng dụng nhắn tin sẽ hiển thị dưới dạng video ngắn thay vì ảnh.', motionOn: 'Bật chuyển động', motionOff: 'Tắt chuyển động',
   },
   favorites: {
-    title: 'Yêu thích', empty: 'Chưa có thiệp yêu thích. Chạm ♡ trên thiệp bất kỳ.',
+    title: 'Yêu thích', empty: 'Chưa có thiệp yêu thích. Chạm ♡ trên thiệp bất kỳ.', emptyHint: 'Chạm ♡ ở góc trên bên phải của thiệp để lưu vào đây.', browse: 'Xem tất cả thiệp', suggest: 'Bạn thử xem những thiệp này nhé', loginKeep: 'Đăng nhập để giữ thiệp yêu thích trên mọi thiết bị.',
     localNote: 'Khi chưa đăng nhập, thiệp yêu thích chỉ lưu trên thiết bị này và có thể mất nếu xóa dữ liệu trình duyệt.',
     import: 'Chuyển {n} thiệp yêu thích từ thiết bị này vào tài khoản', imported: 'Đã chuyển thiệp yêu thích vào tài khoản',
   },

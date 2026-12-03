@@ -13,6 +13,7 @@ export const pt: Messages = {
     receive: { title: 'Receber todo dia', tag: 'Cadastro grátis', desc: 'Receba um cartão novo todo dia no horário que você escolher.' },
     send: { title: 'Enviar todo dia', tag: 'Cadastro grátis', desc: 'Envie mensagens carinhosas para quem você ama todos os dias.' },
   },
+  home: { heroTitle: 'Saudações de todo dia, em cartões', allCats: 'Ver os {n} tipos de saudação', lessCats: 'Ver menos' },
   notFound: { title: 'Página não encontrada', desc: 'Esta página mudou ou não existe. Escolha um cartão abaixo.', all: 'Ver todos os cartões' },
   list: { search: 'Buscar por nome ou mensagem', sort: 'Ordenar', sortDefault: 'Ordem padrão', sortPopular: 'Mais populares', sortNew: 'Mais recentes', sortName: 'De A a Z', more: 'Ver mais cartões', shown: '{n} de {total}', empty: 'Nenhum cartão para “{q}”. Veja todos os cartões.', reset: 'Ver todos os cartões' },
   categories: { title: 'Escolha uma mensagem', all: 'Todos', count: '{n} cartões' },
@@ -49,7 +50,7 @@ export const pt: Messages = {
     videoNote: 'Alguns apps mostram como um vídeo curto em vez de foto.', motionOn: 'Ligar animação', motionOff: 'Desligar animação',
   },
   favorites: {
-    title: 'Favoritos', empty: 'Ainda não há favoritos. Toque em ♡ em qualquer cartão.',
+    title: 'Favoritos', empty: 'Ainda não há favoritos. Toque em ♡ em qualquer cartão.', emptyHint: 'Toque em ♡ no canto superior direito de um cartão para guardá-lo aqui.', browse: 'Ver todos os cartões', suggest: 'Que tal estes?', loginKeep: 'Entre na sua conta para manter os favoritos em todos os aparelhos.',
     localNote: 'Sem conta, os favoritos ficam só neste aparelho e podem sumir se os dados do navegador forem apagados.',
     import: 'Importar {n} favoritos deste aparelho para minha conta', imported: 'Favoritos importados para sua conta',
   },

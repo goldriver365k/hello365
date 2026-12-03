@@ -32,6 +32,7 @@ const ko = {
     receive: { title: '매일 받아보기', tag: '가입 후 무료', desc: '원하는 시간에 매일 새로운 인사카드를 받아보세요.' },
     send: { title: '매일 보내기', tag: '가입 후 무료', desc: '소중한 사람에게 매일 따뜻한 인사를 보내세요.' },
   },
+  home: { heroTitle: '매일의 인사를, 카드로', allCats: '인사 종류 {n}개 모두 보기', lessCats: '접기' },
   notFound: { title: '페이지를 찾을 수 없습니다', desc: '주소가 바뀌었거나 없는 페이지예요. 아래에서 인사카드를 골라 보세요.', all: '전체 카드 보기' },
   list: { search: '카드 이름이나 문구로 찾기', sort: '정렬', sortDefault: '기본 순서', sortPopular: '인기순', sortNew: '최신순', sortName: '가나다순', more: '카드 더 보기', shown: '{n} / {total}장', empty: '‘{q}’에 맞는 카드가 없어요. 전체 카드를 둘러보세요.', reset: '전체 카드 보기' },
   categories: { title: '인사 종류 고르기', all: '전체', count: '{n}장' },
@@ -105,7 +106,7 @@ const ko = {
   },
   favorites: {
     title: '즐겨찾기',
-    empty: '아직 즐겨찾기한 카드가 없어요. 카드의 ♡ 버튼을 눌러 보세요.',
+    empty: '아직 즐겨찾기한 카드가 없어요. 카드의 ♡ 버튼을 눌러 보세요.', emptyHint: '카드 그림 오른쪽 위의 ♡를 누르면 여기에 모여요.', browse: '전체 카드 둘러보기', suggest: '이런 카드는 어떠세요?', loginKeep: '로그인하면 다른 기기에서도 즐겨찾기가 유지돼요.',
     localNote: '로그인하지 않으면 즐겨찾기가 이 기기에만 저장되며, 브라우저 기록을 지우면 사라질 수 있어요.',
     import: '이 기기의 즐겨찾기 {n}개를 내 계정으로 가져오기',
     imported: '즐겨찾기를 계정으로 가져왔어요',
@@ -288,6 +289,7 @@ const en: Messages = {
     receive: { title: 'Receive Daily Greetings', tag: 'Free · Sign-up', desc: 'Get a new greeting card every day at your chosen time.' },
     send: { title: 'Send Daily Greetings', tag: 'Free · Sign-up', desc: 'Send warm greetings to your loved ones every day.' },
   },
+  home: { heroTitle: 'Daily greetings, as cards', allCats: 'See all {n} greeting types', lessCats: 'Show less' },
   notFound: { title: 'Page not found', desc: 'This page has moved or does not exist. Pick a greeting card below.', all: 'See all cards' },
   list: { search: 'Search by card name or message', sort: 'Sort', sortDefault: 'Default order', sortPopular: 'Most popular', sortNew: 'Newest', sortName: 'A to Z', more: 'Show more cards', shown: '{n} of {total}', empty: 'No cards match “{q}”. Browse all cards instead.', reset: 'See all cards' },
   categories: { title: 'Choose a greeting', all: 'All', count: '{n} cards' },
@@ -324,7 +326,7 @@ const en: Messages = {
     videoNote: 'Some messengers show it as a short video rather than a picture.', motionOn: 'Turn motion on', motionOff: 'Turn motion off',
   },
   favorites: {
-    title: 'Favorites', empty: 'No favorites yet. Tap ♡ on any card.',
+    title: 'Favorites', empty: 'No favorites yet. Tap ♡ on any card.', emptyHint: 'Tap ♡ at the top right of a card picture to keep it here.', browse: 'Browse all cards', suggest: 'How about these?', loginKeep: 'Log in to keep favorites on all your devices.',
     localNote: 'Without an account, favorites are saved on this device only and may be lost if browser data is cleared.',
     import: 'Import {n} favorites from this device into my account', imported: 'Favorites imported to your account',
   },

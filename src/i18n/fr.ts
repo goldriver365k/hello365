@@ -13,6 +13,7 @@ export const fr: Messages = {
     receive: { title: 'Recevoir chaque jour', tag: 'Inscription gratuite', desc: 'Recevez une nouvelle carte chaque jour à l’heure choisie.' },
     send: { title: 'Envoyer chaque jour', tag: 'Inscription gratuite', desc: 'Envoyez chaque jour un mot chaleureux à vos proches.' },
   },
+  home: { heroTitle: 'Vos salutations du jour, en cartes', allCats: 'Voir les {n} types de vœux', lessCats: 'Voir moins' },
   notFound: { title: 'Page introuvable', desc: 'Cette page a changé d’adresse ou n’existe pas. Choisissez une carte ci-dessous.', all: 'Voir toutes les cartes' },
   list: { search: 'Chercher par nom ou message', sort: 'Trier', sortDefault: 'Ordre habituel', sortPopular: 'Les plus populaires', sortNew: 'Les plus récentes', sortName: 'De A à Z', more: 'Voir plus de cartes', shown: '{n} sur {total}', empty: 'Aucune carte pour « {q} ». Parcourez toutes les cartes.', reset: 'Voir toutes les cartes' },
   categories: { title: 'Choisir un message', all: 'Toutes', count: '{n} cartes' },
@@ -49,7 +50,7 @@ export const fr: Messages = {
     videoNote: 'Certaines messageries l’affichent comme une courte vidéo plutôt qu’une photo.', motionOn: 'Activer l’animation', motionOff: 'Désactiver l’animation',
   },
   favorites: {
-    title: 'Favoris', empty: 'Aucun favori pour l’instant. Touchez ♡ sur une carte.',
+    title: 'Favoris', empty: 'Aucun favori pour l’instant. Touchez ♡ sur une carte.', emptyHint: 'Touchez ♡ en haut à droite d’une carte pour la garder ici.', browse: 'Voir toutes les cartes', suggest: 'Et celles-ci ?', loginKeep: 'Connectez-vous pour garder vos favoris sur tous vos appareils.',
     localNote: 'Sans compte, les favoris sont gardés sur cet appareil uniquement et peuvent disparaître si les données du navigateur sont effacées.',
     import: 'Importer {n} favoris de cet appareil dans mon compte', imported: 'Favoris importés dans votre compte',
   },

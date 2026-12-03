@@ -13,6 +13,7 @@ export const zh: Messages = {
     receive: { title: '每天接收', tag: '免费 · 注册后使用', desc: '在你选择的时间，每天收到一张新的问候卡。' },
     send: { title: '每天发送', tag: '免费 · 注册后使用', desc: '每天给重要的人送上温暖的问候。' },
   },
+  home: { heroTitle: '每天的问候，用卡片传达', allCats: '查看全部 {n} 种问候', lessCats: '收起' },
   notFound: { title: '找不到页面', desc: '该页面已移动或不存在。请在下方挑选问候卡。', all: '查看全部卡片' },
   list: { search: '按卡片名称或文字搜索', sort: '排序', sortDefault: '默认顺序', sortPopular: '最受欢迎', sortNew: '最新', sortName: '按名称', more: '查看更多卡片', shown: '{n} / {total}张', empty: '没有与“{q}”相符的卡片。看看全部卡片吧。', reset: '查看全部卡片' },
   categories: { title: '选择问候类型', all: '全部', count: '{n}张' },
@@ -49,7 +50,7 @@ export const zh: Messages = {
     videoNote: '部分聊天应用会显示为短视频而不是图片。', motionOn: '开启动画', motionOff: '关闭动画',
   },
   favorites: {
-    title: '收藏', empty: '还没有收藏。点击卡片上的 ♡ 即可收藏。',
+    title: '收藏', empty: '还没有收藏。点击卡片上的 ♡ 即可收藏。', emptyHint: '点击卡片图片右上角的 ♡，就会收藏到这里。', browse: '浏览全部卡片', suggest: '看看这些卡片吧', loginKeep: '登录后，在其他设备上也能保留收藏。',
     localNote: '未登录时，收藏只保存在这台设备上，清除浏览器数据后可能会丢失。',
     import: '把这台设备上的 {n} 个收藏导入我的账户', imported: '收藏已导入账户',
   },
