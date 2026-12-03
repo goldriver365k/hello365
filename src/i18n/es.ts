@@ -9,9 +9,9 @@ export const es: Messages = {
     lead: 'Envía la tarjeta de hoy a tu familia y amigos. Gratis y sin registrarte.', favorite: 'Favorito', favorited: 'En favoritos' },
   services: {
     title: '¿Qué quieres hacer?',
-    free: { title: 'Enviar una tarjeta', tag: 'Gratis · Sin registro', desc: 'Elige una tarjeta y envíala a tu familia y amigos.' },
-    receive: { title: 'Recibir cada día', tag: 'Gratis · Con registro', desc: 'Recibe una tarjeta nueva cada día a la hora que elijas.' },
-    send: { title: 'Enviar cada día', tag: 'Gratis · Con registro', desc: 'Envía saludos cálidos a tus seres queridos todos los días.' },
+    free: { title: 'Enviar una tarjeta', tag: 'Sin registro', desc: 'Elige una tarjeta y envíala a tu familia y amigos.' },
+    receive: { title: 'Recibir cada día', tag: 'Registro gratis', desc: 'Recibe una tarjeta nueva cada día a la hora que elijas.' },
+    send: { title: 'Enviar cada día', tag: 'Registro gratis', desc: 'Envía saludos cálidos a tus seres queridos todos los días.' },
   },
   categories: { title: 'Elige un saludo', all: 'Todas', count: '{n} tarjetas' },
   popular: { title: 'Tarjetas recomendadas', featured: 'Recomendadas hoy', newest: 'Nuevas', season: 'De temporada', weekday: 'Para hoy', popular: 'Las más enviadas', favorites: 'Mis favoritos', seeAll: 'Ver todas', prev: 'Anteriores', next: 'Siguientes', swipe: 'Desliza para ver más' },

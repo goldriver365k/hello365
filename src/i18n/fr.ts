@@ -9,9 +9,9 @@ export const fr: Messages = {
     lead: 'Envoyez la carte du jour à votre famille et à vos amis. Gratuit, sans inscription.', favorite: 'Favori', favorited: 'En favori' },
   services: {
     title: 'Que voulez-vous faire ?',
-    free: { title: 'Envoyer une carte', tag: 'Gratuit · Sans inscription', desc: 'Choisissez une carte et envoyez-la à votre famille et à vos amis.' },
-    receive: { title: 'Recevoir chaque jour', tag: 'Gratuit · Avec inscription', desc: 'Recevez une nouvelle carte chaque jour à l’heure choisie.' },
-    send: { title: 'Envoyer chaque jour', tag: 'Gratuit · Avec inscription', desc: 'Envoyez chaque jour un mot chaleureux à vos proches.' },
+    free: { title: 'Envoyer une carte', tag: 'Sans inscription', desc: 'Choisissez une carte et envoyez-la à votre famille et à vos amis.' },
+    receive: { title: 'Recevoir chaque jour', tag: 'Inscription gratuite', desc: 'Recevez une nouvelle carte chaque jour à l’heure choisie.' },
+    send: { title: 'Envoyer chaque jour', tag: 'Inscription gratuite', desc: 'Envoyez chaque jour un mot chaleureux à vos proches.' },
   },
   categories: { title: 'Choisir un message', all: 'Toutes', count: '{n} cartes' },
   popular: { title: 'Cartes recommandées', featured: 'Sélection du jour', newest: 'Nouveautés', season: 'De saison', weekday: 'Pour aujourd’hui', popular: 'Les plus envoyées', favorites: 'Mes favoris', seeAll: 'Tout voir', prev: 'Précédentes', next: 'Suivantes', swipe: 'Faites glisser pour voir plus' },

@@ -9,9 +9,9 @@ export const vi: Messages = {
     lead: 'Gửi thiệp hôm nay đến gia đình và bạn bè. Miễn phí, không cần đăng ký.', favorite: 'Yêu thích', favorited: 'Đã yêu thích' },
   services: {
     title: 'Bạn muốn làm gì?',
-    free: { title: 'Gửi thiệp chào', tag: 'Miễn phí · Không cần đăng ký', desc: 'Chọn thiệp bạn thích và gửi cho gia đình, bạn bè.' },
-    receive: { title: 'Nhận mỗi ngày', tag: 'Miễn phí · Cần đăng ký', desc: 'Nhận một tấm thiệp mới mỗi ngày vào giờ bạn chọn.' },
-    send: { title: 'Gửi mỗi ngày', tag: 'Miễn phí · Cần đăng ký', desc: 'Gửi lời chào ấm áp đến người thân yêu mỗi ngày.' },
+    free: { title: 'Gửi thiệp chào', tag: 'Không cần đăng ký', desc: 'Chọn thiệp bạn thích và gửi cho gia đình, bạn bè.' },
+    receive: { title: 'Nhận mỗi ngày', tag: 'Đăng ký miễn phí', desc: 'Nhận một tấm thiệp mới mỗi ngày vào giờ bạn chọn.' },
+    send: { title: 'Gửi mỗi ngày', tag: 'Đăng ký miễn phí', desc: 'Gửi lời chào ấm áp đến người thân yêu mỗi ngày.' },
   },
   categories: { title: 'Chọn loại lời chào', all: 'Tất cả', count: '{n} thiệp' },
   popular: { title: 'Thiệp đề xuất', featured: 'Gợi ý hôm nay', newest: 'Thiệp mới', season: 'Theo mùa', weekday: 'Theo thứ hôm nay', popular: 'Được gửi nhiều nhất', favorites: 'Thiệp yêu thích', seeAll: 'Xem tất cả', prev: 'Thiệp trước', next: 'Thiệp tiếp', swipe: 'Vuốt ngang để xem thêm' },

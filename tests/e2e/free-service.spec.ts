@@ -21,8 +21,8 @@ test('home shows today card, 3 services, 27 categories without errors', async ({
   await page.goto('/ko/');
   await expect(page.getByRole('heading', { name: '오늘의 인사카드' })).toBeVisible();
   await expect(page.getByText('인사카드 보내기').first()).toBeVisible();
-  await expect(page.getByText('무료 · 회원가입 없이 이용')).toBeVisible();
-  await expect(page.getByText('무료 · 회원가입 후 이용')).toHaveCount(2);
+  await expect(page.getByText('가입 없이 무료', { exact: true })).toBeVisible();
+  await expect(page.getByText('가입 후 무료', { exact: true })).toHaveCount(2);
   await expect(page.locator('#cat-title + ul li')).toHaveCount(27);
   await expect.poll(() => canvasHasContent(page, 'canvas')).toBeGreaterThan(20);
   expect(errors).toEqual([]);
@@ -31,10 +31,10 @@ test('home shows today card, 3 services, 27 categories without errors', async ({
 test('English home uses English copy', async ({ page }) => {
   await page.goto('/en/');
   await expect(page.getByText('Send a Greeting Card')).toBeVisible();
-  await expect(page.getByText('Free · No Sign-up Required')).toBeVisible();
+  await expect(page.getByText('Free · No sign-up', { exact: true })).toBeVisible();
   await expect(page.getByText('Receive Daily Greetings')).toBeVisible();
   await expect(page.getByText('Send Daily Greetings')).toBeVisible();
-  await expect(page.getByText('Free · Sign-up Required')).toHaveCount(2);
+  await expect(page.getByText('Free · Sign-up', { exact: true })).toHaveCount(2);
 });
 
 for (const [lang, today, send] of [

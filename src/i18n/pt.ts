@@ -9,9 +9,9 @@ export const pt: Messages = {
     lead: 'Envie o cartão de hoje para sua família e amigos. Grátis e sem cadastro.', favorite: 'Favoritar', favorited: 'Nos favoritos' },
   services: {
     title: 'O que você quer fazer?',
-    free: { title: 'Enviar um cartão', tag: 'Grátis · Sem cadastro', desc: 'Escolha um cartão e envie para sua família e amigos.' },
-    receive: { title: 'Receber todo dia', tag: 'Grátis · Com cadastro', desc: 'Receba um cartão novo todo dia no horário que você escolher.' },
-    send: { title: 'Enviar todo dia', tag: 'Grátis · Com cadastro', desc: 'Envie mensagens carinhosas para quem você ama todos os dias.' },
+    free: { title: 'Enviar um cartão', tag: 'Sem cadastro', desc: 'Escolha um cartão e envie para sua família e amigos.' },
+    receive: { title: 'Receber todo dia', tag: 'Cadastro grátis', desc: 'Receba um cartão novo todo dia no horário que você escolher.' },
+    send: { title: 'Enviar todo dia', tag: 'Cadastro grátis', desc: 'Envie mensagens carinhosas para quem você ama todos os dias.' },
   },
   categories: { title: 'Escolha uma mensagem', all: 'Todos', count: '{n} cartões' },
   popular: { title: 'Cartões recomendados', featured: 'Destaques de hoje', newest: 'Novos', season: 'Da estação', weekday: 'Para hoje', popular: 'Mais enviados', favorites: 'Meus favoritos', seeAll: 'Ver todos', prev: 'Anteriores', next: 'Próximos', swipe: 'Deslize para ver mais' },

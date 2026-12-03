@@ -9,9 +9,9 @@ export const id: Messages = {
     lead: 'Kirim kartu hari ini ke keluarga dan teman. Gratis, tanpa daftar.', favorite: 'Favorit', favorited: 'Sudah difavoritkan' },
   services: {
     title: 'Mau melakukan apa?',
-    free: { title: 'Kirim kartu ucapan', tag: 'Gratis · Tanpa daftar', desc: 'Pilih kartu ucapan lalu kirim ke keluarga dan teman.' },
-    receive: { title: 'Terima setiap hari', tag: 'Gratis · Perlu daftar', desc: 'Dapatkan kartu baru setiap hari di jam pilihanmu.' },
-    send: { title: 'Kirim setiap hari', tag: 'Gratis · Perlu daftar', desc: 'Kirim sapaan hangat untuk orang tersayang setiap hari.' },
+    free: { title: 'Kirim kartu ucapan', tag: 'Tanpa daftar', desc: 'Pilih kartu ucapan lalu kirim ke keluarga dan teman.' },
+    receive: { title: 'Terima setiap hari', tag: 'Daftar gratis', desc: 'Dapatkan kartu baru setiap hari di jam pilihanmu.' },
+    send: { title: 'Kirim setiap hari', tag: 'Daftar gratis', desc: 'Kirim sapaan hangat untuk orang tersayang setiap hari.' },
   },
   categories: { title: 'Pilih jenis ucapan', all: 'Semua', count: '{n} kartu' },
   popular: { title: 'Kartu pilihan', featured: 'Pilihan hari ini', newest: 'Kartu baru', season: 'Sesuai musim', weekday: 'Untuk hari ini', popular: 'Paling sering dikirim', favorites: 'Favorit saya', seeAll: 'Lihat semua', prev: 'Sebelumnya', next: 'Berikutnya', swipe: 'Geser untuk melihat lagi' },

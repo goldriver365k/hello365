@@ -2,7 +2,7 @@ import { useMemo, useState } from 'react';
 import { LOCALES } from '../lib/locales';
 import { Link } from 'react-router-dom';
 import { motion } from 'motion/react';
-import { ChevronRight, Download, RefreshCw, Send } from 'lucide-react';
+import { ChevronRight, Download, RefreshCw, Send, UserCheck, Zap } from 'lucide-react';
 import { useI18n } from '../i18n/I18nProvider';
 import { CARDS, cardById } from '../data/cards';
 import { CATEGORIES } from '../data/categories';
@@ -57,9 +57,9 @@ export function HomePage() {
   }
 
   const services = [
-    { to: path('cards/'), s: t.services.free, emoji: 'love-letter', bg: 'bg-free hover:bg-free-dark' },
-    { to: path('my/?tab=receive'), s: t.services.receive, emoji: 'sun-face', bg: 'bg-receive hover:bg-receive-dark' },
-    { to: path('my/?tab=send'), s: t.services.send, emoji: 'dove', bg: 'bg-send hover:bg-send-dark' },
+    { to: path('cards/'), s: t.services.free, emoji: 'love-letter', bg: 'bg-free hover:bg-free-dark', fg: 'text-free-dark', Icon: Zap },
+    { to: path('my/?tab=receive'), s: t.services.receive, emoji: 'sun-face', bg: 'bg-receive hover:bg-receive-dark', fg: 'text-receive-dark', Icon: UserCheck },
+    { to: path('my/?tab=send'), s: t.services.send, emoji: 'dove', bg: 'bg-send hover:bg-send-dark', fg: 'text-send-dark', Icon: UserCheck },
   ];
 
   return (
@@ -100,12 +100,12 @@ export function HomePage() {
       <section aria-labelledby="svc-title">
         <h2 id="svc-title" className="mb-4 text-[28px] font-bold">{t.services.title}</h2>
         <div className="grid gap-4 md:grid-cols-3">
-          {services.map(({ to, s, emoji, bg }) => (
-            <Link key={to} to={to} className={`group flex items-start gap-4 rounded-3xl p-5 text-white shadow-card transition-colors ${bg}`}>
-              <span className="flex h-[72px] w-[72px] shrink-0 items-center justify-center rounded-2xl bg-white/90"><Emoji name={emoji} size={56} /></span>
+          {services.map(({ to, s, emoji, bg, fg, Icon }) => (
+            <Link key={to} to={to} className={`group flex min-w-0 items-start gap-3 rounded-3xl p-5 sm:gap-4 md:flex-col lg:flex-row text-white shadow-card transition-colors ${bg}`}>
+              <span className="flex h-[60px] w-[60px] shrink-0 items-center justify-center rounded-2xl bg-white/90 sm:h-[72px] sm:w-[72px]"><Emoji name={emoji} size={48} /></span>
               <span className="min-w-0 flex-1">
                 <span className="flex items-start justify-between gap-2 text-btn font-extrabold [overflow-wrap:anywhere]"><span className="min-w-0">{s.title}</span><ChevronRight size={26} aria-hidden="true" className="shrink-0 transition-transform group-hover:translate-x-1" /></span>
-                <span className="mt-1 inline-block max-w-full rounded-lg bg-black/20 px-2 py-0.5 text-lg font-bold">{s.tag}</span>
+                <span className={`mt-2 inline-flex max-w-full items-center gap-1 whitespace-nowrap rounded-full bg-white md:whitespace-normal px-2.5 py-1 text-lg font-extrabold leading-tight shadow-sm ${fg}`} data-testid="svc-tag"><Icon size={18} strokeWidth={2.75} aria-hidden="true" className="shrink-0" />{s.tag}</span>
                 <span className="mt-2 block text-lg">{s.desc}</span>
               </span>
             </Link>
