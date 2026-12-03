@@ -77,7 +77,7 @@ export function CardCanvas({
 
   return (
     <div className={`relative overflow-hidden rounded-2xl ${className}`}>
-      <canvas ref={ref} width={size} height={size} role="img" aria-label={alt} className="block aspect-square w-full bg-sun-light" />
+      <canvas ref={ref} width={size} height={size} {...(alt ? { role: 'img', 'aria-label': alt } : { 'aria-hidden': true })} className="block aspect-square w-full bg-sun-light" />
       {animated && <canvas ref={fxRef} aria-hidden="true" className="pointer-events-none absolute inset-0 h-full w-full" />}
     </div>
   );

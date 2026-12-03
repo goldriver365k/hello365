@@ -12,23 +12,24 @@ export function CardThumb({ card }: { card: GreetingCard }) {
   const fav = useFavorites(userId);
   const text = card.text[lang];
   const on = fav.has(card.id);
+  // One link (thumbnail + title) + one sibling heart button: 2 tab stops per card, the link is named by its title.
   return (
-    <div>
-      <Link to={path(`card/${card.id}/`)} className="block rounded-2xl shadow-card transition-transform duration-200 hover:-translate-y-0.5 focus-visible:outline focus-visible:outline-4 focus-visible:outline-sun-dark" data-testid="card-thumb">
-        <CardCanvas card={card} lang={lang} size={400} alt={`${text.title} — ${text.body}`} />
+    <div className="relative">
+      <Link to={path(`card/${card.id}/`)} className="group block rounded-[20px]" data-testid="card-thumb">
+        <span className="block rounded-[20px] shadow-card transition duration-200 motion-safe:group-hover:-translate-y-1 group-hover:shadow-card-hover">
+          <CardCanvas card={card} lang={lang} size={400} alt="" className="!rounded-[20px]" />
+        </span>
+        <span className="mt-2 line-clamp-2 min-h-[2.8em] px-0.5 text-[18px] font-bold leading-[1.4] text-ink [word-break:keep-all] lg:text-[22px]" data-testid="card-title">{text.title}</span>
       </Link>
-      <div className="mt-1 flex items-center justify-between gap-1">
-        <Link to={path(`card/${card.id}/`)} className="flex min-h-touch min-w-0 flex-1 items-center truncate text-[17px] font-semibold">{text.title}</Link>
-        <button
-          type="button"
-          onClick={() => fav.toggle(card.id)}
-          aria-pressed={on}
-          aria-label={on ? t.today.favorited : t.today.favorite}
-          className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full border border-sun-light bg-white shadow-sm transition-colors hover:border-sun"
-        >
-          <HeartIcon filled={on} />
-        </button>
-      </div>
+      <button
+        type="button"
+        onClick={() => fav.toggle(card.id)}
+        aria-pressed={on}
+        aria-label={`${on ? t.today.favorited : t.today.favorite}: ${text.title}`}
+        className="absolute right-2 top-2 flex h-12 w-12 items-center justify-center rounded-full border border-[rgba(120,80,20,.12)] bg-white/95 shadow-[0_2px_6px_rgba(120,80,20,.10)] transition-colors hover:border-sun"
+      >
+        <HeartIcon filled={on} />
+      </button>
     </div>
   );
 }

@@ -25,7 +25,7 @@ export default {
       },
       minHeight: { touch: '48px' },
       minWidth: { touch: '48px' },
-      boxShadow: { card: '0 4px 18px rgba(120, 80, 20, 0.12)' },
+      boxShadow: { card: '0 4px 18px rgba(120, 80, 20, 0.12)', 'card-hover': '0 12px 28px rgba(120, 80, 20, 0.18)' },
     },
   },
   plugins: [],
