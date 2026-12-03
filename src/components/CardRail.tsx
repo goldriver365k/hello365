@@ -20,7 +20,7 @@ export function CardRail({ id, title, emoji, cards, seeAll }: { id: string; titl
       <div className="flex items-center justify-between gap-2">
         <h2 id={`${id}-title`} className="flex items-center gap-2 text-[26px] font-bold leading-[1.28] tracking-[-0.02em] sm:text-[30px]">{emoji && <Emoji name={emoji} size={36} />}{title}</h2>
         <div className="flex shrink-0 items-center gap-2">
-          {seeAll && <Link to={seeAll} className="hidden min-h-touch items-center rounded-full px-3 text-lg font-semibold text-sun-dark hover:bg-sun-light sm:flex">{t.popular.seeAll}</Link>}
+          {seeAll && <Link to={seeAll} className="hidden min-h-touch items-center rounded-full px-3 text-lg font-semibold text-sun-deep hover:bg-sun-light sm:flex">{t.popular.seeAll}</Link>}
           <button type="button" onClick={() => scroll(-1)} aria-label={t.popular.prev} className="hidden h-12 w-12 items-center justify-center rounded-full border-2 border-sun-light bg-white hover:border-sun md:flex"><ChevronLeft size={26} aria-hidden="true" /></button>
           <button type="button" onClick={() => scroll(1)} aria-label={t.popular.next} className="hidden h-12 w-12 items-center justify-center rounded-full border-2 border-sun-light bg-white hover:border-sun md:flex"><ChevronRight size={26} aria-hidden="true" /></button>
         </div>
