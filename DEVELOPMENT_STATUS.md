@@ -23,7 +23,7 @@
 ## 비회원 기능 ✅
 오늘의 인사카드 · 전체/17개 인사 종류 · 카드 선택 · 카카오톡·WhatsApp·Facebook·Messenger·Telegram·이메일·문자·기기 공유(이미지 파일)·이미지 저장·링크 복사 · 인사말/이름/글꼴/크기/색/위치 편집 · 즐겨찾기(기기 저장) · 한국어/English/日本語/中文/Español/Tiếng Việt/Português/Bahasa Indonesia/Français/ภาษาไทย · PWA
 
-카드 372장(인사 종류 27개: 쾌유 기원·가족/부모님·설날·추석·어버이날·스승의날·크리스마스·새해·발렌타인데이·어린이날 포함, 기념일 카드는 날짜에 맞춰 오늘의 카드로 자동 표시) · 배경: 전부 정식 이미지(Canva AI 생성, 글자 없는 수채화풍 테마 51종, `license.status: final`). 추가 카드는 `scripts/import_backgrounds.py`로 넣는다(CONTENT_GUIDE.md).
+카드 372장(인사 종류 27개: 쾌유 기원·가족/부모님·설날·추석·어버이날·스승의날·크리스마스·새해·발렌타인데이·어린이날 포함, 기념일 카드는 날짜에 맞춰 오늘의 카드로 자동 표시) · 배경: 전부 정식 이미지(Canva AI 생성, 글자 없는 수채화풍 테마 55종, `license.status: final`). 추가 카드는 `scripts/import_backgrounds.py`로 넣는다(CONTENT_GUIDE.md).
 
 ## 무료 회원 기능 🟡 (Supabase 연결 후 작동)
 - 이메일 링크 로그인(비밀번호 없음), 국가·시간대 자동 감지, 결제 정보 미수집 · Google/카카오/Apple은 `VITE_AUTH_*=true` + Supabase 공급자 설정 후 표시
