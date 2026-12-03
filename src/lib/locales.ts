@@ -30,9 +30,9 @@ function loadSheet(id: string, q: string): Promise<void> {
   if (!sheetLoads.has(id)) {
     sheetLoads.set(id, new Promise((resolve) => {
       const existing = document.getElementById(id) as HTMLLinkElement | null;
-      if (existing?.sheet) return resolve();
+      if (existing?.sheet) { existing.media = 'all'; return resolve(); }
       const link = existing ?? document.createElement('link');
-      link.addEventListener('load', () => resolve(), { once: true });
+      link.addEventListener('load', () => { link.media = 'all'; resolve(); }, { once: true });
       link.addEventListener('error', () => resolve(), { once: true });
       if (!existing) {
         link.id = id;

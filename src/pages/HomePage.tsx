@@ -70,7 +70,7 @@ export function HomePage() {
     { to: path('my/?tab=send'), s: t.services.send, emoji: 'dove', fg: 'text-send-dark', Icon: UserCheck },
   ];
 
-  const iconBtn = 'flex min-h-[68px] w-12 shrink-0 items-center justify-center rounded-[20px] border-2 border-sun-light bg-white transition-colors hover:border-sun sm:w-14';
+  const iconBtn = 'flex min-h-[68px] w-[48px] shrink-0 items-center justify-center rounded-[20px] border-2 border-sun-light bg-white transition-colors hover:border-sun sm:w-[56px]';
   const panel = '-mx-4 bg-[#FFF8EC] px-4 py-10 sm:mx-0 sm:rounded-[32px] sm:px-8';
   const h2 = 'text-[26px] font-bold leading-[1.28] tracking-[-0.02em] sm:text-[30px]';
 
@@ -95,7 +95,7 @@ export function HomePage() {
           </motion.div>
           <div className="flex min-w-0 gap-2 sm:gap-3 md:col-start-1 md:row-start-2 md:self-start">
             <Link to={path(`card/${today.id}/`)} className="flex min-h-[68px] min-w-0 flex-1 items-center justify-center gap-2 rounded-[20px] bg-free px-3 text-[22px] font-bold text-white shadow-card transition-colors hover:bg-free-dark">
-              <Send size={26} aria-hidden="true" className="shrink-0" /> <span className="truncate">{t.today.send}</span>
+              <Send size={26} aria-hidden="true" className="hidden shrink-0 min-[420px]:block" /> <span className="text-center leading-[1.15] [word-break:keep-all]">{t.today.send}</span>
             </Link>
             <button type="button" onClick={onSave} aria-label={t.today.save} className={iconBtn}><Download size={26} aria-hidden="true" /></button>
             <button type="button" onClick={() => setOffset((o) => o + 1)} aria-label={t.today.another} className={iconBtn}><RefreshCw size={26} aria-hidden="true" /></button>
