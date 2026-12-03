@@ -19,6 +19,24 @@ export function CardCanvas({
   const [visible, setVisible] = useState(eager);
   const [onScreen, setOnScreen] = useState(eager);
   const [motionOn] = useMotionPref();
+  // Backing-store pixels follow the displayed size × device pixel ratio (max 2), so cards stay sharp on phones.
+  // `size` is only the first guess before layout is measured. Saving/sharing renders separately at 1080².
+  const [px, setPx] = useState(size);
+  useEffect(() => {
+    const el = ref.current;
+    if (!el || typeof ResizeObserver === 'undefined') return;
+    let t: ReturnType<typeof setTimeout> | undefined;
+    const measure = () => {
+      const w = el.offsetWidth; // layout width (ignores entrance transforms)
+      if (!w) return;
+      const next = Math.min(1080, Math.max(160, Math.round(w * Math.min(window.devicePixelRatio || 1, 2))));
+      setPx((cur) => (next > cur || (cur - next) / cur > 0.1 ? next : cur)); // never below the displayed size
+    };
+    const ro = new ResizeObserver(() => { clearTimeout(t); t = setTimeout(measure, 100); });
+    measure();
+    ro.observe(el);
+    return () => { clearTimeout(t); ro.disconnect(); };
+  }, []);
   const editsKey = JSON.stringify(edits ?? {});
 
   useEffect(() => {
@@ -37,16 +55,16 @@ export function CardCanvas({
     if (!visible || !ref.current) return;
     let cancelled = false;
     const off = document.createElement('canvas');
-    renderCard(off, card, lang, edits, size).then(() => {
+    renderCard(off, card, lang, edits, px).then(() => {
       if (cancelled || !ref.current) return;
       const c = ref.current;
-      c.width = size;
-      c.height = size;
+      c.width = px;
+      c.height = px;
       c.getContext('2d')!.drawImage(off, 0, 0);
     });
     return () => { cancelled = true; };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [visible, card.id, lang, editsKey, size]);
+  }, [visible, card.id, lang, editsKey, px]);
 
   const kind = effectFor(card.art.theme, card.category, !!(edits?.bgCardId ? null : card.image));
   const runFx = animated && motionOn && onScreen && kind !== 'none';
@@ -54,26 +72,26 @@ export function CardCanvas({
   useEffect(() => {
     const c = fxRef.current;
     if (!runFx || !c) return;
-    const px = Math.min(size, 600);
+    const fxPx = Math.min(px, 720);
     let raf = 0, cancelled = false;
     const ctx = c.getContext('2d')!;
-    void renderCardLayers(card, lang, edits, px).then((layers) => {
+    void renderCardLayers(card, lang, edits, fxPx).then((layers) => {
       if (cancelled) return;
-      c.width = px; c.height = px;
+      c.width = fxPx; c.height = fxPx;
       const fx = new CardEffect(kind, card.art.seed, textPosOf(card, edits));
       let last = performance.now(), acc = 0;
       const frame = (now: number) => {
         raf = requestAnimationFrame(frame);
         const dt = now - last; last = now; acc += dt;
         if (acc < 33 || document.hidden) return; // ~30 fps
-        drawAnimatedFrame(ctx, px, layers, fx, Math.min(acc, 100));
+        drawAnimatedFrame(ctx, fxPx, layers, fx, Math.min(acc, 100));
         acc = 0;
       };
       raf = requestAnimationFrame(frame);
     });
     return () => { cancelled = true; cancelAnimationFrame(raf); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.clearRect(0, 0, c.width, c.height); };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [runFx, kind, card.id, lang, editsKey, size]);
+  }, [runFx, kind, card.id, lang, editsKey, px]);
 
   return (
     <div className={`relative overflow-hidden rounded-2xl ${className}`}>
