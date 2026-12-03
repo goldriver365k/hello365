@@ -6,7 +6,7 @@ import { ChevronRight, Download, RefreshCw, Send } from 'lucide-react';
 import { useI18n } from '../i18n/I18nProvider';
 import { CARDS, cardById } from '../data/cards';
 import { CATEGORIES } from '../data/categories';
-import { seasonalCards, todaysCard, weekdayCards } from '../lib/daily';
+import { featuredOccasions, seasonalCards, todaysCard, weekdayCards } from '../lib/daily';
 import { useHead } from '../lib/head';
 import { useAuth } from '../lib/auth';
 import { useFavorites } from '../lib/favorites';
@@ -45,6 +45,11 @@ export function HomePage() {
     { id: 'weekday', title: t.popular.weekday, emoji: 'calendar', cards: weekdayCards(CARDS) },
     { id: 'favorites', title: t.popular.favorites, emoji: 'heart', cards: byIds(fav.ids), seeAll: path('favorites/') },
   ];
+
+  // Seasonal occasions (e.g. Christmas · New Year in December) right under today's card.
+  const occasionRails = featuredOccasions(new Date()).map((id) => CATEGORIES.find((c) => c.id === id)).filter(Boolean).map((c) => ({
+    id: `occ-${c!.id}`, title: c!.name[lang], emoji: c!.emoji, cards: CARDS.filter((card) => card.category === c!.id), seeAll: path(`${c!.id}/`),
+  }));
 
   async function onSave() {
     const r = await shareCard('save', today, lang, {}, t.share.message);
@@ -89,6 +94,8 @@ export function HomePage() {
           </div>
         </div>
       </section>
+
+      {occasionRails.map((r) => <CardRail key={r.id} {...r} />)}
 
       <section aria-labelledby="svc-title">
         <h2 id="svc-title" className="mb-4 text-[28px] font-bold">{t.services.title}</h2>

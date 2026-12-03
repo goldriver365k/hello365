@@ -43,6 +43,25 @@ export function currentOccasion(d = new Date()): GreetingCard['occasion'] | null
 }
 
 /**
+ * Occasion categories to feature on the home page right under today's card, a few weeks ahead of each date
+ * (most relevant first, at most 2). December → Christmas + New Year.
+ */
+export function featuredOccasions(d = new Date()): string[] {
+  const m = d.getMonth() + 1, day = d.getDate(), y = d.getFullYear();
+  const out: string[] = [];
+  const add = (id: string) => { if (!out.includes(id)) out.push(id); };
+  if ((m === 11 && day >= 15) || (m === 12 && day <= 25)) { add('christmas'); add('new-year'); }
+  if ((m === 12 && day >= 26) || (m === 1 && day <= 15)) add('new-year');
+  if (near(d, LUNAR_NEW_YEAR[y], 21, 2) || near(d, LUNAR_NEW_YEAR[y + 1], 21, 2)) add('lunar-new-year');
+  if ((m === 1 && day >= 25) || (m === 2 && day <= 14)) add('valentines');
+  if ((m === 4 && day >= 20) || (m === 5 && day <= 5)) add('childrens-day');
+  if (m === 5 && day <= 8) add('parents-day');
+  if (m === 5 && day >= 6 && day <= 15) add('teachers-day');
+  if (near(d, CHUSEOK[y], 21, 2)) add('chuseok');
+  return out.slice(0, 2);
+}
+
+/**
  * Today's card: deterministic per local date so everyone in the same day sees the same card.
  * Evening (18:00+) shows an evening card; otherwise a good‑morning card.
  * `offset` lets "show another" step through the pool.

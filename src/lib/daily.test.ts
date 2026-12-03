@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import cards from '../data/cards.json';
-import { currentOccasion, todaysCard } from './daily';
+import { currentOccasion, featuredOccasions, todaysCard } from './daily';
 import type { GreetingCard } from './types';
 
 const at = (s: string) => new Date(`${s}T09:00:00`);
@@ -19,6 +19,14 @@ describe('occasion cards', () => {
     expect(currentOccasion(at('2027-02-12'))).toBe('valentines');
     expect(currentOccasion(at('2027-05-03'))).toBe('childrens-day');
     expect(currentOccasion(at('2027-04-29'))).toBe('childrens-day');
+  });
+  it('features seasonal occasions on the home page', () => {
+    expect(featuredOccasions(at('2026-12-03'))).toEqual(['christmas', 'new-year']);
+    expect(featuredOccasions(at('2027-01-03'))).toEqual(['new-year']); // Lunar New Year 2027-02-06 is more than 21 days away
+    expect(featuredOccasions(at('2027-01-28'))).toEqual(['lunar-new-year', 'valentines']);
+    expect(featuredOccasions(at('2027-02-10'))).toEqual(['valentines']);
+    expect(featuredOccasions(at('2027-05-03'))).toEqual(['childrens-day', 'parents-day']);
+    expect(featuredOccasions(at('2027-07-10'))).toEqual([]);
   });
   it('shows an occasion card as today’s card', () => {
     const c = todaysCard(cards as GreetingCard[], at('2026-09-24'));
