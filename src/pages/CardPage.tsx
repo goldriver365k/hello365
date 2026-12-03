@@ -30,7 +30,7 @@ export function CardPage() {
   const fav = useFavorites(userId);
   const card = cardById(id);
   const [edits, setEdits] = useState<CardEdits>(() => editsFromSearch(loc.search));
-  const [editing, setEditing] = useState(false);
+  const [editing, setEditing] = useState(() => new URLSearchParams(loc.search).get('edit') === '1');
   const cat = card ? categoryById(card.category) : undefined;
 
   useHead({
