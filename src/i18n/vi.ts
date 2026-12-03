@@ -13,6 +13,7 @@ export const vi: Messages = {
     receive: { title: 'Nhận mỗi ngày', tag: 'Đăng ký miễn phí', desc: 'Nhận một tấm thiệp mới mỗi ngày vào giờ bạn chọn.' },
     send: { title: 'Gửi mỗi ngày', tag: 'Đăng ký miễn phí', desc: 'Gửi lời chào ấm áp đến người thân yêu mỗi ngày.' },
   },
+  list: { search: 'Tìm theo tên hoặc lời chào', sort: 'Sắp xếp', sortDefault: 'Thứ tự mặc định', sortPopular: 'Phổ biến nhất', sortNew: 'Mới nhất', sortName: 'Theo tên A–Z', more: 'Xem thêm thiệp', shown: '{n} / {total} thiệp', empty: 'Không có thiệp nào khớp với “{q}”. Hãy xem tất cả thiệp.', reset: 'Xem tất cả thiệp' },
   categories: { title: 'Chọn loại lời chào', all: 'Tất cả', count: '{n} thiệp' },
   popular: { title: 'Thiệp đề xuất', featured: 'Gợi ý hôm nay', newest: 'Thiệp mới', season: 'Theo mùa', weekday: 'Theo thứ hôm nay', popular: 'Được gửi nhiều nhất', favorites: 'Thiệp yêu thích', seeAll: 'Xem tất cả', prev: 'Thiệp trước', next: 'Thiệp tiếp', swipe: 'Vuốt ngang để xem thêm' },
   card: {

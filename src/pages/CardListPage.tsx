@@ -1,4 +1,5 @@
-import { Link, useParams } from 'react-router-dom';
+import { useEffect, useMemo, useState } from 'react';
+import { Link, useParams, useSearchParams } from 'react-router-dom';
 import { LOCALES } from '../lib/locales';
 import { useI18n } from '../i18n/I18nProvider';
 import { CARDS, cardsInCategory } from '../data/cards';
@@ -7,14 +8,60 @@ import { useHead } from '../lib/head';
 import { CardGrid } from '../components/CardThumb';
 import { AdSlot } from '../components/AdSlot';
 import { Emoji } from '../components/Emoji';
-import { LayoutGrid } from 'lucide-react';
+import { LayoutGrid, Search } from 'lucide-react';
+import { usePopularCardIds } from '../lib/popular';
+import type { GreetingCard } from '../lib/types';
 import { NotFoundPage } from './NotFoundPage';
 
 export function CardListPage({ all = false }: { all?: boolean }) {
   const { category = '' } = useParams();
   const { t, lang, path, f } = useI18n();
   const cat = all ? null : categoryById(category);
-  const cards = cat ? cardsInCategory(cat.id) : CARDS;
+  const base = cat ? cardsInCategory(cat.id) : CARDS;
+  const [params, setParams] = useSearchParams();
+  const sort = (['popular', 'new', 'name'] as const).find((v) => v === params.get('sort')) ?? 'default';
+  const q = (params.get('q') ?? '').trim();
+  const pageParam = Number(params.get('page') ?? '1');
+  const popularIds = usePopularCardIds(50);
+  const [draft, setDraft] = useState(q);
+  useEffect(() => setDraft(q), [q]);
+  // Debounced search: the query lives in the URL (?q=) so refresh, back and shared links keep it.
+  useEffect(() => {
+    if (draft.trim() === q) return;
+    const id = setTimeout(() => setParam({ q: draft.trim() || null, page: null }, true), 250);
+    return () => clearTimeout(id);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [draft]);
+
+  function setParam(next: Record<string, string | null>, replace = false) {
+    const p = new URLSearchParams(params);
+    for (const [k, v] of Object.entries(next)) { if (v === null || v === '') p.delete(k); else p.set(k, v); }
+    setParams(p, { replace, preventScrollReset: true });
+  }
+
+  const cards = useMemo(() => {
+    const needle = q.toLocaleLowerCase();
+    let list: GreetingCard[] = needle
+      ? base.filter((c) => `${c.text[lang].title} ${c.text[lang].body} ${categoryById(c.category)?.name[lang] ?? ''}`.toLocaleLowerCase().includes(needle))
+      : base;
+    if (sort === 'new') list = [...list].sort((a, b) => b.createdAt.localeCompare(a.createdAt));
+    if (sort === 'name') list = [...list].sort((a, b) => a.text[lang].title.localeCompare(b.text[lang].title, lang));
+    if (sort === 'popular') {
+      const rank = (c: GreetingCard) => { const i = popularIds.indexOf(c.id); return i >= 0 ? i : c.featured ? 1000 : 2000; };
+      list = [...list].sort((a, b) => rank(a) - rank(b));
+    }
+    return list;
+  }, [base, q, sort, lang, popularIds]);
+
+  // Progressive list: 48 cards first on wider screens, 24 on phones, then 36 more per "Show more" (a real link: ?page=N).
+  const first = typeof window !== 'undefined' && window.matchMedia?.('(min-width: 640px)').matches ? 48 : 24;
+  const STEP = 36;
+  const lastPage = Math.max(1, 1 + Math.ceil(Math.max(0, cards.length - first) / STEP));
+  const page = Number.isInteger(pageParam) && pageParam >= 1 ? pageParam : 1;
+  const outOfRange = params.has('page') && (page !== pageParam || page > lastPage || pageParam === 1);
+  useEffect(() => { if (outOfRange) setParam({ page: null }, true); });
+  const shown = Math.min(cards.length, first + (page - 1) * STEP);
+  const moreHref = (() => { const p = new URLSearchParams(params); p.set('page', String(page + 1)); return `?${p}`; })();
 
   useHead({
     title: cat ? cat.seo[lang].title : LOCALES[lang].cards[0],
@@ -31,7 +78,7 @@ export function CardListPage({ all = false }: { all?: boolean }) {
         </span>
         <div>
           <h1 className="text-[30px] font-extrabold sm:text-[34px]">{cat ? cat.name[lang] : t.nav.all}</h1>
-          <p className="text-lg">{t.card.step} · {f(t.categories.count, { n: cards.length })}</p>
+          <p className="text-lg">{t.card.step} · {f(t.categories.count, { n: base.length })}</p>
         </div>
       </header>
       <nav aria-label="categories" className="-mx-4 flex snap-x gap-2 overflow-x-auto px-4 pb-2">
@@ -45,11 +92,47 @@ export function CardListPage({ all = false }: { all?: boolean }) {
         ))}
       </nav>
       <AdSlot slot="category_below" />
-      <CardGrid cards={cards.slice(0, 12)} />
-      {cards.length > 12 && (
+      <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
+        <label className="relative flex-1">
+          <span className="sr-only">{t.list.search}</span>
+          <Search size={22} aria-hidden="true" className="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-sun-deep" />
+          <input type="search" value={draft} onChange={(e) => setDraft(e.target.value)} placeholder={t.list.search} enterKeyHint="search"
+            className="min-h-[56px] w-full rounded-[14px] border-2 border-sun-light bg-white pl-12 pr-4 text-[18px] placeholder:text-[#76664F] focus:border-sun" data-testid="list-search" />
+        </label>
+        <label className="flex items-center gap-2 text-[18px] font-semibold">
+          <span className="shrink-0">{t.list.sort}</span>
+          <select value={sort} onChange={(e) => setParam({ sort: e.target.value === 'default' ? null : e.target.value, page: null })}
+            className="min-h-[56px] flex-1 rounded-[14px] border-2 border-sun-light bg-white px-3 text-[18px] sm:flex-none" data-testid="list-sort">
+            <option value="default">{t.list.sortDefault}</option>
+            <option value="popular">{t.list.sortPopular}</option>
+            <option value="new">{t.list.sortNew}</option>
+            <option value="name">{t.list.sortName}</option>
+          </select>
+        </label>
+      </div>
+      {cards.length === 0 ? (
+        <div className="space-y-4 rounded-[20px] bg-[#FFF8EC] p-6 text-center" role="status">
+          <p className="text-[18px]">{f(t.list.empty, { q })}</p>
+          <button type="button" onClick={() => { setDraft(''); setParam({ q: null, page: null }); }} className="min-h-[56px] rounded-[20px] bg-free px-6 text-[20px] font-bold text-white hover:bg-free-dark">{t.list.reset}</button>
+        </div>
+      ) : (
         <>
-          <AdSlot slot="list_mid" />
-          <CardGrid cards={cards.slice(12)} />
+          <CardGrid cards={cards.slice(0, Math.min(12, shown))} />
+          {shown > 12 && (
+            <>
+              <AdSlot slot="list_mid" />
+              <CardGrid cards={cards.slice(12, shown)} />
+            </>
+          )}
+          <div className="flex flex-col items-center gap-3 pt-2">
+            <p className="text-[18px]" aria-live="polite">{f(t.list.shown, { n: shown, total: cards.length })}</p>
+            {shown < cards.length && (
+              <Link to={moreHref} preventScrollReset onClick={(e) => { e.preventDefault(); setParam({ page: String(page + 1) }); }}
+                className="flex min-h-[60px] items-center justify-center rounded-[20px] border-2 border-sun-light bg-white px-8 text-[20px] font-bold hover:border-sun" data-testid="list-more">
+                {t.list.more}
+              </Link>
+            )}
+          </div>
         </>
       )}
     </div>

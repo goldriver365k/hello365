@@ -74,11 +74,42 @@ test('language menu offers all 10 languages', async ({ page }) => {
   await expect(opts).toHaveText(['한국어', 'English', '日本語', '中文', 'Español', 'Tiếng Việt', 'Português', 'Bahasa Indonesia', 'Français', 'ภาษาไทย']);
 });
 
-test('category page lists 40 good-morning cards that render', async ({ page }) => {
+test('category page lists good-morning cards progressively and they render', async ({ page }) => {
   await page.goto('/ko/good-morning/');
   await expect(page.getByRole('heading', { level: 1 })).toContainText('좋은 아침');
-  await expect(page.getByTestId('card-thumb')).toHaveCount(40);
+  const first = (page.viewportSize()?.width ?? 0) >= 640 ? 40 : 24;
+  await expect(page.getByTestId('card-thumb')).toHaveCount(first);
   await expect.poll(() => canvasHasContent(page, '[data-testid=card-thumb] canvas')).toBeGreaterThan(20);
+  if (first < 40) { await page.getByTestId('list-more').click(); await expect(page.getByTestId('card-thumb')).toHaveCount(40); }
+  await expect(page.getByTestId('list-more')).toHaveCount(0);
+});
+
+test('all cards: first chunk only, "show more" link, sort and search kept in the URL', async ({ page }) => {
+  await page.goto('/ko/cards/');
+  const first = (page.viewportSize()?.width ?? 0) >= 640 ? 48 : 24;
+  await expect(page.getByTestId('card-thumb')).toHaveCount(first);
+  expect(await page.locator('canvas').count()).toBeLessThanOrEqual(first + 2);
+  await expect(page.getByTestId('list-more')).toHaveAttribute('href', /page=2/);
+  await page.getByTestId('list-more').click();
+  await expect(page).toHaveURL(/page=2/);
+  await expect(page.getByTestId('card-thumb')).toHaveCount(first + 36);
+  await page.goBack();
+  await expect(page.getByTestId('card-thumb')).toHaveCount(first);
+  await page.getByTestId('list-sort').selectOption('name');
+  await expect(page).toHaveURL(/sort=name/);
+  await page.getByTestId('list-search').fill('크리스마스');
+  await expect(page).toHaveURL(/q=/);
+  const n = await page.getByTestId('card-thumb').count();
+  expect(n).toBeGreaterThan(0);
+  await page.reload();
+  await expect(page.getByTestId('list-search')).toHaveValue('크리스마스');
+  await expect(page.getByTestId('list-sort')).toHaveValue('name');
+  await expect(page.getByTestId('card-thumb')).toHaveCount(n);
+  await page.getByTestId('list-search').fill('없는카드문구zzz');
+  await expect(page.getByRole('status').filter({ hasText: '없는카드문구zzz' })).toBeVisible();
+  await page.goto('/ko/cards/?page=99');
+  await expect(page).not.toHaveURL(/page=/);
+  await expect(page.getByTestId('card-thumb')).toHaveCount(first);
 });
 
 test('card page: Korean puts KakaoTalk first; save produces a 1080px PNG', async ({ page }) => {

@@ -13,6 +13,7 @@ export const fr: Messages = {
     receive: { title: 'Recevoir chaque jour', tag: 'Inscription gratuite', desc: 'Recevez une nouvelle carte chaque jour à l’heure choisie.' },
     send: { title: 'Envoyer chaque jour', tag: 'Inscription gratuite', desc: 'Envoyez chaque jour un mot chaleureux à vos proches.' },
   },
+  list: { search: 'Chercher par nom ou message', sort: 'Trier', sortDefault: 'Ordre habituel', sortPopular: 'Les plus populaires', sortNew: 'Les plus récentes', sortName: 'De A à Z', more: 'Voir plus de cartes', shown: '{n} sur {total}', empty: 'Aucune carte pour « {q} ». Parcourez toutes les cartes.', reset: 'Voir toutes les cartes' },
   categories: { title: 'Choisir un message', all: 'Toutes', count: '{n} cartes' },
   popular: { title: 'Cartes recommandées', featured: 'Sélection du jour', newest: 'Nouveautés', season: 'De saison', weekday: 'Pour aujourd’hui', popular: 'Les plus envoyées', favorites: 'Mes favoris', seeAll: 'Tout voir', prev: 'Précédentes', next: 'Suivantes', swipe: 'Faites glisser pour voir plus' },
   card: {
