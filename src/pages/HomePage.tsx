@@ -101,6 +101,7 @@ export function HomePage() {
             <button type="button" onClick={() => setOffset((o) => o + 1)} aria-label={t.today.another} className={iconBtn}><RefreshCw size={26} aria-hidden="true" /></button>
             <button type="button" onClick={() => fav.toggle(today.id)} aria-pressed={fav.has(today.id)} aria-label={t.today.favorite} className={iconBtn}><HeartIcon filled={fav.has(today.id)} /></button>
           </div>
+          <p className="text-[15px] text-[#5A4A33] md:col-start-1 md:row-start-3 md:self-start">{t.auth.noPayment}</p>
         </div>
       </section>
 
@@ -128,7 +129,7 @@ export function HomePage() {
       <section aria-labelledby="popular-title">
         <div className="mb-5 flex items-center justify-between gap-2">
           <h2 id="popular-title" className={`flex items-center gap-2 ${h2}`}><Emoji name="star" size={36} />{t.popular.popular}</h2>
-          <Link to={path('cards/?sort=popular')} className="flex min-h-touch shrink-0 items-center rounded-full px-3 text-[18px] font-semibold text-sun-dark hover:bg-sun-light">{t.popular.seeAll}</Link>
+          <Link to={path('cards/?sort=popular')} className="flex min-h-touch shrink-0 items-center rounded-full px-3 text-[18px] font-semibold text-sun-deep hover:bg-sun-light">{t.popular.seeAll}</Link>
         </div>
         <CardGrid cards={popular} />
       </section>
