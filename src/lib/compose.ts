@@ -4,7 +4,7 @@
  * so the same background works for every language.
  */
 import { drawArt } from './cardArt';
-import { LOCALES } from './locales';
+import { LOCALES, loadCardFontCss } from './locales';
 import type { CardEdits, FontKey, GreetingCard, Lang } from './types';
 import { cardById } from '../data/cards';
 
@@ -69,6 +69,7 @@ export async function ensureFont(font: FontKey, sample: string, lang: Lang = 'ko
   if (typeof document === 'undefined' || !document.fonts) return;
   const f = fontFor(font, lang);
   try {
+    await loadCardFontCss(lang);
     await document.fonts.load(`${f.weight} 60px ${f.family}`, sample);
   } catch {
     /* fall back to system font */
@@ -277,6 +278,7 @@ export async function renderCard(
   if (text) drawTextBlock(ctx, text.block, edits.textOffset?.x ?? CARD_SIZE / 2, text.cy);
 
   if (opts.watermark !== false && watermark.show) {
+    try { await document.fonts?.load(`700 ${watermark.size}px "Noto Sans KR"`, watermark.text); } catch { /* system font */ }
     ctx.font = `700 ${watermark.size}px "Noto Sans KR", sans-serif`;
     ctx.textAlign = 'right';
     ctx.textBaseline = 'alphabetic';
