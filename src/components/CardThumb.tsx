@@ -19,7 +19,7 @@ export function CardThumb({ card }: { card: GreetingCard }) {
         <span className="block rounded-[20px] shadow-card transition duration-200 motion-safe:group-hover:-translate-y-1 group-hover:shadow-card-hover">
           <CardCanvas card={card} lang={lang} size={400} alt="" className="!rounded-[20px]" />
         </span>
-        <span className="mt-2 line-clamp-2 min-h-[2.8em] px-0.5 text-[18px] font-bold leading-[1.4] text-ink [word-break:keep-all] lg:text-[22px]" data-testid="card-title">{text.title}</span>
+        <span className="mt-2 line-clamp-2 min-h-[2.8em] px-0.5 text-[18px] font-bold leading-[1.4] text-ink [overflow-wrap:anywhere] [word-break:keep-all] lg:text-[22px]" data-testid="card-title">{text.title}</span>
       </Link>
       <button
         type="button"

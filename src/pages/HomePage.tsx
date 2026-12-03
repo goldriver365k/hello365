@@ -95,7 +95,7 @@ export function HomePage() {
           </motion.div>
           <div className="flex min-w-0 gap-2 sm:gap-3 md:col-start-1 md:row-start-2 md:self-start">
             <Link to={path(`card/${today.id}/`)} className="flex min-h-[68px] min-w-0 flex-1 items-center justify-center gap-2 rounded-[20px] bg-free px-3 text-[22px] font-bold text-white shadow-card transition-colors hover:bg-free-dark">
-              <Send size={26} aria-hidden="true" className="hidden shrink-0 min-[420px]:block" /> <span className="text-center leading-[1.15] [word-break:keep-all]">{t.today.send}</span>
+              <Send size={26} aria-hidden="true" className="hidden shrink-0 min-[420px]:block" /> <span className="min-w-0 text-center leading-[1.15] [overflow-wrap:anywhere] [word-break:keep-all]">{t.today.send}</span>
             </Link>
             <button type="button" onClick={onSave} aria-label={t.today.save} className={iconBtn}><Download size={26} aria-hidden="true" /></button>
             <button type="button" onClick={() => setOffset((o) => o + 1)} aria-label={t.today.another} className={iconBtn}><RefreshCw size={26} aria-hidden="true" /></button>

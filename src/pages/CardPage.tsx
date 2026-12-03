@@ -52,7 +52,7 @@ export function CardPage() {
         <div className="md:col-start-1 md:row-start-1">
           <CardCanvas card={card} lang={lang} edits={edits} eager animated size={720} alt={`${text.title} — ${text.body}`} className="!rounded-[20px] shadow-[0_18px_40px_rgba(120,80,20,0.2)]" />
           <div className="mt-3 flex flex-wrap items-baseline justify-between gap-x-3">
-            <h1 className="text-[22px] font-bold leading-[1.35] [word-break:keep-all]">{text.title}</h1>
+            <h1 className="text-[22px] font-bold leading-[1.35] [overflow-wrap:anywhere] [word-break:keep-all]">{text.title}</h1>
             {cat && <Link to={path(`${cat.id}/`)} className="inline-flex min-h-touch min-w-touch items-center justify-center rounded-full px-2 text-[15px] font-semibold text-sun-deep underline-offset-4 hover:underline">{cat.name[lang]}</Link>}
           </div>
         </div>
