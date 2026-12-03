@@ -56,7 +56,7 @@ export const vi: Messages = {
     intro: 'Đăng ký miễn phí. Đăng nhập bằng email, không cần mật khẩu, và dùng lời chào hằng ngày miễn phí. Gửi thiệp không cần tài khoản.',
     name: 'Tên hoặc biệt danh', email: 'Địa chỉ email', country: 'Quốc gia', timezone: 'Múi giờ',
     agreeTerms: 'Tôi đồng ý với Điều khoản dịch vụ (bắt buộc)', agreePrivacy: 'Tôi đồng ý với Chính sách quyền riêng tư (bắt buộc)', agreeMarketing: 'Nhận tin tức và ưu đãi (không bắt buộc)',
-    submit: 'Gửi liên kết đăng nhập qua email', sent: 'Đã gửi liên kết đăng nhập. Hãy kiểm tra hộp thư.', notConfigured: 'Dịch vụ thành viên sắp ra mắt (máy chủ chưa kết nối).',
+    submit: 'Gửi liên kết đăng nhập qua email', sent: 'Đã gửi liên kết đăng nhập. Hãy kiểm tra hộp thư.', emailNotReady: 'Hiện chưa thể gửi email đăng nhập vì đang chuẩn bị dịch vụ email. Vui lòng thử lại sau. Bạn vẫn có thể gửi thiệp ngay mà không cần tài khoản.', notConfigured: 'Dịch vụ thành viên sắp ra mắt (máy chủ chưa kết nối).',
     oauthSoon: 'Đăng nhập bằng Google, Kakao và Apple sẽ mở sau khi thiết lập chính thức.', required: 'Vui lòng kiểm tra các mục bắt buộc.', google: 'Tiếp tục với Google',
     noPayment: 'Không cần thông tin thanh toán. Mọi thứ đều miễn phí.', kakao: 'Tiếp tục với Kakao', apple: 'Tiếp tục với Apple',
   },

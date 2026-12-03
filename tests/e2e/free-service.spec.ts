@@ -96,6 +96,8 @@ test('card page: Korean puts KakaoTalk first; save produces a 1080px PNG', async
 });
 
 test('card page: English puts WhatsApp first and links use official share URL', async ({ page, context }) => {
+  // Answer WhatsApp locally so the check does not depend on outside network access.
+  await context.route(/^https:\/\/(wa\.me|api\.whatsapp\.com)\//, (route) => route.fulfill({ status: 200, contentType: 'text/html', body: 'ok' }));
   await page.goto('/en/card/health-001/');
   await expect(page.locator('[data-channel]').first()).toHaveAttribute('data-channel', /whatsapp|device/);
   const [popup] = await Promise.all([context.waitForEvent('page'), page.locator('[data-channel=whatsapp]').click()]);

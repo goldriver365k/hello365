@@ -45,7 +45,13 @@ export function LoginPage() {
         },
       },
     });
-    if (error) { setState('error'); setErr(error.message); return; }
+    if (error) {
+      setState('error');
+      // Until a custom SMTP sender is set up, Supabase only mails project members and rate-limits mail — show a friendly note instead of a raw English error.
+      const mailIssue = ['email_address_not_authorized', 'over_email_send_rate_limit'].includes(error.code ?? '') || error.status === 429 || (error.status ?? 0) >= 500;
+      setErr(mailIssue ? t.auth.emailNotReady : error.message);
+      return;
+    }
     track('sign_up_request', { method: 'email' });
     setState('sent');
   }

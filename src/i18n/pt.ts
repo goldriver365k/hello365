@@ -56,7 +56,7 @@ export const pt: Messages = {
     intro: 'O cadastro é grátis. Entre com seu e-mail, sem senha, e use as mensagens diárias de graça. Para enviar um cartão não precisa de conta.',
     name: 'Nome ou apelido', email: 'E-mail', country: 'País', timezone: 'Fuso horário',
     agreeTerms: 'Aceito os Termos de Uso (obrigatório)', agreePrivacy: 'Aceito a Política de Privacidade (obrigatório)', agreeMarketing: 'Quero receber novidades e ofertas (opcional)',
-    submit: 'Enviar link de acesso por e-mail', sent: 'Link enviado. Confira seu e-mail.', notConfigured: 'Os serviços de membro chegam em breve (servidor ainda não conectado).',
+    submit: 'Enviar link de acesso por e-mail', sent: 'Link enviado. Confira seu e-mail.', emailNotReady: 'No momento não conseguimos enviar e-mails de acesso, pois o envio de e-mails está sendo preparado. Tente mais tarde. Você já pode enviar cartões sem conta.', notConfigured: 'Os serviços de membro chegam em breve (servidor ainda não conectado).',
     oauthSoon: 'O acesso com Google, Kakao e Apple será liberado após a configuração oficial.', required: 'Confira os campos obrigatórios.', google: 'Continuar com Google',
     noPayment: 'Não pedimos dados de pagamento. Tudo é grátis.', kakao: 'Continuar com Kakao', apple: 'Continuar com Apple',
   },

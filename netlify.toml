@@ -4,6 +4,9 @@
 
 [build.environment]
   NODE_VERSION = "22"
+  # Public values only (safe in the browser; data is protected by Row Level Security). Secrets live in Supabase Edge Function secrets.
+  VITE_SUPABASE_URL = "https://yrzhesmhtcxshwddnhhp.supabase.co"
+  VITE_SUPABASE_ANON_KEY = "sb_publishable_2R9DE355t6-0cCPQ1DQ2Dg_mnzAzbYh"
 
 # One public address: the Netlify subdomain moves permanently to hellocard365.com (deploy previews are unaffected).
 [[redirects]]

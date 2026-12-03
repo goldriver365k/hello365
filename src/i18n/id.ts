@@ -56,7 +56,7 @@ export const id: Messages = {
     intro: 'Daftar gratis. Masuk dengan email tanpa kata sandi dan nikmati sapaan harian gratis. Mengirim kartu tidak perlu akun.',
     name: 'Nama atau panggilan', email: 'Alamat email', country: 'Negara', timezone: 'Zona waktu',
     agreeTerms: 'Saya setuju dengan Ketentuan Layanan (wajib)', agreePrivacy: 'Saya setuju dengan Kebijakan Privasi (wajib)', agreeMarketing: 'Kirimi saya kabar dan penawaran (opsional)',
-    submit: 'Kirim tautan masuk ke email', sent: 'Tautan masuk terkirim. Cek kotak masukmu.', notConfigured: 'Layanan anggota segera hadir (server belum tersambung).',
+    submit: 'Kirim tautan masuk ke email', sent: 'Tautan masuk terkirim. Cek kotak masukmu.', emailNotReady: 'Saat ini email masuk belum bisa dikirim karena layanan email sedang disiapkan. Silakan coba lagi nanti. Kamu tetap bisa mengirim kartu sekarang tanpa akun.', notConfigured: 'Layanan anggota segera hadir (server belum tersambung).',
     oauthSoon: 'Masuk dengan Google, Kakao, dan Apple akan dibuka setelah pengaturan resmi.', required: 'Periksa kolom yang wajib diisi.', google: 'Lanjutkan dengan Google',
     noPayment: 'Tidak perlu data pembayaran. Semuanya gratis.', kakao: 'Lanjutkan dengan Kakao', apple: 'Lanjutkan dengan Apple',
   },

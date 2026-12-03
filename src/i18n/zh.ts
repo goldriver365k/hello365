@@ -56,7 +56,7 @@ export const zh: Messages = {
     intro: '注册免费。用邮箱登录，无需密码，即可免费使用每日问候。只发送卡片不需要注册。',
     name: '姓名或昵称', email: '邮箱地址', country: '国家/地区', timezone: '时区',
     agreeTerms: '同意服务条款（必选）', agreePrivacy: '同意隐私政策（必选）', agreeMarketing: '接收新闻和活动信息（可选）',
-    submit: '发送登录链接到邮箱', sent: '登录链接已发送，请查看邮箱。', notConfigured: '会员服务即将推出（服务器尚未连接）。',
+    submit: '发送登录链接到邮箱', sent: '登录链接已发送，请查看邮箱。', emailNotReady: '目前无法发送登录邮件，邮件发送功能正在准备中，请稍后再试。无需注册即可立即发送卡片。', notConfigured: '会员服务即将推出（服务器尚未连接）。',
     oauthSoon: 'Google、Kakao、Apple 登录将在正式设置后开放。', required: '请勾选必选项。', google: '使用 Google 继续',
     noPayment: '无需任何支付信息，全部免费。', kakao: '使用 Kakao 继续', apple: '使用 Apple 继续',
   },

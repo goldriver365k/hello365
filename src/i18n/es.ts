@@ -56,7 +56,7 @@ export const es: Messages = {
     intro: 'Registrarse es gratis. Entra con tu correo, sin contraseña, y usa los saludos diarios gratis. Para enviar una tarjeta no necesitas cuenta.',
     name: 'Nombre o apodo', email: 'Correo electrónico', country: 'País', timezone: 'Zona horaria',
     agreeTerms: 'Acepto los Términos del servicio (obligatorio)', agreePrivacy: 'Acepto la Política de privacidad (obligatorio)', agreeMarketing: 'Quiero recibir novedades y ofertas (opcional)',
-    submit: 'Enviarme un enlace para entrar', sent: 'Enlace enviado. Revisa tu correo.', notConfigured: 'Los servicios para miembros llegarán pronto (servidor aún no conectado).',
+    submit: 'Enviarme un enlace para entrar', sent: 'Enlace enviado. Revisa tu correo.', emailNotReady: 'Ahora no podemos enviar correos de acceso porque estamos preparando el envío de correos. Inténtalo más tarde. Puedes enviar tarjetas ya mismo sin cuenta.', notConfigured: 'Los servicios para miembros llegarán pronto (servidor aún no conectado).',
     oauthSoon: 'El acceso con Google, Kakao y Apple se abrirá tras la configuración oficial.', required: 'Revisa los campos obligatorios.', google: 'Continuar con Google',
     noPayment: 'No necesitas datos de pago. Todo es gratis.', kakao: 'Continuar con Kakao', apple: 'Continuar con Apple',
   },

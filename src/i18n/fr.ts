@@ -56,7 +56,7 @@ export const fr: Messages = {
     intro: 'L’inscription est gratuite. Connectez-vous avec votre e-mail, sans mot de passe, et profitez gratuitement des messages quotidiens. Envoyer une carte ne demande pas de compte.',
     name: 'Nom ou surnom', email: 'Adresse e-mail', country: 'Pays', timezone: 'Fuseau horaire',
     agreeTerms: 'J’accepte les Conditions d’utilisation (obligatoire)', agreePrivacy: 'J’accepte la Politique de confidentialité (obligatoire)', agreeMarketing: 'Je souhaite recevoir des nouvelles et des offres (facultatif)',
-    submit: 'Recevoir un lien de connexion par e-mail', sent: 'Lien envoyé. Vérifiez votre boîte mail.', notConfigured: 'Les services membres arrivent bientôt (serveur pas encore connecté).',
+    submit: 'Recevoir un lien de connexion par e-mail', sent: 'Lien envoyé. Vérifiez votre boîte mail.', emailNotReady: 'Nous ne pouvons pas envoyer d’e-mail de connexion pour le moment : l’envoi d’e-mails est en cours de préparation. Réessayez plus tard. Vous pouvez déjà envoyer des cartes sans compte.', notConfigured: 'Les services membres arrivent bientôt (serveur pas encore connecté).',
     oauthSoon: 'La connexion Google, Kakao et Apple ouvrira après la configuration officielle.', required: 'Vérifiez les champs obligatoires.', google: 'Continuer avec Google',
     noPayment: 'Aucune donnée de paiement demandée. Tout est gratuit.', kakao: 'Continuer avec Kakao', apple: 'Continuer avec Apple',
   },
