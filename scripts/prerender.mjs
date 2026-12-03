@@ -122,14 +122,7 @@ ${urls.map((u) => {
 writeFileSync(`${dist}robots.txt`, `User-agent: *
 Allow: /
 Disallow: /admin
-Disallow: /ko/my/
-Disallow: /en/my/
-Disallow: /ko/login/
-Disallow: /en/login/
-Disallow: /ko/favorites/
-Disallow: /en/favorites/
-Disallow: /ko/consent/
-Disallow: /en/consent/
+${LANGS.flatMap((l) => ['my', 'login', 'favorites', 'consent'].map((p) => `Disallow: /${l}/${p}/`)).join('\n')}
 
 Sitemap: ${SITE}/sitemap.xml
 `);

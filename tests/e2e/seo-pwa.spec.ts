@@ -16,6 +16,7 @@ test('sitemap and robots', async ({ request }) => {
   expect(sm).not.toContain('/admin');
   const robots = await (await request.get('/robots.txt')).text();
   expect(robots).toContain('Disallow: /admin');
+  expect(robots).toContain('Disallow: /th/my/'); // every language's private pages
   expect(robots).toContain('Sitemap: https://hellocard365.com/sitemap.xml');
 });
 
