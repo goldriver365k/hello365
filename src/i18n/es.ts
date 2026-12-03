@@ -13,6 +13,7 @@ export const es: Messages = {
     receive: { title: 'Recibir cada día', tag: 'Registro gratis', desc: 'Recibe una tarjeta nueva cada día a la hora que elijas.' },
     send: { title: 'Enviar cada día', tag: 'Registro gratis', desc: 'Envía saludos cálidos a tus seres queridos todos los días.' },
   },
+  notFound: { title: 'Página no encontrada', desc: 'Esta página se movió o no existe. Elige una tarjeta abajo.', all: 'Ver todas las tarjetas' },
   list: { search: 'Buscar por nombre o mensaje', sort: 'Ordenar', sortDefault: 'Orden habitual', sortPopular: 'Más populares', sortNew: 'Más recientes', sortName: 'De la A a la Z', more: 'Ver más tarjetas', shown: '{n} de {total}', empty: 'No hay tarjetas para «{q}». Mira todas las tarjetas.', reset: 'Ver todas las tarjetas' },
   categories: { title: 'Elige un saludo', all: 'Todas', count: '{n} tarjetas' },
   popular: { title: 'Tarjetas recomendadas', featured: 'Recomendadas hoy', newest: 'Nuevas', season: 'De temporada', weekday: 'Para hoy', popular: 'Las más enviadas', favorites: 'Mis favoritos', seeAll: 'Ver todas', prev: 'Anteriores', next: 'Siguientes', swipe: 'Desliza para ver más' },

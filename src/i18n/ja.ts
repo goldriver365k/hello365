@@ -13,6 +13,7 @@ export const ja: Messages = {
     receive: { title: '毎日受け取る', tag: '無料・登録後に利用', desc: '好きな時間に、毎日新しいカードが届きます。' },
     send: { title: '毎日送る', tag: '無料・登録後に利用', desc: '大切な人に毎日温かいあいさつを送りましょう。' },
   },
+  notFound: { title: 'ページが見つかりません', desc: 'ページが移動したか、存在しません。下からカードを選んでください。', all: 'すべてのカードを見る' },
   list: { search: 'カード名や文面で探す', sort: '並び替え', sortDefault: '標準の順番', sortPopular: '人気順', sortNew: '新着順', sortName: '五十音順', more: 'もっと見る', shown: '{n} / {total}枚', empty: '「{q}」に合うカードがありません。すべてのカードをご覧ください。', reset: 'すべてのカードを見る' },
   categories: { title: 'あいさつの種類', all: 'すべて', count: '{n}枚' },
   popular: { title: 'おすすめカード', featured: '今日のおすすめ', newest: '新着カード', season: '季節のおすすめ', weekday: '今日の曜日', popular: 'よく送られる人気カード', favorites: 'マイお気に入り', seeAll: 'すべて見る', prev: '前のカード', next: '次のカード', swipe: '横にスワイプしてもっと見る' },

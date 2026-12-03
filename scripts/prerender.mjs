@@ -150,4 +150,8 @@ ${LANGS.flatMap((l) => ['my', 'login', 'favorites', 'consent'].map((p) => `Disal
 
 Sitemap: ${SITE}/sitemap.xml
 `);
+// Real 404: Netlify serves dist/404.html with status 404 for unmatched paths; the app then renders NotFoundPage.
+writeFileSync(`${dist}404.html`, template
+  .replace(/<title>[^<]*<\/title>/, '<title>Page not found · HelloCard365</title>')
+  .replace('<!--head-extra-->', '<meta name="robots" content="noindex" />'));
 console.log(`prerendered ${urls.length} pages for ${SITE}`);

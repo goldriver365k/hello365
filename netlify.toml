@@ -86,11 +86,57 @@
   status = 302
   force = true
 
-# SPA fallback for client-only routes (consent links, my page, etc.). Pre-rendered pages are served first.
+# Client-only routes (not pre-rendered) get the app shell. Pre-rendered pages are served first.
 [[redirects]]
-  from = "/*"
+  from = "/admin"
   to = "/index.html"
   status = 200
+
+[[redirects]]
+  from = "/admin/*"
+  to = "/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/:lang/my"
+  to = "/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/:lang/my/*"
+  to = "/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/:lang/login"
+  to = "/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/:lang/favorites"
+  to = "/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/:lang/consent/*"
+  to = "/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/:lang/pricing"
+  to = "/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/:lang/refund"
+  to = "/index.html"
+  status = 200
+
+# Anything else that is not a file or pre-rendered page is a real 404 (the app shows the not-found page).
+[[redirects]]
+  from = "/*"
+  to = "/404.html"
+  status = 404
 
 [[headers]]
   for = "/*"
