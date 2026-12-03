@@ -7,6 +7,7 @@ export default {
       colors: {
         cream: '#FFFCF5',
         sun: { DEFAULT: '#E9A23B', dark: '#9C6212', deep: '#6E430A', light: '#F5E5C8' },
+        brand: { navy: '#1C3557', gold: '#8E6A28' }, // owner's logo colours (gold darkened for text contrast)
         dawn: { DEFAULT: '#FFE2A8', light: '#FFF3DA' }, // hero morning glow // DEFAULT = brand (backgrounds, borders); dark = text & white-text buttons (WCAG AA)
         ink: '#333333',
         free: { DEFAULT: '#1F6B45', dark: '#174F33' },

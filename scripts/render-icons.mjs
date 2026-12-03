@@ -24,7 +24,7 @@ await shot(icon(Math.round(512 * 0.2), '#FFF2D6')(512), 512, 512, 'icons/icon-ma
 await shot(
   `<div style="width:1200px;height:630px;background:linear-gradient(160deg,#FFE3B3,#FFFCF5 55%,#F5E5C8);display:flex;align-items:center;justify-content:center;gap:48px;font-family:'Noto Sans KR',sans-serif">
      <div style="width:260px;height:260px">${mark.replace('<svg ', '<svg width="100%" height="100%" ')}</div>
-     <div><div style="font-size:92px;font-weight:800;color:#333">HelloCard<span style="color:#B9761A">365</span></div>
+     <div><div style="font-size:96px;font-weight:600;color:#1C3557;letter-spacing:-1px">hellocard<span style="color:#B98B3E">365</span></div>
      <div style="font-size:40px;color:#5B4A33;margin-top:12px">Share a little happiness, every day.</div>
      <div style="font-size:40px;color:#5B4A33;margin-top:6px">매일 전하는 작은 인사, 커지는 행복.</div></div></div>`,
   1200, 630, 'og-image.png');
