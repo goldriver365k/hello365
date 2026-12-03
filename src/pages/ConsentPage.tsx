@@ -53,7 +53,7 @@ export function ConsentPage() {
               <button className="min-h-[60px] rounded-2xl bg-free text-btn font-bold text-white" onClick={() => answer('grant')}>{t.consent.agree}</button>
               {telegram && (
                 <a href={`https://t.me/${TELEGRAM_BOT}?start=r_${token}`} target="_blank" rel="noopener"
-                  className="flex min-h-[60px] items-center justify-center rounded-2xl bg-send text-btn font-bold text-white">✈️ {t.schedule.telegramConsent}</a>
+                  className="flex min-h-[60px] items-center justify-center rounded-2xl bg-free text-btn font-bold text-white">✈️ {t.schedule.telegramConsent}</a>
               )}
               <button className="min-h-[60px] rounded-2xl border-2 border-ink/30 text-lg font-bold" onClick={() => answer('decline')}>{t.consent.decline}</button>
             </div>

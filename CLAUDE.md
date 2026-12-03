@@ -26,7 +26,7 @@ DB 변경 시 `npm run test:db`(로컬 PostgreSQL), Edge Function 변경 시 `de
 - 디자인 스킬: `.claude/skills/frontend-design`, `.claude/skills/ui-ux-pro-max` (UI 작업 시 사용)
 - 이모티콘은 Microsoft Fluent Emoji 3D만 (`<Emoji name>` · `public/emoji/`), 스타일 혼합 금지. 새 이모티콘은 필요한 것만 160px WebP로 추가하고 THIRD_PARTY_LICENSES.md 갱신
 - UI 아이콘은 lucide-react, SNS 로고는 `BrandIcons.tsx`(Simple Icons, 공식 색) — 이모지를 UI 아이콘으로 쓰지 않는다
-- 흰 글씨 버튼 배경은 `bg-sun-dark`(대비 AA) — `bg-sun` 위에 흰 글씨 금지
+- 채움(주요) 버튼은 `bg-free`(#1F6B45) 한 색만 사용(흰 글씨 대비 6.47:1). `bg-sun-dark`(#9C6212)는 로고·링크·아이브로우 등 장식용 — `bg-sun` 위에 흰 글씨 금지
 - 움직임은 `CardCanvas animated`(큰 카드만)와 `motion` 소형 전환만, `useMotionPref` 존중
 - 변경 후 `npx playwright test design-audit --project=desktop` 통과 필수 (6개 너비, axe 심각 오류 0)
 

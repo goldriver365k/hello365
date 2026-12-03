@@ -43,7 +43,7 @@ export function CardEditor({ card, edits, onChange }: { card: GreetingCard; edit
   const field = 'mt-1 w-full rounded-xl border-2 border-sun-light bg-white px-4 py-3 text-lg focus:border-sun focus:outline-none';
   const label = 'block text-lg font-semibold';
   const chip = (active: boolean) =>
-    `min-h-touch rounded-xl border-2 px-4 text-lg font-semibold transition-colors ${active ? 'border-sun bg-sun-dark text-white' : 'border-sun-light bg-white hover:border-sun'}`;
+    `min-h-touch rounded-xl border-2 px-4 text-lg font-semibold transition-colors ${active ? 'border-sun bg-free text-white' : 'border-sun-light bg-white hover:border-sun'}`;
   const addSticker = (name: string) => {
     const n = (edits.stickers ?? []).length;
     set({ stickers: [...(edits.stickers ?? []), { name, x: 200 + ((n * 170) % 680), y: 200 + Math.floor(n / 4) * 170, size: 170 }].slice(0, 8) });

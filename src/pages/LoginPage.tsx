@@ -87,7 +87,7 @@ export function LoginPage() {
             </label>
           ))}
           {err && <p role="alert" className="text-lg font-semibold text-[#B3261E]">{err}</p>}
-          <button type="submit" disabled={!supabase || state === 'sending'} className="min-h-[60px] w-full rounded-2xl bg-sun-dark text-btn font-bold text-white disabled:opacity-50">
+          <button type="submit" disabled={!supabase || state === 'sending'} className="min-h-[60px] w-full rounded-2xl bg-free text-btn font-bold text-white disabled:opacity-50">
             {state === 'sending' ? t.common.loading : t.auth.submit}
           </button>
           <p className="text-lg font-semibold text-free">✓ {t.auth.noPayment}</p>
