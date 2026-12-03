@@ -22932,7 +22932,7 @@
    ],
    "seed": 2557837
   },
-  "image": null,
+  "image": "/cards/theme-xmas-burgundy.webp",
   "text": {
    "ko": {
     "title": "메리 크리스마스",
@@ -22979,16 +22979,16 @@
    "font": "nanum-pen",
    "titleSize": 84,
    "bodySize": 50,
-   "color": "#3A2A14",
-   "position": "top",
+   "color": "#FFFFFF",
+   "position": "center",
    "panel": true
   },
   "featured": true,
   "createdAt": "2026-12-02",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   },
   "occasion": "christmas"
  },
@@ -23004,7 +23004,7 @@
    ],
    "seed": 2565756
   },
-  "image": null,
+  "image": "/cards/theme-xmas-window.webp",
   "text": {
    "ko": {
     "title": "성탄을 축하합니다",
@@ -23051,16 +23051,16 @@
    "font": "noto-sans",
    "titleSize": 84,
    "bodySize": 50,
-   "color": "#FFFFFF",
-   "position": "bottom",
+   "color": "#3A2A14",
+   "position": "center",
    "panel": true
   },
   "featured": true,
   "createdAt": "2026-12-02",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   },
   "occasion": "christmas"
  },
@@ -23076,7 +23076,7 @@
    ],
    "seed": 2573675
   },
-  "image": null,
+  "image": "/cards/theme-xmas-wreath.webp",
   "text": {
    "ko": {
     "title": "행복한 크리스마스",
@@ -23130,9 +23130,9 @@
   "featured": false,
   "createdAt": "2026-12-02",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   },
   "occasion": "christmas"
  },
@@ -23148,7 +23148,7 @@
    ],
    "seed": 2581594
   },
-  "image": null,
+  "image": "/cards/theme-xmas-gold.webp",
   "text": {
    "ko": {
     "title": "따뜻한 성탄절",
@@ -23195,16 +23195,16 @@
    "font": "jua",
    "titleSize": 84,
    "bodySize": 50,
-   "color": "#FFFFFF",
-   "position": "top",
+   "color": "#3A2A14",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-02",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   },
   "occasion": "christmas"
  },
@@ -23220,7 +23220,7 @@
    ],
    "seed": 2589513
   },
-  "image": null,
+  "image": "/cards/theme-xmas-burgundy.webp",
   "text": {
    "ko": {
     "title": "메리 크리스마스",
@@ -23267,16 +23267,16 @@
    "font": "noto-serif",
    "titleSize": 84,
    "bodySize": 50,
-   "color": "#3A2A14",
-   "position": "bottom",
+   "color": "#FFFFFF",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-02",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   },
   "occasion": "christmas"
  },
@@ -23292,7 +23292,7 @@
    ],
    "seed": 2597432
   },
-  "image": null,
+  "image": "/cards/theme-xmas-window.webp",
   "text": {
    "ko": {
     "title": "축복의 크리스마스",
@@ -23339,16 +23339,16 @@
    "font": "nanum-pen",
    "titleSize": 84,
    "bodySize": 50,
-   "color": "#FFFFFF",
+   "color": "#3A2A14",
    "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-02",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   },
   "occasion": "christmas"
  },
@@ -23364,7 +23364,7 @@
    ],
    "seed": 2605351
   },
-  "image": null,
+  "image": "/cards/theme-xmas-wreath.webp",
   "text": {
    "ko": {
     "title": "화이트 크리스마스",
@@ -23412,15 +23412,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "top",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-02",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   },
   "occasion": "christmas"
  },
@@ -23436,7 +23436,7 @@
    ],
    "seed": 2613270
   },
-  "image": null,
+  "image": "/cards/theme-xmas-gold.webp",
   "text": {
    "ko": {
     "title": "크리스마스 선물",
@@ -23483,16 +23483,16 @@
    "font": "gowun",
    "titleSize": 84,
    "bodySize": 50,
-   "color": "#FFFFFF",
-   "position": "bottom",
+   "color": "#3A2A14",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-02",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   },
   "occasion": "christmas"
  },
@@ -23508,7 +23508,7 @@
    ],
    "seed": 2621189
   },
-  "image": null,
+  "image": "/cards/theme-xmas-burgundy.webp",
   "text": {
    "ko": {
     "title": "별빛 크리스마스",
@@ -23555,16 +23555,16 @@
    "font": "jua",
    "titleSize": 84,
    "bodySize": 50,
-   "color": "#3A2A14",
+   "color": "#FFFFFF",
    "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-02",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   },
   "occasion": "christmas"
  },
@@ -23580,7 +23580,7 @@
    ],
    "seed": 2629108
   },
-  "image": null,
+  "image": "/cards/theme-xmas-window.webp",
   "text": {
    "ko": {
     "title": "사랑 가득 크리스마스",
@@ -23627,16 +23627,16 @@
    "font": "noto-serif",
    "titleSize": 84,
    "bodySize": 50,
-   "color": "#FFFFFF",
-   "position": "top",
+   "color": "#3A2A14",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-02",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   },
   "occasion": "christmas"
  },
@@ -23652,7 +23652,7 @@
    ],
    "seed": 2637027
   },
-  "image": null,
+  "image": "/cards/theme-xmas-wreath.webp",
   "text": {
    "ko": {
     "title": "즐거운 성탄 연휴",
@@ -23700,15 +23700,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "bottom",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-02",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   },
   "occasion": "christmas"
  },
@@ -23724,7 +23724,7 @@
    ],
    "seed": 2644946
   },
-  "image": null,
+  "image": "/cards/theme-xmas-gold.webp",
   "text": {
    "ko": {
     "title": "메리 크리스마스 & 해피 뉴 이어",
@@ -23771,16 +23771,16 @@
    "font": "noto-sans",
    "titleSize": 84,
    "bodySize": 50,
-   "color": "#FFFFFF",
+   "color": "#3A2A14",
    "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-02",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   },
   "occasion": "christmas"
  },
@@ -23796,7 +23796,7 @@
    ],
    "seed": 2652865
   },
-  "image": null,
+  "image": "/cards/theme-goat-plum.webp",
   "text": {
    "ko": {
     "title": "새해 복 많이 받으세요",
@@ -23844,15 +23844,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "top",
+   "position": "center",
    "panel": true
   },
   "featured": true,
   "createdAt": "2026-12-02",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   },
   "occasion": "new-year"
  },
@@ -23868,7 +23868,7 @@
    ],
    "seed": 2660784
   },
-  "image": null,
+  "image": "/cards/theme-goat-babies.webp",
   "text": {
    "ko": {
     "title": "붉은 양의 해",
@@ -23916,15 +23916,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "bottom",
+   "position": "center",
    "panel": true
   },
   "featured": true,
   "createdAt": "2026-12-02",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   },
   "occasion": "new-year"
  },
@@ -23940,7 +23940,7 @@
    ],
    "seed": 2668703
   },
-  "image": null,
+  "image": "/cards/theme-goat-sunrise.webp",
   "text": {
    "ko": {
     "title": "근하신년",
@@ -23994,9 +23994,9 @@
   "featured": false,
   "createdAt": "2026-12-02",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   },
   "occasion": "new-year"
  },
@@ -24012,7 +24012,7 @@
    ],
    "seed": 2676622
   },
-  "image": null,
+  "image": "/cards/theme-goat-pine.webp",
   "text": {
    "ko": {
     "title": "희망찬 새해",
@@ -24060,15 +24060,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "top",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-02",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   },
   "occasion": "new-year"
  },
@@ -24084,7 +24084,7 @@
    ],
    "seed": 2684541
   },
-  "image": null,
+  "image": "/cards/theme-goat-plum.webp",
   "text": {
    "ko": {
     "title": "2027 새해 인사",
@@ -24132,15 +24132,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "bottom",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-02",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   },
   "occasion": "new-year"
  },
@@ -24156,7 +24156,7 @@
    ],
    "seed": 2692460
   },
-  "image": null,
+  "image": "/cards/theme-goat-babies.webp",
   "text": {
    "ko": {
     "title": "복 많이 받으세요",
@@ -24210,9 +24210,9 @@
   "featured": false,
   "createdAt": "2026-12-02",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   },
   "occasion": "new-year"
  },
@@ -24228,7 +24228,7 @@
    ],
    "seed": 2700379
   },
-  "image": null,
+  "image": "/cards/theme-goat-sunrise.webp",
   "text": {
    "ko": {
     "title": "새해 소원",
@@ -24276,15 +24276,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "top",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-02",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   },
   "occasion": "new-year"
  },
@@ -24300,7 +24300,7 @@
    ],
    "seed": 2708298
   },
-  "image": null,
+  "image": "/cards/theme-goat-pine.webp",
   "text": {
    "ko": {
     "title": "붉은 양이 행운을",
@@ -24348,15 +24348,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "bottom",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-02",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   },
   "occasion": "new-year"
  },
@@ -24372,7 +24372,7 @@
    ],
    "seed": 2716217
   },
-  "image": null,
+  "image": "/cards/theme-goat-plum.webp",
   "text": {
    "ko": {
     "title": "새해에도 함께해요",
@@ -24426,9 +24426,9 @@
   "featured": false,
   "createdAt": "2026-12-02",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   },
   "occasion": "new-year"
  },
@@ -24444,7 +24444,7 @@
    ],
    "seed": 2724136
   },
-  "image": null,
+  "image": "/cards/theme-goat-babies.webp",
   "text": {
    "ko": {
     "title": "부모님, 새해 복 많이 받으세요",
@@ -24492,15 +24492,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "top",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-02",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   },
   "occasion": "new-year"
  },
@@ -24516,7 +24516,7 @@
    ],
    "seed": 2732055
   },
-  "image": null,
+  "image": "/cards/theme-goat-sunrise.webp",
   "text": {
    "ko": {
     "title": "해피 뉴 이어",
@@ -24564,15 +24564,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "bottom",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-02",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   },
   "occasion": "new-year"
  },
@@ -24588,7 +24588,7 @@
    ],
    "seed": 2739974
   },
-  "image": null,
+  "image": "/cards/theme-goat-pine.webp",
   "text": {
    "ko": {
     "title": "새해 첫날",
@@ -24642,9 +24642,9 @@
   "featured": false,
   "createdAt": "2026-12-02",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   },
   "occasion": "new-year"
  },
@@ -24660,7 +24660,7 @@
    ],
    "seed": 2747893
   },
-  "image": null,
+  "image": "/cards/theme-goat-plum.webp",
   "text": {
    "ko": {
     "title": "만사형통",
@@ -24708,15 +24708,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "top",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-02",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   },
   "occasion": "new-year"
  },
@@ -24732,7 +24732,7 @@
    ],
    "seed": 2755812
   },
-  "image": null,
+  "image": "/cards/theme-goat-babies.webp",
   "text": {
    "ko": {
     "title": "따뜻한 새해",
@@ -24780,15 +24780,15 @@
    "titleSize": 84,
    "bodySize": 50,
    "color": "#3A2A14",
-   "position": "bottom",
+   "position": "center",
    "panel": true
   },
   "featured": false,
   "createdAt": "2026-12-02",
   "license": {
-   "status": "placeholder",
-   "source": "HelloCard365 procedural artwork (code-generated)",
-   "note": "Replace with final licensed artwork"
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   },
   "occasion": "new-year"
  }
