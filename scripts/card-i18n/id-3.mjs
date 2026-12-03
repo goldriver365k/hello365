@@ -45,8 +45,8 @@ export default {
   "Semoga liburanmu santai dan menyenangkan."
  ],
  "christmas-012": [
-  "Selamat Natal & Tahun Baru",
-  "Natal yang bahagia dan tahun baru yang penuh harapan."
+  "Malam Natal yang Damai",
+  "Semoga malam Natalmu tenang dan penuh damai."
  ],
  "new-year-001": [
   "Selamat Tahun Baru 2027",

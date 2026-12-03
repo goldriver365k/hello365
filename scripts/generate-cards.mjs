@@ -460,7 +460,7 @@ const ADDED3 = {
     ['별빛 크리스마스', '반짝이는 별처럼 빛나는 성탄 되세요.', 'A Starlit Christmas', 'May your Christmas sparkle like the stars.'],
     ['사랑 가득 크리스마스', '사랑하는 마음을 담아 보냅니다.', 'Christmas with Love', 'Sending this with all my love.'],
     ['즐거운 성탄 연휴', '편안하고 즐거운 연휴 보내세요.', 'Happy Holidays', 'Have a relaxing and joyful holiday.'],
-    ['메리 크리스마스 & 해피 뉴 이어', '행복한 성탄과 희망찬 새해 되세요.', 'Merry Christmas & Happy New Year', 'A happy Christmas and a hopeful new year.'],
+    ['고요한 성탄 밤', '평화롭고 고요한 크리스마스이브 보내세요.', 'Silent Christmas Night', 'Have a peaceful, quiet Christmas Eve.'],
   ],
   'new-year': [
     ['새해 복 많이 받으세요', '2027년 정미년, 붉은 양의 해에 행복 가득하세요.', 'Happy New Year 2027', 'Wishing you happiness in the Year of the Fire Goat.'],

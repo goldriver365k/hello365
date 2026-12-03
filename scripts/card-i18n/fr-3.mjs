@@ -45,8 +45,8 @@ export default {
   "Passez des fêtes reposantes et joyeuses."
  ],
  "christmas-012": [
-  "Joyeux Noël et bonne année",
-  "Un Noël heureux et une nouvelle année pleine d’espoir."
+  "Douce nuit de Noël",
+  "Passez un réveillon de Noël paisible et serein."
  ],
  "new-year-001": [
   "Bonne année 2027",

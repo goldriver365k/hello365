@@ -23727,44 +23727,44 @@
   "image": "/cards/theme-xmas-gold.webp",
   "text": {
    "ko": {
-    "title": "메리 크리스마스 & 해피 뉴 이어",
-    "body": "행복한 성탄과 희망찬 새해 되세요."
+    "title": "고요한 성탄 밤",
+    "body": "평화롭고 고요한 크리스마스이브 보내세요."
    },
    "en": {
-    "title": "Merry Christmas & Happy New Year",
-    "body": "A happy Christmas and a hopeful new year."
+    "title": "Silent Christmas Night",
+    "body": "Have a peaceful, quiet Christmas Eve."
    },
    "ja": {
-    "title": "メリークリスマス＆よいお年を",
-    "body": "幸せなクリスマスと希望あふれる新年を。"
+    "title": "静かな聖夜",
+    "body": "穏やかで安らかなクリスマスイブを。"
    },
    "zh": {
-    "title": "圣诞快乐，新年快乐",
-    "body": "祝你圣诞幸福，新年充满希望。"
+    "title": "平安夜快乐",
+    "body": "愿你度过一个宁静祥和的平安夜。"
    },
    "es": {
-    "title": "Feliz Navidad y próspero Año Nuevo",
-    "body": "Una Navidad feliz y un año nuevo lleno de esperanza."
+    "title": "Noche de paz navideña",
+    "body": "Que tengas una Nochebuena tranquila y llena de paz."
    },
    "vi": {
-    "title": "Giáng sinh an lành & Năm mới hạnh phúc",
-    "body": "Chúc Giáng sinh hạnh phúc và năm mới tràn đầy hy vọng."
+    "title": "Đêm Giáng sinh an lành",
+    "body": "Chúc bạn một đêm Giáng sinh bình yên và ấm áp."
    },
    "pt": {
-    "title": "Feliz Natal e Próspero Ano Novo",
-    "body": "Um Natal feliz e um ano novo cheio de esperança."
+    "title": "Noite Feliz de Natal",
+    "body": "Tenha uma véspera de Natal tranquila e cheia de paz."
    },
    "id": {
-    "title": "Selamat Natal & Tahun Baru",
-    "body": "Natal yang bahagia dan tahun baru yang penuh harapan."
+    "title": "Malam Natal yang Damai",
+    "body": "Semoga malam Natalmu tenang dan penuh damai."
    },
    "fr": {
-    "title": "Joyeux Noël et bonne année",
-    "body": "Un Noël heureux et une nouvelle année pleine d’espoir."
+    "title": "Douce nuit de Noël",
+    "body": "Passez un réveillon de Noël paisible et serein."
    },
    "th": {
-    "title": "สุขสันต์วันคริสต์มาสและปีใหม่",
-    "body": "ขอให้มีความสุขในวันคริสต์มาสและปีใหม่ที่เต็มไปด้วยความหวัง"
+    "title": "คืนคริสต์มาสอันสงบ",
+    "body": "ขอให้คืนคริสต์มาสอีฟของคุณสงบและอบอุ่น"
    }
   },
   "layout": {

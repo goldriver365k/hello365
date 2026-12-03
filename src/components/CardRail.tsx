@@ -16,7 +16,7 @@ export function CardRail({ id, title, emoji, cards, seeAll }: { id: string; titl
   if (!cards.length) return null;
   const scroll = (dir: 1 | -1) => ref.current?.scrollBy({ left: dir * ref.current.clientWidth * 0.85, behavior: 'smooth' });
   return (
-    <section aria-labelledby={`${id}-title`} className="space-y-3">
+    <section id={id} aria-labelledby={`${id}-title`} className="space-y-3">
       <div className="flex items-center justify-between gap-2">
         <h2 id={`${id}-title`} className="flex items-center gap-2 text-[26px] font-bold leading-[1.28] tracking-[-0.02em] sm:text-[30px]">{emoji && <Emoji name={emoji} size={36} />}{title}</h2>
         <div className="flex shrink-0 items-center gap-2">

@@ -49,12 +49,11 @@ export function HomePage() {
     }
     return out;
   };
-  // One seasonal row (e.g. Christmas · New Year in December) right under today's card.
+  // One row per upcoming occasion (e.g. December: a Christmas row, then a separate New Year row).
   const occ = featuredOccasions(new Date()).map((id) => CATEGORIES.find((c) => c.id === id)).filter(Boolean) as typeof CATEGORIES;
-  const season = occ.length ? {
-    id: 'season', title: occ.map((c) => c.name[lang]).join(' · '), emoji: occ[0].emoji,
-    cards: take(occ.flatMap((c) => CARDS.filter((card) => card.category === c.id)), 16), seeAll: path(`${occ[0].id}/`),
-  } : { id: 'season', title: t.popular.season, emoji: 'leaf', cards: take(seasonalCards(CARDS, new Date(), 24), 12) };
+  const seasons = occ.length
+    ? occ.map((c) => ({ id: `season-${c.id}`, title: c.name[lang], emoji: c.emoji, cards: take(CARDS.filter((card) => card.category === c.id), 12), seeAll: path(`${c.id}/`) }))
+    : [{ id: 'season', title: t.popular.season, emoji: 'leaf', cards: take(seasonalCards(CARDS, new Date(), 24), 12) }];
   const popular = take([...byIds(popularIds), ...CARDS.filter((c) => c.featured), ...weekdayCards(CARDS), ...CARDS], 8);
 
   async function onSave() {
@@ -103,7 +102,7 @@ export function HomePage() {
         </div>
       </section>
 
-      {season.cards.length > 0 && <CardRail {...season} />}
+      {seasons.map((r) => r.cards.length > 0 && <CardRail key={r.id} {...r} />)}
 
       <section aria-labelledby="cat-title" className={panel}>
         <h2 id="cat-title" className={`mb-5 ${h2}`}>{t.categories.title}</h2>
