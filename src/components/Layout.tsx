@@ -145,7 +145,7 @@ function Footer() {
     ['terms/', t.footer.terms], ['copyright/', t.footer.copyright],
   ];
   return (
-    <footer className="mt-16 border-t border-sun-light bg-gradient-to-b from-sun-light/50 to-sun-light/20 pb-28 pt-10 xl:pb-12">
+    <footer className="mt-16 border-t border-sun-light bg-[#FFF8EC] pb-28 pt-10 xl:pb-12">
       <div className="mx-auto max-w-6xl space-y-5 px-4">
         <AdSlot slot="footer" className="mt-0" />
         <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">

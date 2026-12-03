@@ -22,6 +22,7 @@ export function CardCanvas({
   // Backing-store pixels follow the displayed size × device pixel ratio (max 2), so cards stay sharp on phones.
   // `size` is only the first guess before layout is measured. Saving/sharing renders separately at 1080².
   const [px, setPx] = useState(size);
+  const [drawn, setDrawn] = useState(false);
   useEffect(() => {
     const el = ref.current;
     if (!el || typeof ResizeObserver === 'undefined') return;
@@ -61,6 +62,7 @@ export function CardCanvas({
       c.width = px;
       c.height = px;
       c.getContext('2d')!.drawImage(off, 0, 0);
+      setDrawn(true);
     });
     return () => { cancelled = true; };
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -95,7 +97,7 @@ export function CardCanvas({
 
   return (
     <div className={`relative overflow-hidden rounded-2xl ${className}`}>
-      <canvas ref={ref} width={size} height={size} {...(alt ? { role: 'img', 'aria-label': alt } : { 'aria-hidden': true })} className="block aspect-square w-full bg-sun-light" />
+      <canvas ref={ref} width={size} height={size} {...(alt ? { role: 'img', 'aria-label': alt } : { 'aria-hidden': true })} className={`block aspect-square w-full bg-sun-light transition-opacity duration-300 motion-reduce:transition-none ${drawn ? 'opacity-100' : 'opacity-90'}`} />
       {animated && <canvas ref={fxRef} aria-hidden="true" className="pointer-events-none absolute inset-0 h-full w-full" />}
     </div>
   );

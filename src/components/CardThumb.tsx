@@ -16,7 +16,7 @@ export function CardThumb({ card }: { card: GreetingCard }) {
   return (
     <div className="relative">
       <Link to={path(`card/${card.id}/`)} className="group block rounded-[20px]" data-testid="card-thumb">
-        <span className="block rounded-[20px] shadow-card transition duration-200 motion-safe:group-hover:-translate-y-1 group-hover:shadow-card-hover">
+        <span className="block overflow-hidden rounded-[20px] border border-[rgba(120,80,20,0.10)] bg-white shadow-[0_4px_14px_rgba(120,80,20,0.10)] transition-[transform,box-shadow] duration-200 ease-out group-hover:shadow-card-hover motion-safe:group-hover:scale-[1.02] motion-safe:group-active:scale-[0.99]">
           <CardCanvas card={card} lang={lang} size={400} alt="" className="!rounded-[20px]" />
         </span>
         <span className="mt-2 line-clamp-2 min-h-[2.8em] px-0.5 text-[18px] font-bold leading-[1.4] text-ink [overflow-wrap:anywhere] [word-break:keep-all] lg:text-[22px]" data-testid="card-title">{text.title}</span>
