@@ -13,7 +13,7 @@ export const zh: Messages = {
     receive: { title: '每天接收', tag: '免费 · 注册后使用', desc: '在你选择的时间，每天收到一张新的问候卡。' },
     send: { title: '每天发送', tag: '免费 · 注册后使用', desc: '每天给重要的人送上温暖的问候。' },
   },
-  home: { heroTitle: '每天的问候，用卡片传达', allCats: '查看全部 {n} 种问候', lessCats: '收起' },
+  home: { heroTitle: '每天的问候，用卡片传达', searchGo: '搜索', upcoming: '即将到来的节日', makeOwn: '制作专属问候卡', makeOwnDesc: '在今天的卡片上加入你的话语、名字和贴纸。', allCats: '查看全部 {n} 种问候', lessCats: '收起' },
   notFound: { title: '找不到页面', desc: '该页面已移动或不存在。请在下方挑选问候卡。', all: '查看全部卡片' },
   list: { search: '按卡片名称或文字搜索', sort: '排序', sortDefault: '默认顺序', sortPopular: '最受欢迎', sortNew: '最新', sortName: '按名称', more: '查看更多卡片', shown: '{n} / {total}张', empty: '没有与“{q}”相符的卡片。看看全部卡片吧。', reset: '查看全部卡片' },
   categories: { title: '选择问候类型', all: '全部', count: '{n}张' },

@@ -13,7 +13,7 @@ export const vi: Messages = {
     receive: { title: 'Nhận mỗi ngày', tag: 'Đăng ký miễn phí', desc: 'Nhận một tấm thiệp mới mỗi ngày vào giờ bạn chọn.' },
     send: { title: 'Gửi mỗi ngày', tag: 'Đăng ký miễn phí', desc: 'Gửi lời chào ấm áp đến người thân yêu mỗi ngày.' },
   },
-  home: { heroTitle: 'Lời chào mỗi ngày, gửi bằng thiệp', allCats: 'Xem cả {n} loại lời chào', lessCats: 'Thu gọn' },
+  home: { heroTitle: 'Lời chào mỗi ngày, gửi bằng thiệp', searchGo: 'Tìm', upcoming: 'Dịp sắp tới', makeOwn: 'Tự làm thiệp của bạn', makeOwnDesc: 'Thêm lời chào, tên và nhãn dán của bạn vào thiệp hôm nay.', allCats: 'Xem cả {n} loại lời chào', lessCats: 'Thu gọn' },
   notFound: { title: 'Không tìm thấy trang', desc: 'Trang này đã đổi địa chỉ hoặc không tồn tại. Hãy chọn một tấm thiệp bên dưới.', all: 'Xem tất cả thiệp' },
   list: { search: 'Tìm theo tên hoặc lời chào', sort: 'Sắp xếp', sortDefault: 'Thứ tự mặc định', sortPopular: 'Phổ biến nhất', sortNew: 'Mới nhất', sortName: 'Theo tên A–Z', more: 'Xem thêm thiệp', shown: '{n} / {total} thiệp', empty: 'Không có thiệp nào khớp với “{q}”. Hãy xem tất cả thiệp.', reset: 'Xem tất cả thiệp' },
   categories: { title: 'Chọn loại lời chào', all: 'Tất cả', count: '{n} thiệp' },

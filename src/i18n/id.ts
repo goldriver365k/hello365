@@ -13,7 +13,7 @@ export const id: Messages = {
     receive: { title: 'Terima setiap hari', tag: 'Daftar gratis', desc: 'Dapatkan kartu baru setiap hari di jam pilihanmu.' },
     send: { title: 'Kirim setiap hari', tag: 'Daftar gratis', desc: 'Kirim sapaan hangat untuk orang tersayang setiap hari.' },
   },
-  home: { heroTitle: 'Salam setiap hari, lewat kartu', allCats: 'Lihat semua {n} jenis ucapan', lessCats: 'Tutup' },
+  home: { heroTitle: 'Salam setiap hari, lewat kartu', searchGo: 'Cari', upcoming: 'Hari istimewa mendatang', makeOwn: 'Buat kartumu sendiri', makeOwnDesc: 'Tambahkan kata, nama, dan stiker milikmu ke kartu hari ini.', allCats: 'Lihat semua {n} jenis ucapan', lessCats: 'Tutup' },
   notFound: { title: 'Halaman tidak ditemukan', desc: 'Halaman ini sudah pindah atau tidak ada. Pilih kartu ucapan di bawah.', all: 'Lihat semua kartu' },
   list: { search: 'Cari nama kartu atau ucapan', sort: 'Urutkan', sortDefault: 'Urutan awal', sortPopular: 'Terpopuler', sortNew: 'Terbaru', sortName: 'A sampai Z', more: 'Lihat kartu lainnya', shown: '{n} dari {total}', empty: 'Tidak ada kartu untuk “{q}”. Lihat semua kartu.', reset: 'Lihat semua kartu' },
   categories: { title: 'Pilih jenis ucapan', all: 'Semua', count: '{n} kartu' },

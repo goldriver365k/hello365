@@ -1,8 +1,8 @@
 import { useMemo, useState } from 'react';
 import { LOCALES } from '../lib/locales';
-import { Link } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import { motion } from 'motion/react';
-import { ChevronRight, Download, RefreshCw, Send, UserCheck, Zap } from 'lucide-react';
+import { ChevronRight, Download, Pencil, RefreshCw, Search, Send, UserCheck, Zap } from 'lucide-react';
 import { useI18n } from '../i18n/I18nProvider';
 import { CARDS, cardById } from '../data/cards';
 import { CATEGORIES } from '../data/categories';
@@ -19,6 +19,7 @@ import { Emoji } from '../components/Emoji';
 import { HeartIcon } from '../components/Icons';
 import { useToast } from '../components/Toast';
 import { AdSlot } from '../components/AdSlot';
+import { ChipStrip } from '../components/ChipStrip';
 import type { GreetingCard } from '../lib/types';
 
 export function HomePage() {
@@ -52,11 +53,14 @@ export function HomePage() {
   // One seasonal row (e.g. Christmas · New Year in December) right under today's card.
   const occ = featuredOccasions(new Date()).map((id) => CATEGORIES.find((c) => c.id === id)).filter(Boolean) as typeof CATEGORIES;
   const season = occ.length ? {
-    id: 'season', title: occ.map((c) => c.name[lang]).join(' · '), emoji: occ[0].emoji,
+    id: 'season', title: `${t.home.upcoming} · ${occ.map((c) => c.name[lang]).join(' · ')}`, emoji: occ[0].emoji,
     cards: take(occ.flatMap((c) => CARDS.filter((card) => card.category === c.id)), 16), seeAll: path(`${occ[0].id}/`),
   } : { id: 'season', title: t.popular.season, emoji: 'leaf', cards: take(seasonalCards(CARDS, new Date(), 24), 12) };
+  const newest = take([...CARDS].sort((a, b) => b.createdAt.localeCompare(a.createdAt)), 12);
   const popular = take([...byIds(popularIds), ...CARDS.filter((c) => c.featured), ...weekdayCards(CARDS), ...CARDS], 8);
 
+  const navigate = useNavigate();
+  const [q, setQ] = useState('');
   async function onSave() {
     const r = await shareCard('save', today, lang, {}, t.share.message);
     if (r.kind === 'saved') toast(t.share.saved);
@@ -68,51 +72,63 @@ export function HomePage() {
     { to: path('my/?tab=send'), s: t.services.send, emoji: 'dove', fg: 'text-send-dark', Icon: UserCheck },
   ];
 
-  const iconBtn = 'flex min-h-[68px] w-[48px] shrink-0 items-center justify-center rounded-[20px] border-2 border-sun-light bg-white transition-colors hover:border-sun sm:w-[56px]';
+  const iconBtn = 'flex min-h-[56px] sm:min-h-[64px] w-[48px] shrink-0 items-center justify-center rounded-[20px] border border-sun-light bg-white transition-[transform,border-color] duration-150 hover:border-sun active:scale-[0.97] sm:w-[56px]';
   const panel = '-mx-4 bg-[#FFF8EC] px-4 py-10 sm:mx-0 sm:rounded-[32px] sm:px-8';
   const h2 = 'text-[26px] font-bold leading-[1.28] tracking-[-0.02em] sm:text-[30px]';
+  const dateLabel = new Date().toLocaleDateString(lang, { month: 'long', day: 'numeric', weekday: 'short' });
 
   return (
     <div className="space-y-14 sm:space-y-[72px]">
-      {/* Hero: what the service is (H1) + today's card + one primary action and three icon actions */}
-      <section aria-labelledby="hero-title" className="hero-glow relative -mx-4 overflow-hidden px-4 pb-6 pt-3 sm:mx-0 sm:rounded-[32px] sm:px-8 sm:pb-8 sm:pt-8">
-        <div className="grid gap-3 sm:gap-5 md:grid-cols-[1.05fr_1fr] md:grid-rows-[1fr_auto_1fr] md:gap-x-10">
-          <div className="space-y-1 sm:space-y-2 md:col-start-1 md:row-start-1 md:self-end">
-            <p className="text-[15px] font-semibold tracking-[0.02em] text-sun-dark">{t.slogan}</p>
-            <h1 id="hero-title" className="font-display text-[34px] font-bold leading-[1.12] tracking-[-0.02em] lg:text-[50px]">{t.home.heroTitle}</h1>
-            <p className="max-w-prose text-[18px] leading-[1.5] sm:text-[20px]">{t.today.lead}</p>
+      {/* Hero (warm, quiet, card-first): title + search + category chips on the left, today's card on the right.
+          On phones the search, the chips and today's card are all visible without scrolling. */}
+      <section aria-labelledby="hero-title" className="relative grid gap-4 pt-1 md:grid-cols-[1fr_minmax(0,1.02fr)] md:items-center md:gap-12 md:pt-6">
+        <div className="min-w-0 space-y-3 md:space-y-6">
+          <div className="space-y-1">
+            <p className="text-[15px] font-semibold tracking-[0.02em] text-sun-dark">{dateLabel} · {t.slogan}</p>
+            <h1 id="hero-title" className="text-[26px] font-bold leading-[1.15] tracking-[-0.03em] sm:text-[40px] lg:text-[50px]">{t.home.heroTitle}</h1>
+            <p className="hidden max-w-[34rem] text-[18px] leading-[1.6] text-[#5A4A33] md:block">{t.today.lead}</p>
           </div>
-          <motion.div key={today.id} className="mx-auto w-full max-w-[min(100%,58vh)] md:col-start-2 md:row-span-3 md:row-start-1 md:max-w-none md:self-center" initial={{ opacity: 0, scale: 0.97 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 0.35, ease: 'easeOut' }}>
-            <h2 id="today-title" className="mb-2 flex items-baseline justify-between gap-2 text-[18px] font-bold text-sun-deep sm:text-[22px]">
-              <span>{t.today.title}</span>
-              <span className="shrink-0 text-[15px] font-semibold">{new Date().toLocaleDateString(lang, { month: 'long', day: 'numeric', weekday: 'short' })}</span>
-            </h2>
-            <Link to={path(`card/${today.id}/`)} className="block rounded-[20px] shadow-[0_18px_40px_rgba(120,80,20,0.22)]" aria-label={`${t.today.send}: ${text.title}`}>
-              <CardCanvas card={today} lang={lang} eager animated size={720} alt={`${text.title} — ${text.body}`} className="!rounded-[20px]" />
-            </Link>
-          </motion.div>
-          <div className="flex min-w-0 gap-2 sm:gap-3 md:col-start-1 md:row-start-2 md:self-start">
-            <Link to={path(`card/${today.id}/`)} className="flex min-h-[68px] min-w-0 flex-1 items-center justify-center gap-2 rounded-[20px] bg-free px-3 text-[22px] font-bold text-white shadow-card transition-colors hover:bg-free-dark">
-              <Send size={26} aria-hidden="true" className="hidden shrink-0 min-[420px]:block" /> <span className="min-w-0 text-center leading-[1.15] [overflow-wrap:anywhere] [word-break:keep-all]">{t.today.send}</span>
+          <form role="search" onSubmit={(e) => { e.preventDefault(); navigate(path(`cards/${q.trim() ? `?q=${encodeURIComponent(q.trim())}` : ''}`)); }}
+            className="flex min-h-[60px] items-center gap-2 rounded-full border border-sun-light bg-white p-1.5 pl-5 shadow-[0_4px_14px_rgba(120,80,20,0.08)] focus-within:border-sun">
+            <Search size={22} aria-hidden="true" className="shrink-0 text-sun-deep" />
+            <label htmlFor="home-search" className="sr-only">{t.list.search}</label>
+            <input id="home-search" type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder={t.list.search} enterKeyHint="search"
+              className="min-w-0 flex-1 bg-transparent text-[18px] placeholder:text-[#76664F] focus:outline-none" data-testid="home-search" />
+            <button type="submit" className="flex min-h-[48px] shrink-0 items-center rounded-full bg-free px-5 text-[18px] font-bold text-white transition-transform duration-150 hover:bg-free-dark active:scale-[0.97]">{t.home.searchGo}</button>
+          </form>
+          <ChipStrip label={t.categories.title} prev={t.popular.prev} next={t.popular.next} activeKey="none">
+            {CATEGORIES.map((c) => (
+              <Link key={c.id} to={path(`${c.id}/`)} className="flex min-h-touch shrink-0 snap-start items-center gap-2 rounded-full border border-sun-light bg-white py-1 pl-2 pr-4 text-[18px] font-semibold transition-colors hover:border-sun">
+                <Emoji name={c.emoji} size={30} /> {c.name[lang]}
+              </Link>
+            ))}
+          </ChipStrip>
+        </div>
+        <motion.div key={today.id} className="mx-auto w-full min-w-0 max-w-[min(100%,40vh)] md:max-w-[560px] md:justify-self-end" initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.25, ease: [0.22, 1, 0.36, 1] }}>
+          <h2 id="today-title" className="sr-only md:not-sr-only md:mb-2 md:block md:text-[22px] md:font-bold md:text-sun-deep">{t.today.title}</h2>
+          <Link to={path(`card/${today.id}/`)} className="block rounded-[24px] border border-[rgba(120,80,20,0.10)] bg-white p-2 shadow-[0_10px_30px_rgba(120,80,20,0.14)] transition-transform duration-200 motion-safe:hover:scale-[1.01]" aria-label={`${t.today.send}: ${text.title}`}>
+            <CardCanvas card={today} lang={lang} eager animated size={720} alt={`${text.title} — ${text.body}`} className="!rounded-[18px]" />
+          </Link>
+          <div className="mt-3 flex min-w-0 gap-2 sm:gap-3">
+            <Link to={path(`card/${today.id}/`)} className="flex min-h-[56px] sm:min-h-[64px] min-w-0 flex-1 items-center justify-center gap-2 rounded-[20px] bg-free px-3 text-[22px] font-bold text-white transition-[transform,background-color] duration-150 hover:bg-free-dark active:scale-[0.98]">
+              <Send size={24} aria-hidden="true" className="hidden shrink-0 min-[420px]:block" /> <span className="min-w-0 text-center leading-[1.15] [overflow-wrap:anywhere] [word-break:keep-all]">{t.today.send}</span>
             </Link>
             <button type="button" onClick={onSave} aria-label={t.today.save} className={iconBtn}><Download size={26} aria-hidden="true" /></button>
             <button type="button" onClick={() => setOffset((o) => o + 1)} aria-label={t.today.another} className={iconBtn}><RefreshCw size={26} aria-hidden="true" /></button>
             <button type="button" onClick={() => fav.toggle(today.id)} aria-pressed={fav.has(today.id)} aria-label={t.today.favorite} className={iconBtn}><HeartIcon filled={fav.has(today.id)} /></button>
           </div>
-          <p className="text-[15px] text-[#5A4A33] md:col-start-1 md:row-start-3 md:self-start">{t.auth.noPayment}</p>
-        </div>
+          <p className="mt-2 text-[15px] text-[#5A4A33]">{t.auth.noPayment}</p>
+        </motion.div>
       </section>
-
-      {season.cards.length > 0 && <CardRail {...season} />}
 
       <section aria-labelledby="cat-title" className={panel}>
         <h2 id="cat-title" className={`mb-5 ${h2}`}>{t.categories.title}</h2>
-        <ul className="grid grid-cols-4 gap-2 sm:gap-3 lg:grid-cols-8" role="list" id="home-cats">
+        <ul className="grid grid-cols-3 gap-2 min-[400px]:grid-cols-4 sm:gap-3 md:grid-cols-6 lg:grid-cols-9" role="list" id="home-cats">
           {CATEGORIES.map((c) => (
             <li key={c.id}>
-              <Link to={path(`${c.id}/`)} className="group flex min-h-[104px] flex-col items-center justify-center gap-1.5 rounded-[20px] border border-sun-light/70 bg-white p-1.5 text-center shadow-sm transition-colors hover:border-sun hover:bg-sun-light/40">
-                <Emoji name={c.emoji} size={44} className="transition-transform duration-200 motion-safe:group-hover:scale-110" />
-                <span className="max-w-full text-[15px] font-bold leading-tight hyphens-auto [overflow-wrap:anywhere] sm:text-[18px]">{c.name[lang]}</span>
+              <Link to={path(`${c.id}/`)} className="group flex min-h-[104px] flex-col items-center justify-center gap-1.5 rounded-[20px] border border-sun-light/70 bg-white p-1.5 text-center transition-[transform,border-color] duration-200 hover:border-sun motion-safe:hover:-translate-y-0.5">
+                <Emoji name={c.emoji} size={44} />
+                <span className="max-w-full text-[15px] font-bold leading-tight hyphens-auto [overflow-wrap:anywhere] sm:text-[17px]">{c.name[lang]}</span>
               </Link>
             </li>
           ))}
@@ -123,7 +139,7 @@ export function HomePage() {
         <h2 id="svc-title" className={`mb-5 ${h2}`}>{t.services.title}</h2>
         <div className="grid gap-4 md:grid-cols-3">
           {services.map(({ to, s, emoji, fg, Icon }) => (
-            <Link key={to} to={to} className="group flex min-w-0 items-start gap-3 rounded-[20px] border border-sun-light bg-white p-5 shadow-sm transition-colors hover:border-sun sm:gap-4 md:flex-col lg:flex-row">
+            <Link key={to} to={to} className="group flex min-w-0 items-start gap-3 rounded-[20px] border border-sun-light bg-white p-5 transition-[transform,border-color] duration-200 hover:border-sun motion-safe:hover:-translate-y-0.5 sm:gap-4 md:flex-col lg:flex-row">
               <span className="flex h-[60px] w-[60px] shrink-0 items-center justify-center rounded-[14px] bg-[#FFF8EC] sm:h-[72px] sm:w-[72px]"><Emoji name={emoji} size={48} /></span>
               <span className="min-w-0 flex-1">
                 <span className="flex items-start justify-between gap-2 text-[22px] font-extrabold leading-[1.35] text-ink [overflow-wrap:anywhere]"><span className="min-w-0">{s.title}</span><ChevronRight size={26} aria-hidden="true" className="shrink-0 text-sun-dark transition-transform motion-safe:group-hover:translate-x-1" /></span>
@@ -132,8 +148,20 @@ export function HomePage() {
               </span>
             </Link>
           ))}
+          <Link to={path(`card/${today.id}/?edit=1`)} className="group flex min-w-0 items-center gap-3 rounded-[20px] border border-dashed border-sun bg-[#FFF8EC] p-5 transition-colors hover:bg-sun-light/50 md:col-span-3">
+            <span className="flex h-[60px] w-[60px] shrink-0 items-center justify-center rounded-[14px] bg-white"><Pencil size={28} aria-hidden="true" className="text-sun-deep" /></span>
+            <span className="min-w-0 flex-1">
+              <span className="block text-[22px] font-extrabold leading-[1.35]">{t.home.makeOwn}</span>
+              <span className="block text-[18px] text-[#5A4A33]">{t.home.makeOwnDesc}</span>
+            </span>
+            <ChevronRight size={26} aria-hidden="true" className="shrink-0 text-sun-dark" />
+          </Link>
         </div>
       </section>
+
+      <CardRail id="newest" title={t.popular.newest} emoji="gift" cards={newest} seeAll={path('cards/?sort=new')} />
+
+      {season.cards.length > 0 && <CardRail {...season} />}
 
       <section aria-labelledby="popular-title">
         <div className="mb-5 flex items-center justify-between gap-2">
@@ -144,7 +172,6 @@ export function HomePage() {
       </section>
 
       <AdSlot slot="home_mid" />
-
     </div>
   );
 }

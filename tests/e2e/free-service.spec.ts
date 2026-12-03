@@ -34,6 +34,18 @@ test('home shows today card, 3 services, 27 categories without errors', async ({
   expect(errors).toEqual([]);
 });
 
+test('home search goes to all cards with the query; "make your own" opens the editor', async ({ page }) => {
+  await page.goto('/ko/');
+  await page.getByTestId('home-search').fill('생일');
+  await page.getByTestId('home-search').press('Enter');
+  await expect(page).toHaveURL(/\/ko\/cards\/\?q=%EC%83%9D%EC%9D%BC/);
+  await expect(page.getByTestId('list-search')).toHaveValue('생일');
+  await page.goto('/ko/');
+  await expect(page.locator('#newest-title')).toBeVisible();
+  await page.locator('a[href*="?edit=1"]').click();
+  await expect(page.getByRole('textbox').first()).toBeVisible();
+});
+
 test('English home uses English copy', async ({ page }) => {
   await page.goto('/en/');
   await expect(page.getByText('Send a Greeting Card')).toBeVisible();
