@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { Link, useParams, useSearchParams } from 'react-router-dom';
 import { LOCALES } from '../lib/locales';
 import { useI18n } from '../i18n/I18nProvider';
@@ -8,7 +8,7 @@ import { useHead } from '../lib/head';
 import { CardGrid } from '../components/CardThumb';
 import { AdSlot } from '../components/AdSlot';
 import { Emoji } from '../components/Emoji';
-import { LayoutGrid, Search } from 'lucide-react';
+import { ChevronLeft, ChevronRight, LayoutGrid, Search } from 'lucide-react';
 import { usePopularCardIds } from '../lib/popular';
 import type { GreetingCard } from '../lib/types';
 import { NotFoundPage } from './NotFoundPage';
@@ -82,16 +82,16 @@ export function CardListPage({ all = false }: { all?: boolean }) {
           <p className="text-lg">{t.card.step} · {f(t.categories.count, { n: base.length })}</p>
         </div>
       </header>
-      <nav aria-label="categories" className="-mx-4 flex snap-x gap-2 overflow-x-auto px-4 pb-2">
+      <ChipStrip label={t.categories.title} prev={t.popular.prev} next={t.popular.next} activeKey={cat?.id ?? 'all'}>
         <Link to={path('cards/')} aria-current={all ? 'page' : undefined}
-          className={`min-h-touch flex shrink-0 snap-start items-center rounded-full border-2 px-4 text-lg font-semibold transition-colors ${all ? 'border-sun-dark bg-sun-dark text-white' : 'border-sun-light bg-white hover:border-sun'}`}>{t.categories.all}</Link>
+          className={`min-h-touch flex shrink-0 snap-start items-center rounded-full border-2 px-4 text-[18px] font-semibold transition-colors ${all ? 'border-free bg-free text-white' : 'border-sun-light bg-white hover:border-sun'}`}>{t.categories.all}</Link>
         {CATEGORIES.map((c) => (
           <Link key={c.id} to={path(`${c.id}/`)} aria-current={cat?.id === c.id ? 'page' : undefined}
-            className={`min-h-touch flex shrink-0 snap-start items-center gap-2 rounded-full border-2 py-1 pl-2 pr-4 text-lg font-semibold transition-colors ${cat?.id === c.id ? 'border-sun-dark bg-sun-dark text-white' : 'border-sun-light bg-white hover:border-sun'}`}>
+            className={`min-h-touch flex shrink-0 snap-start items-center gap-2 rounded-full border-2 py-1 pl-2 pr-4 text-[18px] font-semibold transition-colors ${cat?.id === c.id ? 'border-free bg-free text-white' : 'border-sun-light bg-white hover:border-sun'}`}>
             <Emoji name={c.emoji} size={30} /> {c.name[lang]}
           </Link>
         ))}
-      </nav>
+      </ChipStrip>
       <AdSlot slot="category_below" />
       <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
         <label className="relative flex-1">
@@ -137,5 +137,37 @@ export function CardListPage({ all = false }: { all?: boolean }) {
         </>
       )}
     </div>
+  );
+}
+
+/** Horizontal category chips: right/left fade while more chips are hidden, arrows on wide screens, arrow keys when focused. */
+function ChipStrip({ label, prev, next, activeKey, children }: { label: string; prev: string; next: string; activeKey: string; children: ReactNode }) {
+  const ref = useRef<HTMLDivElement>(null);
+  const [edge, setEdge] = useState({ start: true, end: false });
+  const update = () => {
+    const el = ref.current;
+    if (!el) return;
+    setEdge({ start: el.scrollLeft <= 4, end: el.scrollLeft + el.clientWidth >= el.scrollWidth - 4 });
+  };
+  useEffect(() => {
+    const el = ref.current;
+    el?.querySelector('[aria-current="page"]')?.scrollIntoView({ block: 'nearest', inline: 'center' });
+    update();
+  }, [activeKey]);
+  const by = (dir: 1 | -1) => ref.current?.scrollBy({ left: dir * ref.current.clientWidth * 0.7, behavior: 'smooth' });
+  const mask = edge.start && edge.end ? 'none'
+    : `linear-gradient(90deg, ${edge.start ? '#000 0' : 'transparent 0, #000 8%'}, ${edge.end ? '#000 100%' : '#000 88%, transparent 100%'})`;
+  const arrow = 'hidden h-12 w-12 shrink-0 items-center justify-center rounded-full border-2 border-sun-light bg-white hover:border-sun disabled:opacity-40 md:flex';
+  return (
+    <nav aria-label={label} className="flex items-center gap-2">
+      <button type="button" className={arrow} onClick={() => by(-1)} disabled={edge.start} aria-label={prev}><ChevronLeft size={26} aria-hidden="true" /></button>
+      <div ref={ref} onScroll={update} tabIndex={0} aria-label={label} data-testid="chip-strip"
+        onKeyDown={(e) => { if (e.key === 'ArrowRight') by(1); if (e.key === 'ArrowLeft') by(-1); }}
+        style={{ maskImage: mask, WebkitMaskImage: mask }}
+        className="-mx-4 flex min-w-0 flex-1 snap-x snap-proximity gap-2 overflow-x-auto px-4 pb-2 after:block after:w-6 after:shrink-0 after:content-[''] md:mx-0 md:px-1">
+        {children}
+      </div>
+      <button type="button" className={arrow} onClick={() => by(1)} disabled={edge.end} aria-label={next}><ChevronRight size={26} aria-hidden="true" /></button>
+    </nav>
   );
 }
