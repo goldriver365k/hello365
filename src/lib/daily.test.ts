@@ -15,6 +15,11 @@ describe('occasion cards', () => {
     expect(currentOccasion(at('2027-05-06'))).toBe('parents-day');
     expect(currentOccasion(at('2027-05-14'))).toBe('teachers-day');
   });
+  it('detects Valentine’s Day and Children’s Day', () => {
+    expect(currentOccasion(at('2027-02-12'))).toBe('valentines');
+    expect(currentOccasion(at('2027-05-03'))).toBe('childrens-day');
+    expect(currentOccasion(at('2027-04-29'))).toBe('childrens-day');
+  });
   it('shows an occasion card as today’s card', () => {
     const c = todaysCard(cards as GreetingCard[], at('2026-09-24'));
     expect(c.category).toBe('chuseok');

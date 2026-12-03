@@ -16,14 +16,14 @@ async function canvasHasContent(page: Page, selector: string) {
   });
 }
 
-test('home shows today card, 3 services, 25 categories without errors', async ({ page }) => {
+test('home shows today card, 3 services, 27 categories without errors', async ({ page }) => {
   const errors = collectErrors(page);
   await page.goto('/ko/');
   await expect(page.getByRole('heading', { name: '오늘의 인사카드' })).toBeVisible();
   await expect(page.getByText('인사카드 보내기').first()).toBeVisible();
   await expect(page.getByText('무료 · 회원가입 없이 이용')).toBeVisible();
   await expect(page.getByText('무료 · 회원가입 후 이용')).toHaveCount(2);
-  await expect(page.locator('#cat-title + ul li')).toHaveCount(25);
+  await expect(page.locator('#cat-title + ul li')).toHaveCount(27);
   await expect.poll(() => canvasHasContent(page, 'canvas')).toBeGreaterThan(20);
   expect(errors).toEqual([]);
 });
@@ -53,7 +53,7 @@ for (const [lang, today, send] of [
     await expect(page.locator('html')).toHaveAttribute('lang', lang);
     await expect(page.getByRole('heading', { name: today })).toBeVisible();
     await expect(page.getByText(send).first()).toBeVisible();
-    await expect(page.locator('#cat-title + ul li')).toHaveCount(25);
+    await expect(page.locator('#cat-title + ul li')).toHaveCount(27);
     await page.goto(`/${lang}/card/family-001/`);
     await expect.poll(() => canvasHasContent(page, 'canvas')).toBeGreaterThan(20);
     expect(errors).toEqual([]);

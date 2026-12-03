@@ -480,6 +480,38 @@ const ADDED3 = {
   ],
 };
 
+// ── 2026-12-03 발렌타인데이 · 어린이날 카드 ──
+const ADDED4 = {
+  valentines: [
+    ['해피 발렌타인데이', '달콤한 사랑이 가득한 하루 되세요.', 'Happy Valentine\'s Day', 'Wishing you a day full of sweet love.'],
+    ['사랑해요', '당신이 있어 매일이 행복해요.', 'I Love You', 'Every day is happy because of you.'],
+    ['나의 발렌타인', '내 마음을 초콜릿에 담아 보내요.', 'Be My Valentine', 'Sending my heart wrapped in chocolate.'],
+    ['달콤한 하루', '초콜릿보다 달콤한 하루 보내세요.', 'A Sweet Day', 'Have a day sweeter than chocolate.'],
+    ['고마운 당신에게', '늘 곁에 있어 줘서 고마워요.', 'To You, with Thanks', 'Thank you for always being by my side.'],
+    ['사랑을 전해요', '오늘은 마음을 표현하는 날이에요.', 'Sending Love', 'Today is the day to share what is in your heart.'],
+    ['영원히 함께', '앞으로도 오래오래 함께해요.', 'Forever Together', 'Let\'s stay together for a long, long time.'],
+    ['내 마음 받아 주세요', '작은 선물에 큰 마음을 담았어요.', 'Please Take My Heart', 'A small gift with a big heart inside.'],
+    ['우정의 발렌타인', '소중한 친구에게 달콤한 마음을.', 'A Valentine for a Friend', 'Sweet wishes to a dear friend.'],
+    ['당신은 나의 행복', '당신 덕분에 웃는 날이 많아요.', 'You Are My Happiness', 'You make me smile so often.'],
+    ['사랑 가득 발렌타인', '사랑하는 마음을 가득 담아 보냅니다.', 'Valentine\'s Love', 'Sending this with all my love.'],
+    ['첫 마음 그대로', '처음 만난 날처럼 늘 설레요.', 'Like the First Day', 'You still make my heart flutter.'],
+  ],
+  'childrens-day': [
+    ['어린이날 축하해요', '언제나 밝고 건강하게 자라렴.', 'Happy Children\'s Day', 'Grow up bright and healthy.'],
+    ['우리 아이 최고', '네가 있어 우리 집이 늘 환해.', 'You Are the Best', 'You light up our home.'],
+    ['꿈을 응원해', '네가 꾸는 모든 꿈을 응원할게.', 'Dream Big', 'I cheer for every dream you have.'],
+    ['신나는 어린이날', '오늘은 마음껏 뛰어놀자!', 'Have Fun Today', 'Let\'s play to our heart\'s content!'],
+    ['사랑하는 손주에게', '할머니 할아버지가 많이 사랑해.', 'To My Dear Grandchild', 'Grandma and Grandpa love you so much.'],
+    ['건강하게 자라렴', '튼튼하고 씩씩하게 자라길 바라.', 'Grow Strong', 'May you grow up strong and brave.'],
+    ['웃음 가득', '오늘 하루 웃음이 끊이지 않길.', 'Full of Smiles', 'May your day be full of laughter.'],
+    ['너는 소중해', '너는 세상에 하나뿐인 보물이야.', 'You Are Precious', 'You are one of a kind — our treasure.'],
+    ['행복한 어린이날', '행복한 추억 많이 만들자.', 'A Happy Children\'s Day', 'Let\'s make lots of happy memories.'],
+    ['동심을 담아', '어른도 오늘은 아이처럼 즐겁게.', 'Young at Heart', 'Grown-ups, be as joyful as a child today.'],
+    ['고마워, 우리 아이', '태어나 줘서 정말 고마워.', 'Thank You, My Child', 'Thank you for coming into our lives.'],
+    ['하늘만큼 땅만큼', '하늘만큼 땅만큼 사랑해.', 'To the Moon and Back', 'I love you to the moon and back.'],
+  ],
+};
+
 const THEMES = {
   'good-morning': ['sunrise', 'coffee', 'flowers', 'nature', 'watercolor', 'sea'],
   health: ['nature', 'leaves', 'watercolor', 'sunrise', 'simple'],
@@ -506,6 +538,8 @@ const THEMES = {
   'teachers-day': ['flowers', 'watercolor', 'nature', 'simple'],
   christmas: ['snow', 'golden', 'snow', 'golden'],
   'new-year': ['golden', 'sunrise', 'golden', 'flowers'],
+  valentines: ['hearts', 'flowers', 'hearts', 'golden'],
+  'childrens-day': ['animal', 'sunrise', 'flowers', 'cake'],
 };
 const PALETTES = {
   sunrise: [['#FFB36B', '#FFDCA8', '#FF7E5F'], ['#F9D976', '#F39F86', '#E9A23B'], ['#FFC3A0', '#FFAFBD', '#FF8C6B']],
@@ -541,7 +575,7 @@ for (const l of I18N_LANGS) {
 const cards = [];
 const perCat = {};
 let n = 0;
-const groups = [['M', M], ['EXTRA', EXTRA], ['ADDED', ADDED], ['ADDED2', ADDED2], ['ADDED3', ADDED3]];
+const groups = [['M', M], ['EXTRA', EXTRA], ['ADDED', ADDED], ['ADDED2', ADDED2], ['ADDED3', ADDED3], ['ADDED4', ADDED4]];
 for (const [group, data] of groups) for (const [category, list] of Object.entries(data)) {
   list.forEach((m) => {
     n++;
@@ -582,7 +616,7 @@ for (const [group, data] of groups) for (const [category, list] of Object.entrie
     if (category === 'weekday') card.weekday = (i + 1) % 7; // 1=Mon ... 0=Sun (JS getDay)
     if (category === 'season') card.occasion = ['new-year', 'christmas', 'holiday'][i];
     if (category === 'seasons') card.season = ['spring', 'summer', 'autumn', 'winter'][i % 4];
-    if (['lunar-new-year', 'chuseok', 'parents-day', 'teachers-day', 'christmas', 'new-year'].includes(category)) card.occasion = category;
+    if (['lunar-new-year', 'chuseok', 'parents-day', 'teachers-day', 'christmas', 'new-year', 'valentines', 'childrens-day'].includes(category)) card.occasion = category;
     if (group !== 'M') card.createdAt = '2026-12-02';
     cards.push(card);
   });

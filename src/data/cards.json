@@ -24791,5 +24791,1733 @@
    "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
   },
   "occasion": "new-year"
+ },
+ {
+  "id": "valentines-001",
+  "category": "valentines",
+  "art": {
+   "theme": "hearts",
+   "palette": [
+    "#FFE8EE",
+    "#FF8FAB",
+    "#E63E6D"
+   ],
+   "seed": 2763731
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "해피 발렌타인데이",
+    "body": "달콤한 사랑이 가득한 하루 되세요."
+   },
+   "en": {
+    "title": "Happy Valentine's Day",
+    "body": "Wishing you a day full of sweet love."
+   },
+   "ja": {
+    "title": "ハッピーバレンタイン",
+    "body": "甘い愛でいっぱいの一日を。"
+   },
+   "zh": {
+    "title": "情人节快乐",
+    "body": "愿你拥有充满甜蜜爱意的一天。"
+   },
+   "es": {
+    "title": "Feliz San Valentín",
+    "body": "Te deseo un día lleno de amor dulce."
+   },
+   "vi": {
+    "title": "Valentine hạnh phúc",
+    "body": "Chúc bạn một ngày ngập tràn yêu thương ngọt ngào."
+   },
+   "pt": {
+    "title": "Feliz Dia dos Namorados",
+    "body": "Que seu dia seja cheio de amor doce."
+   },
+   "id": {
+    "title": "Selamat Hari Valentine",
+    "body": "Semoga harimu penuh cinta yang manis."
+   },
+   "fr": {
+    "title": "Joyeuse Saint-Valentin",
+    "body": "Je te souhaite une journée pleine de tendresse."
+   },
+   "th": {
+    "title": "สุขสันต์วันวาเลนไทน์",
+    "body": "ขอให้วันนี้เต็มไปด้วยความรักแสนหวาน"
+   }
+  },
+  "layout": {
+   "font": "jua",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": true,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  },
+  "occasion": "valentines"
+ },
+ {
+  "id": "valentines-002",
+  "category": "valentines",
+  "art": {
+   "theme": "flowers",
+   "palette": [
+    "#FFF1D6",
+    "#FFC857",
+    "#F28C8C"
+   ],
+   "seed": 2771650
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "사랑해요",
+    "body": "당신이 있어 매일이 행복해요."
+   },
+   "en": {
+    "title": "I Love You",
+    "body": "Every day is happy because of you."
+   },
+   "ja": {
+    "title": "愛してる",
+    "body": "あなたがいるから毎日が幸せ。"
+   },
+   "zh": {
+    "title": "我爱你",
+    "body": "因为有你，每天都很幸福。"
+   },
+   "es": {
+    "title": "Te quiero",
+    "body": "Cada día es feliz gracias a ti."
+   },
+   "vi": {
+    "title": "Anh yêu em",
+    "body": "Có em, mỗi ngày đều hạnh phúc."
+   },
+   "pt": {
+    "title": "Eu te amo",
+    "body": "Todo dia é feliz por sua causa."
+   },
+   "id": {
+    "title": "Aku sayang kamu",
+    "body": "Setiap hari bahagia karena ada kamu."
+   },
+   "fr": {
+    "title": "Je t’aime",
+    "body": "Chaque jour est heureux grâce à toi."
+   },
+   "th": {
+    "title": "รักนะ",
+    "body": "มีเธอแล้วทุกวันมีความสุข"
+   }
+  },
+  "layout": {
+   "font": "noto-serif",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": true,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  },
+  "occasion": "valentines"
+ },
+ {
+  "id": "valentines-003",
+  "category": "valentines",
+  "art": {
+   "theme": "hearts",
+   "palette": [
+    "#FFE8EE",
+    "#FF8FAB",
+    "#E63E6D"
+   ],
+   "seed": 2779569
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "나의 발렌타인",
+    "body": "내 마음을 초콜릿에 담아 보내요."
+   },
+   "en": {
+    "title": "Be My Valentine",
+    "body": "Sending my heart wrapped in chocolate."
+   },
+   "ja": {
+    "title": "私のバレンタイン",
+    "body": "気持ちをチョコレートに込めて贈ります。"
+   },
+   "zh": {
+    "title": "做我的情人",
+    "body": "把我的心意包进巧克力送给你。"
+   },
+   "es": {
+    "title": "Sé mi San Valentín",
+    "body": "Te envío mi corazón envuelto en chocolate."
+   },
+   "vi": {
+    "title": "Valentine của anh",
+    "body": "Gửi trái tim mình trong thanh sô-cô-la."
+   },
+   "pt": {
+    "title": "Seja meu amor",
+    "body": "Envio meu coração embrulhado em chocolate."
+   },
+   "id": {
+    "title": "Jadilah Valentine-ku",
+    "body": "Kukirim hatiku terbungkus cokelat."
+   },
+   "fr": {
+    "title": "Sois ma Valentine",
+    "body": "Je t’envoie mon cœur enrobé de chocolat."
+   },
+   "th": {
+    "title": "เป็นวาเลนไทน์ของฉันนะ",
+    "body": "ส่งหัวใจห่อด้วยช็อกโกแลตมาให้"
+   }
+  },
+  "layout": {
+   "font": "nanum-pen",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "top",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  },
+  "occasion": "valentines"
+ },
+ {
+  "id": "valentines-004",
+  "category": "valentines",
+  "art": {
+   "theme": "golden",
+   "palette": [
+    "#2B2116",
+    "#E9A23B",
+    "#FFD27A"
+   ],
+   "seed": 2787488
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "달콤한 하루",
+    "body": "초콜릿보다 달콤한 하루 보내세요."
+   },
+   "en": {
+    "title": "A Sweet Day",
+    "body": "Have a day sweeter than chocolate."
+   },
+   "ja": {
+    "title": "甘い一日",
+    "body": "チョコレートより甘い一日を過ごしてね。"
+   },
+   "zh": {
+    "title": "甜蜜的一天",
+    "body": "祝你度过比巧克力还甜的一天。"
+   },
+   "es": {
+    "title": "Un día dulce",
+    "body": "Que tengas un día más dulce que el chocolate."
+   },
+   "vi": {
+    "title": "Một ngày ngọt ngào",
+    "body": "Chúc bạn một ngày ngọt hơn sô-cô-la."
+   },
+   "pt": {
+    "title": "Um dia doce",
+    "body": "Tenha um dia mais doce que chocolate."
+   },
+   "id": {
+    "title": "Hari yang manis",
+    "body": "Semoga harimu lebih manis dari cokelat."
+   },
+   "fr": {
+    "title": "Une douce journée",
+    "body": "Passe une journée plus douce que le chocolat."
+   },
+   "th": {
+    "title": "วันแสนหวาน",
+    "body": "ขอให้วันนี้หวานกว่าช็อกโกแลต"
+   }
+  },
+  "layout": {
+   "font": "noto-sans",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#FFFFFF",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  },
+  "occasion": "valentines"
+ },
+ {
+  "id": "valentines-005",
+  "category": "valentines",
+  "art": {
+   "theme": "hearts",
+   "palette": [
+    "#FFE8EE",
+    "#FF8FAB",
+    "#E63E6D"
+   ],
+   "seed": 2795407
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "고마운 당신에게",
+    "body": "늘 곁에 있어 줘서 고마워요."
+   },
+   "en": {
+    "title": "To You, with Thanks",
+    "body": "Thank you for always being by my side."
+   },
+   "ja": {
+    "title": "ありがとうを込めて",
+    "body": "いつもそばにいてくれてありがとう。"
+   },
+   "zh": {
+    "title": "感谢有你",
+    "body": "谢谢你一直陪在我身边。"
+   },
+   "es": {
+    "title": "Para ti, con gratitud",
+    "body": "Gracias por estar siempre a mi lado."
+   },
+   "vi": {
+    "title": "Gửi người tôi biết ơn",
+    "body": "Cảm ơn vì luôn ở bên cạnh tôi."
+   },
+   "pt": {
+    "title": "Para você, com gratidão",
+    "body": "Obrigado por estar sempre ao meu lado."
+   },
+   "id": {
+    "title": "Untukmu, dengan terima kasih",
+    "body": "Terima kasih selalu ada di sisiku."
+   },
+   "fr": {
+    "title": "Avec toute ma gratitude",
+    "body": "Merci d’être toujours à mes côtés."
+   },
+   "th": {
+    "title": "ถึงคนที่ขอบคุณ",
+    "body": "ขอบคุณที่อยู่ข้างกันเสมอ"
+   }
+  },
+  "layout": {
+   "font": "gowun",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  },
+  "occasion": "valentines"
+ },
+ {
+  "id": "valentines-006",
+  "category": "valentines",
+  "art": {
+   "theme": "flowers",
+   "palette": [
+    "#EEE6FF",
+    "#B79CFF",
+    "#F6A6C9"
+   ],
+   "seed": 2803326
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "사랑을 전해요",
+    "body": "오늘은 마음을 표현하는 날이에요."
+   },
+   "en": {
+    "title": "Sending Love",
+    "body": "Today is the day to share what is in your heart."
+   },
+   "ja": {
+    "title": "愛を届けます",
+    "body": "今日は気持ちを伝える日です。"
+   },
+   "zh": {
+    "title": "传递爱意",
+    "body": "今天是表达心意的日子。"
+   },
+   "es": {
+    "title": "Te envío amor",
+    "body": "Hoy es el día de decir lo que sientes."
+   },
+   "vi": {
+    "title": "Gửi yêu thương",
+    "body": "Hôm nay là ngày bày tỏ tấm lòng."
+   },
+   "pt": {
+    "title": "Enviando amor",
+    "body": "Hoje é dia de mostrar o que sente."
+   },
+   "id": {
+    "title": "Kukirim cinta",
+    "body": "Hari ini saatnya mengungkapkan isi hati."
+   },
+   "fr": {
+    "title": "Je t’envoie de l’amour",
+    "body": "Aujourd’hui, on dit ce qu’on a sur le cœur."
+   },
+   "th": {
+    "title": "ส่งความรัก",
+    "body": "วันนี้เป็นวันบอกความในใจ"
+   }
+  },
+  "layout": {
+   "font": "jua",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "top",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  },
+  "occasion": "valentines"
+ },
+ {
+  "id": "valentines-007",
+  "category": "valentines",
+  "art": {
+   "theme": "hearts",
+   "palette": [
+    "#FFE8EE",
+    "#FF8FAB",
+    "#E63E6D"
+   ],
+   "seed": 2811245
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "영원히 함께",
+    "body": "앞으로도 오래오래 함께해요."
+   },
+   "en": {
+    "title": "Forever Together",
+    "body": "Let's stay together for a long, long time."
+   },
+   "ja": {
+    "title": "ずっと一緒に",
+    "body": "これからもずっと一緒にいようね。"
+   },
+   "zh": {
+    "title": "永远在一起",
+    "body": "以后也要一直在一起。"
+   },
+   "es": {
+    "title": "Juntos para siempre",
+    "body": "Sigamos juntos mucho, mucho tiempo."
+   },
+   "vi": {
+    "title": "Mãi bên nhau",
+    "body": "Mình sẽ bên nhau thật lâu nhé."
+   },
+   "pt": {
+    "title": "Juntos para sempre",
+    "body": "Vamos ficar juntos por muito, muito tempo."
+   },
+   "id": {
+    "title": "Bersama selamanya",
+    "body": "Mari terus bersama untuk waktu yang lama."
+   },
+   "fr": {
+    "title": "Ensemble pour toujours",
+    "body": "Restons ensemble encore très longtemps."
+   },
+   "th": {
+    "title": "อยู่ด้วยกันตลอดไป",
+    "body": "อยู่ด้วยกันไปนานๆ นะ"
+   }
+  },
+  "layout": {
+   "font": "noto-serif",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  },
+  "occasion": "valentines"
+ },
+ {
+  "id": "valentines-008",
+  "category": "valentines",
+  "art": {
+   "theme": "golden",
+   "palette": [
+    "#2B2116",
+    "#E9A23B",
+    "#FFD27A"
+   ],
+   "seed": 2819164
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "내 마음 받아 주세요",
+    "body": "작은 선물에 큰 마음을 담았어요."
+   },
+   "en": {
+    "title": "Please Take My Heart",
+    "body": "A small gift with a big heart inside."
+   },
+   "ja": {
+    "title": "私の気持ち、受け取って",
+    "body": "小さな贈り物に大きな気持ちを込めました。"
+   },
+   "zh": {
+    "title": "请收下我的心",
+    "body": "小小的礼物装着大大的心意。"
+   },
+   "es": {
+    "title": "Acepta mi corazón",
+    "body": "Un pequeño regalo con un gran cariño dentro."
+   },
+   "vi": {
+    "title": "Hãy nhận trái tim này",
+    "body": "Món quà nhỏ chứa cả tấm lòng lớn."
+   },
+   "pt": {
+    "title": "Aceite meu coração",
+    "body": "Um presente pequeno com um carinho enorme."
+   },
+   "id": {
+    "title": "Terimalah hatiku",
+    "body": "Hadiah kecil dengan cinta yang besar."
+   },
+   "fr": {
+    "title": "Accepte mon cœur",
+    "body": "Un petit cadeau plein de grand amour."
+   },
+   "th": {
+    "title": "รับหัวใจฉันไว้นะ",
+    "body": "ของขวัญเล็กๆ ที่ใส่ใจไว้เต็มเปี่ยม"
+   }
+  },
+  "layout": {
+   "font": "nanum-pen",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#FFFFFF",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  },
+  "occasion": "valentines"
+ },
+ {
+  "id": "valentines-009",
+  "category": "valentines",
+  "art": {
+   "theme": "hearts",
+   "palette": [
+    "#FFE8EE",
+    "#FF8FAB",
+    "#E63E6D"
+   ],
+   "seed": 2827083
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "우정의 발렌타인",
+    "body": "소중한 친구에게 달콤한 마음을."
+   },
+   "en": {
+    "title": "A Valentine for a Friend",
+    "body": "Sweet wishes to a dear friend."
+   },
+   "ja": {
+    "title": "友チョコバレンタイン",
+    "body": "大切な友だちに甘い気持ちを。"
+   },
+   "zh": {
+    "title": "友情情人节",
+    "body": "把甜蜜的祝福送给珍贵的朋友。"
+   },
+   "es": {
+    "title": "San Valentín de amistad",
+    "body": "Dulces deseos para una gran amistad."
+   },
+   "vi": {
+    "title": "Valentine tình bạn",
+    "body": "Gửi lời chúc ngọt ngào đến người bạn quý."
+   },
+   "pt": {
+    "title": "Amizade com carinho",
+    "body": "Desejos doces para uma amizade querida."
+   },
+   "id": {
+    "title": "Valentine persahabatan",
+    "body": "Ucapan manis untuk sahabat tersayang."
+   },
+   "fr": {
+    "title": "Saint-Valentin entre amis",
+    "body": "De doux vœux pour une amitié précieuse."
+   },
+   "th": {
+    "title": "วาเลนไทน์ของเพื่อน",
+    "body": "ส่งความหวานถึงเพื่อนคนสำคัญ"
+   }
+  },
+  "layout": {
+   "font": "noto-sans",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "top",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  },
+  "occasion": "valentines"
+ },
+ {
+  "id": "valentines-010",
+  "category": "valentines",
+  "art": {
+   "theme": "flowers",
+   "palette": [
+    "#FFE4EC",
+    "#F7A8C0",
+    "#E85D8A"
+   ],
+   "seed": 2835002
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "당신은 나의 행복",
+    "body": "당신 덕분에 웃는 날이 많아요."
+   },
+   "en": {
+    "title": "You Are My Happiness",
+    "body": "You make me smile so often."
+   },
+   "ja": {
+    "title": "あなたは私の幸せ",
+    "body": "あなたのおかげで笑顔の日が増えました。"
+   },
+   "zh": {
+    "title": "你是我的幸福",
+    "body": "因为你，我常常微笑。"
+   },
+   "es": {
+    "title": "Eres mi felicidad",
+    "body": "Gracias a ti sonrío muy a menudo."
+   },
+   "vi": {
+    "title": "Em là hạnh phúc của anh",
+    "body": "Nhờ có em, anh cười nhiều hơn."
+   },
+   "pt": {
+    "title": "Você é minha felicidade",
+    "body": "Você me faz sorrir muitas vezes."
+   },
+   "id": {
+    "title": "Kamu kebahagiaanku",
+    "body": "Berkat kamu, aku sering tersenyum."
+   },
+   "fr": {
+    "title": "Tu es mon bonheur",
+    "body": "Grâce à toi, je souris si souvent."
+   },
+   "th": {
+    "title": "เธอคือความสุขของฉัน",
+    "body": "เพราะเธอ ฉันจึงยิ้มได้บ่อยๆ"
+   }
+  },
+  "layout": {
+   "font": "gowun",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  },
+  "occasion": "valentines"
+ },
+ {
+  "id": "valentines-011",
+  "category": "valentines",
+  "art": {
+   "theme": "hearts",
+   "palette": [
+    "#FFE8EE",
+    "#FF8FAB",
+    "#E63E6D"
+   ],
+   "seed": 2842921
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "사랑 가득 발렌타인",
+    "body": "사랑하는 마음을 가득 담아 보냅니다."
+   },
+   "en": {
+    "title": "Valentine's Love",
+    "body": "Sending this with all my love."
+   },
+   "ja": {
+    "title": "愛いっぱいのバレンタイン",
+    "body": "愛する気持ちをいっぱい込めて。"
+   },
+   "zh": {
+    "title": "满满的爱",
+    "body": "满怀爱意送给你。"
+   },
+   "es": {
+    "title": "Amor de San Valentín",
+    "body": "Te lo envío con todo mi amor."
+   },
+   "vi": {
+    "title": "Valentine ngập yêu thương",
+    "body": "Gửi đến bạn với tất cả yêu thương."
+   },
+   "pt": {
+    "title": "Amor de namorados",
+    "body": "Envio com todo o meu amor."
+   },
+   "id": {
+    "title": "Valentine penuh cinta",
+    "body": "Kukirim dengan sepenuh cinta."
+   },
+   "fr": {
+    "title": "Saint-Valentin d’amour",
+    "body": "Envoyé avec tout mon amour."
+   },
+   "th": {
+    "title": "วาเลนไทน์แห่งความรัก",
+    "body": "ส่งมาด้วยความรักเต็มหัวใจ"
+   }
+  },
+  "layout": {
+   "font": "jua",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  },
+  "occasion": "valentines"
+ },
+ {
+  "id": "valentines-012",
+  "category": "valentines",
+  "art": {
+   "theme": "golden",
+   "palette": [
+    "#2B2116",
+    "#E9A23B",
+    "#FFD27A"
+   ],
+   "seed": 2850840
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "첫 마음 그대로",
+    "body": "처음 만난 날처럼 늘 설레요."
+   },
+   "en": {
+    "title": "Like the First Day",
+    "body": "You still make my heart flutter."
+   },
+   "ja": {
+    "title": "出会った日のように",
+    "body": "初めて会った日のように、今もときめいています。"
+   },
+   "zh": {
+    "title": "初心不变",
+    "body": "就像初次见面那天，依然心动。"
+   },
+   "es": {
+    "title": "Como el primer día",
+    "body": "Todavía haces latir mi corazón."
+   },
+   "vi": {
+    "title": "Như ngày đầu gặp gỡ",
+    "body": "Tim anh vẫn rung động như ngày đầu."
+   },
+   "pt": {
+    "title": "Como no primeiro dia",
+    "body": "Meu coração ainda dispara por você."
+   },
+   "id": {
+    "title": "Seperti hari pertama",
+    "body": "Hatiku masih berdebar seperti dulu."
+   },
+   "fr": {
+    "title": "Comme au premier jour",
+    "body": "Tu fais toujours battre mon cœur."
+   },
+   "th": {
+    "title": "เหมือนวันแรกที่พบกัน",
+    "body": "ยังใจเต้นเหมือนวันแรกเสมอ"
+   }
+  },
+  "layout": {
+   "font": "noto-serif",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#FFFFFF",
+   "position": "top",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  },
+  "occasion": "valentines"
+ },
+ {
+  "id": "childrens-day-001",
+  "category": "childrens-day",
+  "art": {
+   "theme": "animal",
+   "palette": [
+    "#FFF5E6",
+    "#F4B183",
+    "#8B5E3C"
+   ],
+   "seed": 2858759
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "어린이날 축하해요",
+    "body": "언제나 밝고 건강하게 자라렴."
+   },
+   "en": {
+    "title": "Happy Children's Day",
+    "body": "Grow up bright and healthy."
+   },
+   "ja": {
+    "title": "こどもの日おめでとう",
+    "body": "いつも明るく元気に育ってね。"
+   },
+   "zh": {
+    "title": "儿童节快乐",
+    "body": "愿你永远开朗健康地成长。"
+   },
+   "es": {
+    "title": "Feliz Día del Niño",
+    "body": "Crece siempre alegre y sano."
+   },
+   "vi": {
+    "title": "Chúc mừng ngày Thiếu nhi",
+    "body": "Chúc con luôn vui tươi và khỏe mạnh."
+   },
+   "pt": {
+    "title": "Feliz Dia das Crianças",
+    "body": "Cresça sempre alegre e saudável."
+   },
+   "id": {
+    "title": "Selamat Hari Anak",
+    "body": "Tumbuhlah selalu ceria dan sehat."
+   },
+   "fr": {
+    "title": "Bonne fête des enfants",
+    "body": "Grandis toujours joyeux et en bonne santé."
+   },
+   "th": {
+    "title": "สุขสันต์วันเด็ก",
+    "body": "ขอให้เติบโตอย่างร่าเริงและแข็งแรง"
+   }
+  },
+  "layout": {
+   "font": "noto-serif",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": true,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  },
+  "occasion": "childrens-day"
+ },
+ {
+  "id": "childrens-day-002",
+  "category": "childrens-day",
+  "art": {
+   "theme": "sunrise",
+   "palette": [
+    "#F9D976",
+    "#F39F86",
+    "#E9A23B"
+   ],
+   "seed": 2866678
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "우리 아이 최고",
+    "body": "네가 있어 우리 집이 늘 환해."
+   },
+   "en": {
+    "title": "You Are the Best",
+    "body": "You light up our home."
+   },
+   "ja": {
+    "title": "うちの子は最高",
+    "body": "あなたがいるから家の中がいつも明るいよ。"
+   },
+   "zh": {
+    "title": "我家宝贝最棒",
+    "body": "有你在，家里总是亮堂堂。"
+   },
+   "es": {
+    "title": "Eres lo mejor",
+    "body": "Iluminas nuestro hogar."
+   },
+   "vi": {
+    "title": "Con là nhất",
+    "body": "Có con, nhà mình luôn rạng rỡ."
+   },
+   "pt": {
+    "title": "Você é o máximo",
+    "body": "Você ilumina a nossa casa."
+   },
+   "id": {
+    "title": "Kamu yang terbaik",
+    "body": "Kamu menerangi rumah kita."
+   },
+   "fr": {
+    "title": "Tu es le meilleur",
+    "body": "Tu illumines notre maison."
+   },
+   "th": {
+    "title": "ลูกเก่งที่สุด",
+    "body": "มีหนู บ้านเราสดใสเสมอ"
+   }
+  },
+  "layout": {
+   "font": "nanum-pen",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": true,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  },
+  "occasion": "childrens-day"
+ },
+ {
+  "id": "childrens-day-003",
+  "category": "childrens-day",
+  "art": {
+   "theme": "flowers",
+   "palette": [
+    "#EEE6FF",
+    "#B79CFF",
+    "#F6A6C9"
+   ],
+   "seed": 2874597
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "꿈을 응원해",
+    "body": "네가 꾸는 모든 꿈을 응원할게."
+   },
+   "en": {
+    "title": "Dream Big",
+    "body": "I cheer for every dream you have."
+   },
+   "ja": {
+    "title": "夢を応援してる",
+    "body": "あなたの夢をぜんぶ応援するよ。"
+   },
+   "zh": {
+    "title": "为梦想加油",
+    "body": "你的每一个梦想，我都支持。"
+   },
+   "es": {
+    "title": "Sueña en grande",
+    "body": "Apoyo cada uno de tus sueños."
+   },
+   "vi": {
+    "title": "Ước mơ thật lớn",
+    "body": "Bố mẹ ủng hộ mọi ước mơ của con."
+   },
+   "pt": {
+    "title": "Sonhe alto",
+    "body": "Torço por cada sonho seu."
+   },
+   "id": {
+    "title": "Bermimpilah besar",
+    "body": "Kami mendukung setiap mimpimu."
+   },
+   "fr": {
+    "title": "Rêve en grand",
+    "body": "Je soutiens chacun de tes rêves."
+   },
+   "th": {
+    "title": "ฝันให้ไกล",
+    "body": "พ่อแม่เชียร์ทุกความฝันของหนู"
+   }
+  },
+  "layout": {
+   "font": "noto-sans",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "top",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  },
+  "occasion": "childrens-day"
+ },
+ {
+  "id": "childrens-day-004",
+  "category": "childrens-day",
+  "art": {
+   "theme": "cake",
+   "palette": [
+    "#FFF8E1",
+    "#FFCC80",
+    "#4FC3F7"
+   ],
+   "seed": 2882516
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "신나는 어린이날",
+    "body": "오늘은 마음껏 뛰어놀자!"
+   },
+   "en": {
+    "title": "Have Fun Today",
+    "body": "Let's play to our heart's content!"
+   },
+   "ja": {
+    "title": "楽しいこどもの日",
+    "body": "今日は思いきり遊ぼう！"
+   },
+   "zh": {
+    "title": "开心的儿童节",
+    "body": "今天尽情地玩吧！"
+   },
+   "es": {
+    "title": "A divertirse hoy",
+    "body": "¡Hoy jugamos todo lo que queramos!"
+   },
+   "vi": {
+    "title": "Ngày vui của con",
+    "body": "Hôm nay mình vui chơi thỏa thích nhé!"
+   },
+   "pt": {
+    "title": "Dia de diversão",
+    "body": "Hoje é dia de brincar à vontade!"
+   },
+   "id": {
+    "title": "Hari yang seru",
+    "body": "Hari ini kita bermain sepuasnya!"
+   },
+   "fr": {
+    "title": "Une journée de fête",
+    "body": "Aujourd’hui, on joue autant qu’on veut !"
+   },
+   "th": {
+    "title": "วันเด็กแสนสนุก",
+    "body": "วันนี้มาเล่นกันให้เต็มที่!"
+   }
+  },
+  "layout": {
+   "font": "gowun",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  },
+  "occasion": "childrens-day"
+ },
+ {
+  "id": "childrens-day-005",
+  "category": "childrens-day",
+  "art": {
+   "theme": "animal",
+   "palette": [
+    "#FFF5E6",
+    "#F4B183",
+    "#8B5E3C"
+   ],
+   "seed": 2890435
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "사랑하는 손주에게",
+    "body": "할머니 할아버지가 많이 사랑해."
+   },
+   "en": {
+    "title": "To My Dear Grandchild",
+    "body": "Grandma and Grandpa love you so much."
+   },
+   "ja": {
+    "title": "大好きな孫へ",
+    "body": "おじいちゃん、おばあちゃんは大好きだよ。"
+   },
+   "zh": {
+    "title": "给亲爱的孙儿",
+    "body": "爷爷奶奶非常爱你。"
+   },
+   "es": {
+    "title": "Para mi nieto querido",
+    "body": "Los abuelos te quieren muchísimo."
+   },
+   "vi": {
+    "title": "Gửi cháu yêu",
+    "body": "Ông bà thương cháu nhiều lắm."
+   },
+   "pt": {
+    "title": "Para meu neto querido",
+    "body": "Vovó e vovô te amam muito."
+   },
+   "id": {
+    "title": "Untuk cucu tersayang",
+    "body": "Kakek dan nenek sangat menyayangimu."
+   },
+   "fr": {
+    "title": "À mon petit-enfant chéri",
+    "body": "Papi et mamie t’aiment très fort."
+   },
+   "th": {
+    "title": "ถึงหลานรัก",
+    "body": "ปู่ย่าตายายรักหลานมากนะ"
+   }
+  },
+  "layout": {
+   "font": "jua",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  },
+  "occasion": "childrens-day"
+ },
+ {
+  "id": "childrens-day-006",
+  "category": "childrens-day",
+  "art": {
+   "theme": "sunrise",
+   "palette": [
+    "#FFC3A0",
+    "#FFAFBD",
+    "#FF8C6B"
+   ],
+   "seed": 2898354
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "건강하게 자라렴",
+    "body": "튼튼하고 씩씩하게 자라길 바라."
+   },
+   "en": {
+    "title": "Grow Strong",
+    "body": "May you grow up strong and brave."
+   },
+   "ja": {
+    "title": "元気に育ってね",
+    "body": "じょうぶでたくましく育ちますように。"
+   },
+   "zh": {
+    "title": "健康成长",
+    "body": "愿你长得结实又勇敢。"
+   },
+   "es": {
+    "title": "Crece fuerte",
+    "body": "Que crezcas fuerte y valiente."
+   },
+   "vi": {
+    "title": "Lớn lên khỏe mạnh",
+    "body": "Chúc con lớn lên mạnh mẽ và can đảm."
+   },
+   "pt": {
+    "title": "Cresça forte",
+    "body": "Que você cresça forte e corajoso."
+   },
+   "id": {
+    "title": "Tumbuh kuat",
+    "body": "Semoga kamu tumbuh kuat dan berani."
+   },
+   "fr": {
+    "title": "Grandis fort",
+    "body": "Grandis fort et courageux."
+   },
+   "th": {
+    "title": "โตไวๆ แข็งแรง",
+    "body": "ขอให้เติบโตแข็งแรงและกล้าหาญ"
+   }
+  },
+  "layout": {
+   "font": "noto-serif",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "top",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  },
+  "occasion": "childrens-day"
+ },
+ {
+  "id": "childrens-day-007",
+  "category": "childrens-day",
+  "art": {
+   "theme": "flowers",
+   "palette": [
+    "#FFE4EC",
+    "#F7A8C0",
+    "#E85D8A"
+   ],
+   "seed": 2906273
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "웃음 가득",
+    "body": "오늘 하루 웃음이 끊이지 않길."
+   },
+   "en": {
+    "title": "Full of Smiles",
+    "body": "May your day be full of laughter."
+   },
+   "ja": {
+    "title": "笑顔いっぱい",
+    "body": "今日一日、笑顔があふれますように。"
+   },
+   "zh": {
+    "title": "笑容满满",
+    "body": "愿你今天笑声不断。"
+   },
+   "es": {
+    "title": "Lleno de sonrisas",
+    "body": "Que tu día esté lleno de risas."
+   },
+   "vi": {
+    "title": "Ngập tràn tiếng cười",
+    "body": "Chúc con một ngày đầy tiếng cười."
+   },
+   "pt": {
+    "title": "Cheio de sorrisos",
+    "body": "Que seu dia seja cheio de risadas."
+   },
+   "id": {
+    "title": "Penuh senyuman",
+    "body": "Semoga harimu penuh tawa."
+   },
+   "fr": {
+    "title": "Plein de sourires",
+    "body": "Que ta journée soit pleine de rires."
+   },
+   "th": {
+    "title": "ยิ้มแย้มทั้งวัน",
+    "body": "ขอให้วันนี้มีแต่เสียงหัวเราะ"
+   }
+  },
+  "layout": {
+   "font": "nanum-pen",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  },
+  "occasion": "childrens-day"
+ },
+ {
+  "id": "childrens-day-008",
+  "category": "childrens-day",
+  "art": {
+   "theme": "cake",
+   "palette": [
+    "#FFF8E1",
+    "#FFCC80",
+    "#4FC3F7"
+   ],
+   "seed": 2914192
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "너는 소중해",
+    "body": "너는 세상에 하나뿐인 보물이야."
+   },
+   "en": {
+    "title": "You Are Precious",
+    "body": "You are one of a kind — our treasure."
+   },
+   "ja": {
+    "title": "あなたは宝物",
+    "body": "あなたは世界にひとつだけの宝物。"
+   },
+   "zh": {
+    "title": "你是宝贝",
+    "body": "你是世界上独一无二的宝贝。"
+   },
+   "es": {
+    "title": "Eres un tesoro",
+    "body": "Eres único, nuestro tesoro."
+   },
+   "vi": {
+    "title": "Con là báu vật",
+    "body": "Con là báu vật có một không hai."
+   },
+   "pt": {
+    "title": "Você é um tesouro",
+    "body": "Você é único, nosso tesouro."
+   },
+   "id": {
+    "title": "Kamu berharga",
+    "body": "Kamu satu-satunya, harta kami."
+   },
+   "fr": {
+    "title": "Tu es précieux",
+    "body": "Tu es unique, notre trésor."
+   },
+   "th": {
+    "title": "หนูคือสมบัติล้ำค่า",
+    "body": "หนูคือสมบัติหนึ่งเดียวในโลก"
+   }
+  },
+  "layout": {
+   "font": "noto-sans",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  },
+  "occasion": "childrens-day"
+ },
+ {
+  "id": "childrens-day-009",
+  "category": "childrens-day",
+  "art": {
+   "theme": "animal",
+   "palette": [
+    "#FFF5E6",
+    "#F4B183",
+    "#8B5E3C"
+   ],
+   "seed": 2922111
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "행복한 어린이날",
+    "body": "행복한 추억 많이 만들자."
+   },
+   "en": {
+    "title": "A Happy Children's Day",
+    "body": "Let's make lots of happy memories."
+   },
+   "ja": {
+    "title": "幸せなこどもの日",
+    "body": "楽しい思い出をたくさん作ろうね。"
+   },
+   "zh": {
+    "title": "快乐儿童节",
+    "body": "一起创造许多快乐的回忆吧。"
+   },
+   "es": {
+    "title": "Un feliz Día del Niño",
+    "body": "Hagamos muchos recuerdos felices."
+   },
+   "vi": {
+    "title": "Ngày Thiếu nhi vui vẻ",
+    "body": "Cùng tạo thật nhiều kỷ niệm đẹp nhé."
+   },
+   "pt": {
+    "title": "Um feliz Dia das Crianças",
+    "body": "Vamos criar muitas memórias felizes."
+   },
+   "id": {
+    "title": "Hari Anak yang bahagia",
+    "body": "Mari buat banyak kenangan indah."
+   },
+   "fr": {
+    "title": "Une joyeuse fête des enfants",
+    "body": "Créons plein de beaux souvenirs."
+   },
+   "th": {
+    "title": "วันเด็กแสนสุข",
+    "body": "มาสร้างความทรงจำดีๆ กันเยอะๆ"
+   }
+  },
+  "layout": {
+   "font": "gowun",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "top",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  },
+  "occasion": "childrens-day"
+ },
+ {
+  "id": "childrens-day-010",
+  "category": "childrens-day",
+  "art": {
+   "theme": "sunrise",
+   "palette": [
+    "#FFB36B",
+    "#FFDCA8",
+    "#FF7E5F"
+   ],
+   "seed": 2930030
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "동심을 담아",
+    "body": "어른도 오늘은 아이처럼 즐겁게."
+   },
+   "en": {
+    "title": "Young at Heart",
+    "body": "Grown-ups, be as joyful as a child today."
+   },
+   "ja": {
+    "title": "子どもの心で",
+    "body": "大人も今日は子どものように楽しもう。"
+   },
+   "zh": {
+    "title": "童心未泯",
+    "body": "今天大人也像孩子一样快乐。"
+   },
+   "es": {
+    "title": "Con alma de niño",
+    "body": "Adultos, hoy a disfrutar como niños."
+   },
+   "vi": {
+    "title": "Giữ trái tim trẻ thơ",
+    "body": "Hôm nay người lớn cũng vui như trẻ nhỏ."
+   },
+   "pt": {
+    "title": "Coração de criança",
+    "body": "Adultos, hoje também é dia de brincar."
+   },
+   "id": {
+    "title": "Berjiwa anak-anak",
+    "body": "Orang dewasa, hari ini bergembiralah seperti anak kecil."
+   },
+   "fr": {
+    "title": "Une âme d’enfant",
+    "body": "Aujourd’hui, les grands aussi s’amusent comme des enfants."
+   },
+   "th": {
+    "title": "หัวใจเด็ก",
+    "body": "วันนี้ผู้ใหญ่ก็สนุกเหมือนเด็กได้นะ"
+   }
+  },
+  "layout": {
+   "font": "jua",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  },
+  "occasion": "childrens-day"
+ },
+ {
+  "id": "childrens-day-011",
+  "category": "childrens-day",
+  "art": {
+   "theme": "flowers",
+   "palette": [
+    "#FFF1D6",
+    "#FFC857",
+    "#F28C8C"
+   ],
+   "seed": 2937949
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "고마워, 우리 아이",
+    "body": "태어나 줘서 정말 고마워."
+   },
+   "en": {
+    "title": "Thank You, My Child",
+    "body": "Thank you for coming into our lives."
+   },
+   "ja": {
+    "title": "ありがとう、わが子",
+    "body": "生まれてきてくれて本当にありがとう。"
+   },
+   "zh": {
+    "title": "谢谢你，宝贝",
+    "body": "谢谢你来到我们身边。"
+   },
+   "es": {
+    "title": "Gracias, hijo mío",
+    "body": "Gracias por llegar a nuestras vidas."
+   },
+   "vi": {
+    "title": "Cảm ơn con",
+    "body": "Cảm ơn con đã đến bên bố mẹ."
+   },
+   "pt": {
+    "title": "Obrigado, meu filho",
+    "body": "Obrigado por chegar às nossas vidas."
+   },
+   "id": {
+    "title": "Terima kasih, Nak",
+    "body": "Terima kasih telah hadir dalam hidup kami."
+   },
+   "fr": {
+    "title": "Merci, mon enfant",
+    "body": "Merci d’être entré dans nos vies."
+   },
+   "th": {
+    "title": "ขอบคุณนะลูก",
+    "body": "ขอบคุณที่เกิดมาเป็นลูกของเรา"
+   }
+  },
+  "layout": {
+   "font": "noto-serif",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  },
+  "occasion": "childrens-day"
+ },
+ {
+  "id": "childrens-day-012",
+  "category": "childrens-day",
+  "art": {
+   "theme": "cake",
+   "palette": [
+    "#FFF8E1",
+    "#FFCC80",
+    "#4FC3F7"
+   ],
+   "seed": 2945868
+  },
+  "image": null,
+  "text": {
+   "ko": {
+    "title": "하늘만큼 땅만큼",
+    "body": "하늘만큼 땅만큼 사랑해."
+   },
+   "en": {
+    "title": "To the Moon and Back",
+    "body": "I love you to the moon and back."
+   },
+   "ja": {
+    "title": "空よりも大きく",
+    "body": "空よりも海よりも大好きだよ。"
+   },
+   "zh": {
+    "title": "爱你比天还高",
+    "body": "爱你比天还高、比地还宽。"
+   },
+   "es": {
+    "title": "Hasta la luna",
+    "body": "Te quiero hasta la luna y de vuelta."
+   },
+   "vi": {
+    "title": "Thương con nhất",
+    "body": "Thương con bằng cả bầu trời."
+   },
+   "pt": {
+    "title": "Até a lua",
+    "body": "Te amo até a lua e de volta."
+   },
+   "id": {
+    "title": "Setinggi langit",
+    "body": "Sayang kamu setinggi langit."
+   },
+   "fr": {
+    "title": "Jusqu’à la lune",
+    "body": "Je t’aime jusqu’à la lune et retour."
+   },
+   "th": {
+    "title": "รักเท่าฟ้า",
+    "body": "รักหนูเท่าฟ้าเลย"
+   }
+  },
+  "layout": {
+   "font": "nanum-pen",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "top",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "placeholder",
+   "source": "HelloCard365 procedural artwork (code-generated)",
+   "note": "Replace with final licensed artwork"
+  },
+  "occasion": "childrens-day"
  }
 ]

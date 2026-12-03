@@ -1498,5 +1498,125 @@
     "description": "การ์ดอวยพรปีใหม่ 2027 ปีมะแมฟรี"
    }
   }
+ },
+ {
+  "id": "valentines",
+  "icon": "💝",
+  "emoji": "heart-ribbon",
+  "order": 26,
+  "name": {
+   "ko": "발렌타인데이",
+   "en": "Valentine's Day",
+   "ja": "バレンタイン",
+   "zh": "情人节",
+   "es": "San Valentín",
+   "vi": "Valentine",
+   "pt": "Dia dos Namorados",
+   "id": "Hari Valentine",
+   "fr": "Saint-Valentin",
+   "th": "วาเลนไทน์"
+  },
+  "seo": {
+   "ko": {
+    "title": "발렌타인데이 카드 · 사랑 고백 인사",
+    "description": "발렌타인데이에 보내는 달콤한 사랑 카드. 무료로 바로 보내세요."
+   },
+   "en": {
+    "title": "Valentine's Day Cards — Sweet Love Messages",
+    "description": "Free Valentine's Day cards with sweet love messages."
+   },
+   "ja": {
+    "title": "バレンタインカード・愛のメッセージ",
+    "description": "バレンタインに贈る無料のメッセージカード。"
+   },
+   "zh": {
+    "title": "情人节贺卡 · 甜蜜告白",
+    "description": "情人节免费甜蜜爱情贺卡。"
+   },
+   "es": {
+    "title": "Tarjetas de San Valentín — Mensajes de amor",
+    "description": "Tarjetas gratis de San Valentín con mensajes de amor."
+   },
+   "vi": {
+    "title": "Thiệp Valentine · Lời yêu ngọt ngào",
+    "description": "Thiệp Valentine miễn phí với lời yêu thương ngọt ngào."
+   },
+   "pt": {
+    "title": "Cartões de Dia dos Namorados — Mensagens de amor",
+    "description": "Cartões grátis de Dia dos Namorados com mensagens de amor."
+   },
+   "id": {
+    "title": "Kartu Hari Valentine — Ucapan cinta",
+    "description": "Kartu Hari Valentine gratis dengan ucapan cinta yang manis."
+   },
+   "fr": {
+    "title": "Cartes de Saint-Valentin — Messages d’amour",
+    "description": "Cartes de Saint-Valentin gratuites avec de doux messages."
+   },
+   "th": {
+    "title": "การ์ดวาเลนไทน์ · ข้อความรักแสนหวาน",
+    "description": "การ์ดวาเลนไทน์ฟรีพร้อมข้อความรักแสนหวาน"
+   }
+  }
+ },
+ {
+  "id": "childrens-day",
+  "icon": "🎈",
+  "emoji": "balloon",
+  "order": 27,
+  "name": {
+   "ko": "어린이날",
+   "en": "Children's Day",
+   "ja": "こどもの日",
+   "zh": "儿童节",
+   "es": "Día del Niño",
+   "vi": "Ngày Thiếu nhi",
+   "pt": "Dia das Crianças",
+   "id": "Hari Anak",
+   "fr": "Fête des enfants",
+   "th": "วันเด็ก"
+  },
+  "seo": {
+   "ko": {
+    "title": "어린이날 카드 · 아이에게 보내는 축하 인사",
+    "description": "어린이날 아이와 손주에게 보내는 축하 카드. 무료로 바로 보내세요."
+   },
+   "en": {
+    "title": "Children's Day Cards — Wishes for Kids",
+    "description": "Free Children's Day cards for your children and grandchildren."
+   },
+   "ja": {
+    "title": "こどもの日カード・子どもへのお祝い",
+    "description": "こどもの日に子どもや孫へ贈る無料カード。"
+   },
+   "zh": {
+    "title": "儿童节贺卡 · 送给孩子的祝福",
+    "description": "送给孩子和孙辈的免费儿童节贺卡。"
+   },
+   "es": {
+    "title": "Tarjetas del Día del Niño — Deseos para los niños",
+    "description": "Tarjetas gratis del Día del Niño para hijos y nietos."
+   },
+   "vi": {
+    "title": "Thiệp ngày Thiếu nhi · Lời chúc cho bé",
+    "description": "Thiệp ngày Thiếu nhi miễn phí gửi con và cháu."
+   },
+   "pt": {
+    "title": "Cartões do Dia das Crianças — Mensagens para os pequenos",
+    "description": "Cartões grátis do Dia das Crianças para filhos e netos."
+   },
+   "id": {
+    "title": "Kartu Hari Anak — Ucapan untuk anak",
+    "description": "Kartu Hari Anak gratis untuk anak dan cucu."
+   },
+   "fr": {
+    "title": "Cartes de la fête des enfants — Vœux pour les petits",
+    "description": "Cartes gratuites pour la fête des enfants, pour enfants et petits-enfants."
+   },
+   "th": {
+    "title": "การ์ดวันเด็ก · คำอวยพรสำหรับเด็ก",
+    "description": "การ์ดวันเด็กฟรีสำหรับลูกและหลาน"
+   }
+  }
  }
 ]

@@ -12,6 +12,8 @@ export function effectFor(theme: ArtTheme, category: string, hasImage = false): 
   // Final artwork already paints its own sun → no second sun on top; use golden light instead.
   if (hasImage && (theme === 'sunrise' || theme === 'sea')) return 'sparkles';
   if (category === 'christmas') return 'snow';
+  if (category === 'valentines') return 'hearts';
+  if (category === 'childrens-day') return 'confetti';
   if (category === 'new-year' || category === 'lunar-new-year') return 'sparkles';
   if (category === 'birthday' || category === 'celebrate' || theme === 'cake') return 'confetti';
   if (theme === 'sunrise' || theme === 'sea') return 'sunrise';

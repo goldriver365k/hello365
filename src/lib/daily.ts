@@ -33,7 +33,9 @@ export function currentOccasion(d = new Date()): GreetingCard['occasion'] | null
   const m = d.getMonth() + 1, day = d.getDate(), y = d.getFullYear();
   if (near(d, LUNAR_NEW_YEAR[y])) return 'lunar-new-year';
   if (near(d, CHUSEOK[y])) return 'chuseok';
-  if (m === 5 && day >= 1 && day <= 8) return 'parents-day'; // Korea 5/8 (Mother's Day falls on the 2nd Sunday of May in many countries)
+  if (m === 2 && day >= 7 && day <= 14) return 'valentines'; // Feb 14
+  if ((m === 4 && day >= 28) || (m === 5 && day <= 5)) return 'childrens-day'; // Korea/Japan 5/5
+  if (m === 5 && day >= 6 && day <= 8) return 'parents-day'; // Korea 5/8 (Mother's Day falls on the 2nd Sunday of May in many countries)
   if (m === 5 && day >= 9 && day <= 15) return 'teachers-day'; // Korea 5/15
   if ((m === 12 && day >= 26) || (m === 1 && day <= 7)) return 'new-year';
   if (m === 12 && day >= 10 && day <= 25) return 'christmas';
