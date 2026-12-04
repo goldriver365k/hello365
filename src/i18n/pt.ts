@@ -15,6 +15,7 @@ export const pt: Messages = {
   },
   home: { heroTitle: 'Saudações de todo dia, em cartões', allCats: 'Ver os {n} tipos de saudação', lessCats: 'Ver menos' },
   notFound: { title: 'Página não encontrada', desc: 'Esta página mudou ou não existe. Escolha um cartão abaixo.', all: 'Ver todos os cartões' },
+  pick: { title: 'Escolha uma mensagem', hint: 'Toque numa mensagem e ela vai direto para o cartão.', custom: 'Escrever a minha', more: 'Mais mensagens ({n})', chosen: 'Escolhida' },
   list: { search: 'Buscar por nome ou mensagem', sort: 'Ordenar', sortDefault: 'Ordem padrão', sortPopular: 'Mais populares', sortNew: 'Mais recentes', sortName: 'De A a Z', more: 'Ver mais cartões', shown: '{n} de {total}', empty: 'Nenhum cartão para “{q}”. Veja todos os cartões.', reset: 'Ver todos os cartões' },
   categories: { title: 'Escolha uma mensagem', all: 'Todos', count: '{n} cartões' },
   popular: { title: 'Cartões recomendados', featured: 'Destaques de hoje', newest: 'Novos', season: 'Da estação', weekday: 'Para hoje', popular: 'Mais enviados', favorites: 'Meus favoritos', seeAll: 'Ver todos', prev: 'Anteriores', next: 'Próximos', swipe: 'Deslize para ver mais' },

@@ -15,6 +15,7 @@ export const zh: Messages = {
   },
   home: { heroTitle: '每天的问候，用卡片传达', allCats: '查看全部 {n} 种问候', lessCats: '收起' },
   notFound: { title: '找不到页面', desc: '该页面已移动或不存在。请在下方挑选问候卡。', all: '查看全部卡片' },
+  pick: { title: '选择问候语', hint: '点一下喜欢的问候语，就会直接放到卡片上。', custom: '自己输入', more: '更多问候语（{n}）', chosen: '已选择' },
   list: { search: '按卡片名称或文字搜索', sort: '排序', sortDefault: '默认顺序', sortPopular: '最受欢迎', sortNew: '最新', sortName: '按名称', more: '查看更多卡片', shown: '{n} / {total}张', empty: '没有与“{q}”相符的卡片。看看全部卡片吧。', reset: '查看全部卡片' },
   categories: { title: '选择问候类型', all: '全部', count: '{n}张' },
   popular: { title: '推荐卡片', featured: '今日推荐', newest: '新上架', season: '季节推荐', weekday: '今日星期', popular: '最受欢迎', favorites: '我的收藏', seeAll: '查看全部', prev: '上一组', next: '下一组', swipe: '左右滑动查看更多' },

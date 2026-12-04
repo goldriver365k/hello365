@@ -91,14 +91,27 @@ test('language menu offers all 10 languages', async ({ page }) => {
   await expect(opts).toHaveText(['한국어', 'English', '日本語', '中文', 'Español', 'Tiếng Việt', 'Português', 'Bahasa Indonesia', 'Français', 'ภาษาไทย']);
 });
 
-test('category page lists good-morning cards progressively and they render', async ({ page }) => {
+test('category page shows one card per picture and they render', async ({ page }) => {
   await page.goto('/ko/good-morning/');
   await expect(page.getByRole('heading', { level: 1 })).toContainText('좋은 아침');
-  const first = (page.viewportSize()?.width ?? 0) >= 640 ? 40 : 24;
-  await expect(page.getByTestId('card-thumb')).toHaveCount(first);
+  await expect(page.getByTestId('card-thumb')).toHaveCount(5);
   await expect.poll(() => canvasHasContent(page, '[data-testid=card-thumb] canvas')).toBeGreaterThan(20);
-  if (first < 40) { await page.getByTestId('list-more').click(); await expect(page.getByTestId('card-thumb')).toHaveCount(40); }
   await expect(page.getByTestId('list-more')).toHaveCount(0);
+});
+
+test('card page: choose another message for the same picture, or write your own', async ({ page }) => {
+  await page.goto('/ko/card/good-day-001/');
+  const options = page.getByTestId('greeting-option');
+  await expect(options.first()).toHaveAttribute('aria-pressed', 'true');
+  const third = options.nth(2);
+  const title = (await third.locator('strong').textContent())!;
+  await third.click();
+  await expect(third).toHaveAttribute('aria-pressed', 'true');
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText(title);
+  await page.getByTestId('greeting-more').click();
+  expect(await options.count()).toBe(15);
+  await page.getByTestId('greeting-custom').click();
+  await expect(page.locator('#card-editor input').nth(1)).toHaveValue(title);
 });
 
 test('all cards: first chunk only, "show more" link, sort and search kept in the URL', async ({ page }) => {
@@ -109,7 +122,8 @@ test('all cards: first chunk only, "show more" link, sort and search kept in the
   await expect(page.getByTestId('list-more')).toHaveAttribute('href', /page=2/);
   await page.getByTestId('list-more').click();
   await expect(page).toHaveURL(/page=2/);
-  await expect(page.getByTestId('card-thumb')).toHaveCount(first + 36);
+  await expect.poll(() => page.getByTestId('card-thumb').count()).toBeGreaterThan(first);
+  expect(await page.getByTestId('card-thumb').count()).toBeLessThanOrEqual(first + 36);
   await page.goBack();
   await expect(page.getByTestId('card-thumb')).toHaveCount(first);
   await page.getByTestId('list-sort').selectOption('name');
@@ -196,7 +210,7 @@ test('free service: no paid plans, prices or payment buttons anywhere', async ({
 test('new greeting types are available (17)', async ({ page }) => {
   for (const slug of ['good-day', 'love', 'friendship', 'cheer', 'comfort', 'celebrate', 'good-night', 'seasons']) {
     await page.goto(`/ko/${slug}/`);
-    expect(await page.getByTestId('card-thumb').count(), slug).toBeGreaterThanOrEqual(4);
+    await expect.poll(() => page.getByTestId('card-thumb').count(), { message: slug }).toBeGreaterThanOrEqual(2);
   }
 });
 

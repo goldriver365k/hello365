@@ -9,6 +9,8 @@ const SITE = (process.env.VITE_SITE_URL || process.env.SITE_URL || 'https://hell
 const dist = new URL('../dist/', import.meta.url).pathname;
 const template = readFileSync(`${dist}index.html`, 'utf8');
 const cards = JSON.parse(readFileSync(new URL('../src/data/cards.json', import.meta.url), 'utf8'));
+// Lists show one card per picture (the other messages are chosen on the card page); every card page is still built.
+const uniqueByImage = (list) => { const seen = new Set(); return list.filter((c) => { const k = c.image ?? c.id; if (seen.has(k)) return false; seen.add(k); return true; }); };
 const categories = JSON.parse(readFileSync(new URL('../src/data/categories.json', import.meta.url), 'utf8'));
 const locales = JSON.parse(readFileSync(new URL('../src/data/locales.json', import.meta.url), 'utf8'));
 const LANGS = Object.keys(locales);
@@ -103,12 +105,12 @@ for (const lang of LANGS) {
   for (const [rest, meta] of Object.entries(STATIC)) {
     const [title, description] = meta[lang] ?? meta.en; // legal pages: English until translated
     let body = catNav(lang);
-    if (rest === '') body += cardList(lang, cards.filter((c) => c.featured));
-    if (rest === 'cards/') body += cardList(lang, cards);
+    if (rest === '') body += cardList(lang, uniqueByImage(cards.filter((c) => c.featured)));
+    if (rest === 'cards/') body += cardList(lang, uniqueByImage(cards));
     urls.push(page({ lang, rest, title, description, body, jsonLd: rest === '' ? orgLd : null }));
   }
   for (const c of categories) {
-    const list = cards.filter((x) => x.category === c.id);
+    const list = uniqueByImage(cards.filter((x) => x.category === c.id));
     urls.push(page({
       lang, rest: `${c.id}/`, title: c.seo[lang].title, description: c.seo[lang].description,
       body: catNav(lang) + cardList(lang, list),

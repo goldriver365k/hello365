@@ -15,6 +15,7 @@ export const fr: Messages = {
   },
   home: { heroTitle: 'Vos salutations du jour, en cartes', allCats: 'Voir les {n} types de vœux', lessCats: 'Voir moins' },
   notFound: { title: 'Page introuvable', desc: 'Cette page a changé d’adresse ou n’existe pas. Choisissez une carte ci-dessous.', all: 'Voir toutes les cartes' },
+  pick: { title: 'Choisir un message', hint: 'Touchez un message, il s’affiche aussitôt sur la carte.', custom: 'Écrire le mien', more: 'Plus de messages ({n})', chosen: 'Choisi' },
   list: { search: 'Chercher par nom ou message', sort: 'Trier', sortDefault: 'Ordre habituel', sortPopular: 'Les plus populaires', sortNew: 'Les plus récentes', sortName: 'De A à Z', more: 'Voir plus de cartes', shown: '{n} sur {total}', empty: 'Aucune carte pour « {q} ». Parcourez toutes les cartes.', reset: 'Voir toutes les cartes' },
   categories: { title: 'Choisir un message', all: 'Toutes', count: '{n} cartes' },
   popular: { title: 'Cartes recommandées', featured: 'Sélection du jour', newest: 'Nouveautés', season: 'De saison', weekday: 'Pour aujourd’hui', popular: 'Les plus envoyées', favorites: 'Mes favoris', seeAll: 'Tout voir', prev: 'Précédentes', next: 'Suivantes', swipe: 'Faites glisser pour voir plus' },

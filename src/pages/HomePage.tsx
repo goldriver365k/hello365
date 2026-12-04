@@ -4,7 +4,7 @@ import { Link } from 'react-router-dom';
 import { motion } from 'motion/react';
 import { ChevronRight, Download, RefreshCw, Send, UserCheck, Zap } from 'lucide-react';
 import { useI18n } from '../i18n/I18nProvider';
-import { CARDS, cardById } from '../data/cards';
+import { CARDS, PRIMARY_CARDS, cardById } from '../data/cards';
 import { CATEGORIES } from '../data/categories';
 import { featuredOccasions, seasonalCards, todaysCard, weekdayCards } from '../lib/daily';
 import { useHead } from '../lib/head';
@@ -28,7 +28,7 @@ export function HomePage() {
   const toast = useToast();
   const popularIds = usePopularCardIds();
   const [offset, setOffset] = useState(0);
-  const today = useMemo(() => todaysCard(CARDS, new Date(), offset), [offset]);
+  const today = useMemo(() => todaysCard(PRIMARY_CARDS, new Date(), offset), [offset]);
   const text = today.text[lang];
 
   useHead({

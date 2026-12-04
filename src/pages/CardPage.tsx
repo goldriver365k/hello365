@@ -2,7 +2,8 @@ import { useEffect, useState } from 'react';
 import { LOCALES } from '../lib/locales';
 import { Link, useLocation, useNavigate, useParams } from 'react-router-dom';
 import { useI18n } from '../i18n/I18nProvider';
-import { cardById, cardsInCategory } from '../data/cards';
+import { cardById, cardsInCategory, imageKey, uniqueByImage } from '../data/cards';
+import { GreetingPicker } from '../components/GreetingPicker';
 import { categoryById } from '../data/categories';
 import { useHead } from '../lib/head';
 import { useAuth } from '../lib/auth';
@@ -55,6 +56,7 @@ export function CardPage() {
             <h1 className="text-[22px] font-bold leading-[1.35] [overflow-wrap:anywhere] [word-break:keep-all]">{text.title}</h1>
             {cat && <Link to={path(`${cat.id}/`)} className="inline-flex min-h-touch min-w-touch items-center justify-center rounded-full px-2 text-[15px] font-semibold text-sun-deep underline-offset-4 hover:underline">{cat.name[lang]}</Link>}
           </div>
+          <div className="mt-4"><GreetingPicker card={card} edits={edits} onChange={setEdits} onCustom={() => { setEditing(true); setTimeout(() => document.getElementById('card-editor')?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 50); }} /></div>
         </div>
         <div className="md:col-start-2 md:row-span-2 md:row-start-1 md:sticky md:top-24"><ShareSheet card={card} edits={edits} /></div>
         <div className="space-y-3 md:col-start-1 md:row-start-2">
@@ -68,7 +70,7 @@ export function CardPage() {
               <Pencil size={22} aria-hidden="true" className="text-sun-dark" /> {editing ? t.card.hideEdit : t.card.editShort}
             </button>
           </div>
-          {editing && <CardEditor card={card} edits={edits} onChange={setEdits} />}
+          {editing && <div id="card-editor" className="scroll-mt-24"><CardEditor card={card} edits={edits} onChange={setEdits} /></div>}
           <MotionToggle className="w-full justify-center" />
           {card.license.status === 'placeholder' && <p className="text-base text-ink/80">ⓘ {t.card.placeholderNote}</p>}
         </div>
@@ -76,7 +78,7 @@ export function CardPage() {
       <AdSlot slot="card_bottom" />
       <section>
         <h2 className="mb-3 text-[26px] font-bold leading-[1.28] sm:text-[30px]">{t.card.similar}</h2>
-        <CardGrid cards={cardsInCategory(card.category).filter((c) => c.id !== card.id).slice(0, 4)} />
+        <CardGrid cards={uniqueByImage(cardsInCategory(card.category)).filter((c) => imageKey(c) !== imageKey(card)).slice(0, 4)} />
         {cat && <Link to={path(`${cat.id}/`)} className="mt-4 inline-flex min-h-touch items-center gap-2 rounded-xl bg-white px-4 text-lg font-semibold shadow-sm"><Emoji name={cat.emoji} size={30} /> {cat.name[lang]} <ChevronRight size={22} aria-hidden="true" /></Link>}
       </section>
     </div>

@@ -15,6 +15,7 @@ export const es: Messages = {
   },
   home: { heroTitle: 'Saludos de cada día, en tarjetas', allCats: 'Ver los {n} tipos de saludo', lessCats: 'Ver menos' },
   notFound: { title: 'Página no encontrada', desc: 'Esta página se movió o no existe. Elige una tarjeta abajo.', all: 'Ver todas las tarjetas' },
+  pick: { title: 'Elige un mensaje', hint: 'Toca un mensaje y se pondrá en la tarjeta al instante.', custom: 'Escribir el mío', more: 'Más mensajes ({n})', chosen: 'Elegido' },
   list: { search: 'Buscar por nombre o mensaje', sort: 'Ordenar', sortDefault: 'Orden habitual', sortPopular: 'Más populares', sortNew: 'Más recientes', sortName: 'De la A a la Z', more: 'Ver más tarjetas', shown: '{n} de {total}', empty: 'No hay tarjetas para «{q}». Mira todas las tarjetas.', reset: 'Ver todas las tarjetas' },
   categories: { title: 'Elige un saludo', all: 'Todas', count: '{n} tarjetas' },
   popular: { title: 'Tarjetas recomendadas', featured: 'Recomendadas hoy', newest: 'Nuevas', season: 'De temporada', weekday: 'Para hoy', popular: 'Las más enviadas', favorites: 'Mis favoritos', seeAll: 'Ver todas', prev: 'Anteriores', next: 'Siguientes', swipe: 'Desliza para ver más' },

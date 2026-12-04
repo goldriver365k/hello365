@@ -15,6 +15,7 @@ export const vi: Messages = {
   },
   home: { heroTitle: 'Lời chào mỗi ngày, gửi bằng thiệp', allCats: 'Xem cả {n} loại lời chào', lessCats: 'Thu gọn' },
   notFound: { title: 'Không tìm thấy trang', desc: 'Trang này đã đổi địa chỉ hoặc không tồn tại. Hãy chọn một tấm thiệp bên dưới.', all: 'Xem tất cả thiệp' },
+  pick: { title: 'Chọn lời chúc', hint: 'Chạm vào lời chúc bạn thích, lời chúc sẽ hiện ngay trên thiệp.', custom: 'Tự viết', more: 'Xem thêm lời chúc ({n})', chosen: 'Đã chọn' },
   list: { search: 'Tìm theo tên hoặc lời chào', sort: 'Sắp xếp', sortDefault: 'Thứ tự mặc định', sortPopular: 'Phổ biến nhất', sortNew: 'Mới nhất', sortName: 'Theo tên A–Z', more: 'Xem thêm thiệp', shown: '{n} / {total} thiệp', empty: 'Không có thiệp nào khớp với “{q}”. Hãy xem tất cả thiệp.', reset: 'Xem tất cả thiệp' },
   categories: { title: 'Chọn loại lời chào', all: 'Tất cả', count: '{n} thiệp' },
   popular: { title: 'Thiệp đề xuất', featured: 'Gợi ý hôm nay', newest: 'Thiệp mới', season: 'Theo mùa', weekday: 'Theo thứ hôm nay', popular: 'Được gửi nhiều nhất', favorites: 'Thiệp yêu thích', seeAll: 'Xem tất cả', prev: 'Thiệp trước', next: 'Thiệp tiếp', swipe: 'Vuốt ngang để xem thêm' },
