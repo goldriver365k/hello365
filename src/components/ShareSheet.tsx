@@ -29,6 +29,7 @@ export function ShareSheet({ card, edits }: { card: GreetingCard; edits: CardEdi
     setBusy(null);
     if (res.kind === 'saved') toast(isIOS() ? `${t.share.saved} · ${t.share.iosSaveHint}` : t.share.saved);
     else if (res.kind === 'copied') toast(t.share.copied);
+    else if (res.kind === 'photo-file') toast(t.share.photoShared);
     else if (res.kind === 'fallback') toast(res.reason === 'no-file-share' ? `${t.share.saved} · ${t.share.copied}` : t.share.kakaoFallback);
     else if (res.kind === 'error') toast(t.common.error);
     else if (res.kind === 'shared' && LINK_ONLY.includes(ch)) toast(t.share.linkOnly);

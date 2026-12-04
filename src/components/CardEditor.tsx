@@ -1,6 +1,6 @@
 import { lazy, Suspense, useEffect, useRef, useState, type ReactNode } from 'react';
 import { LOCALES } from '../lib/locales';
-import { ArrowDown, ArrowLeft, ArrowRight, ArrowUp, ImageIcon, Move, Palette, PenLine, Smile, Type } from 'lucide-react';
+import { ArrowDown, ArrowLeft, ArrowRight, ArrowUp, Camera, ImageIcon, Move, Palette, PenLine, Smile, Trash2, Type } from 'lucide-react';
 import { useI18n } from '../i18n/I18nProvider';
 import { CARD_SIZE, fontChoices, fontFor, renderCard, renderTextLayer } from '../lib/compose';
 import type { CardEdits, GreetingCard, TextPosition } from '../lib/types';
@@ -184,6 +184,51 @@ export function TextAdjust({ card, edits, onChange }: { card: GreetingCard; edit
             <button type="button" className={arrow} onClick={() => void nudge(40, 0)} aria-label={t.edit.moveRight}><ArrowRight size={26} aria-hidden="true" /></button>
           </div>
         </div>
+    </section>
+  );
+}
+
+/** Reads a photo from the phone, shrinks it (longest side 1600px) and keeps it in memory only — never uploaded. */
+async function readPhoto(file: File): Promise<string> {
+  const url = URL.createObjectURL(file);
+  try {
+    const img = await new Promise<HTMLImageElement>((res, rej) => { const i = new Image(); i.onload = () => res(i); i.onerror = rej; i.src = url; });
+    const k = Math.min(1, 1600 / Math.max(img.naturalWidth, img.naturalHeight));
+    const c = document.createElement('canvas');
+    c.width = Math.round(img.naturalWidth * k);
+    c.height = Math.round(img.naturalHeight * k);
+    c.getContext('2d')!.drawImage(img, 0, 0, c.width, c.height);
+    return c.toDataURL('image/jpeg', 0.88);
+  } finally { URL.revokeObjectURL(url); }
+}
+
+/** "Add my photo" — for invitations (wedding, first birthday) and any card. */
+export function PhotoPicker({ edits, onChange, prominent = false }: { edits: CardEdits; onChange: (e: CardEdits) => void; prominent?: boolean }) {
+  const { t } = useI18n();
+  const [busy, setBusy] = useState(false);
+  const btn = 'inline-flex min-h-touch cursor-pointer items-center justify-center gap-2 rounded-xl px-5 text-lg font-bold';
+  return (
+    <section aria-labelledby="photo-title" className={`space-y-3 rounded-3xl bg-white p-4 shadow-card sm:p-5 ${prominent ? 'ring-2 ring-free/40' : ''}`} data-testid="photo-picker">
+      <h2 id="photo-title" className="flex items-center gap-2 text-xl font-bold"><Camera size={24} aria-hidden="true" className="text-sun-dark" /> {t.edit.photoAdd}</h2>
+      <div className="flex flex-wrap gap-2">
+        <label className={`${btn} bg-free text-white`}>
+          <Camera size={22} aria-hidden="true" /> {edits.photo ? t.edit.photoChange : t.edit.photoAdd}
+          <input type="file" accept="image/*" className="sr-only" data-testid="photo-input" disabled={busy}
+            onChange={async (e) => {
+              const f = e.target.files?.[0];
+              e.target.value = '';
+              if (!f) return;
+              setBusy(true);
+              try { onChange({ ...edits, photo: await readPhoto(f) }); } finally { setBusy(false); }
+            }} />
+        </label>
+        {edits.photo && (
+          <button type="button" className={`${btn} border-2 border-sun-light bg-white`} onClick={() => onChange({ ...edits, photo: undefined })} data-testid="photo-remove">
+            <Trash2 size={22} aria-hidden="true" /> {t.edit.photoRemove}
+          </button>
+        )}
+      </div>
+      <p className="text-base text-ink/80">{t.edit.photoNote}</p>
     </section>
   );
 }

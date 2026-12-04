@@ -44,6 +44,7 @@ export interface Category {
   order: number;
   name: Record<Lang, string>;
   seo: Record<Lang, { title: string; description: string }>;
+  invite?: boolean; // invitations (wedding, first birthday): own photo, not in daily receiving
 }
 
 /** User edits applied on top of a card before composing the image. */
@@ -61,6 +62,7 @@ export interface CardEdits {
   stickers?: Sticker[]; // emoji stickers placed in the editor
   bgCardId?: string; // borrow another card's background
   style?: CardStyle; // overlay (text on the picture) or frame (text below the picture)
+  photo?: string; // the sender's own photo (data URL) — stays on the device, never put in links
 }
 
 export interface Sticker { name: string; x: number; y: number; size: number }

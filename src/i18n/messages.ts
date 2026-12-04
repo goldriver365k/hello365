@@ -79,6 +79,7 @@ const ko = {
     removeSticker: '선택한 이모티콘 지우기',
     resetLayout: '위치 처음으로',
     sizePos: '글자 크기·위치',
+    photoAdd: '내 사진 넣기', photoChange: '사진 바꾸기', photoRemove: '사진 빼기', photoNote: '사진은 이 휴대폰 안에서만 쓰이고 서버에 올라가지 않아요. 사진이 들어간 카드는 사진 파일로 보내져요.',
     shape: '카드 모양', shapeOverlay: '글씨를 그림 위에', shapeFrame: '글씨를 그림 아래에',
     moveUp: '위로',
     moveDown: '아래로',
@@ -86,6 +87,7 @@ const ko = {
     moveRight: '오른쪽으로',
   },
   share: {
+    photoShared: '내 사진이 들어간 카드는 사진 파일로 보냈어요',
     kakao: '카카오톡',
     whatsapp: 'WhatsApp',
     facebook: 'Facebook',
@@ -321,9 +323,10 @@ const en: Messages = {
     top: 'Top', center: 'Middle', bottom: 'Bottom', reset: 'Reset', smaller: 'Smaller', larger: 'Larger',
     textSection: 'Message', stickers: 'Add emoji', addSticker: 'Add emoji', background: 'Change background', layout: 'Move things',
     openLayout: 'Drag text and emoji with your finger', style: 'Text style',
-    dragHelp: 'Drag the text or emoji to move them. Tap an emoji to resize it from the corners.', removeSticker: 'Remove selected emoji', resetLayout: 'Reset positions', sizePos: 'Text size & position', shape: 'Card style', shapeOverlay: 'Text on the picture', shapeFrame: 'Text below the picture', moveUp: 'Move up', moveDown: 'Move down', moveLeft: 'Move left', moveRight: 'Move right',
+    dragHelp: 'Drag the text or emoji to move them. Tap an emoji to resize it from the corners.', removeSticker: 'Remove selected emoji', resetLayout: 'Reset positions', sizePos: 'Text size & position', photoAdd: 'Add my photo', photoChange: 'Change photo', photoRemove: 'Remove photo', photoNote: 'Your photo stays on this device and is never uploaded. Cards with your photo are sent as a picture file.', shape: 'Card style', shapeOverlay: 'Text on the picture', shapeFrame: 'Text below the picture', moveUp: 'Move up', moveDown: 'Move down', moveLeft: 'Move left', moveRight: 'Move right',
   },
   share: {
+    photoShared: 'Cards with your photo are sent as a picture file',
     kakao: 'KakaoTalk', whatsapp: 'WhatsApp', facebook: 'Facebook', messenger: 'Messenger', telegram: 'Telegram', email: 'Email', sms: 'Text message',
     device: 'More apps', save: 'Save image', copy: 'Copy link', copied: 'Link copied', saved: 'Image saved', preparing: 'Preparing your card…',
     imageShared: 'Share sheet opened',

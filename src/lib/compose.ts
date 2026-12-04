@@ -275,7 +275,10 @@ export async function renderCard(
   const bgCard = backgroundCard(card, edits);
   const text = opts.text !== false ? await measureText(card, lang, edits) : null;
   let bg: HTMLImageElement | null = null;
-  if (bgCard.image) {
+  if (edits.photo) {
+    try { bg = await loadImage(edits.photo); } catch { bg = null; }
+  }
+  if (!bg && bgCard.image) {
     // thumbnails use the 540px variant; shares/downloads use the full 1080px image
     const src = size <= 540 ? bgCard.image.replace(/\.webp$/, '-540.webp') : bgCard.image;
     try { bg = await loadImage(src); } catch {
@@ -300,20 +303,15 @@ export async function renderCard(
     ctx.beginPath();
     ctx.rect(FRAME.x, FRAME.y, FRAME.w, FRAME.h);
     ctx.clip();
-    if (bg) {
-      // cover-fit: crop the square picture to the frame (keep the middle, slightly favour the top)
-      const scale = FRAME.w / bg.naturalWidth;
-      const sh = FRAME.h / scale;
-      const sy = Math.max(0, (bg.naturalHeight - sh) * 0.4);
-      ctx.drawImage(bg, 0, sy, bg.naturalWidth, sh, FRAME.x, FRAME.y, FRAME.w, FRAME.h);
-    } else {
+    if (bg) drawCover(ctx, bg, FRAME.x, FRAME.y, FRAME.w, FRAME.h);
+    else {
       ctx.translate(FRAME.x, FRAME.y - (CARD_SIZE * (FRAME.w / CARD_SIZE) - FRAME.h) * 0.4);
       ctx.scale(FRAME.w / CARD_SIZE, FRAME.w / CARD_SIZE);
       drawArt(ctx, bgCard.art.theme, bgCard.art.palette, bgCard.art.seed, 'center');
     }
     ctx.restore();
   }
-  else if (bg) ctx.drawImage(bg, 0, 0, CARD_SIZE, CARD_SIZE);
+  else if (bg) drawCover(ctx, bg, 0, 0, CARD_SIZE, CARD_SIZE);
   else drawArt(ctx, bgCard.art.theme, bgCard.art.palette, bgCard.art.seed, edits.textOffset ? (edits.textOffset.y < 400 ? 'top' : 'center') : (edits.position ?? card.layout.position));
 
   for (const { s, img } of stickers) if (img) ctx.drawImage(img, s.x - s.size / 2, s.y - s.size / 2, s.size, s.size);
@@ -338,8 +336,16 @@ export async function renderCard(
   return canvas;
 }
 
+/** Fills the box with the picture without stretching (crops the overflow; keeps the middle, slightly favouring the top). */
+function drawCover(ctx: CanvasRenderingContext2D, img: HTMLImageElement, x: number, y: number, w: number, h: number) {
+  const iw = img.naturalWidth || img.width, ih = img.naturalHeight || img.height;
+  const scale = Math.max(w / iw, h / ih);
+  const sw = w / scale, sh = h / scale;
+  ctx.drawImage(img, (iw - sw) / 2, (ih - sh) * 0.4, sw, sh, x, y, w, h);
+}
+
 function stripUndef<T extends object>(o: T): Partial<T> {
-  const textKeys = ['title', 'body', 'from', 'to', 'textOffset', 'stickers', 'bgCardId'];
+  const textKeys = ['title', 'body', 'from', 'to', 'textOffset', 'stickers', 'bgCardId', 'photo'];
   return Object.fromEntries(Object.entries(o).filter(([k, v]) => v !== undefined && !textKeys.includes(k))) as Partial<T>;
 }
 

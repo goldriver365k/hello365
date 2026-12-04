@@ -162,6 +162,7 @@ async function loadKakao(): Promise<KakaoSDK | null> {
 }
 
 export type ShareOutcome =
+  | { kind: 'photo-file' }
   | { kind: 'shared' } // share sheet / app opened (delivery not confirmed)
   | { kind: 'saved' }
   | { kind: 'copied' }
@@ -183,6 +184,14 @@ export async function shareCard(
   const open = (url: string) => window.open(url, '_blank', 'noopener,noreferrer');
 
   try {
+    // A card with the sender's own photo cannot travel as a link (the photo never leaves the device):
+    // every link channel sends the finished picture file instead.
+    if (edits.photo && ['whatsapp', 'telegram', 'facebook', 'messenger', 'email', 'sms', 'copy'].includes(channel)) {
+      const file = await composeCardFile(card, lang, edits);
+      if (navigator.canShare?.({ files: [file] })) { await navigator.share({ files: [file] }); return { kind: 'photo-file' }; }
+      downloadFile(file);
+      return { kind: 'saved' };
+    }
     switch (channel) {
       case 'device':
       case 'kakao': {

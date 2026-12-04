@@ -314,7 +314,7 @@ function ScheduleForm({ kind }: { kind: 'self' | 'recipient' }) {
         <fieldset>
           <legend className={label}>1. {t.schedule.categories}</legend>
           <div className="mt-2 flex flex-wrap gap-2">
-            {CATEGORIES.map((c) => (
+            {CATEGORIES.filter((c) => !c.invite).map((c) => (
               <button key={c.id} type="button" aria-pressed={v.categories.includes(c.id)} onClick={() => toggleCat(c.id)}
                 className={`min-h-touch rounded-xl border-2 px-3 text-lg ${v.categories.includes(c.id) ? 'border-sun bg-free text-white' : 'border-sun-light bg-white'}`}>{c.icon} {c.name[lang]}</button>
             ))}
