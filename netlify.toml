@@ -8,6 +8,10 @@
   VITE_SUPABASE_URL = "https://yrzhesmhtcxshwddnhhp.supabase.co"
   VITE_SUPABASE_ANON_KEY = "sb_publishable_2R9DE355t6-0cCPQ1DQ2Dg_mnzAzbYh"
 
+# After each production deploy, tell search engines (Bing, Naver …) which pages changed — plugins/indexnow.
+[[plugins]]
+  package = "./plugins/indexnow"
+
 # robots.txt lives at the root; answer it under each language folder too (some checkers look beside /ko/ after the "/" redirect).
 [[redirects]]
   from = "/:lang/robots.txt"

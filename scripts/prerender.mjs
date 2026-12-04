@@ -4,6 +4,7 @@
 // Also generates sitemap.xml and robots.txt for SITE_URL (default https://hellocard365.com).
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { dirname } from 'node:path';
+import { createHash } from 'node:crypto';
 
 const SITE = (process.env.VITE_SITE_URL || process.env.SITE_URL || 'https://hellocard365.com').replace(/\/$/, '');
 const dist = new URL('../dist/', import.meta.url).pathname;
@@ -74,7 +75,9 @@ function catNav(lang) {
   return `<nav><ul>${categories.map((c) => `<li><a href="/${lang}/${c.id}/">${esc(c.name[lang])}</a></li>`).join('')}</ul></nav>`;
 }
 
-function page({ lang, rest, title, description, body, jsonLd }) {
+// url -> short hash of what search engines read on that page (IndexNow sends only pages whose hash changed).
+const pageHashes = {};
+function page({ lang, rest, title, description, body, jsonLd, extra = '' }) {
   const full = title.includes('HelloCard365') ? title : `${title} | HelloCard365`;
   const url = `${SITE}/${lang}/${rest}`;
   const head = [
@@ -96,6 +99,7 @@ function page({ lang, rest, title, description, body, jsonLd }) {
   const out = `${dist}${lang}/${rest}index.html`;
   mkdirSync(dirname(out), { recursive: true });
   writeFileSync(out, html);
+  pageHashes[url] = createHash('sha1').update(JSON.stringify([full, description, body, jsonLd, extra])).digest('hex').slice(0, 12);
   return `${url}`;
 }
 
@@ -125,6 +129,7 @@ for (const lang of LANGS) {
       description: `${t.body} ${locales[lang].cardSuffix}`,
       body: `<p><a href="/${lang}/${cat.id}/">${esc(cat.name[lang])}</a></p>`,
       jsonLd: { '@context': 'https://schema.org', '@type': 'CreativeWork', name: t.title, text: t.body, inLanguage: lang, isAccessibleForFree: true },
+      extra: c.image ?? '', // a new picture counts as a change
     }));
   }
 }
@@ -137,6 +142,7 @@ if (/^ca-pub-\d{10,20}$/.test(adClient)) {
 }
 
 const today = new Date().toISOString().slice(0, 10);
+writeFileSync(`${dist}indexnow-manifest.json`, JSON.stringify(pageHashes));
 writeFileSync(`${dist}sitemap.xml`, `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 ${urls.map((u) => {
