@@ -16,14 +16,14 @@ async function canvasHasContent(page: Page, selector: string) {
   });
 }
 
-test('home shows today card, 3 services, 27 categories without errors', async ({ page }) => {
+test('home shows today card, 3 services, 29 categories without errors', async ({ page }) => {
   const errors = collectErrors(page);
   await page.goto('/ko/');
   await expect(page.getByRole('heading', { name: '오늘의 인사카드' })).toBeVisible();
   await expect(page.getByText('인사카드 보내기').first()).toBeVisible();
   await expect(page.getByText('가입 없이 무료', { exact: true })).toBeVisible();
   await expect(page.getByText('가입 후 무료', { exact: true })).toHaveCount(2);
-  await expect(page.locator('#home-cats li')).toHaveCount(27);
+  await expect(page.locator('#home-cats li')).toHaveCount(29);
   // Order: categories, then "what would you like to do?", then popular cards.
   const tops = await Promise.all(['#cat-title', '#svc-title', '#popular-title'].map((s) => page.locator(s).evaluate((e) => e.getBoundingClientRect().top)));
   expect(tops[0]).toBeLessThan(tops[1]); expect(tops[1]).toBeLessThan(tops[2]);
@@ -82,7 +82,7 @@ for (const [lang, today, send] of [
     await expect(page.locator('html')).toHaveAttribute('lang', lang);
     await expect(page.getByRole('heading', { name: today })).toBeVisible();
     await expect(page.getByText(send).first()).toBeVisible();
-    await expect(page.locator('#home-cats li')).toHaveCount(27);
+    await expect(page.locator('#home-cats li')).toHaveCount(29);
     await page.goto(`/${lang}/card/family-001/`);
     await expect.poll(() => canvasHasContent(page, 'canvas')).toBeGreaterThan(20);
     expect(errors).toEqual([]);
@@ -308,7 +308,7 @@ test('text size and position are right under the card and travel with the shared
 });
 
 test('card style: text below the picture (frame) changes the card and travels with the link', async ({ page }) => {
-  await page.goto('/ko/card/thanks-001/');
+  await page.goto('/ko/card/love-001/');
   const canvas = page.locator('main canvas').first();
   await expect.poll(() => canvasHasContent(page, 'main canvas')).toBeGreaterThan(20);
   const before = await canvas.evaluate((c: HTMLCanvasElement) => c.toDataURL());
@@ -319,4 +319,36 @@ test('card style: text below the picture (frame) changes the card and travels wi
   await page.click('[data-channel="telegram"]');
   const link = decodeURIComponent(await page.evaluate(() => (window as unknown as { __links: string[] }).__links[0]));
   expect(link).toContain('sty=frame');
+});
+
+test('wedding invitation: text below the picture, own photo replaces it and is shared as a picture file', async ({ page }) => {
+  await page.goto('/ko/card/wedding-001/');
+  await expect(page.getByTestId('style-frame')).toHaveAttribute('aria-pressed', 'true');
+  const canvas = page.locator('main canvas').first();
+  await expect.poll(() => canvasHasContent(page, 'main canvas')).toBeGreaterThan(20);
+  const before = await canvas.evaluate((c: HTMLCanvasElement) => c.toDataURL());
+  // A plain red test photo, made in the page so no file is needed on disk.
+  const png = await page.evaluate(() => { const c = document.createElement('canvas'); c.width = 400; c.height = 300; const x = c.getContext('2d')!; x.fillStyle = '#d02020'; x.fillRect(0, 0, 400, 300); return c.toDataURL('image/png').split(',')[1]; });
+  await page.getByTestId('photo-input').setInputFiles({ name: 'us.png', mimeType: 'image/png', buffer: Buffer.from(png, 'base64') });
+  await expect(page.getByTestId('photo-remove')).toBeVisible();
+  await expect.poll(() => canvas.evaluate((c: HTMLCanvasElement) => c.toDataURL())).not.toBe(before);
+  // The picture area is now red.
+  const px = await canvas.evaluate((c: HTMLCanvasElement) => { const d = c.getContext('2d')!.getImageData(Math.round(c.width / 2), Math.round(c.height * 0.3), 1, 1).data; return [d[0], d[1], d[2]]; });
+  expect(px[0]).toBeGreaterThan(180); expect(px[1]).toBeLessThan(80);
+  // Link channels send the finished picture as a file (the photo never goes into a link).
+  await page.evaluate(() => {
+    const w = window as unknown as { __shared: string[]; __links: string[] };
+    w.__shared = []; w.__links = [];
+    window.open = (u?: string | URL) => { w.__links.push(String(u)); return null; };
+    (navigator as unknown as { canShare: () => boolean }).canShare = () => true;
+    (navigator as unknown as { share: (d: ShareData) => Promise<void> }).share = async (d: ShareData) => { w.__shared.push((d.files ?? []).map((f) => f.type).join(',')); };
+  });
+  await page.click('[data-channel="telegram"]');
+  await expect.poll(() => page.evaluate(() => (window as unknown as { __shared: string[] }).__shared[0])).toBe('image/png');
+  expect(await page.evaluate(() => (window as unknown as { __links: string[] }).__links.length)).toBe(0);
+});
+
+test('wedding category page lists the invitation cards', async ({ page }) => {
+  await page.goto('/ko/wedding/');
+  await expect(page.locator('main a[href*="/card/wedding-001/"]').first()).toBeVisible();
 });

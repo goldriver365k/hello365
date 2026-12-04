@@ -68,6 +68,11 @@ describe('selectCard', () => {
   const now = new Date('2026-12-01T00:00:00Z');
   const base = { cards, language: 'ko', cardMode: 'new' as const, now, localWeekday: 2, seed: 1, history: [] };
 
+  it('never sends invitations automatically', () => {
+    const withInvites = [{ id: 'w-1', category: 'wedding', languages: ['ko'] }, { id: 'd-1', category: 'first-birthday', languages: ['ko'] }, ...cards];
+    for (let seed = 0; seed < 40; seed++) expect(['w-1', 'd-1']).not.toContain(selectCard({ ...base, cards: withInvites, seed, categories: ['random'] }));
+    expect(selectCard({ ...base, cards: withInvites, categories: ['wedding'] })).not.toBe('w-1');
+  });
   it('respects categories', () => {
     expect(selectCard({ ...base, categories: ['health'] })).toBe('h-1');
   });

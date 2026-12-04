@@ -16,6 +16,9 @@ export interface SelectionInput {
   excludeDays?: number; // default 30
 }
 
+/** Invitations (wedding, first birthday) carry a sample date and place: never sent automatically. */
+export const INVITE_CATEGORIES = ['wedding', 'first-birthday'];
+
 function rand(seed: number) {
   let a = seed >>> 0;
   return () => {
@@ -33,7 +36,7 @@ export function hashString(s: string) {
 
 export function selectCard(input: SelectionInput): string | null {
   const { cards, language, history, now } = input;
-  const usable = cards.filter((c) => c.languages.includes(language));
+  const usable = cards.filter((c) => c.languages.includes(language) && !INVITE_CATEGORIES.includes(c.category));
   if (!usable.length) return null;
   if (input.cardMode === 'fixed' && input.fixedCardId && usable.some((c) => c.id === input.fixedCardId)) return input.fixedCardId;
 
