@@ -1,5 +1,5 @@
 import { Suspense, lazy, useEffect, useState } from 'react';
-import { Navigate, Outlet, Route, Routes, useParams } from 'react-router-dom';
+import { Navigate, Outlet, Route, Routes, useLocation, useParams } from 'react-router-dom';
 import { I18nProvider, detectLang } from './i18n/I18nProvider';
 import { LANGS, type Lang } from './lib/types';
 import { cardTextReady, loadCardText } from './data/cards';
@@ -7,6 +7,7 @@ import { Layout } from './components/Layout';
 import { HomePage } from './pages/HomePage';
 import { CardListPage } from './pages/CardListPage';
 import { CardPage } from './pages/CardPage';
+import { CardViewPage } from './pages/CardViewPage';
 import { FavoritesPage } from './pages/FavoritesPage';
 import { LoginPage } from './pages/LoginPage';
 import { MyPage } from './pages/MyPage';
@@ -20,6 +21,9 @@ const InfoPage = lazy(() => import('./pages/InfoPage').then((m) => ({ default: m
 
 function LangShell() {
   const { lang } = useParams();
+  const loc = useLocation();
+  // Shared links (…/card/<id>/?v=1) open the picture alone, without the site layout.
+  const viewId = new URLSearchParams(loc.search).get('v') === '1' ? /\/card\/([^/]+)\/?$/.exec(loc.pathname)?.[1] : undefined;
   const valid = !!lang && (LANGS as string[]).includes(lang);
   // Readiness is checked on every render, so a page never renders in a language whose text is not loaded yet.
   const [, rerender] = useState(0);
@@ -30,7 +34,7 @@ function LangShell() {
   if (!valid) return <Navigate to={`/${detectLang()}/`} replace />;
   return (
     <I18nProvider lang={lang as Lang}>
-      <Layout>{ready ? <Outlet /> : <p role="status" className="py-16 text-center text-lg">…</p>}</Layout>
+      {viewId ? (ready ? <CardViewPage id={viewId} /> : null) : <Layout>{ready ? <Outlet /> : <p role="status" className="py-16 text-center text-lg">…</p>}</Layout>}
     </I18nProvider>
   );
 }

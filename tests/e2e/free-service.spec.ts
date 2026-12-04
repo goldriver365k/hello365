@@ -281,3 +281,12 @@ test('naver callback without a valid login shows a way back, not a blank page', 
   await expect(page.getByRole('alert')).toBeVisible();
   await expect(page.getByRole('link', { name: '로그인' })).toBeVisible();
 });
+
+test('shared link opens the card picture alone (no site menus)', async ({ page }) => {
+  await page.goto('/ko/card/christmas-021/?v=1&from=%EC%97%84%EB%A7%88');
+  await expect(page.getByTestId('card-view')).toBeVisible();
+  await expect.poll(() => canvasHasContent(page, '[data-testid=card-view] canvas')).toBeGreaterThan(20);
+  await expect(page.locator('header')).toHaveCount(0);
+  await expect(page.locator('footer')).toHaveCount(0);
+  await expect(page.locator('[data-channel]')).toHaveCount(0);
+});

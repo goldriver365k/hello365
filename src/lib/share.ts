@@ -31,6 +31,7 @@ const EDIT_KEYS: (keyof CardEdits)[] = ['title', 'body', 'from', 'to'];
 
 export function cardUrl(card: GreetingCard, lang: Lang, edits: CardEdits = {}, origin = window.location.origin) {
   const u = new URL(`/${lang}/card/${card.id}/`, origin);
+  u.searchParams.set('v', '1'); // recipients see the picture alone (CardViewPage)
   for (const k of EDIT_KEYS) {
     const v = edits[k];
     if (typeof v === 'string' && v.trim()) u.searchParams.set(k, v.slice(0, 200));
