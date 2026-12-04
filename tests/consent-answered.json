@@ -1,0 +1,6 @@
+{
+  "cookies": [],
+  "origins": [
+    { "origin": "http://localhost:4173", "localStorage": [ { "name": "hc365.analytics-consent", "value": "denied" }, { "name": "hc365.ads-consent", "value": "denied" } ] }
+  ]
+}

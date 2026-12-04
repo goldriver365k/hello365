@@ -23,3 +23,29 @@ export function loadCardText(lang: Lang): Promise<void> {
   }
   return loaded.get(lang)!;
 }
+
+/** The picture a card uses; cards that share a picture differ only in their message. */
+export const imageKey = (c: GreetingCard) => c.image ?? c.id;
+
+/** Keeps the first card of each picture, so lists never show the same image twice. */
+export function uniqueByImage(list: GreetingCard[]): GreetingCard[] {
+  const seen = new Set<string>();
+  return list.filter((c) => { const k = imageKey(c); if (seen.has(k)) return false; seen.add(k); return true; });
+}
+
+/** One card per picture, in the original order (lists, search, today's card). */
+export const PRIMARY_CARDS = uniqueByImage(CARDS);
+
+/** All messages of a card's greeting type (its own first), without repeats, for the message chooser. */
+export function greetingsFor(card: GreetingCard, lang: Lang): { id: string; title: string; body: string }[] {
+  const out: { id: string; title: string; body: string }[] = [];
+  const seen = new Set<string>();
+  for (const c of [card, ...cardsInCategory(card.category)]) {
+    const t = c.text[lang];
+    if (!t) continue;
+    const k = `${t.title}\n${t.body}`;
+    if (seen.has(k)) continue;
+    seen.add(k); out.push({ id: c.id, title: t.title, body: t.body });
+  }
+  return out;
+}

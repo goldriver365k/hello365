@@ -14,7 +14,7 @@ import { matchesDate, type Frequency } from '../../supabase/functions/_shared/sc
 import { CardCanvas } from '../components/CardCanvas';
 import { useToast } from '../components/Toast';
 import { Emoji } from '../components/Emoji';
-import { CalendarDays, Gift, History as HistoryIcon, Send, Sun, User as UserIcon, Users, type LucideIcon } from 'lucide-react';
+import { CalendarDays, Gift, History as HistoryIcon, LogOut, Send, Sun, User as UserIcon, Users, type LucideIcon } from 'lucide-react';
 
 /**
  * Free member services (수정지시서 §8–§10, §15). Everything here is free; there are no plan/payment menus.
@@ -25,7 +25,8 @@ type Channel = 'email' | 'kakao' | 'whatsapp' | 'telegram' | 'messenger' | 'sms'
 const ALL_CHANNELS: Channel[] = ['email', 'telegram', 'push', 'kakao', 'whatsapp', 'messenger', 'sms'];
 const SELF_ONLY: Channel[] = ['push'];
 const TELEGRAM_BOT = import.meta.env.VITE_TELEGRAM_BOT_USERNAME as string | undefined;
-const VAPID = import.meta.env.VITE_VAPID_PUBLIC_KEY as string | undefined;
+// Web Push public key (public value; the matching private key lives only in Supabase Edge Function secrets).
+const VAPID = (import.meta.env.VITE_VAPID_PUBLIC_KEY as string | undefined) || 'BIehcoATOOFDYSr4si5s0zpJWCLddwhkQUt5sP1F1ZaxU-0uW3nXWr73lPVpKEVx6hQKBDh88vy3ZM4pbXZgpEs';
 
 interface Recipient {
   id: string; name: string; nickname: string | null; relation: string | null; email: string | null; language: string; channel: string;
@@ -128,12 +129,47 @@ function Overview() {
         <p className="text-lg">{session?.user.email}</p>
         <p className="text-lg">{profile?.timezone} · {profile?.country ?? ''}</p>
         <p className="mt-3 rounded-xl bg-cream p-3 text-lg">{f(t.my.freeLimits, lim)}</p>
+        <button type="button" onClick={() => signOut()} data-testid="my-logout"
+          className="mt-4 flex min-h-touch items-center gap-2 rounded-xl border-2 border-ink/20 bg-white px-5 text-lg font-bold">
+          <LogOut size={22} aria-hidden="true" />{t.nav.logout}
+        </button>
       </section>
       <ChannelConnections />
+      <SetPassword />
       <section className="rounded-3xl bg-white p-5 shadow-card md:col-span-2">
         <button type="button" onClick={deleteAccount} className="min-h-touch rounded-xl border-2 border-[#B3261E] px-5 text-lg font-bold text-[#B3261E]">{t.my.deleteAccount}</button>
       </section>
     </div>
+  );
+}
+
+// Members who joined with an email link (or reset their password by email) set a password here,
+// then log in on any device with email + password.
+function SetPassword() {
+  const { t } = useI18n();
+  const toast = useToast();
+  const [pw, setPw] = useState('');
+  const [err, setErr] = useState('');
+  const [busy, setBusy] = useState(false);
+  async function save(e: FormEvent) {
+    e.preventDefault();
+    if (pw.length < 6) { setErr(t.auth.pwShort); return; }
+    setBusy(true); setErr('');
+    const { error } = await supabase!.auth.updateUser({ password: pw });
+    setBusy(false);
+    if (error) { setErr(error.code === 'weak_password' ? t.auth.pwShort : error.code === 'same_password' ? t.auth.pwSaved : t.common.error); return; }
+    setPw(''); toast(t.auth.pwSaved);
+  }
+  return (
+    <form onSubmit={save} className="space-y-3 rounded-3xl bg-white p-5 shadow-card" noValidate data-testid="set-password">
+      <h2 className="text-[24px] font-bold">{t.auth.setPwTitle}</h2>
+      <p className="text-lg">{t.auth.setPwDesc}</p>
+      <label className="block text-lg font-semibold">{t.auth.password}
+        <input type="password" className="mt-1 w-full rounded-xl border-2 border-sun-light bg-white px-4 py-3 text-lg focus:border-sun focus:outline-none" value={pw} minLength={6} onChange={(e) => setPw(e.target.value)} autoComplete="new-password" />
+      </label>
+      {err && <p role="alert" className="text-lg font-semibold text-[#B3261E]">{err}</p>}
+      <button type="submit" disabled={busy} className="min-h-touch rounded-xl bg-free px-6 text-lg font-bold text-white disabled:opacity-50">{busy ? t.common.loading : t.auth.setPwSave}</button>
+    </form>
   );
 }
 

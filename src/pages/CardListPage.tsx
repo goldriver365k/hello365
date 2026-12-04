@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { Link, useParams, useSearchParams } from 'react-router-dom';
 import { LOCALES } from '../lib/locales';
 import { useI18n } from '../i18n/I18nProvider';
-import { CARDS, cardsInCategory } from '../data/cards';
+import { CARDS, cardsInCategory, uniqueByImage } from '../data/cards';
 import { CATEGORIES, categoryById } from '../data/categories';
 import { useHead } from '../lib/head';
 import { CardGrid } from '../components/CardThumb';
@@ -51,7 +51,8 @@ export function CardListPage({ all = false }: { all?: boolean }) {
       const rank = (c: GreetingCard) => { const i = popularIds.indexOf(c.id); return i >= 0 ? i : c.featured ? 1000 : 2000; };
       list = [...list].sort((a, b) => rank(a) - rank(b));
     }
-    return list;
+    // One card per picture: other messages for the same picture are chosen on the card page.
+    return uniqueByImage(list);
   }, [base, q, sort, lang, popularIds]);
 
   // Progressive list: 48 cards first on wider screens, 24 on phones, then 36 more per "Show more" (a real link: ?page=N).

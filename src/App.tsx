@@ -13,6 +13,7 @@ import { MyPage } from './pages/MyPage';
 import { ConsentPage } from './pages/ConsentPage';
 import { AdminPage } from './pages/AdminPage';
 import { NotFoundPage } from './pages/NotFoundPage';
+import { NaverCallbackPage } from './pages/NaverCallbackPage';
 
 // About, guide and legal pages carry long text in 10 languages — loaded only when opened.
 const InfoPage = lazy(() => import('./pages/InfoPage').then((m) => ({ default: m.InfoPage })));
@@ -38,6 +39,7 @@ export function App() {
   return (
     <Routes>
       <Route path="/" element={<Navigate to={`/${detectLang()}/`} replace />} />
+      <Route path="/auth/naver" element={<NaverCallbackPage />} />
       <Route path="/admin/*" element={<I18nProvider lang="ko"><AdminPage /></I18nProvider>} />
       <Route path="/:lang" element={<LangShell />}>
         <Route index element={<HomePage />} />

@@ -4,7 +4,7 @@ import { Link, useNavigate } from 'react-router-dom';
 import { motion } from 'motion/react';
 import { ChevronRight, Download, Pencil, RefreshCw, Search, Send, UserCheck, Zap } from 'lucide-react';
 import { useI18n } from '../i18n/I18nProvider';
-import { CARDS, cardById } from '../data/cards';
+import { CARDS, PRIMARY_CARDS, cardById } from '../data/cards';
 import { CATEGORIES } from '../data/categories';
 import { featuredOccasions, seasonalCards, todaysCard, weekdayCards } from '../lib/daily';
 import { useHead } from '../lib/head';
@@ -20,6 +20,7 @@ import { HeartIcon } from '../components/Icons';
 import { useToast } from '../components/Toast';
 import { AdSlot } from '../components/AdSlot';
 import { ChipStrip } from '../components/ChipStrip';
+import { InstallCard } from '../components/InstallCard';
 import type { GreetingCard } from '../lib/types';
 
 export function HomePage() {
@@ -29,7 +30,7 @@ export function HomePage() {
   const toast = useToast();
   const popularIds = usePopularCardIds();
   const [offset, setOffset] = useState(0);
-  const today = useMemo(() => todaysCard(CARDS, new Date(), offset), [offset]);
+  const today = useMemo(() => todaysCard(PRIMARY_CARDS, new Date(), offset), [offset]);
   const text = today.text[lang];
 
   useHead({
@@ -119,6 +120,8 @@ export function HomePage() {
           <p className="mt-2 text-[15px] text-[#5A4A33]">{t.auth.noPayment}</p>
         </motion.div>
       </section>
+
+      <InstallCard />
 
       <section aria-labelledby="cat-title" className={panel}>
         <h2 id="cat-title" className={`mb-5 ${h2}`}>{t.categories.title}</h2>

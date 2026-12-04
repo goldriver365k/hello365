@@ -4,11 +4,14 @@
 // Also generates sitemap.xml and robots.txt for SITE_URL (default https://hellocard365.com).
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { dirname } from 'node:path';
+import { createHash } from 'node:crypto';
 
 const SITE = (process.env.VITE_SITE_URL || process.env.SITE_URL || 'https://hellocard365.com').replace(/\/$/, '');
 const dist = new URL('../dist/', import.meta.url).pathname;
 const template = readFileSync(`${dist}index.html`, 'utf8');
 const cards = JSON.parse(readFileSync(new URL('../src/data/cards.json', import.meta.url), 'utf8'));
+// Lists show one card per picture (the other messages are chosen on the card page); every card page is still built.
+const uniqueByImage = (list) => { const seen = new Set(); return list.filter((c) => { const k = c.image ?? c.id; if (seen.has(k)) return false; seen.add(k); return true; }); };
 const categories = JSON.parse(readFileSync(new URL('../src/data/categories.json', import.meta.url), 'utf8'));
 const locales = JSON.parse(readFileSync(new URL('../src/data/locales.json', import.meta.url), 'utf8'));
 const LANGS = Object.keys(locales);
@@ -72,7 +75,9 @@ function catNav(lang) {
   return `<nav><ul>${categories.map((c) => `<li><a href="/${lang}/${c.id}/">${esc(c.name[lang])}</a></li>`).join('')}</ul></nav>`;
 }
 
-function page({ lang, rest, title, description, body, jsonLd }) {
+// url -> short hash of what search engines read on that page (IndexNow sends only pages whose hash changed).
+const pageHashes = {};
+function page({ lang, rest, title, description, body, jsonLd, extra = '' }) {
   const full = title.includes('HelloCard365') ? title : `${title} | HelloCard365`;
   const url = `${SITE}/${lang}/${rest}`;
   const head = [
@@ -94,6 +99,7 @@ function page({ lang, rest, title, description, body, jsonLd }) {
   const out = `${dist}${lang}/${rest}index.html`;
   mkdirSync(dirname(out), { recursive: true });
   writeFileSync(out, html);
+  pageHashes[url] = createHash('sha1').update(JSON.stringify([full, description, body, jsonLd, extra])).digest('hex').slice(0, 12);
   return `${url}`;
 }
 
@@ -103,12 +109,12 @@ for (const lang of LANGS) {
   for (const [rest, meta] of Object.entries(STATIC)) {
     const [title, description] = meta[lang] ?? meta.en; // legal pages: English until translated
     let body = catNav(lang);
-    if (rest === '') body += cardList(lang, cards.filter((c) => c.featured));
-    if (rest === 'cards/') body += cardList(lang, cards);
+    if (rest === '') body += cardList(lang, uniqueByImage(cards.filter((c) => c.featured)));
+    if (rest === 'cards/') body += cardList(lang, uniqueByImage(cards));
     urls.push(page({ lang, rest, title, description, body, jsonLd: rest === '' ? orgLd : null }));
   }
   for (const c of categories) {
-    const list = cards.filter((x) => x.category === c.id);
+    const list = uniqueByImage(cards.filter((x) => x.category === c.id));
     urls.push(page({
       lang, rest: `${c.id}/`, title: c.seo[lang].title, description: c.seo[lang].description,
       body: catNav(lang) + cardList(lang, list),
@@ -123,6 +129,7 @@ for (const lang of LANGS) {
       description: `${t.body} ${locales[lang].cardSuffix}`,
       body: `<p><a href="/${lang}/${cat.id}/">${esc(cat.name[lang])}</a></p>`,
       jsonLd: { '@context': 'https://schema.org', '@type': 'CreativeWork', name: t.title, text: t.body, inLanguage: lang, isAccessibleForFree: true },
+      extra: c.image ?? '', // a new picture counts as a change
     }));
   }
 }
@@ -135,6 +142,7 @@ if (/^ca-pub-\d{10,20}$/.test(adClient)) {
 }
 
 const today = new Date().toISOString().slice(0, 10);
+writeFileSync(`${dist}indexnow-manifest.json`, JSON.stringify(pageHashes));
 writeFileSync(`${dist}sitemap.xml`, `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 ${urls.map((u) => {

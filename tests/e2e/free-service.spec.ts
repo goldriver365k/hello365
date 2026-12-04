@@ -103,14 +103,27 @@ test('language menu offers all 10 languages', async ({ page }) => {
   await expect(opts).toHaveText(['한국어', 'English', '日本語', '中文', 'Español', 'Tiếng Việt', 'Português', 'Bahasa Indonesia', 'Français', 'ภาษาไทย']);
 });
 
-test('category page lists good-morning cards progressively and they render', async ({ page }) => {
+test('category page shows one card per picture and they render', async ({ page }) => {
   await page.goto('/ko/good-morning/');
   await expect(page.getByRole('heading', { level: 1 })).toContainText('좋은 아침');
-  const first = (page.viewportSize()?.width ?? 0) >= 640 ? 40 : 24;
-  await expect(page.getByTestId('card-thumb')).toHaveCount(first);
+  await expect(page.getByTestId('card-thumb')).toHaveCount(13);
   await expect.poll(() => canvasHasContent(page, '[data-testid=card-thumb] canvas')).toBeGreaterThan(20);
-  if (first < 40) { await page.getByTestId('list-more').click(); await expect(page.getByTestId('card-thumb')).toHaveCount(40); }
   await expect(page.getByTestId('list-more')).toHaveCount(0);
+});
+
+test('card page: choose another message for the same picture, or write your own', async ({ page }) => {
+  await page.goto('/ko/card/good-day-001/');
+  const options = page.getByTestId('greeting-option');
+  await expect(options.first()).toHaveAttribute('aria-pressed', 'true');
+  const third = options.nth(2);
+  const title = (await third.locator('strong').textContent())!;
+  await third.click();
+  await expect(third).toHaveAttribute('aria-pressed', 'true');
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText(title);
+  await page.getByTestId('greeting-more').click();
+  expect(await options.count()).toBe(15);
+  await page.getByTestId('greeting-custom').click();
+  await expect(page.locator('#card-editor input').nth(1)).toHaveValue(title);
 });
 
 test('all cards: first chunk only, "show more" link, sort and search kept in the URL', async ({ page }) => {
@@ -121,7 +134,8 @@ test('all cards: first chunk only, "show more" link, sort and search kept in the
   await expect(page.getByTestId('list-more')).toHaveAttribute('href', /page=2/);
   await page.getByTestId('list-more').click();
   await expect(page).toHaveURL(/page=2/);
-  await expect(page.getByTestId('card-thumb')).toHaveCount(first + 36);
+  await expect.poll(() => page.getByTestId('card-thumb').count()).toBeGreaterThan(first);
+  expect(await page.getByTestId('card-thumb').count()).toBeLessThanOrEqual(first + 36);
   await page.goBack();
   await expect(page.getByTestId('card-thumb')).toHaveCount(first);
   await page.getByTestId('list-sort').selectOption('name');
@@ -208,7 +222,7 @@ test('free service: no paid plans, prices or payment buttons anywhere', async ({
 test('new greeting types are available (17)', async ({ page }) => {
   for (const slug of ['good-day', 'love', 'friendship', 'cheer', 'comfort', 'celebrate', 'good-night', 'seasons']) {
     await page.goto(`/ko/${slug}/`);
-    expect(await page.getByTestId('card-thumb').count(), slug).toBeGreaterThanOrEqual(4);
+    await expect.poll(() => page.getByTestId('card-thumb').count(), { message: slug }).toBeGreaterThanOrEqual(2);
   }
 });
 
@@ -245,4 +259,25 @@ test('unknown page shows a not-found page with its own title and two ways out', 
   await expect(page).toHaveTitle(/페이지를 찾을 수 없습니다/);
   await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', /noindex/);
   await expect(page.getByRole('link', { name: '전체 카드 보기' })).toBeVisible();
+});
+
+test('login page: email + password for returning members on any device; sign-up form is one tap away', async ({ page }) => {
+  await page.goto('/ko/login/');
+  await expect(page.getByTestId('auth-mode-login')).toHaveAttribute('aria-pressed', 'true');
+  await expect(page.getByLabel('이메일 주소')).toBeVisible();
+  await expect(page.getByLabel('비밀번호 (6자 이상)')).toHaveAttribute('type', 'password');
+  await expect(page.getByLabel('이름 또는 닉네임')).toHaveCount(0);
+  await expect(page.getByText('서비스 이용약관에 동의합니다')).toHaveCount(0);
+  // Google/Naver buttons appear only once the provider is configured on the server.
+  await expect(page.getByTestId('social-login')).toHaveCount(0);
+  await page.getByTestId('auth-mode-signup').click();
+  await expect(page.getByLabel('이름 또는 닉네임')).toBeVisible();
+  await page.goto('/ko/login/?signup=1');
+  await expect(page.getByTestId('auth-mode-signup')).toHaveAttribute('aria-pressed', 'true');
+});
+
+test('naver callback without a valid login shows a way back, not a blank page', async ({ page }) => {
+  await page.goto('/auth/naver?code=x&state=y');
+  await expect(page.getByRole('alert')).toBeVisible();
+  await expect(page.getByRole('link', { name: '로그인' })).toBeVisible();
 });

@@ -5,7 +5,8 @@ export default defineConfig({
   timeout: 30_000,
   fullyParallel: true,
   reporter: [['list']],
-  use: { baseURL: 'http://localhost:4173', trace: 'off' },
+  // Visitors in tests have already answered the cookie bar (declined), so it never covers buttons; consent.spec.ts tests the bar itself.
+  use: { baseURL: 'http://localhost:4173', trace: 'off', storageState: 'tests/consent-answered.json' },
   webServer: { command: 'npm run preview', url: 'http://localhost:4173/ko/', reuseExistingServer: true, timeout: 60_000 },
   projects: [
     { name: 'galaxy', use: { ...devices['Galaxy S9+'], browserName: 'chromium', locale: 'ko-KR' } },

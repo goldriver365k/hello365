@@ -6,7 +6,7 @@ export default defineConfig({
   plugins: [
     react(),
     VitePWA({
-      registerType: 'prompt',
+      registerType: 'autoUpdate', // new versions apply on their own: visitors never stay on an old card set
       injectRegister: false,
       manifestFilename: 'manifest.webmanifest',
       includeAssets: ['favicon.svg', 'offline.html'],
@@ -29,6 +29,9 @@ export default defineConfig({
         globPatterns: ['**/*.{js,css,html,svg,png,webp,woff2}'],
         globIgnores: ['og-image.png', 'brand/**', 'cards/**', '**/node_modules/**', '**/PretendardVariable.subset.*', '**/card-text-*'], // card photos are cached on first view (runtimeCaching below)
         navigateFallback: '/index.html',
+        skipWaiting: true,
+        clientsClaim: true,
+        cleanupOutdatedCaches: true,
         importScripts: ['/push-sw.js'], // Web Push handlers (public/push-sw.js)
         navigateFallbackDenylist: [/^\/admin/, /^\/api/, /^\/auth/],
         runtimeCaching: [
@@ -64,7 +67,7 @@ export default defineConfig({
     }),
   ],
   test: {
-    include: ['src/**/*.test.ts', 'supabase/functions/_shared/**/*.test.ts'],
+    include: ['src/**/*.test.ts', 'supabase/functions/_shared/**/*.test.ts', 'scripts/**/*.test.mjs'],
     environment: 'node',
   },
 } as never);

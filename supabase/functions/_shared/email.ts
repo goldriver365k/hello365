@@ -7,7 +7,7 @@ export interface CardEmail {
   lang: DLang;
   title: string;
   body: string;
-  imageUrl: string;
+  imageUrl: string | null; // finished card image; null → text-only email with buttons
   cardUrl: string;
   senderName?: string | null;
   manageUrl: string; // change time / unsubscribe
@@ -22,7 +22,7 @@ export function renderEmail(m: CardEmail) {
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td align="center" style="padding:24px 12px">
 <table role="presentation" width="100%" style="max-width:560px;background:#fff;border-radius:20px;padding:24px">
 <tr><td align="center"><img src="${SITE_URL}/icons/icon-192.png" width="56" height="56" alt="HelloCard365"><div style="font-size:22px;font-weight:800;margin-top:6px">HelloCard<span style="color:#B9761A">365</span></div></td></tr>
-<tr><td align="center" style="padding:16px 0"><img src="${escapeHtml(m.imageUrl)}" width="512" style="width:100%;max-width:512px;border-radius:16px" alt="${escapeHtml(m.title)} — ${escapeHtml(m.body)}"></td></tr>
+${m.imageUrl ? `<tr><td align="center" style="padding:16px 0"><img src="${escapeHtml(m.imageUrl)}" width="512" style="width:100%;max-width:512px;border-radius:16px" alt="${escapeHtml(m.title)} — ${escapeHtml(m.body)}"></td></tr>` : '<tr><td style="padding:8px 0"></td></tr>'}
 <tr><td align="center" style="font-size:24px;font-weight:700">${escapeHtml(m.title)}</td></tr>
 <tr><td align="center" style="font-size:19px;padding:6px 0 4px">${escapeHtml(m.body)}</td></tr>
 ${m.senderName ? `<tr><td align="center" style="font-size:18px;padding-bottom:8px">${escapeHtml(t.from(m.senderName))}</td></tr>` : ''}

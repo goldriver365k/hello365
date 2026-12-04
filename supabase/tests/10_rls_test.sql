@@ -117,6 +117,24 @@ select set_config('request.jwt.claim.role', 'authenticated', false);
 update public.sending_schedules set status = 'paused' where kind = 'self';
 update public.sending_schedules set status = 'active' where kind = 'self';
 do $$ begin assert (select status from public.sending_schedules where kind = 'self') = 'active', 'feature on -> member can resume'; end $$;
+-- admin closes the email channel: the member can still pause the email booking, but not restart it
+reset role;
+select set_config('request.jwt.claim.role', 'service_role', false);
+update public.system_settings set value = '["push"]' where key = 'public_channels';
+set role authenticated;
+select set_config('request.jwt.claim.role', 'authenticated', false);
+update public.sending_schedules set status = 'paused' where kind = 'self';
+do $$ begin assert (select status from public.sending_schedules where kind = 'self') = 'paused', 'pause allowed on closed channel'; end $$;
+do $$ declare failed boolean := false; begin
+  begin update public.sending_schedules set status = 'active' where kind = 'self'; exception when others then failed := true; end;
+  assert failed, 'closed channel cannot be resumed';
+end $$;
+reset role;
+select set_config('request.jwt.claim.role', 'service_role', false);
+update public.system_settings set value = '["email"]' where key = 'public_channels';
+update public.sending_schedules set status = 'active' where kind = 'self';
+set role authenticated;
+select set_config('request.jwt.claim.role', 'authenticated', false);
 
 -- Bob sees nothing of Alice
 select set_config('request.jwt.claim.sub', '22222222-2222-2222-2222-222222222222', false);

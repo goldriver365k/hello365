@@ -4,7 +4,7 @@ import { ImageIcon, Move, Palette, PenLine, Smile } from 'lucide-react';
 import { useI18n } from '../i18n/I18nProvider';
 import { fontChoices, fontFor, renderCard } from '../lib/compose';
 import type { CardEdits, GreetingCard, TextPosition } from '../lib/types';
-import { CARDS, cardsInCategory } from '../data/cards';
+import { CARDS } from '../data/cards';
 import { Emoji } from './Emoji';
 
 const DragEditor = lazy(() => import('./DragEditor'));
@@ -39,7 +39,6 @@ export function CardEditor({ card, edits, onChange }: { card: GreetingCard; edit
   const base = card.text[lang];
   const set = (patch: CardEdits) => onChange({ ...edits, ...patch });
   const titleSize = edits.titleSize ?? card.layout.titleSize;
-  const suggestions = cardsInCategory(card.category).filter((c) => c.id !== card.id).slice(0, 5);
   const field = 'mt-1 w-full rounded-xl border-2 border-sun-light bg-white px-4 py-3 text-lg focus:border-sun focus:outline-none';
   const label = 'block text-lg font-semibold';
   const chip = (active: boolean) =>
@@ -65,21 +64,6 @@ export function CardEditor({ card, edits, onChange }: { card: GreetingCard; edit
         <label className={label}>{t.edit.from}
           <input className={field} value={edits.from ?? ''} placeholder={t.edit.fromPh} maxLength={40} onChange={(e) => set({ from: e.target.value })} />
         </label>
-        {suggestions.length > 0 && (
-          <div>
-            <p className={label}>{t.edit.suggestions}</p>
-            <ul className="mt-2 space-y-2">
-              {suggestions.map((s) => (
-                <li key={s.id}>
-                  <button type="button" className="w-full rounded-xl bg-cream px-4 py-3 text-left text-lg hover:bg-sun-light"
-                    onClick={() => set({ title: s.text[lang].title, body: s.text[lang].body })}>
-                    <strong>{s.text[lang].title}</strong> — {s.text[lang].body}
-                  </button>
-                </li>
-              ))}
-            </ul>
-          </div>
-        )}
       </Section>
 
       <Section icon={<Smile size={24} aria-hidden="true" className="text-sun-dark" />} title={t.edit.stickers}>
