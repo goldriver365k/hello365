@@ -15,9 +15,9 @@ export function CardThumb({ card }: { card: GreetingCard }) {
   // One link (thumbnail + title) + one sibling heart button: 2 tab stops per card, the link is named by its title.
   return (
     <div className="relative">
-      <Link to={path(`card/${card.id}/`)} className="group block rounded-[20px]" data-testid="card-thumb">
-        <span className="block overflow-hidden rounded-[20px] border border-[rgba(120,80,20,0.10)] bg-white shadow-[0_4px_14px_rgba(120,80,20,0.10)] transition-[transform,box-shadow] duration-200 ease-out group-hover:shadow-card-hover motion-safe:group-hover:scale-[1.02] motion-safe:group-active:scale-[0.99]">
-          <CardCanvas card={card} lang={lang} size={400} alt="" className="!rounded-[20px]" />
+      <Link to={path(`card/${card.id}/`)} className="group block rounded-[14px]" data-testid="card-thumb">
+        <span className="print">
+          <CardCanvas card={card} lang={lang} size={400} alt="" />
         </span>
         <span className="mt-2 line-clamp-2 min-h-[2.8em] px-0.5 text-[18px] font-bold leading-[1.4] text-ink [overflow-wrap:anywhere] [word-break:keep-all] lg:text-[22px]" data-testid="card-title">{text.title}</span>
       </Link>
@@ -26,7 +26,7 @@ export function CardThumb({ card }: { card: GreetingCard }) {
         onClick={() => fav.toggle(card.id)}
         aria-pressed={on}
         aria-label={`${on ? t.today.favorited : t.today.favorite}: ${text.title}`}
-        className="absolute right-2 top-2 flex h-12 w-12 items-center justify-center rounded-full border border-[rgba(120,80,20,.12)] bg-white/95 shadow-[0_2px_6px_rgba(120,80,20,.10)] transition-colors hover:border-sun"
+        className="raised absolute right-3 top-3 flex h-12 w-12 items-center justify-center rounded-full border border-[rgba(120,80,20,.12)] bg-white/95 transition-colors hover:border-sun"
       >
         <HeartIcon filled={on} />
       </button>

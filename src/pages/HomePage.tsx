@@ -22,6 +22,7 @@ import { AdSlot } from '../components/AdSlot';
 import { ChipStrip } from '../components/ChipStrip';
 import { InstallCard } from '../components/InstallCard';
 import type { GreetingCard } from '../lib/types';
+import { useTilt } from '../lib/tilt';
 
 export function HomePage() {
   const { t, lang, path } = useI18n();
@@ -30,6 +31,7 @@ export function HomePage() {
   const toast = useToast();
   const popularIds = usePopularCardIds();
   const [offset, setOffset] = useState(0);
+  const tilt = useTilt();
   const today = useMemo(() => todaysCard(PRIMARY_CARDS, new Date(), offset), [offset]);
   const text = today.text[lang];
 
@@ -72,8 +74,8 @@ export function HomePage() {
     { to: path('my/?tab=send'), s: t.services.send, emoji: 'dove', fg: 'text-send-dark', Icon: UserCheck },
   ];
 
-  const iconBtn = 'flex min-h-[56px] sm:min-h-[64px] w-[48px] shrink-0 items-center justify-center rounded-[20px] border border-sun-light bg-white transition-[transform,border-color] duration-150 hover:border-sun active:scale-[0.97] sm:w-[56px]';
-  const panel = '-mx-4 bg-[#FFF8EC] px-4 py-10 sm:mx-0 sm:rounded-[32px] sm:px-8';
+  const iconBtn = 'raised flex min-h-[56px] sm:min-h-[64px] w-[48px] shrink-0 items-center justify-center rounded-[20px] border border-sun-light bg-white transition-[transform,border-color] duration-150 hover:border-sun active:scale-[0.97] sm:w-[56px]';
+  const panel = 'paper -mx-4 px-4 py-10 sm:mx-0 sm:rounded-[28px] sm:px-8';
   const h2 = 'text-[26px] font-bold leading-[1.28] tracking-[-0.02em] sm:text-[30px]';
   const dateLabel = new Date().toLocaleDateString(lang, { month: 'long', day: 'numeric', weekday: 'short' });
 
@@ -106,9 +108,11 @@ export function HomePage() {
         </div>
         <motion.div key={today.id} className="mx-auto w-full min-w-0 max-w-[min(100%,40vh)] md:max-w-[560px] md:justify-self-end" initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.25, ease: [0.22, 1, 0.36, 1] }}>
           <h2 id="today-title" className="sr-only md:not-sr-only md:mb-2 md:block md:text-[22px] md:font-bold md:text-sun-deep">{t.today.title}</h2>
-          <Link to={path(`card/${today.id}/`)} className="block rounded-[24px] border border-[rgba(120,80,20,0.10)] bg-white p-2 shadow-[0_10px_30px_rgba(120,80,20,0.14)] transition-transform duration-200 motion-safe:hover:scale-[1.01]" aria-label={`${t.today.send}: ${text.title}`}>
-            <CardCanvas card={today} lang={lang} eager animated size={720} alt={`${text.title} — ${text.body}`} className="!rounded-[18px]" />
+          <div className="print-stack" onPointerMove={tilt.move} onPointerLeave={tilt.reset}>
+          <Link ref={tilt.ref} to={path(`card/${today.id}/`)} className="print" aria-label={`${t.today.send}: ${text.title}`}>
+            <CardCanvas card={today} lang={lang} eager animated size={720} alt={`${text.title} — ${text.body}`} />
           </Link>
+          </div>
           <div className="mt-3 flex min-w-0 gap-2 sm:gap-3">
             <Link to={path(`card/${today.id}/`)} className="flex min-h-[56px] sm:min-h-[64px] min-w-0 flex-1 items-center justify-center gap-2 rounded-[20px] bg-free px-3 text-[22px] font-bold text-white transition-[transform,background-color] duration-150 hover:bg-free-dark active:scale-[0.98]">
               <Send size={24} aria-hidden="true" className="hidden shrink-0 min-[420px]:block" /> <span className="min-w-0 text-center leading-[1.15] [overflow-wrap:anywhere] [word-break:keep-all]">{t.today.send}</span>
