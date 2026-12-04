@@ -10,7 +10,7 @@ export const es: Messages = {
   services: {
     title: '¿Qué quieres hacer?',
     free: { title: 'Enviar una tarjeta', tag: 'Sin registro', desc: 'Elige una tarjeta y envíala a tu familia y amigos.' },
-    receive: { title: 'Recibir cada día', tag: 'Registro gratis', desc: 'Recibe una tarjeta nueva cada día a la hora que elijas.' },
+    receive: { title: 'Recibir cada día', tag: 'Registro gratis', desc: 'Recibe cada día un aviso con la tarjeta de hoy a la hora que elijas. Tócalo para enviarla.' },
     send: { title: 'Enviar cada día', tag: 'Registro gratis', desc: 'Envía saludos cálidos a tus seres queridos todos los días.' },
   },
   home: { heroTitle: 'Saludos de cada día, en tarjetas', allCats: 'Ver los {n} tipos de saludo', lessCats: 'Ver menos' },

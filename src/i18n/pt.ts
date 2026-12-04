@@ -10,7 +10,7 @@ export const pt: Messages = {
   services: {
     title: 'O que você quer fazer?',
     free: { title: 'Enviar um cartão', tag: 'Sem cadastro', desc: 'Escolha um cartão e envie para sua família e amigos.' },
-    receive: { title: 'Receber todo dia', tag: 'Cadastro grátis', desc: 'Receba um cartão novo todo dia no horário que você escolher.' },
+    receive: { title: 'Receber todo dia', tag: 'Cadastro grátis', desc: 'Receba todo dia um aviso com o cartão de hoje no horário escolhido. Toque para enviar.' },
     send: { title: 'Enviar todo dia', tag: 'Cadastro grátis', desc: 'Envie mensagens carinhosas para quem você ama todos os dias.' },
   },
   home: { heroTitle: 'Saudações de todo dia, em cartões', allCats: 'Ver os {n} tipos de saudação', lessCats: 'Ver menos' },

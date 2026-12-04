@@ -29,7 +29,7 @@ const ko = {
   services: {
     title: '무엇을 하시겠어요?',
     free: { title: '인사카드 보내기', tag: '가입 없이 무료', desc: '원하는 인사카드를 선택하고 가족, 친구, 지인에게 보내세요.' },
-    receive: { title: '매일 받아보기', tag: '가입 후 무료', desc: '원하는 시간에 매일 새로운 인사카드를 받아보세요.' },
+    receive: { title: '매일 받아보기', tag: '가입 후 무료', desc: '매일 원하는 시간에 오늘의 인사카드를 알림으로 알려드려요. 누르면 바로 보낼 수 있어요.' },
     send: { title: '매일 보내기', tag: '가입 후 무료', desc: '소중한 사람에게 매일 따뜻한 인사를 보내세요.' },
   },
   home: { heroTitle: '매일의 인사를, 카드로', allCats: '인사 종류 {n}개 모두 보기', lessCats: '접기' },
@@ -287,7 +287,7 @@ const en: Messages = {
   services: {
     title: 'What would you like to do?',
     free: { title: 'Send a Greeting Card', tag: 'Free · No sign-up', desc: 'Choose a greeting card and send it to family and friends.' },
-    receive: { title: 'Receive Daily Greetings', tag: 'Free · Sign-up', desc: 'Get a new greeting card every day at your chosen time.' },
+    receive: { title: 'Receive Daily Greetings', tag: 'Free · Sign-up', desc: 'Get a daily reminder with today’s card at your chosen time. Tap it to send right away.' },
     send: { title: 'Send Daily Greetings', tag: 'Free · Sign-up', desc: 'Send warm greetings to your loved ones every day.' },
   },
   home: { heroTitle: 'Daily greetings, as cards', allCats: 'See all {n} greeting types', lessCats: 'Show less' },

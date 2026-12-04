@@ -10,7 +10,7 @@ export const id: Messages = {
   services: {
     title: 'Mau melakukan apa?',
     free: { title: 'Kirim kartu ucapan', tag: 'Tanpa daftar', desc: 'Pilih kartu ucapan lalu kirim ke keluarga dan teman.' },
-    receive: { title: 'Terima setiap hari', tag: 'Daftar gratis', desc: 'Dapatkan kartu baru setiap hari di jam pilihanmu.' },
+    receive: { title: 'Terima setiap hari', tag: 'Daftar gratis', desc: 'Dapatkan pengingat kartu hari ini setiap hari di jam pilihanmu. Ketuk untuk langsung mengirim.' },
     send: { title: 'Kirim setiap hari', tag: 'Daftar gratis', desc: 'Kirim sapaan hangat untuk orang tersayang setiap hari.' },
   },
   home: { heroTitle: 'Salam setiap hari, lewat kartu', allCats: 'Lihat semua {n} jenis ucapan', lessCats: 'Tutup' },

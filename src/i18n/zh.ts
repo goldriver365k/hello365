@@ -10,7 +10,7 @@ export const zh: Messages = {
   services: {
     title: '你想做什么？',
     free: { title: '发送问候卡', tag: '免费 · 无需注册', desc: '选择喜欢的问候卡，发给家人、朋友和熟人。' },
-    receive: { title: '每天接收', tag: '免费 · 注册后使用', desc: '在你选择的时间，每天收到一张新的问候卡。' },
+    receive: { title: '每天接收', tag: '免费 · 注册后使用', desc: '每天在你选择的时间提醒你今天的问候卡，点一下就能马上发送。' },
     send: { title: '每天发送', tag: '免费 · 注册后使用', desc: '每天给重要的人送上温暖的问候。' },
   },
   home: { heroTitle: '每天的问候，用卡片传达', allCats: '查看全部 {n} 种问候', lessCats: '收起' },

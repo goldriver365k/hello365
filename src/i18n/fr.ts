@@ -10,7 +10,7 @@ export const fr: Messages = {
   services: {
     title: 'Que voulez-vous faire ?',
     free: { title: 'Envoyer une carte', tag: 'Sans inscription', desc: 'Choisissez une carte et envoyez-la à votre famille et à vos amis.' },
-    receive: { title: 'Recevoir chaque jour', tag: 'Inscription gratuite', desc: 'Recevez une nouvelle carte chaque jour à l’heure choisie.' },
+    receive: { title: 'Recevoir chaque jour', tag: 'Inscription gratuite', desc: 'Recevez chaque jour un rappel avec la carte du jour à l’heure choisie. Touchez-le pour l’envoyer.' },
     send: { title: 'Envoyer chaque jour', tag: 'Inscription gratuite', desc: 'Envoyez chaque jour un mot chaleureux à vos proches.' },
   },
   home: { heroTitle: 'Vos salutations du jour, en cartes', allCats: 'Voir les {n} types de vœux', lessCats: 'Voir moins' },

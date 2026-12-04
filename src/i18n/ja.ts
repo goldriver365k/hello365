@@ -10,7 +10,7 @@ export const ja: Messages = {
   services: {
     title: '何をしますか？',
     free: { title: 'カードを送る', tag: '無料・登録不要', desc: '好きなカードを選んで、家族や友だちに送りましょう。' },
-    receive: { title: '毎日受け取る', tag: '無料・登録後に利用', desc: '好きな時間に、毎日新しいカードが届きます。' },
+    receive: { title: '毎日受け取る', tag: '無料・登録後に利用', desc: '好きな時間に、今日のカードを毎日お知らせします。タップしてすぐ送れます。' },
     send: { title: '毎日送る', tag: '無料・登録後に利用', desc: '大切な人に毎日温かいあいさつを送りましょう。' },
   },
   home: { heroTitle: '毎日のあいさつを、カードで', allCats: 'あいさつの種類 {n}個をすべて見る', lessCats: '閉じる' },

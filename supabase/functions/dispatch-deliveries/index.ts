@@ -153,6 +153,19 @@ async function enqueue(now: Date) {
   return stats;
 }
 
+// Finished card images are uploaded by the admin page (card-composites bucket). If one is missing the message still
+// goes out — text plus a button to the card page — instead of showing a broken image.
+const compositeCache = new Map<string, string | null>();
+async function compositeUrl(lang: string, cardId: string): Promise<string | null> {
+  const url = `${SUPABASE_URL}/storage/v1/object/public/card-composites/${lang}/${cardId}.png`;
+  if (!compositeCache.has(url)) {
+    let ok = false;
+    try { ok = (await fetch(url, { method: 'HEAD' })).ok; } catch { /* treat as missing */ }
+    compositeCache.set(url, ok ? url : null);
+  }
+  return compositeCache.get(url)!;
+}
+
 async function processQueue(now: Date) {
   const stats = { sent: 0, failed: 0, retried: 0 };
   const maxAttempts = Number(await setting<number>('max_attempts', 3));
@@ -168,7 +181,7 @@ async function processQueue(now: Date) {
       const { data: sched } = await db.from('sending_schedules').select('kind, sender_name').eq('id', item.schedule_id).maybeSingle();
       const lang = toDLang(item.language);
       const t = catalog!.text.get(`${item.card_id}:${lang}`) ?? { title: 'HelloCard365', body: '' };
-      const imageUrl = `${SUPABASE_URL}/storage/v1/object/public/card-composites/${lang}/${item.card_id}.png`;
+      const imageUrl = await compositeUrl(lang, item.card_id);
       const cardUrl = `${SITE_URL}/${lang}/card/${item.card_id}/?utm_source=${item.channel}&utm_medium=scheduled`;
       const sender = sched?.kind === 'recipient' ? sched.sender_name : null;
       let manageUrl = `${SITE_URL}/${lang}/my/?tab=receive`;
@@ -190,7 +203,9 @@ async function processQueue(now: Date) {
       } else if (item.channel === 'telegram') {
         const chatId = recipient ? recipient.channel_address?.telegram_chat_id : (await userChannel('telegram'))[0]?.address?.chat_id;
         if (!chatId) throw Object.assign(new Error('telegram not connected'), { final: true });
-        const caption = `${t.title}\n${t.body}${sender ? `\n${DELIVERY[lang].from(sender)}` : ''}\n\nHelloCard365`;
+        // Self "daily receive" = a reminder that brings the member to today's card on the site, where they send it on.
+        const head = recipient ? '' : `${DELIVERY[lang].subject(null)}\n\n`;
+        const caption = `${head}${t.title}\n${t.body}${sender ? `\n${DELIVERY[lang].from(sender)}` : ''}\n\nHelloCard365`;
         res = await sendTelegramCard({ chatId: chatId as string, imageUrl, caption, buttons: [
           { text: DELIVERY[lang].tgMore, url: cardUrl },
           { text: DELIVERY[lang].tgSettings, url: manageUrl },
@@ -200,7 +215,7 @@ async function processQueue(now: Date) {
         if (!subs.length) throw Object.assign(new Error('no push subscription'), { final: true });
         let anyOk = false; let lastErr = 'push failed';
         for (const sub of subs) {
-          const r = await sendPush(sub.address, { title: t.title, body: t.body, url: cardUrl, image: imageUrl });
+          const r = await sendPush(sub.address, { title: DELIVERY[lang].subject(null), body: `${t.title} — ${t.body}`, url: cardUrl, image: imageUrl ?? undefined });
           if (r.ok) anyOk = true; else { lastErr = r.error; if (r.gone) await db.from('delivery_channels').delete().eq('id', sub.id); }
         }
         res = anyOk ? { ok: true, id: 'push' } : { ok: false, error: lastErr, retryable: false };

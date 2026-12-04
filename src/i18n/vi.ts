@@ -10,7 +10,7 @@ export const vi: Messages = {
   services: {
     title: 'Bạn muốn làm gì?',
     free: { title: 'Gửi thiệp chào', tag: 'Không cần đăng ký', desc: 'Chọn thiệp bạn thích và gửi cho gia đình, bạn bè.' },
-    receive: { title: 'Nhận mỗi ngày', tag: 'Đăng ký miễn phí', desc: 'Nhận một tấm thiệp mới mỗi ngày vào giờ bạn chọn.' },
+    receive: { title: 'Nhận mỗi ngày', tag: 'Đăng ký miễn phí', desc: 'Nhận lời nhắc thiệp hôm nay mỗi ngày vào giờ bạn chọn. Chạm để gửi ngay.' },
     send: { title: 'Gửi mỗi ngày', tag: 'Đăng ký miễn phí', desc: 'Gửi lời chào ấm áp đến người thân yêu mỗi ngày.' },
   },
   home: { heroTitle: 'Lời chào mỗi ngày, gửi bằng thiệp', allCats: 'Xem cả {n} loại lời chào', lessCats: 'Thu gọn' },
