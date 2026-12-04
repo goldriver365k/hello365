@@ -14,7 +14,7 @@ import { matchesDate, type Frequency } from '../../supabase/functions/_shared/sc
 import { CardCanvas } from '../components/CardCanvas';
 import { useToast } from '../components/Toast';
 import { Emoji } from '../components/Emoji';
-import { CalendarDays, Gift, History as HistoryIcon, Send, Sun, User as UserIcon, Users, type LucideIcon } from 'lucide-react';
+import { CalendarDays, Gift, History as HistoryIcon, LogOut, Send, Sun, User as UserIcon, Users, type LucideIcon } from 'lucide-react';
 
 /**
  * Free member services (수정지시서 §8–§10, §15). Everything here is free; there are no plan/payment menus.
@@ -129,6 +129,10 @@ function Overview() {
         <p className="text-lg">{session?.user.email}</p>
         <p className="text-lg">{profile?.timezone} · {profile?.country ?? ''}</p>
         <p className="mt-3 rounded-xl bg-cream p-3 text-lg">{f(t.my.freeLimits, lim)}</p>
+        <button type="button" onClick={() => signOut()} data-testid="my-logout"
+          className="mt-4 flex min-h-touch items-center gap-2 rounded-xl border-2 border-ink/20 bg-white px-5 text-lg font-bold">
+          <LogOut size={22} aria-hidden="true" />{t.nav.logout}
+        </button>
       </section>
       <ChannelConnections />
       <SetPassword />
