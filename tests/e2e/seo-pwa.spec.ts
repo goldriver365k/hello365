@@ -11,7 +11,7 @@ test('pre-rendered category HTML is readable without JavaScript', async ({ reque
 
 test('sitemap and robots', async ({ request }) => {
   const sm = await (await request.get('/sitemap.xml')).text();
-  expect((sm.match(/<loc>/g) ?? []).length).toBe(4060); // (7 pages + 27 categories + 372 cards) × 10 languages
+  expect((sm.match(/<loc>/g) ?? []).length).toBe(4200); // (7 pages + 27 categories + 386 cards) × 10 languages
   expect(sm).not.toContain('/pricing/');
   expect(sm).not.toContain('/admin');
   const robots = await (await request.get('/robots.txt')).text();

@@ -512,6 +512,28 @@ const ADDED4 = {
   ],
 };
 
+// ── 2026-12-04 크리스마스·새해 배경 다양화 (Canva 배경 32종): 그림 1장당 카드 1장이 되도록 추가 ──
+const ADDED5 = {
+  christmas: [
+    ['산타가 찾아올 거예요', '착한 당신께 행복 선물이 가득하길.', 'Santa Is Coming', 'May happy gifts find their way to you.'],
+    ['포근한 크리스마스', '벽난로처럼 따뜻한 성탄 보내세요.', 'A Cozy Christmas', 'Have a Christmas as warm as a fireplace.'],
+    ['달콤한 크리스마스', '쿠키처럼 달콤한 하루 되세요.', 'A Sweet Christmas', 'May your day be as sweet as Christmas cookies.'],
+    ['눈사람처럼 웃어요', '하얀 눈처럼 환한 웃음 가득하세요.', 'Smile Like a Snowman', 'May your days be full of bright smiles.'],
+    ['함께라서 행복한 성탄', '곁에 있어 주어 고마워요.', 'Happy to Be Together', 'Thank you for being by my side.'],
+    ['평화로운 성탄절', '온 세상에 평화가, 당신의 마음에 기쁨이.', 'Peace on Earth', 'Peace to the world and joy to your heart.'],
+    ['반짝이는 성탄', '트리 불빛처럼 반짝이는 날들 되세요.', 'A Twinkling Christmas', 'May your days twinkle like tree lights.'],
+    ['즐거운 크리스마스 되세요', '웃음과 노래가 가득한 성탄 보내세요.', 'Have a Merry Christmas', 'Enjoy a Christmas full of laughter and songs.'],
+  ],
+  'new-year': [
+    ['새해 첫 해돋이', '떠오르는 해처럼 힘찬 한 해 되세요.', 'The First Sunrise', 'May your year begin as strong as the rising sun.'],
+    ['까치가 전하는 기쁜 소식', '새해에는 반가운 소식만 가득하길.', 'Good News from the Magpies', 'May the new year bring you only good news.'],
+    ['건강한 새해 되세요', '올 한 해도 늘 건강하시길 기원합니다.', 'A Healthy New Year', 'Wishing you good health all year long.'],
+    ['웃음 가득한 새해', '2027년, 매일 웃는 일만 가득하세요.', 'A Year Full of Smiles', 'May every day of 2027 bring you a smile.'],
+    ['새해 복 가득', '복주머니 가득 행복을 담아 드려요.', 'A Pouch Full of Blessings', 'Sending you a pouch full of happiness.'],
+    ['새해 건배', '새로운 시작을 함께 축하해요.', 'Cheers to the New Year', 'Let us celebrate a fresh start together.'],
+  ],
+};
+
 const THEMES = {
   'good-morning': ['sunrise', 'coffee', 'flowers', 'nature', 'watercolor', 'sea'],
   health: ['nature', 'leaves', 'watercolor', 'sunrise', 'simple'],
@@ -575,7 +597,7 @@ for (const l of I18N_LANGS) {
 const cards = [];
 const perCat = {};
 let n = 0;
-const groups = [['M', M], ['EXTRA', EXTRA], ['ADDED', ADDED], ['ADDED2', ADDED2], ['ADDED3', ADDED3], ['ADDED4', ADDED4]];
+const groups = [['M', M], ['EXTRA', EXTRA], ['ADDED', ADDED], ['ADDED2', ADDED2], ['ADDED3', ADDED3], ['ADDED4', ADDED4], ['ADDED5', ADDED5]];
 for (const [group, data] of groups) for (const [category, list] of Object.entries(data)) {
   list.forEach((m) => {
     n++;

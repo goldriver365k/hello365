@@ -23220,7 +23220,7 @@
    ],
    "seed": 2589513
   },
-  "image": "/cards/theme-xmas-burgundy.webp",
+  "image": "/cards/theme-xmas-robin.webp",
   "text": {
    "ko": {
     "title": "메리 크리스마스",
@@ -23267,7 +23267,7 @@
    "font": "noto-serif",
    "titleSize": 84,
    "bodySize": 50,
-   "color": "#FFFFFF",
+   "color": "#3A2A14",
    "position": "center",
    "panel": true
   },
@@ -23276,7 +23276,7 @@
   "license": {
    "status": "final",
    "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
-   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+   "note": "Generated 2026-12-04 via Canva; commercial use per Canva Content License / AI terms"
   },
   "occasion": "christmas"
  },
@@ -23292,7 +23292,7 @@
    ],
    "seed": 2597432
   },
-  "image": "/cards/theme-xmas-window.webp",
+  "image": "/cards/theme-xmas-garland.webp",
   "text": {
    "ko": {
     "title": "축복의 크리스마스",
@@ -23348,7 +23348,7 @@
   "license": {
    "status": "final",
    "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
-   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+   "note": "Generated 2026-12-04 via Canva; commercial use per Canva Content License / AI terms"
   },
   "occasion": "christmas"
  },
@@ -23364,7 +23364,7 @@
    ],
    "seed": 2605351
   },
-  "image": "/cards/theme-xmas-wreath.webp",
+  "image": "/cards/theme-xmas-reindeer.webp",
   "text": {
    "ko": {
     "title": "화이트 크리스마스",
@@ -23420,7 +23420,7 @@
   "license": {
    "status": "final",
    "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
-   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+   "note": "Generated 2026-12-04 via Canva; commercial use per Canva Content License / AI terms"
   },
   "occasion": "christmas"
  },
@@ -23436,7 +23436,7 @@
    ],
    "seed": 2613270
   },
-  "image": "/cards/theme-xmas-gold.webp",
+  "image": "/cards/theme-xmas-sleigh.webp",
   "text": {
    "ko": {
     "title": "크리스마스 선물",
@@ -23492,7 +23492,7 @@
   "license": {
    "status": "final",
    "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
-   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+   "note": "Generated 2026-12-04 via Canva; commercial use per Canva Content License / AI terms"
   },
   "occasion": "christmas"
  },
@@ -23508,7 +23508,7 @@
    ],
    "seed": 2621189
   },
-  "image": "/cards/theme-xmas-burgundy.webp",
+  "image": "/cards/theme-xmas-village.webp",
   "text": {
    "ko": {
     "title": "별빛 크리스마스",
@@ -23564,7 +23564,7 @@
   "license": {
    "status": "final",
    "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
-   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+   "note": "Generated 2026-12-04 via Canva; commercial use per Canva Content License / AI terms"
   },
   "occasion": "christmas"
  },
@@ -23580,7 +23580,7 @@
    ],
    "seed": 2629108
   },
-  "image": "/cards/theme-xmas-window.webp",
+  "image": "/cards/theme-xmas-poinsettia.webp",
   "text": {
    "ko": {
     "title": "사랑 가득 크리스마스",
@@ -23636,7 +23636,7 @@
   "license": {
    "status": "final",
    "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
-   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+   "note": "Generated 2026-12-04 via Canva; commercial use per Canva Content License / AI terms"
   },
   "occasion": "christmas"
  },
@@ -23652,7 +23652,7 @@
    ],
    "seed": 2637027
   },
-  "image": "/cards/theme-xmas-wreath.webp",
+  "image": "/cards/theme-xmas-cabin.webp",
   "text": {
    "ko": {
     "title": "즐거운 성탄 연휴",
@@ -23699,7 +23699,7 @@
    "font": "nanum-pen",
    "titleSize": 84,
    "bodySize": 50,
-   "color": "#3A2A14",
+   "color": "#FFFFFF",
    "position": "center",
    "panel": true
   },
@@ -23708,7 +23708,7 @@
   "license": {
    "status": "final",
    "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
-   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+   "note": "Generated 2026-12-04 via Canva; commercial use per Canva Content License / AI terms"
   },
   "occasion": "christmas"
  },
@@ -23724,7 +23724,7 @@
    ],
    "seed": 2644946
   },
-  "image": "/cards/theme-xmas-gold.webp",
+  "image": "/cards/theme-xmas-globe.webp",
   "text": {
    "ko": {
     "title": "고요한 성탄 밤",
@@ -23771,7 +23771,7 @@
    "font": "noto-sans",
    "titleSize": 84,
    "bodySize": 50,
-   "color": "#3A2A14",
+   "color": "#FFFFFF",
    "position": "center",
    "panel": true
   },
@@ -23780,7 +23780,7 @@
   "license": {
    "status": "final",
    "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
-   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+   "note": "Generated 2026-12-04 via Canva; commercial use per Canva Content License / AI terms"
   },
   "occasion": "christmas"
  },
@@ -24084,7 +24084,7 @@
    ],
    "seed": 2684541
   },
-  "image": "/cards/theme-goat-plum.webp",
+  "image": "/cards/theme-ny-peonygoats.webp",
   "text": {
    "ko": {
     "title": "2027 새해 인사",
@@ -24140,7 +24140,7 @@
   "license": {
    "status": "final",
    "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
-   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+   "note": "Generated 2026-12-04 via Canva; commercial use per Canva Content License / AI terms"
   },
   "occasion": "new-year"
  },
@@ -24156,7 +24156,7 @@
    ],
    "seed": 2692460
   },
-  "image": "/cards/theme-goat-babies.webp",
+  "image": "/cards/theme-ny-goatfamily.webp",
   "text": {
    "ko": {
     "title": "복 많이 받으세요",
@@ -24212,7 +24212,7 @@
   "license": {
    "status": "final",
    "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
-   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+   "note": "Generated 2026-12-04 via Canva; commercial use per Canva Content License / AI terms"
   },
   "occasion": "new-year"
  },
@@ -24228,7 +24228,7 @@
    ],
    "seed": 2700379
   },
-  "image": "/cards/theme-goat-sunrise.webp",
+  "image": "/cards/theme-ny-templebell.webp",
   "text": {
    "ko": {
     "title": "새해 소원",
@@ -24284,7 +24284,7 @@
   "license": {
    "status": "final",
    "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
-   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+   "note": "Generated 2026-12-04 via Canva; commercial use per Canva Content License / AI terms"
   },
   "occasion": "new-year"
  },
@@ -24300,7 +24300,7 @@
    ],
    "seed": 2708298
   },
-  "image": "/cards/theme-goat-pine.webp",
+  "image": "/cards/theme-ny-papergoat.webp",
   "text": {
    "ko": {
     "title": "붉은 양이 행운을",
@@ -24356,7 +24356,7 @@
   "license": {
    "status": "final",
    "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
-   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+   "note": "Generated 2026-12-04 via Canva; commercial use per Canva Content License / AI terms"
   },
   "occasion": "new-year"
  },
@@ -24372,7 +24372,7 @@
    ],
    "seed": 2716217
   },
-  "image": "/cards/theme-goat-plum.webp",
+  "image": "/cards/theme-ny-tteokguk.webp",
   "text": {
    "ko": {
     "title": "새해에도 함께해요",
@@ -24428,7 +24428,7 @@
   "license": {
    "status": "final",
    "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
-   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+   "note": "Generated 2026-12-04 via Canva; commercial use per Canva Content License / AI terms"
   },
   "occasion": "new-year"
  },
@@ -24444,7 +24444,7 @@
    ],
    "seed": 2724136
   },
-  "image": "/cards/theme-goat-babies.webp",
+  "image": "/cards/theme-ny-cranes.webp",
   "text": {
    "ko": {
     "title": "부모님, 새해 복 많이 받으세요",
@@ -24500,7 +24500,7 @@
   "license": {
    "status": "final",
    "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
-   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+   "note": "Generated 2026-12-04 via Canva; commercial use per Canva Content License / AI terms"
   },
   "occasion": "new-year"
  },
@@ -24516,7 +24516,7 @@
    ],
    "seed": 2732055
   },
-  "image": "/cards/theme-goat-sunrise.webp",
+  "image": "/cards/theme-ny-fireworks.webp",
   "text": {
    "ko": {
     "title": "해피 뉴 이어",
@@ -24563,7 +24563,7 @@
    "font": "noto-sans",
    "titleSize": 84,
    "bodySize": 50,
-   "color": "#3A2A14",
+   "color": "#FFFFFF",
    "position": "center",
    "panel": true
   },
@@ -24572,7 +24572,7 @@
   "license": {
    "status": "final",
    "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
-   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+   "note": "Generated 2026-12-04 via Canva; commercial use per Canva Content License / AI terms"
   },
   "occasion": "new-year"
  },
@@ -24588,7 +24588,7 @@
    ],
    "seed": 2739974
   },
-  "image": "/cards/theme-goat-pine.webp",
+  "image": "/cards/theme-ny-hanok.webp",
   "text": {
    "ko": {
     "title": "새해 첫날",
@@ -24644,7 +24644,7 @@
   "license": {
    "status": "final",
    "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
-   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+   "note": "Generated 2026-12-04 via Canva; commercial use per Canva Content License / AI terms"
   },
   "occasion": "new-year"
  },
@@ -24660,7 +24660,7 @@
    ],
    "seed": 2747893
   },
-  "image": "/cards/theme-goat-plum.webp",
+  "image": "/cards/theme-ny-peaks.webp",
   "text": {
    "ko": {
     "title": "만사형통",
@@ -24716,7 +24716,7 @@
   "license": {
    "status": "final",
    "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
-   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+   "note": "Generated 2026-12-04 via Canva; commercial use per Canva Content License / AI terms"
   },
   "occasion": "new-year"
  },
@@ -24732,7 +24732,7 @@
    ],
    "seed": 2755812
   },
-  "image": "/cards/theme-goat-babies.webp",
+  "image": "/cards/theme-ny-lanterns2.webp",
   "text": {
    "ko": {
     "title": "따뜻한 새해",
@@ -24788,7 +24788,7 @@
   "license": {
    "status": "final",
    "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
-   "note": "Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms"
+   "note": "Generated 2026-12-04 via Canva; commercial use per Canva Content License / AI terms"
   },
   "occasion": "new-year"
  },
@@ -26519,5 +26519,1013 @@
    "note": "Generated 2026-12-03 via Canva; commercial use per Canva Content License / AI terms"
   },
   "occasion": "childrens-day"
+ },
+ {
+  "id": "christmas-013",
+  "category": "christmas",
+  "art": {
+   "theme": "snow",
+   "palette": [
+    "#EAF4FF",
+    "#B8D8F8",
+    "#2C5F8A"
+   ],
+   "seed": 2953787
+  },
+  "image": "/cards/theme-xmas-santa.webp",
+  "text": {
+   "ko": {
+    "title": "산타가 찾아올 거예요",
+    "body": "착한 당신께 행복 선물이 가득하길."
+   },
+   "en": {
+    "title": "Santa Is Coming",
+    "body": "May happy gifts find their way to you."
+   },
+   "ja": {
+    "title": "サンタがやって来る",
+    "body": "やさしいあなたに幸せの贈り物がたくさん届きますように。"
+   },
+   "zh": {
+    "title": "圣诞老人要来了",
+    "body": "愿善良的你收到满满的幸福礼物。"
+   },
+   "es": {
+    "title": "Santa ya viene",
+    "body": "Que te lleguen muchos regalos de felicidad."
+   },
+   "vi": {
+    "title": "Ông già Noel sắp đến",
+    "body": "Chúc bạn nhận thật nhiều món quà hạnh phúc."
+   },
+   "pt": {
+    "title": "O Papai Noel está chegando",
+    "body": "Que muitos presentes de felicidade cheguem até você."
+   },
+   "id": {
+    "title": "Sinterklas segera datang",
+    "body": "Semoga banyak hadiah kebahagiaan datang untukmu."
+   },
+   "fr": {
+    "title": "Le Père Noël arrive",
+    "body": "Que de jolis cadeaux de bonheur arrivent jusqu’à vous."
+   },
+   "th": {
+    "title": "ซานต้ากำลังมา",
+    "body": "ขอให้ของขวัญแห่งความสุขมาถึงคุณมากมาย"
+   }
+  },
+  "layout": {
+   "font": "noto-sans",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-04 via Canva; commercial use per Canva Content License / AI terms"
+  },
+  "occasion": "christmas"
+ },
+ {
+  "id": "christmas-014",
+  "category": "christmas",
+  "art": {
+   "theme": "golden",
+   "palette": [
+    "#2B2116",
+    "#E9A23B",
+    "#FFD27A"
+   ],
+   "seed": 2961706
+  },
+  "image": "/cards/theme-xmas-fireplace.webp",
+  "text": {
+   "ko": {
+    "title": "포근한 크리스마스",
+    "body": "벽난로처럼 따뜻한 성탄 보내세요."
+   },
+   "en": {
+    "title": "A Cozy Christmas",
+    "body": "Have a Christmas as warm as a fireplace."
+   },
+   "ja": {
+    "title": "ぬくもりのクリスマス",
+    "body": "暖炉のように温かなクリスマスを。"
+   },
+   "zh": {
+    "title": "温馨的圣诞节",
+    "body": "愿你的圣诞像壁炉一样温暖。"
+   },
+   "es": {
+    "title": "Una Navidad acogedora",
+    "body": "Que tu Navidad sea cálida como una chimenea."
+   },
+   "vi": {
+    "title": "Giáng sinh ấm áp",
+    "body": "Chúc bạn Giáng sinh ấm áp như bên lò sưởi."
+   },
+   "pt": {
+    "title": "Um Natal aconchegante",
+    "body": "Que seu Natal seja quentinho como uma lareira."
+   },
+   "id": {
+    "title": "Natal yang Hangat",
+    "body": "Semoga Natalmu sehangat perapian."
+   },
+   "fr": {
+    "title": "Un Noël douillet",
+    "body": "Un Noël aussi chaleureux qu’un feu de cheminée."
+   },
+   "th": {
+    "title": "คริสต์มาสแสนอบอุ่น",
+    "body": "ขอให้คริสต์มาสของคุณอบอุ่นเหมือนเตาผิง"
+   }
+  },
+  "layout": {
+   "font": "gowun",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-04 via Canva; commercial use per Canva Content License / AI terms"
+  },
+  "occasion": "christmas"
+ },
+ {
+  "id": "christmas-015",
+  "category": "christmas",
+  "art": {
+   "theme": "snow",
+   "palette": [
+    "#EAF4FF",
+    "#B8D8F8",
+    "#2C5F8A"
+   ],
+   "seed": 2969625
+  },
+  "image": "/cards/theme-xmas-cocoa.webp",
+  "text": {
+   "ko": {
+    "title": "달콤한 크리스마스",
+    "body": "쿠키처럼 달콤한 하루 되세요."
+   },
+   "en": {
+    "title": "A Sweet Christmas",
+    "body": "May your day be as sweet as Christmas cookies."
+   },
+   "ja": {
+    "title": "甘いクリスマス",
+    "body": "クッキーのように甘い一日を。"
+   },
+   "zh": {
+    "title": "甜蜜的圣诞节",
+    "body": "愿你的一天像饼干一样甜蜜。"
+   },
+   "es": {
+    "title": "Una Navidad dulce",
+    "body": "Que tu día sea dulce como las galletas navideñas."
+   },
+   "vi": {
+    "title": "Giáng sinh ngọt ngào",
+    "body": "Chúc bạn một ngày ngọt ngào như bánh quy."
+   },
+   "pt": {
+    "title": "Um Natal doce",
+    "body": "Que seu dia seja doce como biscoitos de Natal."
+   },
+   "id": {
+    "title": "Natal yang Manis",
+    "body": "Semoga harimu semanis kue Natal."
+   },
+   "fr": {
+    "title": "Un doux Noël",
+    "body": "Une journée douce comme des biscuits de Noël."
+   },
+   "th": {
+    "title": "คริสต์มาสแสนหวาน",
+    "body": "ขอให้วันนี้หวานเหมือนคุกกี้คริสต์มาส"
+   }
+  },
+  "layout": {
+   "font": "jua",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-04 via Canva; commercial use per Canva Content License / AI terms"
+  },
+  "occasion": "christmas"
+ },
+ {
+  "id": "christmas-016",
+  "category": "christmas",
+  "art": {
+   "theme": "golden",
+   "palette": [
+    "#2B2116",
+    "#E9A23B",
+    "#FFD27A"
+   ],
+   "seed": 2977544
+  },
+  "image": "/cards/theme-xmas-snowman.webp",
+  "text": {
+   "ko": {
+    "title": "눈사람처럼 웃어요",
+    "body": "하얀 눈처럼 환한 웃음 가득하세요."
+   },
+   "en": {
+    "title": "Smile Like a Snowman",
+    "body": "May your days be full of bright smiles."
+   },
+   "ja": {
+    "title": "雪だるまのように笑顔で",
+    "body": "白い雪のように明るい笑顔があふれますように。"
+   },
+   "zh": {
+    "title": "像雪人一样微笑",
+    "body": "愿你的笑容像白雪一样灿烂。"
+   },
+   "es": {
+    "title": "Sonríe como un muñeco de nieve",
+    "body": "Que tus días se llenen de sonrisas brillantes."
+   },
+   "vi": {
+    "title": "Cười như người tuyết",
+    "body": "Chúc bạn luôn rạng rỡ nụ cười như tuyết trắng."
+   },
+   "pt": {
+    "title": "Sorria como um boneco de neve",
+    "body": "Que seus dias se encham de sorrisos brilhantes."
+   },
+   "id": {
+    "title": "Tersenyum seperti Manusia Salju",
+    "body": "Semoga harimu penuh senyum cerah."
+   },
+   "fr": {
+    "title": "Souriez comme un bonhomme de neige",
+    "body": "Que vos jours soient pleins de sourires lumineux."
+   },
+   "th": {
+    "title": "ยิ้มเหมือนตุ๊กตาหิมะ",
+    "body": "ขอให้ทุกวันเต็มไปด้วยรอยยิ้มสดใส"
+   }
+  },
+  "layout": {
+   "font": "noto-serif",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-04 via Canva; commercial use per Canva Content License / AI terms"
+  },
+  "occasion": "christmas"
+ },
+ {
+  "id": "christmas-017",
+  "category": "christmas",
+  "art": {
+   "theme": "snow",
+   "palette": [
+    "#EAF4FF",
+    "#B8D8F8",
+    "#2C5F8A"
+   ],
+   "seed": 2985463
+  },
+  "image": "/cards/theme-xmas-gingerbread.webp",
+  "text": {
+   "ko": {
+    "title": "함께라서 행복한 성탄",
+    "body": "곁에 있어 주어 고마워요."
+   },
+   "en": {
+    "title": "Happy to Be Together",
+    "body": "Thank you for being by my side."
+   },
+   "ja": {
+    "title": "一緒で幸せなクリスマス",
+    "body": "そばにいてくれてありがとう。"
+   },
+   "zh": {
+    "title": "在一起的幸福圣诞",
+    "body": "谢谢你一直在我身边。"
+   },
+   "es": {
+    "title": "Felices de estar juntos",
+    "body": "Gracias por estar a mi lado."
+   },
+   "vi": {
+    "title": "Hạnh phúc khi có nhau",
+    "body": "Cảm ơn bạn đã luôn ở bên tôi."
+   },
+   "pt": {
+    "title": "Felizes por estarmos juntos",
+    "body": "Obrigado por estar ao meu lado."
+   },
+   "id": {
+    "title": "Bahagia Bersama",
+    "body": "Terima kasih selalu ada di sisiku."
+   },
+   "fr": {
+    "title": "Heureux d’être ensemble",
+    "body": "Merci d’être à mes côtés."
+   },
+   "th": {
+    "title": "สุขใจที่ได้อยู่ด้วยกัน",
+    "body": "ขอบคุณที่อยู่เคียงข้างเสมอ"
+   }
+  },
+  "layout": {
+   "font": "nanum-pen",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-04 via Canva; commercial use per Canva Content License / AI terms"
+  },
+  "occasion": "christmas"
+ },
+ {
+  "id": "christmas-018",
+  "category": "christmas",
+  "art": {
+   "theme": "golden",
+   "palette": [
+    "#2B2116",
+    "#E9A23B",
+    "#FFD27A"
+   ],
+   "seed": 2993382
+  },
+  "image": "/cards/theme-xmas-ornaments.webp",
+  "text": {
+   "ko": {
+    "title": "평화로운 성탄절",
+    "body": "온 세상에 평화가, 당신의 마음에 기쁨이."
+   },
+   "en": {
+    "title": "Peace on Earth",
+    "body": "Peace to the world and joy to your heart."
+   },
+   "ja": {
+    "title": "平和なクリスマス",
+    "body": "世界に平和を、あなたの心に喜びを。"
+   },
+   "zh": {
+    "title": "平安的圣诞节",
+    "body": "愿世界和平，愿你心中充满喜悦。"
+   },
+   "es": {
+    "title": "Paz en la Tierra",
+    "body": "Paz para el mundo y alegría para tu corazón."
+   },
+   "vi": {
+    "title": "Giáng sinh bình an",
+    "body": "Bình an cho thế gian, niềm vui cho trái tim bạn."
+   },
+   "pt": {
+    "title": "Paz na Terra",
+    "body": "Paz ao mundo e alegria ao seu coração."
+   },
+   "id": {
+    "title": "Damai di Bumi",
+    "body": "Damai bagi dunia dan sukacita bagi hatimu."
+   },
+   "fr": {
+    "title": "Paix sur la Terre",
+    "body": "La paix au monde et la joie dans votre cœur."
+   },
+   "th": {
+    "title": "สันติสุขบนโลก",
+    "body": "ขอให้โลกสงบสุขและหัวใจคุณเปี่ยมสุข"
+   }
+  },
+  "layout": {
+   "font": "noto-sans",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-04 via Canva; commercial use per Canva Content License / AI terms"
+  },
+  "occasion": "christmas"
+ },
+ {
+  "id": "christmas-019",
+  "category": "christmas",
+  "art": {
+   "theme": "snow",
+   "palette": [
+    "#EAF4FF",
+    "#B8D8F8",
+    "#2C5F8A"
+   ],
+   "seed": 3001301
+  },
+  "image": "/cards/theme-xmas-tree.webp",
+  "text": {
+   "ko": {
+    "title": "반짝이는 성탄",
+    "body": "트리 불빛처럼 반짝이는 날들 되세요."
+   },
+   "en": {
+    "title": "A Twinkling Christmas",
+    "body": "May your days twinkle like tree lights."
+   },
+   "ja": {
+    "title": "きらめくクリスマス",
+    "body": "ツリーの灯りのように輝く日々を。"
+   },
+   "zh": {
+    "title": "闪闪发光的圣诞",
+    "body": "愿你的日子像圣诞树的灯光一样闪亮。"
+   },
+   "es": {
+    "title": "Una Navidad brillante",
+    "body": "Que tus días brillen como las luces del árbol."
+   },
+   "vi": {
+    "title": "Giáng sinh lấp lánh",
+    "body": "Chúc những ngày của bạn lấp lánh như đèn cây thông."
+   },
+   "pt": {
+    "title": "Um Natal cintilante",
+    "body": "Que seus dias brilhem como as luzes da árvore."
+   },
+   "id": {
+    "title": "Natal yang Berkilau",
+    "body": "Semoga harimu berkilau seperti lampu pohon Natal."
+   },
+   "fr": {
+    "title": "Un Noël scintillant",
+    "body": "Que vos jours scintillent comme les lumières du sapin."
+   },
+   "th": {
+    "title": "คริสต์มาสระยิบระยับ",
+    "body": "ขอให้ทุกวันสดใสเหมือนแสงไฟต้นคริสต์มาส"
+   }
+  },
+  "layout": {
+   "font": "gowun",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-04 via Canva; commercial use per Canva Content License / AI terms"
+  },
+  "occasion": "christmas"
+ },
+ {
+  "id": "christmas-020",
+  "category": "christmas",
+  "art": {
+   "theme": "golden",
+   "palette": [
+    "#2B2116",
+    "#E9A23B",
+    "#FFD27A"
+   ],
+   "seed": 3009220
+  },
+  "image": "/cards/theme-xmas-candy.webp",
+  "text": {
+   "ko": {
+    "title": "즐거운 크리스마스 되세요",
+    "body": "웃음과 노래가 가득한 성탄 보내세요."
+   },
+   "en": {
+    "title": "Have a Merry Christmas",
+    "body": "Enjoy a Christmas full of laughter and songs."
+   },
+   "ja": {
+    "title": "楽しいクリスマスを",
+    "body": "笑いと歌であふれるクリスマスを。"
+   },
+   "zh": {
+    "title": "祝你圣诞快乐",
+    "body": "愿你的圣诞充满欢笑和歌声。"
+   },
+   "es": {
+    "title": "Que pases una feliz Navidad",
+    "body": "Disfruta una Navidad llena de risas y canciones."
+   },
+   "vi": {
+    "title": "Chúc Giáng sinh vui vẻ",
+    "body": "Chúc bạn Giáng sinh tràn ngập tiếng cười và lời ca."
+   },
+   "pt": {
+    "title": "Tenha um Feliz Natal",
+    "body": "Aproveite um Natal cheio de risos e canções."
+   },
+   "id": {
+    "title": "Selamat Hari Natal",
+    "body": "Nikmati Natal yang penuh tawa dan lagu."
+   },
+   "fr": {
+    "title": "Passez un joyeux Noël",
+    "body": "Un Noël plein de rires et de chansons."
+   },
+   "th": {
+    "title": "สุขสันต์วันคริสต์มาส",
+    "body": "ขอให้คริสต์มาสเต็มไปด้วยเสียงหัวเราะและบทเพลง"
+   }
+  },
+  "layout": {
+   "font": "jua",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-04 via Canva; commercial use per Canva Content License / AI terms"
+  },
+  "occasion": "christmas"
+ },
+ {
+  "id": "new-year-015",
+  "category": "new-year",
+  "art": {
+   "theme": "golden",
+   "palette": [
+    "#FFF6DC",
+    "#F2C14E",
+    "#B8860B"
+   ],
+   "seed": 3017139
+  },
+  "image": "/cards/theme-ny-seasunrise.webp",
+  "text": {
+   "ko": {
+    "title": "새해 첫 해돋이",
+    "body": "떠오르는 해처럼 힘찬 한 해 되세요."
+   },
+   "en": {
+    "title": "The First Sunrise",
+    "body": "May your year begin as strong as the rising sun."
+   },
+   "ja": {
+    "title": "初日の出",
+    "body": "昇る朝日のように力強い一年を。"
+   },
+   "zh": {
+    "title": "新年第一缕阳光",
+    "body": "愿你的新年像初升的太阳一样充满力量。"
+   },
+   "es": {
+    "title": "El primer amanecer",
+    "body": "Que tu año empiece con la fuerza del sol naciente."
+   },
+   "vi": {
+    "title": "Bình minh đầu năm",
+    "body": "Chúc bạn một năm mạnh mẽ như mặt trời mọc."
+   },
+   "pt": {
+    "title": "O primeiro nascer do sol",
+    "body": "Que seu ano comece forte como o sol nascente."
+   },
+   "id": {
+    "title": "Matahari Terbit Pertama",
+    "body": "Semoga tahunmu dimulai sekuat matahari terbit."
+   },
+   "fr": {
+    "title": "Le premier lever de soleil",
+    "body": "Que votre année commence avec la force du soleil levant."
+   },
+   "th": {
+    "title": "แสงแรกของปีใหม่",
+    "body": "ขอให้ปีนี้แข็งแรงเหมือนดวงอาทิตย์ยามเช้า"
+   }
+  },
+  "layout": {
+   "font": "noto-sans",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-04 via Canva; commercial use per Canva Content License / AI terms"
+  },
+  "occasion": "new-year"
+ },
+ {
+  "id": "new-year-016",
+  "category": "new-year",
+  "art": {
+   "theme": "flowers",
+   "palette": [
+    "#FFE4EC",
+    "#F7A8C0",
+    "#E85D8A"
+   ],
+   "seed": 3025058
+  },
+  "image": "/cards/theme-ny-magpies.webp",
+  "text": {
+   "ko": {
+    "title": "까치가 전하는 기쁜 소식",
+    "body": "새해에는 반가운 소식만 가득하길."
+   },
+   "en": {
+    "title": "Good News from the Magpies",
+    "body": "May the new year bring you only good news."
+   },
+   "ja": {
+    "title": "カササギが運ぶ吉報",
+    "body": "新年はうれしい知らせばかりでありますように。"
+   },
+   "zh": {
+    "title": "喜鹊报喜",
+    "body": "愿新的一年只有好消息。"
+   },
+   "es": {
+    "title": "Buenas noticias de las urracas",
+    "body": "Que el año nuevo te traiga solo buenas noticias."
+   },
+   "vi": {
+    "title": "Chim khách báo tin vui",
+    "body": "Chúc năm mới chỉ toàn tin vui."
+   },
+   "pt": {
+    "title": "Boas notícias das pegas",
+    "body": "Que o ano novo traga só boas notícias."
+   },
+   "id": {
+    "title": "Kabar Baik dari Burung Murai",
+    "body": "Semoga tahun baru hanya membawa kabar baik."
+   },
+   "fr": {
+    "title": "Bonnes nouvelles des pies",
+    "body": "Que la nouvelle année n’apporte que de bonnes nouvelles."
+   },
+   "th": {
+    "title": "นกกางเขนนำข่าวดี",
+    "body": "ขอให้ปีใหม่มีแต่ข่าวดี"
+   }
+  },
+  "layout": {
+   "font": "gowun",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-04 via Canva; commercial use per Canva Content License / AI terms"
+  },
+  "occasion": "new-year"
+ },
+ {
+  "id": "new-year-017",
+  "category": "new-year",
+  "art": {
+   "theme": "golden",
+   "palette": [
+    "#FFF6DC",
+    "#F2C14E",
+    "#B8860B"
+   ],
+   "seed": 3032977
+  },
+  "image": "/cards/theme-ny-goatridge.webp",
+  "text": {
+   "ko": {
+    "title": "건강한 새해 되세요",
+    "body": "올 한 해도 늘 건강하시길 기원합니다."
+   },
+   "en": {
+    "title": "A Healthy New Year",
+    "body": "Wishing you good health all year long."
+   },
+   "ja": {
+    "title": "健康な新年を",
+    "body": "今年も一年、お元気でいらっしゃいますように。"
+   },
+   "zh": {
+    "title": "祝你新年健康",
+    "body": "愿你这一年身体健康。"
+   },
+   "es": {
+    "title": "Un Año Nuevo con salud",
+    "body": "Te deseo buena salud todo el año."
+   },
+   "vi": {
+    "title": "Năm mới khỏe mạnh",
+    "body": "Chúc bạn luôn khỏe mạnh suốt cả năm."
+   },
+   "pt": {
+    "title": "Um Ano Novo com saúde",
+    "body": "Desejo muita saúde o ano inteiro."
+   },
+   "id": {
+    "title": "Tahun Baru yang Sehat",
+    "body": "Semoga sehat selalu sepanjang tahun."
+   },
+   "fr": {
+    "title": "Une bonne année en santé",
+    "body": "Je vous souhaite une bonne santé toute l’année."
+   },
+   "th": {
+    "title": "ปีใหม่สุขภาพแข็งแรง",
+    "body": "ขอให้สุขภาพแข็งแรงตลอดทั้งปี"
+   }
+  },
+  "layout": {
+   "font": "jua",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-04 via Canva; commercial use per Canva Content License / AI terms"
+  },
+  "occasion": "new-year"
+ },
+ {
+  "id": "new-year-018",
+  "category": "new-year",
+  "art": {
+   "theme": "sunrise",
+   "palette": [
+    "#FFC3A0",
+    "#FFAFBD",
+    "#FF8C6B"
+   ],
+   "seed": 3040896
+  },
+  "image": "/cards/theme-ny-confetti.webp",
+  "text": {
+   "ko": {
+    "title": "웃음 가득한 새해",
+    "body": "2027년, 매일 웃는 일만 가득하세요."
+   },
+   "en": {
+    "title": "A Year Full of Smiles",
+    "body": "May every day of 2027 bring you a smile."
+   },
+   "ja": {
+    "title": "笑顔あふれる新年",
+    "body": "2027年、毎日が笑顔でいっぱいになりますように。"
+   },
+   "zh": {
+    "title": "笑声满满的新年",
+    "body": "愿2027年每天都有笑容。"
+   },
+   "es": {
+    "title": "Un año lleno de sonrisas",
+    "body": "Que cada día de 2027 te regale una sonrisa."
+   },
+   "vi": {
+    "title": "Năm mới tràn tiếng cười",
+    "body": "Chúc mỗi ngày năm 2027 đều có nụ cười."
+   },
+   "pt": {
+    "title": "Um ano cheio de sorrisos",
+    "body": "Que cada dia de 2027 traga um sorriso."
+   },
+   "id": {
+    "title": "Tahun Penuh Senyum",
+    "body": "Semoga setiap hari di 2027 membawa senyum."
+   },
+   "fr": {
+    "title": "Une année pleine de sourires",
+    "body": "Que chaque jour de 2027 vous apporte un sourire."
+   },
+   "th": {
+    "title": "ปีใหม่ที่เต็มไปด้วยรอยยิ้ม",
+    "body": "ขอให้ทุกวันในปี 2027 มีรอยยิ้ม"
+   }
+  },
+  "layout": {
+   "font": "noto-serif",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-04 via Canva; commercial use per Canva Content License / AI terms"
+  },
+  "occasion": "new-year"
+ },
+ {
+  "id": "new-year-019",
+  "category": "new-year",
+  "art": {
+   "theme": "golden",
+   "palette": [
+    "#FFF6DC",
+    "#F2C14E",
+    "#B8860B"
+   ],
+   "seed": 3048815
+  },
+  "image": "/cards/theme-ny-pouch.webp",
+  "text": {
+   "ko": {
+    "title": "새해 복 가득",
+    "body": "복주머니 가득 행복을 담아 드려요."
+   },
+   "en": {
+    "title": "A Pouch Full of Blessings",
+    "body": "Sending you a pouch full of happiness."
+   },
+   "ja": {
+    "title": "福いっぱいの新年",
+    "body": "福袋いっぱいの幸せをお届けします。"
+   },
+   "zh": {
+    "title": "新年福满满",
+    "body": "送你一个装满幸福的福袋。"
+   },
+   "es": {
+    "title": "Un saco lleno de bendiciones",
+    "body": "Te envío un saquito lleno de felicidad."
+   },
+   "vi": {
+    "title": "Năm mới đầy phúc lộc",
+    "body": "Gửi bạn túi phúc đầy ắp hạnh phúc."
+   },
+   "pt": {
+    "title": "Uma bolsinha de bênçãos",
+    "body": "Envio uma bolsinha cheia de felicidade."
+   },
+   "id": {
+    "title": "Kantong Penuh Berkah",
+    "body": "Kukirimkan kantong penuh kebahagiaan."
+   },
+   "fr": {
+    "title": "Une bourse pleine de bonheur",
+    "body": "Je vous envoie une bourse remplie de bonheur."
+   },
+   "th": {
+    "title": "ปีใหม่โชคดีเต็มถุง",
+    "body": "ส่งถุงแห่งความสุขเต็มใบให้คุณ"
+   }
+  },
+  "layout": {
+   "font": "nanum-pen",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-04 via Canva; commercial use per Canva Content License / AI terms"
+  },
+  "occasion": "new-year"
+ },
+ {
+  "id": "new-year-020",
+  "category": "new-year",
+  "art": {
+   "theme": "flowers",
+   "palette": [
+    "#FFF1D6",
+    "#FFC857",
+    "#F28C8C"
+   ],
+   "seed": 3056734
+  },
+  "image": "/cards/theme-ny-plumframe.webp",
+  "text": {
+   "ko": {
+    "title": "새해 건배",
+    "body": "새로운 시작을 함께 축하해요."
+   },
+   "en": {
+    "title": "Cheers to the New Year",
+    "body": "Let us celebrate a fresh start together."
+   },
+   "ja": {
+    "title": "新年に乾杯",
+    "body": "新しい始まりを一緒にお祝いしましょう。"
+   },
+   "zh": {
+    "title": "为新年干杯",
+    "body": "让我们一起庆祝新的开始。"
+   },
+   "es": {
+    "title": "Brindemos por el Año Nuevo",
+    "body": "Celebremos juntos un nuevo comienzo."
+   },
+   "vi": {
+    "title": "Nâng ly mừng năm mới",
+    "body": "Cùng nhau mừng một khởi đầu mới."
+   },
+   "pt": {
+    "title": "Um brinde ao Ano Novo",
+    "body": "Vamos celebrar juntos um novo começo."
+   },
+   "id": {
+    "title": "Bersulang untuk Tahun Baru",
+    "body": "Mari rayakan awal yang baru bersama."
+   },
+   "fr": {
+    "title": "Trinquons à la nouvelle année",
+    "body": "Célébrons ensemble un nouveau départ."
+   },
+   "th": {
+    "title": "ชนแก้วรับปีใหม่",
+    "body": "มาฉลองการเริ่มต้นใหม่ด้วยกัน"
+   }
+  },
+  "layout": {
+   "font": "noto-sans",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Generated 2026-12-04 via Canva; commercial use per Canva Content License / AI terms"
+  },
+  "occasion": "new-year"
  }
 ]
