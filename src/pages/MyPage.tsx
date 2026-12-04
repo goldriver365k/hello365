@@ -25,7 +25,8 @@ type Channel = 'email' | 'kakao' | 'whatsapp' | 'telegram' | 'messenger' | 'sms'
 const ALL_CHANNELS: Channel[] = ['email', 'telegram', 'push', 'kakao', 'whatsapp', 'messenger', 'sms'];
 const SELF_ONLY: Channel[] = ['push'];
 const TELEGRAM_BOT = import.meta.env.VITE_TELEGRAM_BOT_USERNAME as string | undefined;
-const VAPID = import.meta.env.VITE_VAPID_PUBLIC_KEY as string | undefined;
+// Web Push public key (public value; the matching private key lives only in Supabase Edge Function secrets).
+const VAPID = (import.meta.env.VITE_VAPID_PUBLIC_KEY as string | undefined) || 'BIehcoATOOFDYSr4si5s0zpJWCLddwhkQUt5sP1F1ZaxU-0uW3nXWr73lPVpKEVx6hQKBDh88vy3ZM4pbXZgpEs';
 
 interface Recipient {
   id: string; name: string; nickname: string | null; relation: string | null; email: string | null; language: string; channel: string;
