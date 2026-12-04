@@ -54,6 +54,7 @@ test('card pages carry their own picture as the link preview (SMS, KakaoTalk, Fa
   const html = await (await request.get('/ko/card/christmas-021/')).text();
   expect(html).toContain('<meta property="og:image" content="https://hellocard365.com/og/photo-xmas-velvet.jpg" />');
   expect(html).not.toContain('og-image.png');
+  expect(html).toContain('<meta property="og:description" content="기쁨과 평화가 가득한 따뜻한 성탄절 되세요." />');
   const img = await request.get('/og/photo-xmas-velvet.jpg');
   expect(img.status()).toBe(200);
   expect(img.headers()['content-type']).toContain('image/jpeg');

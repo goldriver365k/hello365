@@ -84,7 +84,7 @@ function ogImageFor(card) {
   return existsSync(`${dist}og/${name}`) ? `${SITE}/og/${name}` : null;
 }
 
-function page({ lang, rest, title, description, body, jsonLd, extra = '', image = null }) {
+function page({ lang, rest, title, description, body, jsonLd, extra = '', image = null, ogDescription = description }) {
   const full = title.includes('HelloCard365') ? title : `${title} | HelloCard365`;
   const url = `${SITE}/${lang}/${rest}`;
   const head = [
@@ -93,7 +93,7 @@ function page({ lang, rest, title, description, body, jsonLd, extra = '', image 
     `<link rel="alternate" hreflang="x-default" href="${SITE}/en/${rest}" />`,
     `<meta property="og:url" content="${url}" />`,
     `<meta property="og:locale" content="${locales[lang].ogLocale}" />`,
-    `<meta property="og:description" content="${esc(description)}" />`,
+    `<meta property="og:description" content="${esc(ogDescription)}" />`,
     image ? `<meta property="og:image:width" content="600" />\n    <meta property="og:image:height" content="600" />\n    <meta name="twitter:image" content="${image}" />` : '',
     jsonLd ? `<script type="application/ld+json">${JSON.stringify(jsonLd).replace(/</g, '\\u003c')}</script>` : '',
   ].join('\n    ');
@@ -140,6 +140,7 @@ for (const lang of LANGS) {
       jsonLd: { '@context': 'https://schema.org', '@type': 'CreativeWork', name: t.title, text: t.body, inLanguage: lang, isAccessibleForFree: true },
       extra: c.image ?? '', // a new picture counts as a change
       image: ogImageFor(c),
+      ogDescription: t.body, // link previews show only the card message, no site promotion
     }));
   }
 }
