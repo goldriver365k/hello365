@@ -22921,6 +22921,152 @@
   "season": "winter"
  },
  {
+  "id": "christmas-021",
+  "category": "christmas",
+  "art": {
+   "theme": "snow",
+   "palette": [
+    "#EAF4FF",
+    "#B8D8F8",
+    "#2C5F8A"
+   ],
+   "seed": 3064653
+  },
+  "image": "/cards/photo-xmas-velvet.webp",
+  "text": {
+   "ko": {
+    "title": "메리 크리스마스",
+    "body": "기쁨과 평화가 가득한 따뜻한 성탄절 되세요."
+   },
+   "en": {
+    "title": "Merry Christmas",
+    "body": "Wishing you a warm Christmas full of joy and peace."
+   },
+   "ja": {
+    "title": "メリークリスマス",
+    "body": "喜びと平和に満ちた、温かいクリスマスを。"
+   },
+   "zh": {
+    "title": "圣诞快乐",
+    "body": "愿你度过一个充满喜乐与平安的温暖圣诞。"
+   },
+   "es": {
+    "title": "Feliz Navidad",
+    "body": "Te deseo una Navidad cálida, llena de alegría y paz."
+   },
+   "vi": {
+    "title": "Giáng sinh an lành",
+    "body": "Chúc bạn một Giáng sinh ấm áp, tràn đầy niềm vui và bình an."
+   },
+   "pt": {
+    "title": "Feliz Natal",
+    "body": "Desejo um Natal acolhedor, cheio de alegria e paz."
+   },
+   "id": {
+    "title": "Selamat Natal",
+    "body": "Semoga Natalmu hangat, penuh sukacita dan damai."
+   },
+   "fr": {
+    "title": "Joyeux Noël",
+    "body": "Je vous souhaite un Noël chaleureux, plein de joie et de paix."
+   },
+   "th": {
+    "title": "สุขสันต์วันคริสต์มาส",
+    "body": "ขอให้คริสต์มาสนี้อบอุ่น เต็มไปด้วยความสุขและสันติ"
+   }
+  },
+  "layout": {
+   "font": "noto-serif",
+   "titleSize": 88,
+   "bodySize": 50,
+   "color": "#F8E2A6",
+   "position": "center",
+   "panel": false,
+   "shadow": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Photo-style 3D card generated 2026-12-04 via Canva (text-free background); commercial use per Canva Content License / AI terms"
+  },
+  "occasion": "christmas"
+ },
+ {
+  "id": "christmas-022",
+  "category": "christmas",
+  "art": {
+   "theme": "golden",
+   "palette": [
+    "#2B2116",
+    "#E9A23B",
+    "#FFD27A"
+   ],
+   "seed": 3072572
+  },
+  "image": "/cards/photo-xmas-globe.webp",
+  "text": {
+   "ko": {
+    "title": "메리 크리스마스",
+    "body": "사랑하는 사람들과 행복한 시간 보내세요."
+   },
+   "en": {
+    "title": "Merry Christmas",
+    "body": "Have a happy time with the people you love."
+   },
+   "ja": {
+    "title": "メリークリスマス",
+    "body": "大切な人たちと幸せな時間をお過ごしください。"
+   },
+   "zh": {
+    "title": "圣诞快乐",
+    "body": "愿你和所爱的人共度幸福时光。"
+   },
+   "es": {
+    "title": "Feliz Navidad",
+    "body": "Disfruta momentos felices con las personas que amas."
+   },
+   "vi": {
+    "title": "Giáng sinh an lành",
+    "body": "Chúc bạn có những giây phút hạnh phúc bên người thân yêu."
+   },
+   "pt": {
+    "title": "Feliz Natal",
+    "body": "Aproveite momentos felizes com quem você ama."
+   },
+   "id": {
+    "title": "Selamat Natal",
+    "body": "Nikmati waktu bahagia bersama orang-orang tersayang."
+   },
+   "fr": {
+    "title": "Joyeux Noël",
+    "body": "Passez de doux moments avec ceux que vous aimez."
+   },
+   "th": {
+    "title": "สุขสันต์วันคริสต์มาส",
+    "body": "ขอให้มีช่วงเวลาแห่งความสุขกับคนที่คุณรัก"
+   }
+  },
+  "layout": {
+   "font": "noto-serif",
+   "titleSize": 84,
+   "bodySize": 48,
+   "color": "#F8E2A6",
+   "position": "top",
+   "panel": false,
+   "shadow": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Photo-style 3D card generated 2026-12-04 via Canva (text-free background); commercial use per Canva Content License / AI terms"
+  },
+  "occasion": "christmas"
+ },
+ {
   "id": "christmas-001",
   "category": "christmas",
   "art": {
@@ -23783,6 +23929,151 @@
    "note": "Generated 2026-12-04 via Canva; commercial use per Canva Content License / AI terms"
   },
   "occasion": "christmas"
+ },
+ {
+  "id": "new-year-021",
+  "category": "new-year",
+  "art": {
+   "theme": "golden",
+   "palette": [
+    "#FFF6DC",
+    "#F2C14E",
+    "#B8860B"
+   ],
+   "seed": 3080491
+  },
+  "image": "/cards/photo-ny-redgoat.webp",
+  "text": {
+   "ko": {
+    "title": "새해 복 많이 받으세요",
+    "body": "2027년 정미년, 건강과 행복을 기원합니다."
+   },
+   "en": {
+    "title": "Happy New Year",
+    "body": "Wishing you health and happiness in 2027, the Year of the Goat."
+   },
+   "ja": {
+    "title": "あけましておめでとう",
+    "body": "2027年、未年。ご健康とお幸せをお祈りします。"
+   },
+   "zh": {
+    "title": "新年快乐",
+    "body": "2027丁未年，祝你健康幸福。"
+   },
+   "es": {
+    "title": "Feliz Año Nuevo",
+    "body": "2027, Año de la Cabra: te deseo salud y felicidad."
+   },
+   "vi": {
+    "title": "Chúc mừng năm mới",
+    "body": "Năm Đinh Mùi 2027, chúc bạn sức khỏe và hạnh phúc."
+   },
+   "pt": {
+    "title": "Feliz Ano Novo",
+    "body": "2027, Ano da Cabra: desejo saúde e felicidade."
+   },
+   "id": {
+    "title": "Selamat Tahun Baru",
+    "body": "Tahun Kambing 2027, semoga sehat dan bahagia selalu."
+   },
+   "fr": {
+    "title": "Bonne année",
+    "body": "2027, année de la Chèvre : santé et bonheur à vous."
+   },
+   "th": {
+    "title": "สวัสดีปีใหม่",
+    "body": "ปีมะแม 2027 ขอให้สุขภาพแข็งแรงและมีความสุข"
+   }
+  },
+  "layout": {
+   "font": "noto-serif",
+   "titleSize": 80,
+   "bodySize": 46,
+   "color": "#F8E2A6",
+   "position": "top",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Photo-style 3D card generated 2026-12-04 via Canva (text-free background); commercial use per Canva Content License / AI terms"
+  },
+  "occasion": "new-year"
+ },
+ {
+  "id": "new-year-022",
+  "category": "new-year",
+  "art": {
+   "theme": "sunrise",
+   "palette": [
+    "#FFB36B",
+    "#FFDCA8",
+    "#FF7E5F"
+   ],
+   "seed": 3088410
+  },
+  "image": "/cards/photo-ny-snowgold.webp",
+  "text": {
+   "ko": {
+    "title": "2027 새해 복 많이 받으세요",
+    "body": "행복과 행운이 가득한 한 해 되세요."
+   },
+   "en": {
+    "title": "Happy New Year 2027",
+    "body": "May your year be full of happiness and good luck."
+   },
+   "ja": {
+    "title": "2027年 謹賀新年",
+    "body": "幸せと幸運に満ちた一年になりますように。"
+   },
+   "zh": {
+    "title": "2027 新年快乐",
+    "body": "愿你新的一年充满幸福与好运。"
+   },
+   "es": {
+    "title": "Feliz Año Nuevo 2027",
+    "body": "Que tu año esté lleno de felicidad y buena suerte."
+   },
+   "vi": {
+    "title": "Chúc mừng năm mới 2027",
+    "body": "Chúc bạn một năm tràn đầy hạnh phúc và may mắn."
+   },
+   "pt": {
+    "title": "Feliz Ano Novo 2027",
+    "body": "Que seu ano seja cheio de felicidade e boa sorte."
+   },
+   "id": {
+    "title": "Selamat Tahun Baru 2027",
+    "body": "Semoga tahunmu penuh kebahagiaan dan keberuntungan."
+   },
+   "fr": {
+    "title": "Bonne année 2027",
+    "body": "Que votre année soit pleine de bonheur et de chance."
+   },
+   "th": {
+    "title": "สวัสดีปีใหม่ 2027",
+    "body": "ขอให้ปีนี้เต็มไปด้วยความสุขและโชคดี"
+   }
+  },
+  "layout": {
+   "font": "noto-serif",
+   "titleSize": 88,
+   "bodySize": 50,
+   "color": "#6B4A14",
+   "position": "center",
+   "panel": false,
+   "shadow": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Photo-style 3D card generated 2026-12-04 via Canva (text-free background); commercial use per Canva Content License / AI terms"
+  },
+  "occasion": "new-year"
  },
  {
   "id": "new-year-001",

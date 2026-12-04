@@ -17,6 +17,7 @@ export interface CardLayout {
   color: string;
   position: TextPosition;
   panel: boolean; // translucent panel behind text for legibility
+  shadow?: boolean; // soft text shadow (for photo cards without a panel)
 }
 
 export interface GreetingCard {

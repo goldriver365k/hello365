@@ -154,6 +154,7 @@ interface TextBlock {
   height: number;
   color: string;
   panel: boolean;
+  shadow?: boolean;
   fam: (px: number, w?: number) => string;
 }
 const PAD_X = 60, PAD_Y = 46;
@@ -191,7 +192,7 @@ async function measureText(card: GreetingCard, lang: Lang, edits: CardEdits): Pr
   let widest = 0;
   for (const b of lines) { m.font = fam(b.px, b.weight); widest = Math.max(widest, m.measureText(b.text).width); }
   const block: TextBlock = {
-    lines, fam, color: layout.color, panel: layout.panel,
+    lines, fam, color: layout.color, panel: layout.panel, shadow: layout.shadow,
     width: Math.min(CARD_SIZE - 80, widest + PAD_X * 2), height: textH + PAD_Y * 2,
   };
   const cy = edits.textOffset ? edits.textOffset.y
@@ -212,6 +213,12 @@ function drawTextBlock(ctx: CanvasRenderingContext2D, b: TextBlock, cx: number, 
     ctx.fill();
     ctx.restore();
   }
+  ctx.save();
+  if (b.shadow && !b.panel) {
+    ctx.shadowColor = isLight(b.color) ? 'rgba(20,0,0,0.85)' : 'rgba(255,255,255,0.9)';
+    ctx.shadowBlur = 14;
+    ctx.shadowOffsetY = 3;
+  }
   ctx.textAlign = 'center';
   ctx.textBaseline = 'top';
   ctx.fillStyle = b.color;
@@ -221,6 +228,7 @@ function drawTextBlock(ctx: CanvasRenderingContext2D, b: TextBlock, cx: number, 
     ctx.fillText(l.text, cx, y);
     y += l.px * 1.15 + l.gap;
   }
+  ctx.restore();
 }
 
 /** Text block as its own transparent canvas (used by the drag editor). Returns 1080-space size. */

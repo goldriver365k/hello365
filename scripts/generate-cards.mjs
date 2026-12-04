@@ -597,7 +597,22 @@ for (const l of I18N_LANGS) {
 const cards = [];
 const perCat = {};
 let n = 0;
-const groups = [['M', M], ['EXTRA', EXTRA], ['ADDED', ADDED], ['ADDED2', ADDED2], ['ADDED3', ADDED3], ['ADDED4', ADDED4], ['ADDED5', ADDED5]];
+
+// ── 2026-12-04 사진 느낌(입체) 크리스마스·2027 새해 카드: 카테고리 맨 앞에 보이도록 고정 ──
+const ADDED6 = {
+  christmas: [
+    ['메리 크리스마스', '기쁨과 평화가 가득한 따뜻한 성탄절 되세요.', 'Merry Christmas', 'Wishing you a warm Christmas full of joy and peace.'],
+    ['메리 크리스마스', '사랑하는 사람들과 행복한 시간 보내세요.', 'Merry Christmas', 'Have a happy time with the people you love.'],
+  ],
+  'new-year': [
+    ['새해 복 많이 받으세요', '2027년 정미년, 건강과 행복을 기원합니다.', 'Happy New Year', 'Wishing you health and happiness in 2027, the Year of the Goat.'],
+    ['2027 새해 복 많이 받으세요', '행복과 행운이 가득한 한 해 되세요.', 'Happy New Year 2027', 'May your year be full of happiness and good luck.'],
+  ],
+};
+// Shown first in their category (default order = array order).
+const PIN_FIRST = ['christmas-021', 'christmas-022', 'new-year-021', 'new-year-022'];
+
+const groups = [['M', M], ['EXTRA', EXTRA], ['ADDED', ADDED], ['ADDED2', ADDED2], ['ADDED3', ADDED3], ['ADDED4', ADDED4], ['ADDED5', ADDED5], ['ADDED6', ADDED6]];
 for (const [group, data] of groups) for (const [category, list] of Object.entries(data)) {
   list.forEach((m) => {
     n++;
@@ -642,6 +657,12 @@ for (const [group, data] of groups) for (const [category, list] of Object.entrie
     if (group !== 'M') card.createdAt = '2026-12-02';
     cards.push(card);
   });
+}
+for (const id of [...PIN_FIRST].reverse()) {
+  const at = cards.findIndex((c) => c.id === id);
+  if (at < 0) continue;
+  const [card] = cards.splice(at, 1);
+  cards.splice(cards.findIndex((c) => c.category === card.category), 0, card);
 }
 const initial = Object.values(M).reduce((a, l) => a + l.length, 0);
 if (initial !== 100) throw new Error(`Expected 100 initial cards, got ${initial}`);
