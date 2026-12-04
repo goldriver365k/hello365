@@ -114,6 +114,7 @@ const ko = {
   },
   auth: {
     loginTab: '로그인', signupTab: '처음이에요 · 무료 회원가입', loginIntro: '가입한 이메일과 비밀번호로 들어오세요. 컴퓨터에서 가입했어도 휴대폰에서 똑같이 로그인할 수 있어요. Gmail·네이버·다음 등 어떤 이메일이든 쓸 수 있어요.', loginSubmit: '로그인', notMember: '이메일 또는 비밀번호가 맞지 않아요. 처음이시면 무료 회원가입을 해 주세요.', password: '비밀번호 (6자 이상)', signupSubmit: '무료로 가입하고 시작하기', pwShort: '비밀번호는 6자 이상으로 입력해 주세요.', alreadyMember: '이미 가입된 이메일이에요. 로그인해 주세요.', forgot: '비밀번호를 잊으셨나요? (메일로 다시 설정)', resetSent: '비밀번호 다시 설정 메일을 보냈어요. 메일의 링크로 들어온 뒤 마이페이지에서 새 비밀번호를 정하세요.', signupIntro: '이메일 확인 없이 바로 가입돼요. Gmail·네이버·다음 등 평소 쓰는 이메일을 쓰세요.', setPwTitle: '비밀번호', setPwDesc: '휴대폰이나 다른 기기에서 이메일과 이 비밀번호로 로그인할 수 있어요.', setPwSave: '비밀번호 저장', pwSaved: '비밀번호를 저장했어요.',
+    naver: '네이버로 계속하기', socialNote: 'Google·네이버로 처음 계속하면 서비스 이용약관과 개인정보처리방침에 동의하고 무료로 가입됩니다.', socialFail: '소셜 로그인을 마치지 못했어요. 다시 시도해 주세요.', naverNoEmail: '네이버에서 이메일 제공에 동의해 주셔야 가입할 수 있어요.', signingIn: '로그인하는 중…', or: '또는',
     title: '로그인 / 회원가입',
     intro: '회원가입은 무료입니다. 가입하면 매일 받아보기와 매일 보내기를 무료로 이용하세요. 인사카드 보내기는 회원가입 없이도 이용할 수 있어요.',
     name: '이름 또는 닉네임',
@@ -335,6 +336,7 @@ const en: Messages = {
   },
   auth: {
     loginTab: 'Log in', signupTab: 'New here? Sign up free', loginIntro: 'Log in with your email and password. You can log in on your phone even if you signed up on a computer. Any email works — Gmail, Outlook, Yahoo and more.', loginSubmit: 'Log in', notMember: 'Email or password is not correct. If you are new, please sign up for free.', password: 'Password (6+ characters)', signupSubmit: 'Sign up free and start', pwShort: 'Please use a password of at least 6 characters.', alreadyMember: 'This email is already signed up. Please log in.', forgot: 'Forgot your password? (Reset by email)', resetSent: 'We sent a password reset email. Open its link, then set a new password on My Page.', signupIntro: 'You are signed up right away — no email confirmation. Use the email you use every day.', setPwTitle: 'Password', setPwDesc: 'Log in on your phone or other devices with your email and this password.', setPwSave: 'Save password', pwSaved: 'Password saved.',
+    naver: 'Continue with Naver', socialNote: 'If you continue with Google or Naver for the first time, you agree to the Terms of Service and Privacy Policy and join for free.', socialFail: 'We could not finish signing in. Please try again.', naverNoEmail: 'Please allow Naver to share your email address to sign up.', signingIn: 'Signing you in…', or: 'or',
     title: 'Log in / Sign up',
     intro: 'Sign-up is free. Sign up and use daily greetings for free. Sending a card never requires an account.',
     name: 'Name or nickname', email: 'Email address', country: 'Country', timezone: 'Time zone',

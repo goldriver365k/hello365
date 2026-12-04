@@ -57,6 +57,7 @@ export const zh: Messages = {
   },
   auth: {
     loginTab: '登录', signupTab: '首次使用·免费注册', loginIntro: '请用注册的邮箱和密码登录。在电脑上注册后，也可以在手机上同样登录。QQ邮箱、163邮箱、Gmail等任何邮箱都可以使用。', loginSubmit: '登录', notMember: '邮箱或密码不正确。首次使用请先免费注册。', password: '密码（至少6位）', signupSubmit: '免费注册并开始', pwShort: '密码至少需要6位。', alreadyMember: '该邮箱已注册，请直接登录。', forgot: '忘记密码？（通过邮件重设）', resetSent: '已发送重设密码邮件。点击邮件中的链接进入后，请在我的页面设置新密码。', signupIntro: '无需邮件验证，立即完成注册。请使用您常用的邮箱。', setPwTitle: '密码', setPwDesc: '在手机或其他设备上，可以用邮箱和此密码登录。', setPwSave: '保存密码', pwSaved: '密码已保存。',
+    naver: '使用 Naver 继续', socialNote: '首次使用 Google 或 Naver 继续，即表示同意服务条款和隐私政策并免费注册。', socialFail: '未能完成登录，请重试。', naverNoEmail: '请在 Naver 上同意提供邮箱地址后才能注册。', signingIn: '正在登录…', or: '或',
     title: '登录 / 注册',
     intro: '注册免费。注册后即可免费使用每日问候。只发送卡片不需要注册。',
     name: '姓名或昵称', email: '邮箱地址', country: '国家/地区', timezone: '时区',

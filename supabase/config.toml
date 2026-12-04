@@ -21,3 +21,6 @@ verify_jwt = false   # protected by provider signature
 
 [functions.delete-account]
 verify_jwt = true
+
+[functions.naver-auth]
+verify_jwt = false   # called before login; Naver's one-time code proves the member

@@ -97,6 +97,12 @@
   force = true
 
 # Client-only routes (not pre-rendered) get the app shell. Pre-rendered pages are served first.
+# Naver login returns here (registered callback URL); the SPA finishes the login.
+[[redirects]]
+  from = "/auth/naver"
+  to = "/index.html"
+  status = 200
+
 [[redirects]]
   from = "/admin"
   to = "/index.html"

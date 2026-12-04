@@ -57,6 +57,7 @@ export const vi: Messages = {
   },
   auth: {
     loginTab: 'Đăng nhập', signupTab: 'Lần đầu? Đăng ký miễn phí', loginIntro: 'Đăng nhập bằng email và mật khẩu. Dù đăng ký trên máy tính, bạn vẫn đăng nhập được trên điện thoại. Dùng email nào cũng được: Gmail, Yahoo, Outlook…', loginSubmit: 'Đăng nhập', notMember: 'Email hoặc mật khẩu không đúng. Nếu bạn mới, hãy đăng ký miễn phí.', password: 'Mật khẩu (từ 6 ký tự)', signupSubmit: 'Đăng ký miễn phí và bắt đầu', pwShort: 'Mật khẩu cần ít nhất 6 ký tự.', alreadyMember: 'Email này đã được đăng ký. Vui lòng đăng nhập.', forgot: 'Quên mật khẩu? (Đặt lại qua email)', resetSent: 'Đã gửi email đặt lại mật khẩu. Mở liên kết trong email, rồi đặt mật khẩu mới ở Trang của tôi.', signupIntro: 'Đăng ký ngay, không cần xác nhận email. Hãy dùng email bạn thường dùng.', setPwTitle: 'Mật khẩu', setPwDesc: 'Đăng nhập trên điện thoại hoặc thiết bị khác bằng email và mật khẩu này.', setPwSave: 'Lưu mật khẩu', pwSaved: 'Đã lưu mật khẩu.',
+    naver: 'Tiếp tục với Naver', socialNote: 'Khi tiếp tục với Google hoặc Naver lần đầu, bạn đồng ý Điều khoản dịch vụ và Chính sách quyền riêng tư và đăng ký miễn phí.', socialFail: 'Không thể hoàn tất đăng nhập. Vui lòng thử lại.', naverNoEmail: 'Vui lòng cho phép Naver chia sẻ email để đăng ký.', signingIn: 'Đang đăng nhập…', or: 'hoặc',
     title: 'Đăng nhập / Đăng ký',
     intro: 'Đăng ký miễn phí. Đăng ký để dùng lời chào hằng ngày miễn phí. Gửi thiệp không cần tài khoản.',
     name: 'Tên hoặc biệt danh', email: 'Địa chỉ email', country: 'Quốc gia', timezone: 'Múi giờ',

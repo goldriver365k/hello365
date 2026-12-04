@@ -256,8 +256,16 @@ test('login page: email + password for returning members on any device; sign-up 
   await expect(page.getByLabel('비밀번호 (6자 이상)')).toHaveAttribute('type', 'password');
   await expect(page.getByLabel('이름 또는 닉네임')).toHaveCount(0);
   await expect(page.getByText('서비스 이용약관에 동의합니다')).toHaveCount(0);
+  // Google/Naver buttons appear only once the provider is configured on the server.
+  await expect(page.getByTestId('social-login')).toHaveCount(0);
   await page.getByTestId('auth-mode-signup').click();
   await expect(page.getByLabel('이름 또는 닉네임')).toBeVisible();
   await page.goto('/ko/login/?signup=1');
   await expect(page.getByTestId('auth-mode-signup')).toHaveAttribute('aria-pressed', 'true');
+});
+
+test('naver callback without a valid login shows a way back, not a blank page', async ({ page }) => {
+  await page.goto('/auth/naver?code=x&state=y');
+  await expect(page.getByRole('alert')).toBeVisible();
+  await expect(page.getByRole('link', { name: '로그인' })).toBeVisible();
 });

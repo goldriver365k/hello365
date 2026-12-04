@@ -1,3 +1,4 @@
+import { takePendingConsent } from './socialAuth';
 import { createContext, useContext, useEffect, useState, type ReactNode } from 'react';
 import type { Session } from '@supabase/supabase-js';
 import { supabase } from './supabase';
@@ -30,6 +31,21 @@ interface AuthValue {
 }
 const AuthContext = createContext<AuthValue | null>(null);
 
+// After a first Google sign-in the account was created by Supabase without our sign-up form, so the consent
+// shown beside the button (and the browser's language/time zone) is recorded here, once, for new accounts only.
+async function recordSocialConsent(s: Session) {
+  if (!supabase || !s.user.app_metadata?.provider || s.user.app_metadata.provider === 'email') return;
+  const c = takePendingConsent();
+  if (!c || Date.now() - c.at > 30 * 60_000) return;
+  if (Date.now() - new Date(s.user.created_at).getTime() > 30 * 60_000) return;
+  await supabase.from('consent_history').insert([
+    { user_id: s.user.id, consent_type: 'terms', granted: c.terms },
+    { user_id: s.user.id, consent_type: 'privacy', granted: c.privacy },
+    { user_id: s.user.id, consent_type: 'marketing', granted: c.marketing },
+  ]);
+  await supabase.from('profiles').update({ language: c.language, country: c.country.slice(0, 2).toUpperCase() || null, timezone: c.timezone, marketing_opt_in: c.marketing }).eq('id', s.user.id);
+}
+
 export function AuthProvider({ children }: { children: ReactNode }) {
   const [ready, setReady] = useState(!supabase);
   const [session, setSession] = useState<Session | null>(null);
@@ -61,9 +77,10 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       await load(data.session);
       setReady(true);
     });
-    const { data: sub } = supabase.auth.onAuthStateChange((_e, s) => {
+    const { data: sub } = supabase.auth.onAuthStateChange((e, s) => {
       setSession(s);
-      void load(s);
+      if (e === 'SIGNED_IN' && s) void recordSocialConsent(s).then(() => load(s));
+      else void load(s);
     });
     return () => sub.subscription.unsubscribe();
   }, []);
