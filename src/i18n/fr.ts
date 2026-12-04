@@ -56,6 +56,7 @@ export const fr: Messages = {
     import: 'Importer {n} favoris de cet appareil dans mon compte', imported: 'Favoris importés dans votre compte',
   },
   auth: {
+    loginTab: 'Se connecter', signupTab: 'Nouveau ? Inscription gratuite', loginIntro: 'Déjà inscrit ? Saisissez simplement votre e-mail. Vous pouvez vous connecter sur votre téléphone avec le même e-mail que sur l’ordinateur.', loginSubmit: 'Recevoir le lien de connexion', notMember: 'Cet e-mail n’est pas encore inscrit. Si vous êtes nouveau, inscrivez-vous gratuitement.', codeHint: 'Touchez le lien de l’e-mail pour vous connecter. Si l’e-mail contient un code chiffré, vous pouvez aussi le saisir ci-dessous — pratique si le lien s’ouvre dans une autre appli.', codeLabel: 'Code chiffré de l’e-mail', codeSubmit: 'Se connecter avec le code', codeWrong: 'Ce code est incorrect ou a expiré. Demandez un nouvel e-mail.', resend: 'Renvoyer l’e-mail',
     title: 'Connexion / Inscription',
     intro: 'L’inscription est gratuite. Connectez-vous avec votre e-mail, sans mot de passe, et profitez gratuitement des messages quotidiens. Envoyer une carte ne demande pas de compte.',
     name: 'Nom ou surnom', email: 'Adresse e-mail', country: 'Pays', timezone: 'Fuseau horaire',

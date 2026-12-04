@@ -56,6 +56,7 @@ export const id: Messages = {
     import: 'Pindahkan {n} favorit dari perangkat ini ke akun saya', imported: 'Favorit dipindahkan ke akunmu',
   },
   auth: {
+    loginTab: 'Masuk', signupTab: 'Baru di sini? Daftar gratis', loginIntro: 'Sudah daftar? Cukup masukkan email Anda. Anda bisa masuk di ponsel dengan email yang sama seperti di komputer.', loginSubmit: 'Kirim email masuk', notMember: 'Email ini belum terdaftar. Jika Anda baru, silakan daftar gratis.', codeHint: 'Ketuk tautan di email untuk masuk. Jika email berisi kode angka, Anda juga bisa mengetiknya di bawah — praktis saat tautan terbuka di aplikasi lain.', codeLabel: 'Kode angka dari email', codeSubmit: 'Masuk dengan kode', codeWrong: 'Kode salah atau sudah kedaluwarsa. Silakan minta email baru.', resend: 'Kirim ulang email',
     title: 'Masuk / Daftar',
     intro: 'Daftar gratis. Masuk dengan email tanpa kata sandi dan nikmati sapaan harian gratis. Mengirim kartu tidak perlu akun.',
     name: 'Nama atau panggilan', email: 'Alamat email', country: 'Negara', timezone: 'Zona waktu',

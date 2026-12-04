@@ -113,6 +113,7 @@ const ko = {
     imported: '즐겨찾기를 계정으로 가져왔어요',
   },
   auth: {
+    loginTab: '로그인', signupTab: '처음이에요 · 무료 회원가입', loginIntro: '이미 가입하셨다면 이메일만 입력하세요. 컴퓨터에서 가입했어도 휴대폰에서 같은 이메일로 들어올 수 있어요.', loginSubmit: '로그인 메일 받기', notMember: '가입되지 않은 이메일이에요. 처음이시면 무료 회원가입을 해 주세요.', codeHint: '메일의 링크를 누르면 바로 로그인돼요. 메일에 숫자 코드가 있으면 아래에 입력해도 돼요. 링크가 다른 앱에서 열릴 때 편해요.', codeLabel: '메일의 숫자 코드', codeSubmit: '코드로 로그인', codeWrong: '코드가 맞지 않거나 시간이 지났어요. 메일을 다시 받아 주세요.', resend: '메일 다시 받기',
     title: '로그인 / 회원가입',
     intro: '회원가입은 무료입니다. 비밀번호 없이 이메일로 간편하게 로그인하고, 매일 받아보기와 매일 보내기를 무료로 이용하세요. 인사카드 보내기는 회원가입 없이도 이용할 수 있어요.',
     name: '이름 또는 닉네임',
@@ -333,6 +334,7 @@ const en: Messages = {
     import: 'Import {n} favorites from this device into my account', imported: 'Favorites imported to your account',
   },
   auth: {
+    loginTab: 'Log in', signupTab: 'New here? Sign up free', loginIntro: 'Already signed up? Just enter your email. You can log in on your phone with the same email you used on your computer.', loginSubmit: 'Email me a login link', notMember: 'This email is not signed up yet. If you are new, please sign up for free.', codeHint: 'Tap the link in the email to log in. If the email shows a number code, you can type it below instead — handy when the link opens in another app.', codeLabel: 'Number code from the email', codeSubmit: 'Log in with code', codeWrong: 'That code is wrong or has expired. Please get a new email.', resend: 'Send the email again',
     title: 'Log in / Sign up',
     intro: 'Sign-up is free. Log in with your email — no password needed — and use daily greetings for free. Sending a card never requires an account.',
     name: 'Name or nickname', email: 'Email address', country: 'Country', timezone: 'Time zone',

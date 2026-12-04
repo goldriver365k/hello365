@@ -56,6 +56,7 @@ export const pt: Messages = {
     import: 'Importar {n} favoritos deste aparelho para minha conta', imported: 'Favoritos importados para sua conta',
   },
   auth: {
+    loginTab: 'Entrar', signupTab: 'É novo? Cadastre-se grátis', loginIntro: 'Já tem cadastro? Basta digitar seu e-mail. Você pode entrar no celular com o mesmo e-mail usado no computador.', loginSubmit: 'Receber link de acesso', notMember: 'Este e-mail ainda não tem cadastro. Se você é novo, cadastre-se grátis.', codeHint: 'Toque no link do e-mail para entrar. Se o e-mail mostrar um código numérico, você também pode digitá-lo abaixo — útil quando o link abre em outro app.', codeLabel: 'Código numérico do e-mail', codeSubmit: 'Entrar com o código', codeWrong: 'O código está errado ou expirou. Peça um novo e-mail.', resend: 'Enviar o e-mail de novo',
     title: 'Entrar / Cadastrar',
     intro: 'O cadastro é grátis. Entre com seu e-mail, sem senha, e use as mensagens diárias de graça. Para enviar um cartão não precisa de conta.',
     name: 'Nome ou apelido', email: 'E-mail', country: 'País', timezone: 'Fuso horário',

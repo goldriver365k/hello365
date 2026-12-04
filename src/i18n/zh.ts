@@ -56,6 +56,7 @@ export const zh: Messages = {
     import: '把这台设备上的 {n} 个收藏导入我的账户', imported: '收藏已导入账户',
   },
   auth: {
+    loginTab: '登录', signupTab: '首次使用·免费注册', loginIntro: '已注册的用户只需输入邮箱。在电脑上注册后，也可以在手机上用同一邮箱登录。', loginSubmit: '接收登录邮件', notMember: '该邮箱尚未注册。首次使用请先免费注册。', codeHint: '点击邮件中的链接即可登录。如果邮件中有数字验证码，也可以在下方输入，链接在其他应用中打开时更方便。', codeLabel: '邮件中的数字验证码', codeSubmit: '用验证码登录', codeWrong: '验证码错误或已过期，请重新获取邮件。', resend: '重新发送邮件',
     title: '登录 / 注册',
     intro: '注册免费。用邮箱登录，无需密码，即可免费使用每日问候。只发送卡片不需要注册。',
     name: '姓名或昵称', email: '邮箱地址', country: '国家/地区', timezone: '时区',

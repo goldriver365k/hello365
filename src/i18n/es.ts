@@ -56,6 +56,7 @@ export const es: Messages = {
     import: 'Importar {n} favoritos de este dispositivo a mi cuenta', imported: 'Favoritos importados a tu cuenta',
   },
   auth: {
+    loginTab: 'Iniciar sesión', signupTab: '¿Eres nuevo? Regístrate gratis', loginIntro: '¿Ya te registraste? Solo escribe tu correo. Puedes entrar desde el móvil con el mismo correo que usaste en la computadora.', loginSubmit: 'Recibir enlace de acceso', notMember: 'Este correo aún no está registrado. Si eres nuevo, regístrate gratis.', codeHint: 'Toca el enlace del correo para entrar. Si el correo muestra un código numérico, también puedes escribirlo abajo; es útil si el enlace se abre en otra app.', codeLabel: 'Código numérico del correo', codeSubmit: 'Entrar con el código', codeWrong: 'El código no es correcto o ha caducado. Pide un correo nuevo.', resend: 'Enviar el correo otra vez',
     title: 'Entrar / Registrarse',
     intro: 'Registrarse es gratis. Entra con tu correo, sin contraseña, y usa los saludos diarios gratis. Para enviar una tarjeta no necesitas cuenta.',
     name: 'Nombre o apodo', email: 'Correo electrónico', country: 'País', timezone: 'Zona horaria',

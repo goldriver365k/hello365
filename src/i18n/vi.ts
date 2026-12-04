@@ -56,6 +56,7 @@ export const vi: Messages = {
     import: 'Chuyển {n} thiệp yêu thích từ thiết bị này vào tài khoản', imported: 'Đã chuyển thiệp yêu thích vào tài khoản',
   },
   auth: {
+    loginTab: 'Đăng nhập', signupTab: 'Lần đầu? Đăng ký miễn phí', loginIntro: 'Đã đăng ký rồi? Chỉ cần nhập email. Bạn có thể đăng nhập trên điện thoại bằng chính email đã dùng trên máy tính.', loginSubmit: 'Nhận email đăng nhập', notMember: 'Email này chưa được đăng ký. Nếu bạn mới, hãy đăng ký miễn phí.', codeHint: 'Nhấn vào liên kết trong email để đăng nhập. Nếu email có mã số, bạn cũng có thể nhập vào bên dưới, tiện khi liên kết mở trong ứng dụng khác.', codeLabel: 'Mã số trong email', codeSubmit: 'Đăng nhập bằng mã', codeWrong: 'Mã không đúng hoặc đã hết hạn. Vui lòng nhận email mới.', resend: 'Gửi lại email',
     title: 'Đăng nhập / Đăng ký',
     intro: 'Đăng ký miễn phí. Đăng nhập bằng email, không cần mật khẩu, và dùng lời chào hằng ngày miễn phí. Gửi thiệp không cần tài khoản.',
     name: 'Tên hoặc biệt danh', email: 'Địa chỉ email', country: 'Quốc gia', timezone: 'Múi giờ',

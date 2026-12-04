@@ -248,3 +248,15 @@ test('unknown page shows a not-found page with its own title and two ways out', 
   await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', /noindex/);
   await expect(page.getByRole('link', { name: '전체 카드 보기' })).toBeVisible();
 });
+
+test('login page: returning members only enter their email; sign-up form is one tap away', async ({ page }) => {
+  await page.goto('/ko/login/');
+  await expect(page.getByTestId('auth-mode-login')).toHaveAttribute('aria-pressed', 'true');
+  await expect(page.getByLabel('이메일 주소')).toBeVisible();
+  await expect(page.getByLabel('이름 또는 닉네임')).toHaveCount(0);
+  await expect(page.getByText('서비스 이용약관에 동의합니다')).toHaveCount(0);
+  await page.getByTestId('auth-mode-signup').click();
+  await expect(page.getByLabel('이름 또는 닉네임')).toBeVisible();
+  await page.goto('/ko/login/?signup=1');
+  await expect(page.getByTestId('auth-mode-signup')).toHaveAttribute('aria-pressed', 'true');
+});
