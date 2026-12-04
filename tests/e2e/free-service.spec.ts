@@ -106,7 +106,7 @@ test('language menu offers all 10 languages', async ({ page }) => {
 test('category page shows one card per picture and they render', async ({ page }) => {
   await page.goto('/ko/good-morning/');
   await expect(page.getByRole('heading', { level: 1 })).toContainText('좋은 아침');
-  await expect(page.getByTestId('card-thumb')).toHaveCount(13);
+  await expect(page.getByTestId('card-thumb')).toHaveCount(14);
   await expect.poll(() => canvasHasContent(page, '[data-testid=card-thumb] canvas')).toBeGreaterThan(20);
   await expect(page.getByTestId('list-more')).toHaveCount(0);
 });
