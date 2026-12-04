@@ -136,12 +136,12 @@ export async function shareCard(
   card: GreetingCard,
   lang: Lang,
   edits: CardEdits,
-  message: string,
 ): Promise<ShareOutcome> {
   track('share_click', { channel, card_id: card.id, category: card.category, lang });
   recordCardEvent(card.id, channel === 'save' ? 'downloads' : 'shares'); // counts clicks, not confirmed deliveries
   const link = cardUrl(card, lang, edits);
-  const text = `${message}\n${link}`;
+  // Only the link is sent (no extra sentence) — the recipient sees the card picture in the link preview.
+  const title = edits.title ?? card.text[lang].title;
   const open = (url: string) => window.open(url, '_blank', 'noopener,noreferrer');
 
   try {
@@ -155,7 +155,7 @@ export async function shareCard(
           K!.Share.sendDefault({
             objectType: 'feed',
             content: {
-              title: edits.title ?? card.text[lang].title,
+              title,
               description: edits.body ?? card.text[lang].body,
               imageUrl: up.infos.original.url,
               imageWidth: 1080,
@@ -168,11 +168,11 @@ export async function shareCard(
         }
         const file = await composeCardFile(card, lang, edits);
         if (navigator.canShare?.({ files: [file] })) {
-          await navigator.share({ files: [file], text: message });
+          await navigator.share({ files: [file] });
           return channel === 'kakao' ? { kind: 'fallback', reason: 'kakao-not-configured' } : { kind: 'shared' };
         }
         if (navigator.share) {
-          await navigator.share({ title: 'HelloCard365', text: message, url: link });
+          await navigator.share({ title, url: link });
           return { kind: 'shared' };
         }
         downloadFile(file);
@@ -180,10 +180,10 @@ export async function shareCard(
         return { kind: 'fallback', reason: 'no-file-share' };
       }
       case 'whatsapp':
-        open(`https://wa.me/?text=${encodeURIComponent(text)}`);
+        open(`https://wa.me/?text=${encodeURIComponent(link)}`);
         return { kind: 'shared' };
       case 'telegram':
-        open(`https://t.me/share/url?url=${encodeURIComponent(link)}&text=${encodeURIComponent(message)}`);
+        open(`https://t.me/share/url?url=${encodeURIComponent(link)}`);
         return { kind: 'shared' };
       case 'facebook':
         open(`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(link)}`);
@@ -197,11 +197,11 @@ export async function shareCard(
         return { kind: 'shared' };
       }
       case 'email':
-        window.location.href = `mailto:?subject=${encodeURIComponent('HelloCard365 💌')}&body=${encodeURIComponent(text)}`;
+        window.location.href = `mailto:?subject=${encodeURIComponent(title)}&body=${encodeURIComponent(link)}`;
         return { kind: 'shared' };
       case 'sms': {
         const sep = isIOS() ? '&' : '?';
-        window.location.href = `sms:${sep}body=${encodeURIComponent(text)}`;
+        window.location.href = `sms:${sep}body=${encodeURIComponent(link)}`;
         return { kind: 'shared' };
       }
       case 'save': {

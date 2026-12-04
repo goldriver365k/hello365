@@ -2,7 +2,7 @@
 // Writes dist/<lang>/<route>/index.html for every public page with real <title>, meta description,
 // canonical, hreflang, Open Graph, JSON-LD and readable body content. React replaces the body on load.
 // Also generates sitemap.xml and robots.txt for SITE_URL (default https://hellocard365.com).
-import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { dirname } from 'node:path';
 import { createHash } from 'node:crypto';
 
@@ -77,7 +77,14 @@ function catNav(lang) {
 
 // url -> short hash of what search engines read on that page (IndexNow sends only pages whose hash changed).
 const pageHashes = {};
-function page({ lang, rest, title, description, body, jsonLd, extra = '' }) {
+/** Link-preview picture for a card (public/og/<picture>.jpg, made by scripts/make-og.py); null → site default. */
+function ogImageFor(card) {
+  if (!card.image) return null;
+  const name = card.image.split('/').pop().replace(/\.[a-z]+$/, '.jpg');
+  return existsSync(`${dist}og/${name}`) ? `${SITE}/og/${name}` : null;
+}
+
+function page({ lang, rest, title, description, body, jsonLd, extra = '', image = null }) {
   const full = title.includes('HelloCard365') ? title : `${title} | HelloCard365`;
   const url = `${SITE}/${lang}/${rest}`;
   const head = [
@@ -87,6 +94,7 @@ function page({ lang, rest, title, description, body, jsonLd, extra = '' }) {
     `<meta property="og:url" content="${url}" />`,
     `<meta property="og:locale" content="${locales[lang].ogLocale}" />`,
     `<meta property="og:description" content="${esc(description)}" />`,
+    image ? `<meta property="og:image:width" content="600" />\n    <meta property="og:image:height" content="600" />\n    <meta name="twitter:image" content="${image}" />` : '',
     jsonLd ? `<script type="application/ld+json">${JSON.stringify(jsonLd).replace(/</g, '\\u003c')}</script>` : '',
   ].join('\n    ');
   let html = template
@@ -94,6 +102,7 @@ function page({ lang, rest, title, description, body, jsonLd, extra = '' }) {
     .replace(/<title>[^<]*<\/title>/, `<title>${esc(full)}</title>`)
     .replace(/<meta name="description" content="[^"]*" \/>/, `<meta name="description" content="${esc(description)}" />`)
     .replace(/<meta property="og:title" content="[^"]*" \/>/, `<meta property="og:title" content="${esc(full)}" />`)
+    .replace(/<meta property="og:image" content="[^"]*" \/>/, (m) => (image ? `<meta property="og:image" content="${image}" />` : m))
     .replace('<!--head-extra-->', head)
     .replace('<!--prerender-->', `<div class="prerender"><header><a href="/${lang}/">HelloCard365</a></header><main><h1>${esc(title)}</h1><p>${esc(description)}</p>${body}</main></div>`);
   const out = `${dist}${lang}/${rest}index.html`;
@@ -125,11 +134,12 @@ for (const lang of LANGS) {
     const cat = categories.find((x) => x.id === c.category);
     const t = c.text[lang];
     urls.push(page({
-      lang, rest: `card/${c.id}/`, title: `${t.title} — ${cat.name[lang]}`,
+      lang, rest: `card/${c.id}/`, title: t.title === cat.name[lang] ? t.title : `${t.title} — ${cat.name[lang]}`,
       description: `${t.body} ${locales[lang].cardSuffix}`,
       body: `<p><a href="/${lang}/${cat.id}/">${esc(cat.name[lang])}</a></p>`,
       jsonLd: { '@context': 'https://schema.org', '@type': 'CreativeWork', name: t.title, text: t.body, inLanguage: lang, isAccessibleForFree: true },
       extra: c.image ?? '', // a new picture counts as a change
+      image: ogImageFor(c),
     }));
   }
 }

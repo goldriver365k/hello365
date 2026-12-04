@@ -64,7 +64,7 @@ export function HomePage() {
   const navigate = useNavigate();
   const [q, setQ] = useState('');
   async function onSave() {
-    const r = await shareCard('save', today, lang, {}, t.share.message);
+    const r = await shareCard('save', today, lang, {});
     if (r.kind === 'saved') toast(t.share.saved);
   }
 

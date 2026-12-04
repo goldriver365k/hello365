@@ -45,7 +45,6 @@ export const fr: Messages = {
     imageShared: 'Menu de partage ouvert',
     kakaoFallback: 'Le partage KakaoTalk n’est pas encore connecté. Choisissez KakaoTalk dans le menu de partage.',
     linkOnly: 'Cette appli reçoit un lien. Pour joindre l’image, enregistrez-la d’abord puis ajoutez-la.',
-    message: 'Une petite carte pour vous aujourd’hui 💌',
     iosSaveHint: 'iPhone : appuyez longuement sur l’image et choisissez « Enregistrer dans Photos ».',
     video: 'Envoyer en carte animée (vidéo)', videoMaking: 'Création de votre carte animée… (5 secondes)', videoSaved: 'Vidéo de la carte animée enregistrée',
     videoNote: 'Certaines messageries l’affichent comme une courte vidéo plutôt qu’une photo.', motionOn: 'Activer l’animation', motionOff: 'Désactiver l’animation',

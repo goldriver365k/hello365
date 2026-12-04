@@ -49,3 +49,15 @@ test('home shows a quiet add-to-home-screen card on phones only, and it stays cl
   await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
   await expect(card).toHaveCount(0);
 });
+
+test('card pages carry their own picture as the link preview (SMS, KakaoTalk, Facebook)', async ({ request }) => {
+  const html = await (await request.get('/ko/card/christmas-021/')).text();
+  expect(html).toContain('<meta property="og:image" content="https://hellocard365.com/og/photo-xmas-velvet.jpg" />');
+  expect(html).not.toContain('og-image.png');
+  const img = await request.get('/og/photo-xmas-velvet.jpg');
+  expect(img.status()).toBe(200);
+  expect(img.headers()['content-type']).toContain('image/jpeg');
+  // The title does not repeat the category name when the card title is the same.
+  const gm = await (await request.get('/ko/card/good-morning-003/')).text();
+  expect(gm).not.toMatch(/<title>([^<—]+) — \1 \|/);
+});

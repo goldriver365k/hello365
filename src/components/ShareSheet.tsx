@@ -25,7 +25,7 @@ export function ShareSheet({ card, edits }: { card: GreetingCard; edits: CardEdi
   async function onShare(ch: ShareChannel) {
     setBusy(ch);
     if (ch === 'kakao' && !kakaoConfigured) toast(t.share.kakaoFallback);
-    const res = await shareCard(ch, card, lang, edits, t.share.message);
+    const res = await shareCard(ch, card, lang, edits);
     setBusy(null);
     if (res.kind === 'saved') toast(isIOS() ? `${t.share.saved} · ${t.share.iosSaveHint}` : t.share.saved);
     else if (res.kind === 'copied') toast(t.share.copied);
@@ -43,7 +43,7 @@ export function ShareSheet({ card, edits }: { card: GreetingCard; edits: CardEdi
       const file = await recordCardVideo(layers, effect, card.art.seed, textPosOf(card, edits));
       track('share_click', { channel: 'video', card_id: card.id, category: card.category, lang });
       recordCardEvent(card.id, 'shares');
-      if (navigator.canShare?.({ files: [file] })) await navigator.share({ files: [file], text: t.share.message });
+      if (navigator.canShare?.({ files: [file] })) await navigator.share({ files: [file] });
       else { downloadFile(file); toast(`${t.share.videoSaved} · ${t.share.videoNote}`); }
     } catch (e) {
       if (!(e instanceof DOMException && e.name === 'AbortError')) {
