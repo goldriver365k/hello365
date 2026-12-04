@@ -37,7 +37,7 @@ export const vi: Messages = {
     top: 'Trên', center: 'Giữa', bottom: 'Dưới', reset: 'Đặt lại', smaller: 'Nhỏ hơn', larger: 'Lớn hơn',
     textSection: 'Lời nhắn', stickers: 'Thêm biểu tượng', addSticker: 'Thêm biểu tượng', background: 'Đổi nền', layout: 'Di chuyển',
     openLayout: 'Kéo chữ và biểu tượng bằng ngón tay', style: 'Kiểu chữ',
-    dragHelp: 'Kéo chữ hoặc biểu tượng để di chuyển. Chạm vào biểu tượng để đổi kích thước ở các góc.', removeSticker: 'Xóa biểu tượng đã chọn', resetLayout: 'Đặt lại vị trí',
+    dragHelp: 'Kéo chữ hoặc biểu tượng để di chuyển. Chạm vào biểu tượng để đổi kích thước ở các góc.', removeSticker: 'Xóa biểu tượng đã chọn', sizePos: 'Cỡ chữ và vị trí', shape: 'Kiểu thiệp', shapeOverlay: 'Chữ trên hình', shapeFrame: 'Chữ dưới hình', moveUp: 'Lên trên', moveDown: 'Xuống dưới', moveLeft: 'Sang trái', moveRight: 'Sang phải', resetLayout: 'Đặt lại vị trí',
   },
   share: {
     kakao: 'KakaoTalk', whatsapp: 'WhatsApp', facebook: 'Facebook', messenger: 'Messenger', telegram: 'Telegram', email: 'Email', sms: 'Tin nhắn',

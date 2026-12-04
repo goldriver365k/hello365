@@ -37,7 +37,7 @@ export const es: Messages = {
     top: 'Arriba', center: 'Centro', bottom: 'Abajo', reset: 'Restablecer', smaller: 'Más pequeño', larger: 'Más grande',
     textSection: 'Mensaje', stickers: 'Añadir emoji', addSticker: 'Añadir emoji', background: 'Cambiar fondo', layout: 'Mover elementos',
     openLayout: 'Mueve el texto y los emojis con el dedo', style: 'Estilo del texto',
-    dragHelp: 'Arrastra el texto o los emojis para moverlos. Toca un emoji para cambiar su tamaño desde las esquinas.', removeSticker: 'Quitar emoji seleccionado', resetLayout: 'Restablecer posiciones',
+    dragHelp: 'Arrastra el texto o los emojis para moverlos. Toca un emoji para cambiar su tamaño desde las esquinas.', removeSticker: 'Quitar emoji seleccionado', sizePos: 'Tamaño y posición del texto', shape: 'Estilo de tarjeta', shapeOverlay: 'Texto sobre la imagen', shapeFrame: 'Texto debajo de la imagen', moveUp: 'Subir', moveDown: 'Bajar', moveLeft: 'Mover a la izquierda', moveRight: 'Mover a la derecha', resetLayout: 'Restablecer posiciones',
   },
   share: {
     kakao: 'KakaoTalk', whatsapp: 'WhatsApp', facebook: 'Facebook', messenger: 'Messenger', telegram: 'Telegram', email: 'Correo', sms: 'SMS',

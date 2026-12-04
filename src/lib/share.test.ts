@@ -8,7 +8,7 @@ describe('shared link carries the sender\'s changes', () => {
   it('round-trips text, size, position, color, font, background and emoji', () => {
     const edits: CardEdits = {
       title: '엄마 사랑해요', from: '민수', titleSize: 108, bodySize: 60, textOffset: { x: 540, y: 300 },
-      color: '#FFFFFF', font: 'gowun', bgCardId: 'good-morning-003', stickers: [{ name: 'red-heart', x: 200, y: 220, size: 170 }],
+      color: '#FFFFFF', font: 'gowun', bgCardId: 'good-morning-003', style: 'frame', stickers: [{ name: 'red-heart', x: 200, y: 220, size: 170 }],
     };
     const url = new URL(cardUrl(card, 'ko', edits, 'https://hellocard365.com'));
     expect(url.pathname).toBe('/ko/card/christmas-021/');

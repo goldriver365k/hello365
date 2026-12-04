@@ -37,7 +37,7 @@ export const ja: Messages = {
     top: '上', center: '中央', bottom: '下', reset: '元に戻す', smaller: '小さく', larger: '大きく',
     textSection: 'メッセージ', stickers: '絵文字を追加', addSticker: '絵文字を追加', background: '背景を変える', layout: '配置を動かす',
     openLayout: '文字や絵文字を指で動かす', style: '文字のスタイル',
-    dragHelp: '文字や絵文字をドラッグして動かせます。絵文字をタップすると角で大きさを変えられます。', removeSticker: '選んだ絵文字を削除', resetLayout: '配置を元に戻す',
+    dragHelp: '文字や絵文字をドラッグして動かせます。絵文字をタップすると角で大きさを変えられます。', removeSticker: '選んだ絵文字を削除', sizePos: '文字の大きさ・位置', shape: 'カードの形', shapeOverlay: '文字を絵の上に', shapeFrame: '文字を絵の下に', moveUp: '上へ', moveDown: '下へ', moveLeft: '左へ', moveRight: '右へ', resetLayout: '配置を元に戻す',
   },
   share: {
     kakao: 'カカオトーク', whatsapp: 'WhatsApp', facebook: 'Facebook', messenger: 'Messenger', telegram: 'Telegram', email: 'メール', sms: 'SMS',

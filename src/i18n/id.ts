@@ -37,7 +37,7 @@ export const id: Messages = {
     top: 'Atas', center: 'Tengah', bottom: 'Bawah', reset: 'Atur ulang', smaller: 'Lebih kecil', larger: 'Lebih besar',
     textSection: 'Pesan', stickers: 'Tambah emoji', addSticker: 'Tambah emoji', background: 'Ganti latar', layout: 'Pindahkan',
     openLayout: 'Geser tulisan dan emoji dengan jari', style: 'Gaya tulisan',
-    dragHelp: 'Geser tulisan atau emoji untuk memindahkan. Ketuk emoji untuk mengubah ukurannya dari sudut.', removeSticker: 'Hapus emoji terpilih', resetLayout: 'Atur ulang posisi',
+    dragHelp: 'Geser tulisan atau emoji untuk memindahkan. Ketuk emoji untuk mengubah ukurannya dari sudut.', removeSticker: 'Hapus emoji terpilih', sizePos: 'Ukuran & posisi tulisan', shape: 'Gaya kartu', shapeOverlay: 'Tulisan di atas gambar', shapeFrame: 'Tulisan di bawah gambar', moveUp: 'Naik', moveDown: 'Turun', moveLeft: 'Geser ke kiri', moveRight: 'Geser ke kanan', resetLayout: 'Atur ulang posisi',
   },
   share: {
     kakao: 'KakaoTalk', whatsapp: 'WhatsApp', facebook: 'Facebook', messenger: 'Messenger', telegram: 'Telegram', email: 'Email', sms: 'SMS',

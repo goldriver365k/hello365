@@ -158,6 +158,9 @@ interface TextBlock {
   fam: (px: number, w?: number) => string;
 }
 const PAD_X = 60, PAD_Y = 46;
+/** 'frame' style: the picture sits in a white paper frame and the greeting is written below it. */
+export const FRAME = { x: 56, y: 56, w: 968, h: 612, paper: '#FBF8F2', ink: '#2B2116', textTop: 668 };
+const isFrame = (card: GreetingCard, edits: CardEdits) => (edits.style ?? card.layout.style) === 'frame';
 
 /** Measures the greeting text block (salutation, title, message, signature) on the 1080 canvas. */
 async function measureText(card: GreetingCard, lang: Lang, edits: CardEdits): Promise<{ block: TextBlock; cy: number }> {
@@ -170,10 +173,14 @@ async function measureText(card: GreetingCard, lang: Lang, edits: CardEdits): Pr
 
   const m = document.createElement('canvas').getContext('2d')!;
   const fam = (px: number, w = font.weight) => `${w} ${px}px ${font.family}`;
-  const maxW = 820;
-  const titlePx = Math.round(layout.titleSize * font.scale);
-  const bodyPx = Math.round(layout.bodySize * font.scale);
-  const smallPx = Math.round(40 * font.scale);
+  const frame = layout.style === 'frame';
+  const roomH = CARD_SIZE - FRAME.textTop - 24; // free paper below the picture
+  let fs = frame ? 0.8 : 1;
+  for (let pass = 0; ; pass++) {
+  const maxW = frame ? 900 : 820;
+  const titlePx = Math.round(layout.titleSize * font.scale * fs);
+  const bodyPx = Math.round(layout.bodySize * font.scale * fs);
+  const smallPx = Math.round(40 * font.scale * fs);
   const light = Math.min(font.weight, 500);
   m.font = fam(titlePx);
   const titleLines = wrapText((t) => m.measureText(t).width, title, maxW);
@@ -192,14 +199,20 @@ async function measureText(card: GreetingCard, lang: Lang, edits: CardEdits): Pr
   let widest = 0;
   for (const b of lines) { m.font = fam(b.px, b.weight); widest = Math.max(widest, m.measureText(b.text).width); }
   const block: TextBlock = {
-    lines, fam, color: layout.color, panel: layout.panel, shadow: layout.shadow,
+    lines, fam,
+    color: frame && !edits.color ? FRAME.ink : layout.color,
+    panel: frame ? false : layout.panel, shadow: frame ? false : layout.shadow,
     width: Math.min(CARD_SIZE - 80, widest + PAD_X * 2), height: textH + PAD_Y * 2,
   };
+  // Frame style: shrink long greetings until they fit on the paper below the picture.
+  if (frame && !edits.textOffset && textH > roomH && pass < 4) { fs *= Math.max(0.6, roomH / textH); continue; }
   const cy = edits.textOffset ? edits.textOffset.y
+    : frame ? FRAME.textTop + (CARD_SIZE - FRAME.textTop) / 2
     : layout.position === 'top' ? 110 - PAD_Y + block.height / 2
     : layout.position === 'bottom' ? CARD_SIZE - 140 + PAD_Y - block.height / 2
     : CARD_SIZE / 2;
   return { block, cy };
+  }
 }
 
 function drawTextBlock(ctx: CanvasRenderingContext2D, b: TextBlock, cx: number, cy: number) {
@@ -278,7 +291,28 @@ export async function renderCard(
   const ctx = canvas.getContext('2d')!;
   ctx.setTransform(size / CARD_SIZE, 0, 0, size / CARD_SIZE, 0, 0);
   ctx.clearRect(0, 0, CARD_SIZE, CARD_SIZE);
+  const frame = isFrame(card, edits);
   if (opts.background === false) { /* transparent foreground layer */ }
+  else if (frame) {
+    ctx.fillStyle = FRAME.paper;
+    ctx.fillRect(0, 0, CARD_SIZE, CARD_SIZE);
+    ctx.save();
+    ctx.beginPath();
+    ctx.rect(FRAME.x, FRAME.y, FRAME.w, FRAME.h);
+    ctx.clip();
+    if (bg) {
+      // cover-fit: crop the square picture to the frame (keep the middle, slightly favour the top)
+      const scale = FRAME.w / bg.naturalWidth;
+      const sh = FRAME.h / scale;
+      const sy = Math.max(0, (bg.naturalHeight - sh) * 0.4);
+      ctx.drawImage(bg, 0, sy, bg.naturalWidth, sh, FRAME.x, FRAME.y, FRAME.w, FRAME.h);
+    } else {
+      ctx.translate(FRAME.x, FRAME.y - (CARD_SIZE * (FRAME.w / CARD_SIZE) - FRAME.h) * 0.4);
+      ctx.scale(FRAME.w / CARD_SIZE, FRAME.w / CARD_SIZE);
+      drawArt(ctx, bgCard.art.theme, bgCard.art.palette, bgCard.art.seed, 'center');
+    }
+    ctx.restore();
+  }
   else if (bg) ctx.drawImage(bg, 0, 0, CARD_SIZE, CARD_SIZE);
   else drawArt(ctx, bgCard.art.theme, bgCard.art.palette, bgCard.art.seed, edits.textOffset ? (edits.textOffset.y < 400 ? 'top' : 'center') : (edits.position ?? card.layout.position));
 
@@ -290,11 +324,16 @@ export async function renderCard(
     ctx.font = `700 ${watermark.size}px "Noto Sans KR", sans-serif`;
     ctx.textAlign = 'right';
     ctx.textBaseline = 'alphabetic';
-    ctx.fillStyle = 'rgba(255,255,255,0.85)';
-    ctx.strokeStyle = 'rgba(0,0,0,0.25)';
-    ctx.lineWidth = 4;
-    ctx.strokeText(watermark.text, CARD_SIZE - 36, CARD_SIZE - 32);
-    ctx.fillText(watermark.text, CARD_SIZE - 36, CARD_SIZE - 32);
+    if (frame) {
+      ctx.fillStyle = 'rgba(43,33,22,0.45)'; // on the paper, below the picture
+      ctx.fillText(watermark.text, CARD_SIZE - 36, CARD_SIZE - 26);
+    } else {
+      ctx.fillStyle = 'rgba(255,255,255,0.85)';
+      ctx.strokeStyle = 'rgba(0,0,0,0.25)';
+      ctx.lineWidth = 4;
+      ctx.strokeText(watermark.text, CARD_SIZE - 36, CARD_SIZE - 32);
+      ctx.fillText(watermark.text, CARD_SIZE - 36, CARD_SIZE - 32);
+    }
   }
   return canvas;
 }

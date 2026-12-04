@@ -306,3 +306,17 @@ test('text size and position are right under the card and travel with the shared
   expect(Number(u.searchParams.get('ts'))).toBeGreaterThan(0);
   expect(u.searchParams.get('y')).not.toBeNull();
 });
+
+test('card style: text below the picture (frame) changes the card and travels with the link', async ({ page }) => {
+  await page.goto('/ko/card/thanks-001/');
+  const canvas = page.locator('main canvas').first();
+  await expect.poll(() => canvasHasContent(page, 'main canvas')).toBeGreaterThan(20);
+  const before = await canvas.evaluate((c: HTMLCanvasElement) => c.toDataURL());
+  await page.getByTestId('style-frame').click();
+  await expect(page.getByTestId('style-frame')).toHaveAttribute('aria-pressed', 'true');
+  await expect.poll(() => canvas.evaluate((c: HTMLCanvasElement) => c.toDataURL())).not.toBe(before);
+  await page.evaluate(() => { (window as unknown as { __links: string[] }).__links = []; window.open = (u?: string | URL) => { (window as unknown as { __links: string[] }).__links.push(String(u)); return null; }; });
+  await page.click('[data-channel="telegram"]');
+  const link = decodeURIComponent(await page.evaluate(() => (window as unknown as { __links: string[] }).__links[0]));
+  expect(link).toContain('sty=frame');
+});

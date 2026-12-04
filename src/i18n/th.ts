@@ -37,7 +37,7 @@ export const th: Messages = {
     top: 'ด้านบน', center: 'ตรงกลาง', bottom: 'ด้านล่าง', reset: 'คืนค่า', smaller: 'เล็กลง', larger: 'ใหญ่ขึ้น',
     textSection: 'ข้อความ', stickers: 'เพิ่มอีโมจิ', addSticker: 'เพิ่มอีโมจิ', background: 'เปลี่ยนพื้นหลัง', layout: 'ย้ายตำแหน่ง',
     openLayout: 'ใช้นิ้วลากข้อความและอีโมจิ', style: 'รูปแบบตัวอักษร',
-    dragHelp: 'ลากข้อความหรืออีโมจิเพื่อย้าย แตะอีโมจิเพื่อปรับขนาดจากมุม', removeSticker: 'ลบอีโมจิที่เลือก', resetLayout: 'คืนตำแหน่งเดิม',
+    dragHelp: 'ลากข้อความหรืออีโมจิเพื่อย้าย แตะอีโมจิเพื่อปรับขนาดจากมุม', removeSticker: 'ลบอีโมจิที่เลือก', sizePos: 'ขนาดและตำแหน่งข้อความ', shape: 'รูปแบบการ์ด', shapeOverlay: 'ข้อความบนรูป', shapeFrame: 'ข้อความใต้รูป', moveUp: 'เลื่อนขึ้น', moveDown: 'เลื่อนลง', moveLeft: 'เลื่อนซ้าย', moveRight: 'เลื่อนขวา', resetLayout: 'คืนตำแหน่งเดิม',
   },
   share: {
     kakao: 'KakaoTalk', whatsapp: 'WhatsApp', facebook: 'Facebook', messenger: 'Messenger', telegram: 'Telegram', email: 'อีเมล', sms: 'SMS',

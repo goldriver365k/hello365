@@ -78,6 +78,12 @@ const ko = {
     dragHelp: '글자나 이모티콘을 손가락으로 끌어서 옮기세요. 이모티콘을 누르면 모서리로 크기를 바꿀 수 있어요.',
     removeSticker: '선택한 이모티콘 지우기',
     resetLayout: '위치 처음으로',
+    sizePos: '글자 크기·위치',
+    shape: '카드 모양', shapeOverlay: '글씨를 그림 위에', shapeFrame: '글씨를 그림 아래에',
+    moveUp: '위로',
+    moveDown: '아래로',
+    moveLeft: '왼쪽으로',
+    moveRight: '오른쪽으로',
   },
   share: {
     kakao: '카카오톡',
@@ -315,7 +321,7 @@ const en: Messages = {
     top: 'Top', center: 'Middle', bottom: 'Bottom', reset: 'Reset', smaller: 'Smaller', larger: 'Larger',
     textSection: 'Message', stickers: 'Add emoji', addSticker: 'Add emoji', background: 'Change background', layout: 'Move things',
     openLayout: 'Drag text and emoji with your finger', style: 'Text style',
-    dragHelp: 'Drag the text or emoji to move them. Tap an emoji to resize it from the corners.', removeSticker: 'Remove selected emoji', resetLayout: 'Reset positions',
+    dragHelp: 'Drag the text or emoji to move them. Tap an emoji to resize it from the corners.', removeSticker: 'Remove selected emoji', resetLayout: 'Reset positions', sizePos: 'Text size & position', shape: 'Card style', shapeOverlay: 'Text on the picture', shapeFrame: 'Text below the picture', moveUp: 'Move up', moveDown: 'Move down', moveLeft: 'Move left', moveRight: 'Move right',
   },
   share: {
     kakao: 'KakaoTalk', whatsapp: 'WhatsApp', facebook: 'Facebook', messenger: 'Messenger', telegram: 'Telegram', email: 'Email', sms: 'Text message',

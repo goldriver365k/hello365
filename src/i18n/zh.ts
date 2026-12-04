@@ -37,7 +37,7 @@ export const zh: Messages = {
     top: '上', center: '中', bottom: '下', reset: '恢复', smaller: '缩小', larger: '放大',
     textSection: '内容', stickers: '添加表情', addSticker: '添加表情', background: '更换背景', layout: '移动位置',
     openLayout: '用手指拖动文字和表情', style: '文字样式',
-    dragHelp: '拖动文字或表情即可移动。点一下表情，可拖动角落调整大小。', removeSticker: '删除选中的表情', resetLayout: '恢复位置',
+    dragHelp: '拖动文字或表情即可移动。点一下表情，可拖动角落调整大小。', removeSticker: '删除选中的表情', sizePos: '文字大小和位置', shape: '卡片样式', shapeOverlay: '文字在图片上', shapeFrame: '文字在图片下方', moveUp: '上移', moveDown: '下移', moveLeft: '左移', moveRight: '右移', resetLayout: '恢复位置',
   },
   share: {
     kakao: 'KakaoTalk', whatsapp: 'WhatsApp', facebook: 'Facebook', messenger: 'Messenger', telegram: 'Telegram', email: '邮件', sms: '短信',

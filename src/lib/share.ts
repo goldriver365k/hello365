@@ -31,7 +31,7 @@ const EDIT_KEYS: (keyof CardEdits)[] = ['title', 'body', 'from', 'to'];
 
 /**
  * Shared link = card + the sender's changes, so the recipient sees exactly the card that was made:
- * text (title/body/from/to), size (ts/bs), position (pos or x,y), color (c), font (f), background (bg), emoji (st).
+ * text (title/body/from/to), size (ts/bs), position (pos or x,y), color (c), font (f), background (bg), emoji (st), card style (sty).
  */
 export function cardUrl(card: GreetingCard, lang: Lang, edits: CardEdits = {}, origin = window.location.origin) {
   const u = new URL(`/${lang}/card/${card.id}/`, origin);
@@ -47,6 +47,7 @@ export function cardUrl(card: GreetingCard, lang: Lang, edits: CardEdits = {}, o
   if (edits.color) u.searchParams.set('c', edits.color.replace('#', ''));
   if (edits.font) u.searchParams.set('f', edits.font);
   if (edits.bgCardId) u.searchParams.set('bg', edits.bgCardId);
+  if (edits.style) u.searchParams.set('sty', edits.style);
   if (edits.stickers?.length) u.searchParams.set('st', edits.stickers.slice(0, 8).map((s) => [s.name, Math.round(s.x), Math.round(s.y), Math.round(s.size)].join('~')).join('_'));
   return u.toString();
 }
@@ -72,6 +73,7 @@ export function editsFromSearch(search: string): CardEdits {
   const c = p.get('c'); if (c && /^[0-9a-fA-F]{6}$/.test(c)) e.color = `#${c.toUpperCase()}`;
   const f = p.get('f'); if (f && f in FONTS) e.font = f as CardEdits['font'];
   const bg = p.get('bg'); if (bg && /^[a-z0-9-]{1,40}$/.test(bg)) e.bgCardId = bg;
+  const sty = p.get('sty'); if (sty === 'frame' || sty === 'overlay') e.style = sty;
   const st = p.get('st');
   if (st) {
     const list = st.split('_').slice(0, 8).map((part) => {

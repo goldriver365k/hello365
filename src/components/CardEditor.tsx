@@ -146,6 +146,20 @@ export function TextAdjust({ card, edits, onChange }: { card: GreetingCard; edit
     <section aria-labelledby="text-adjust-title" className="space-y-4 rounded-3xl bg-white p-4 shadow-card sm:p-5" data-testid="text-adjust">
       <h2 id="text-adjust-title" className="flex items-center gap-2 text-xl font-bold"><Type size={24} aria-hidden="true" className="text-sun-dark" /> {t.edit.sizePos}</h2>
         <div>
+          <p className={label}>{t.edit.shape}</p>
+          <div className="mt-2 flex flex-wrap gap-2" role="group" aria-label={t.edit.shape}>
+            {(['overlay', 'frame'] as const).map((st) => {
+              const active = (edits.style ?? card.layout.style ?? 'overlay') === st;
+              return (
+                <button key={st} type="button" aria-pressed={active} className={chip(active)} data-testid={`style-${st}`}
+                  onClick={() => set({ style: st === (card.layout.style ?? 'overlay') ? undefined : st, textOffset: undefined })}>
+                  {st === 'frame' ? t.edit.shapeFrame : t.edit.shapeOverlay}
+                </button>
+              );
+            })}
+          </div>
+        </div>
+        <div>
           <p className={label}>{t.edit.size}</p>
           <div className="mt-2 flex items-center gap-3">
             <button type="button" className={chip(false)} onClick={() => resize(-1)} data-testid="text-smaller">{t.edit.smaller} A-</button>

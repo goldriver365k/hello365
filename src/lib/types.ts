@@ -7,6 +7,7 @@ export type ArtTheme =
 
 export type FontKey = 'noto-sans' | 'noto-serif' | 'gowun' | 'nanum-pen' | 'jua';
 export type TextPosition = 'top' | 'center' | 'bottom';
+export type CardStyle = 'overlay' | 'frame';
 
 export interface CardText { title: string; body: string }
 
@@ -18,6 +19,7 @@ export interface CardLayout {
   position: TextPosition;
   panel: boolean; // translucent panel behind text for legibility
   shadow?: boolean; // soft text shadow (for photo cards without a panel)
+  style?: CardStyle; // 'frame' = picture in a white frame, greeting written below it
 }
 
 export interface GreetingCard {
@@ -58,6 +60,7 @@ export interface CardEdits {
   textOffset?: { x: number; y: number }; // center of the text block on the 1080 canvas (drag-positioned)
   stickers?: Sticker[]; // emoji stickers placed in the editor
   bgCardId?: string; // borrow another card's background
+  style?: CardStyle; // overlay (text on the picture) or frame (text below the picture)
 }
 
 export interface Sticker { name: string; x: number; y: number; size: number }
