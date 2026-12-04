@@ -34,3 +34,18 @@ test('PWA manifest and service worker', async ({ page, request }) => {
   await page.goto('/ko/');
   await expect.poll(() => page.evaluate(async () => !!(await navigator.serviceWorker.getRegistration())), { timeout: 15_000 }).toBe(true);
 });
+
+test('home shows a quiet add-to-home-screen card on phones only, and it stays closed', async ({ page }, testInfo) => {
+  await page.goto('/ko/');
+  const card = page.getByTestId('install-card');
+  if (testInfo.project.name === 'desktop') {
+    await expect(card).toHaveCount(0);
+    return;
+  }
+  await expect(card).toBeVisible();
+  await page.getByTestId('install-close').click();
+  await expect(card).toHaveCount(0);
+  await page.reload();
+  await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
+  await expect(card).toHaveCount(0);
+});

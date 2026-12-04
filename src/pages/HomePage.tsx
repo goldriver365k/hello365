@@ -19,6 +19,7 @@ import { Emoji } from '../components/Emoji';
 import { HeartIcon } from '../components/Icons';
 import { useToast } from '../components/Toast';
 import { AdSlot } from '../components/AdSlot';
+import { InstallCard } from '../components/InstallCard';
 import type { GreetingCard } from '../lib/types';
 
 export function HomePage() {
@@ -101,6 +102,8 @@ export function HomePage() {
           <p className="text-[15px] text-[#5A4A33] md:col-start-1 md:row-start-3 md:self-start">{t.auth.noPayment}</p>
         </div>
       </section>
+
+      <InstallCard />
 
       {seasons.map((r) => r.cards.length > 0 && <CardRail key={r.id} {...r} />)}
 
