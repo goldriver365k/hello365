@@ -34,9 +34,19 @@ export function AdminPage() {
     return (
       <div className="mx-auto max-w-lg space-y-4 p-8 text-center">
         <h1 className="text-[28px] font-bold">HelloCard365 Admin</h1>
-        <p className="text-lg">관리자 계정으로 로그인해야 합니다. (Admin login required)</p>
-        {!supabase && <p className="text-lg">Supabase가 연결되지 않았습니다.</p>}
-        <Link to="/ko/login/" className="inline-flex min-h-touch items-center rounded-xl bg-sun-dark px-6 text-lg font-bold text-white">로그인</Link>
+        {supabase && userId ? (
+          <>
+            <p className="text-lg">로그인은 되었지만 이 계정에는 관리자 권한이 없습니다. (This account is not an admin)</p>
+            <p className="text-lg">Supabase SQL Editor에서 이 계정의 profiles.role 을 'admin'으로 바꾼 뒤 로그아웃했다가 다시 로그인하세요.</p>
+            <Link to="/ko/my/" className="inline-flex min-h-touch items-center rounded-xl bg-free px-6 text-lg font-bold text-white">내 정보로 가기</Link>
+          </>
+        ) : (
+          <>
+            <p className="text-lg">관리자 계정으로 로그인해야 합니다. (Admin login required)</p>
+            {!supabase && <p className="text-lg">Supabase가 연결되지 않았습니다.</p>}
+            <Link to="/ko/login/" className="inline-flex min-h-touch items-center rounded-xl bg-free px-6 text-lg font-bold text-white">로그인</Link>
+          </>
+        )}
       </div>
     );
   }
