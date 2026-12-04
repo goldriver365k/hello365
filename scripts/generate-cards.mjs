@@ -562,6 +562,8 @@ const THEMES = {
   'new-year': ['golden', 'sunrise', 'golden', 'flowers'],
   valentines: ['hearts', 'flowers', 'hearts', 'golden'],
   'childrens-day': ['animal', 'sunrise', 'flowers', 'cake'],
+  wedding: ['flowers', 'hearts'],
+  'first-birthday': ['cake', 'flowers'],
 };
 const PALETTES = {
   sunrise: [['#FFB36B', '#FFDCA8', '#FF7E5F'], ['#F9D976', '#F39F86', '#E9A23B'], ['#FFC3A0', '#FFAFBD', '#FF8C6B']],
@@ -612,7 +614,21 @@ const ADDED6 = {
 // Shown first in their category (default order = array order).
 const PIN_FIRST = ['christmas-021', 'christmas-022', 'new-year-021', 'new-year-022'];
 
-const groups = [['M', M], ['EXTRA', EXTRA], ['ADDED', ADDED], ['ADDED2', ADDED2], ['ADDED3', ADDED3], ['ADDED4', ADDED4], ['ADDED5', ADDED5], ['ADDED6', ADDED6]];
+// ── 2026-12-04 초대장(청첩장·돌잔치): 그림 아래 글씨(frame) + 보내는 사람이 사진을 직접 넣을 수 있음 ──
+const ADDED7 = {
+  wedding: [
+    ['저희 결혼합니다', '2027년 5월 15일 토요일 오후 1시, 행복웨딩홀에서 축복해 주세요.', 'We Are Getting Married', 'Please bless us on Saturday, May 15, 2027 at 1 PM, Happiness Wedding Hall.'],
+    ['결혼식에 초대합니다', '두 사람이 사랑으로 하나 되는 날, 함께해 주세요. 2027년 5월 15일 오후 1시 · 행복웨딩홀', 'You Are Invited to Our Wedding', 'Join us as two become one in love. May 15, 2027, 1 PM · Happiness Wedding Hall'],
+  ],
+  'first-birthday': [
+    ['돌잔치에 초대합니다', '우리 아기의 첫 생일을 함께 축하해 주세요. 2027년 3월 20일 낮 12시 · 행복뷔페', 'First Birthday Party', "Please celebrate our baby's first birthday with us. March 20, 2027, 12 PM · Happiness Buffet"],
+    ['첫 번째 생일', '건강하게 자라 준 우리 아기의 돌잔치에 초대합니다. 2027년 3월 20일 낮 12시', 'Our Baby Turns One', 'You are invited to the first birthday party of our healthy, growing baby. March 20, 2027, 12 PM'],
+  ],
+};
+
+const FRAME_CATEGORIES = new Set(['wedding', 'first-birthday', 'birthday', 'thanks', 'celebrate']);
+
+const groups = [['M', M], ['EXTRA', EXTRA], ['ADDED', ADDED], ['ADDED2', ADDED2], ['ADDED3', ADDED3], ['ADDED4', ADDED4], ['ADDED5', ADDED5], ['ADDED6', ADDED6], ['ADDED7', ADDED7]];
 for (const [group, data] of groups) for (const [category, list] of Object.entries(data)) {
   list.forEach((m) => {
     n++;
@@ -650,6 +666,9 @@ for (const [group, data] of groups) for (const [category, list] of Object.entrie
     };
     const prev = previous[id];
     if (prev?.image && prev.license?.status === 'final') { card.image = prev.image; card.license = prev.license; card.layout = prev.layout; }
+    // Picture-in-a-frame with the words below it: invitations, and cards that read like a letter.
+    if (category === 'wedding' || category === 'first-birthday') card.featured = false; // not on the home page's daily lists
+    if (FRAME_CATEGORIES.has(category) && !card.layout.style) card.layout = { ...card.layout, style: 'frame' };
     if (category === 'weekday') card.weekday = (i + 1) % 7; // 1=Mon ... 0=Sun (JS getDay)
     if (category === 'season') card.occasion = ['new-year', 'christmas', 'holiday'][i];
     if (category === 'seasons') card.season = ['spring', 'summer', 'autumn', 'winter'][i % 4];

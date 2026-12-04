@@ -1618,5 +1618,127 @@
     "description": "การ์ดวันเด็กฟรีสำหรับลูกและหลาน"
    }
   }
+ },
+ {
+  "id": "wedding",
+  "icon": "💍",
+  "emoji": "bouquet",
+  "order": 28,
+  "invite": true,
+  "name": {
+   "ko": "청첩장",
+   "en": "Wedding Invitation",
+   "ja": "結婚式の招待状",
+   "zh": "婚礼请柬",
+   "es": "Invitación de boda",
+   "vi": "Thiệp cưới",
+   "pt": "Convite de casamento",
+   "id": "Undangan Pernikahan",
+   "fr": "Faire-part de mariage",
+   "th": "การ์ดเชิญงานแต่ง"
+  },
+  "seo": {
+   "ko": {
+    "title": "모바일 청첩장 · 내 사진으로 만드는 무료 결혼식 초대장",
+    "description": "사진을 직접 넣어 만드는 무료 모바일 청첩장. 회원가입 없이 바로 보내세요."
+   },
+   "en": {
+    "title": "Wedding Invitations — Free, With Your Own Photo",
+    "description": "Make a free wedding invitation with your own photo and send it right away."
+   },
+   "ja": {
+    "title": "結婚式の招待状・自分の写真で無料作成",
+    "description": "自分の写真を入れて作る無料の結婚式招待状。すぐに送れます。"
+   },
+   "zh": {
+    "title": "婚礼请柬 · 用自己的照片免费制作",
+    "description": "放入自己的照片，免费制作婚礼请柬并立即发送。"
+   },
+   "es": {
+    "title": "Invitaciones de boda — Gratis y con tu foto",
+    "description": "Crea gratis una invitación de boda con tu propia foto y envíala al instante."
+   },
+   "vi": {
+    "title": "Thiệp cưới · Tự làm miễn phí với ảnh của bạn",
+    "description": "Làm thiệp cưới miễn phí với ảnh của bạn và gửi ngay."
+   },
+   "pt": {
+    "title": "Convites de casamento — Grátis, com a sua foto",
+    "description": "Crie grátis um convite de casamento com a sua foto e envie na hora."
+   },
+   "id": {
+    "title": "Undangan Pernikahan — Gratis dengan foto sendiri",
+    "description": "Buat undangan pernikahan gratis dengan foto sendiri dan kirim langsung."
+   },
+   "fr": {
+    "title": "Faire-part de mariage — Gratuit, avec votre photo",
+    "description": "Créez gratuitement un faire-part de mariage avec votre photo et envoyez-le aussitôt."
+   },
+   "th": {
+    "title": "การ์ดเชิญงานแต่ง · ทำฟรีด้วยรูปของคุณ",
+    "description": "ทำการ์ดเชิญงานแต่งฟรีด้วยรูปของคุณเองและส่งได้ทันที"
+   }
+  }
+ },
+ {
+  "id": "first-birthday",
+  "icon": "🎂",
+  "emoji": "cake",
+  "order": 29,
+  "invite": true,
+  "name": {
+   "ko": "돌잔치 초대장",
+   "en": "First Birthday Invitation",
+   "ja": "1歳の誕生日の招待状",
+   "zh": "周岁宴请柬",
+   "es": "Invitación de primer cumpleaños",
+   "vi": "Thiệp mời thôi nôi",
+   "pt": "Convite de primeiro aniversário",
+   "id": "Undangan Ulang Tahun Pertama",
+   "fr": "Invitation premier anniversaire",
+   "th": "การ์ดเชิญวันเกิดครบ 1 ขวบ"
+  },
+  "seo": {
+   "ko": {
+    "title": "돌잔치 초대장 · 아기 사진으로 만드는 무료 초대장",
+    "description": "아기 사진을 직접 넣어 만드는 무료 돌잔치 초대장. 회원가입 없이 바로 보내세요."
+   },
+   "en": {
+    "title": "First Birthday Invitations — Free, With Baby's Photo",
+    "description": "Make a free first birthday invitation with your baby's photo and send it right away."
+   },
+   "ja": {
+    "title": "1歳の誕生日の招待状・赤ちゃんの写真で無料作成",
+    "description": "赤ちゃんの写真を入れて作る無料の招待状。すぐに送れます。"
+   },
+   "zh": {
+    "title": "周岁宴请柬 · 用宝宝照片免费制作",
+    "description": "放入宝宝的照片，免费制作周岁宴请柬并立即发送。"
+   },
+   "es": {
+    "title": "Invitaciones de primer cumpleaños — Gratis con la foto del bebé",
+    "description": "Crea gratis una invitación con la foto de tu bebé y envíala al instante."
+   },
+   "vi": {
+    "title": "Thiệp mời thôi nôi · Miễn phí với ảnh của bé",
+    "description": "Làm thiệp mời thôi nôi miễn phí với ảnh của bé và gửi ngay."
+   },
+   "pt": {
+    "title": "Convites de primeiro aniversário — Grátis com a foto do bebê",
+    "description": "Crie grátis um convite com a foto do seu bebê e envie na hora."
+   },
+   "id": {
+    "title": "Undangan Ulang Tahun Pertama — Gratis dengan foto bayi",
+    "description": "Buat undangan gratis dengan foto bayi Anda dan kirim langsung."
+   },
+   "fr": {
+    "title": "Invitations premier anniversaire — Gratuites avec la photo de bébé",
+    "description": "Créez gratuitement une invitation avec la photo de bébé et envoyez-la aussitôt."
+   },
+   "th": {
+    "title": "การ์ดเชิญวันเกิดครบ 1 ขวบ · ทำฟรีด้วยรูปลูก",
+    "description": "ทำการ์ดเชิญฟรีด้วยรูปลูกของคุณและส่งได้ทันที"
+   }
+  }
  }
 ]

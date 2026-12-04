@@ -3965,7 +3965,8 @@
    "bodySize": 50,
    "color": "#3B2A14",
    "position": "top",
-   "panel": true
+   "panel": true,
+   "style": "frame"
   },
   "featured": true,
   "createdAt": "2026-12-01",
@@ -4036,7 +4037,8 @@
    "bodySize": 50,
    "color": "#3A2A14",
    "position": "center",
-   "panel": true
+   "panel": true,
+   "style": "frame"
   },
   "featured": true,
   "createdAt": "2026-12-02",
@@ -4107,7 +4109,8 @@
    "bodySize": 50,
    "color": "#3A2A14",
    "position": "center",
-   "panel": true
+   "panel": true,
+   "style": "frame"
   },
   "featured": false,
   "createdAt": "2026-12-03",
@@ -4178,7 +4181,8 @@
    "bodySize": 50,
    "color": "#3A2A14",
    "position": "center",
-   "panel": true
+   "panel": true,
+   "style": "frame"
   },
   "featured": false,
   "createdAt": "2026-12-04",
@@ -4249,7 +4253,8 @@
    "bodySize": 50,
    "color": "#3A2A14",
    "position": "center",
-   "panel": true
+   "panel": true,
+   "style": "frame"
   },
   "featured": false,
   "createdAt": "2026-12-05",
@@ -4320,7 +4325,8 @@
    "bodySize": 50,
    "color": "#3A2A14",
    "position": "center",
-   "panel": true
+   "panel": true,
+   "style": "frame"
   },
   "featured": false,
   "createdAt": "2026-12-06",
@@ -4391,7 +4397,8 @@
    "bodySize": 50,
    "color": "#3A2A14",
    "position": "center",
-   "panel": true
+   "panel": true,
+   "style": "frame"
   },
   "featured": false,
   "createdAt": "2026-12-07",
@@ -4462,7 +4469,8 @@
    "bodySize": 50,
    "color": "#3A2A14",
    "position": "center",
-   "panel": true
+   "panel": true,
+   "style": "frame"
   },
   "featured": false,
   "createdAt": "2026-12-08",
@@ -4533,7 +4541,8 @@
    "bodySize": 50,
    "color": "#3A2A14",
    "position": "center",
-   "panel": true
+   "panel": true,
+   "style": "frame"
   },
   "featured": false,
   "createdAt": "2026-12-09",
@@ -4604,7 +4613,8 @@
    "bodySize": 50,
    "color": "#3A2A14",
    "position": "center",
-   "panel": true
+   "panel": true,
+   "style": "frame"
   },
   "featured": false,
   "createdAt": "2026-12-10",
@@ -6095,7 +6105,8 @@
    "bodySize": 50,
    "color": "#FFFFFF",
    "position": "top",
-   "panel": true
+   "panel": true,
+   "style": "frame"
   },
   "featured": true,
   "createdAt": "2026-12-03",
@@ -6166,7 +6177,8 @@
    "bodySize": 50,
    "color": "#3A2A14",
    "position": "center",
-   "panel": true
+   "panel": true,
+   "style": "frame"
   },
   "featured": true,
   "createdAt": "2026-12-04",
@@ -6237,7 +6249,8 @@
    "bodySize": 50,
    "color": "#3A2A14",
    "position": "center",
-   "panel": true
+   "panel": true,
+   "style": "frame"
   },
   "featured": false,
   "createdAt": "2026-12-05",
@@ -6308,7 +6321,8 @@
    "bodySize": 50,
    "color": "#3A2A14",
    "position": "center",
-   "panel": true
+   "panel": true,
+   "style": "frame"
   },
   "featured": false,
   "createdAt": "2026-12-06",
@@ -6379,7 +6393,8 @@
    "bodySize": 50,
    "color": "#3A2A14",
    "position": "center",
-   "panel": true
+   "panel": true,
+   "style": "frame"
   },
   "featured": false,
   "createdAt": "2026-12-07",
@@ -8945,7 +8960,8 @@
    "bodySize": 50,
    "color": "#3A2A14",
    "position": "center",
-   "panel": true
+   "panel": true,
+   "style": "frame"
   },
   "featured": true,
   "createdAt": "2026-12-02",
@@ -9016,7 +9032,8 @@
    "bodySize": 50,
    "color": "#FFFFFF",
    "position": "center",
-   "panel": true
+   "panel": true,
+   "style": "frame"
   },
   "featured": true,
   "createdAt": "2026-12-02",
@@ -9087,7 +9104,8 @@
    "bodySize": 50,
    "color": "#3A2A14",
    "position": "center",
-   "panel": true
+   "panel": true,
+   "style": "frame"
   },
   "featured": false,
   "createdAt": "2026-12-02",
@@ -9158,7 +9176,8 @@
    "bodySize": 50,
    "color": "#3A2A14",
    "position": "center",
-   "panel": true
+   "panel": true,
+   "style": "frame"
   },
   "featured": false,
   "createdAt": "2026-12-02",
@@ -9229,7 +9248,8 @@
    "bodySize": 50,
    "color": "#3A2A14",
    "position": "center",
-   "panel": true
+   "panel": true,
+   "style": "frame"
   },
   "featured": false,
   "createdAt": "2026-12-02",
@@ -10156,7 +10176,8 @@
    "bodySize": 50,
    "color": "#3A2A14",
    "position": "center",
-   "panel": true
+   "panel": true,
+   "style": "frame"
   },
   "featured": false,
   "createdAt": "2026-12-02",
@@ -10227,7 +10248,8 @@
    "bodySize": 50,
    "color": "#3A2A14",
    "position": "center",
-   "panel": true
+   "panel": true,
+   "style": "frame"
   },
   "featured": false,
   "createdAt": "2026-12-02",
@@ -10298,7 +10320,8 @@
    "bodySize": 50,
    "color": "#3A2A14",
    "position": "center",
-   "panel": true
+   "panel": true,
+   "style": "frame"
   },
   "featured": false,
   "createdAt": "2026-12-02",
@@ -10369,7 +10392,8 @@
    "bodySize": 50,
    "color": "#3A2A14",
    "position": "center",
-   "panel": true
+   "panel": true,
+   "style": "frame"
   },
   "featured": false,
   "createdAt": "2026-12-02",
@@ -10440,7 +10464,8 @@
    "bodySize": 50,
    "color": "#3A2A14",
    "position": "center",
-   "panel": true
+   "panel": true,
+   "style": "frame"
   },
   "featured": false,
   "createdAt": "2026-12-02",
@@ -12790,7 +12815,8 @@
    "bodySize": 50,
    "color": "#3A2A14",
    "position": "center",
-   "panel": true
+   "panel": true,
+   "style": "frame"
   },
   "featured": false,
   "createdAt": "2026-12-02",
@@ -12861,7 +12887,8 @@
    "bodySize": 50,
    "color": "#3A2A14",
    "position": "center",
-   "panel": true
+   "panel": true,
+   "style": "frame"
   },
   "featured": false,
   "createdAt": "2026-12-02",
@@ -12932,7 +12959,8 @@
    "bodySize": 50,
    "color": "#3A2A14",
    "position": "center",
-   "panel": true
+   "panel": true,
+   "style": "frame"
   },
   "featured": false,
   "createdAt": "2026-12-02",
@@ -13003,7 +13031,8 @@
    "bodySize": 50,
    "color": "#3A2A14",
    "position": "center",
-   "panel": true
+   "panel": true,
+   "style": "frame"
   },
   "featured": false,
   "createdAt": "2026-12-02",
@@ -13074,7 +13103,8 @@
    "bodySize": 50,
    "color": "#3A2A14",
    "position": "center",
-   "panel": true
+   "panel": true,
+   "style": "frame"
   },
   "featured": false,
   "createdAt": "2026-12-02",
@@ -18504,7 +18534,8 @@
    "bodySize": 50,
    "color": "#3A2A14",
    "position": "center",
-   "panel": true
+   "panel": true,
+   "style": "frame"
   },
   "featured": false,
   "createdAt": "2026-12-02",
@@ -18575,7 +18606,8 @@
    "bodySize": 50,
    "color": "#3A2A14",
    "position": "center",
-   "panel": true
+   "panel": true,
+   "style": "frame"
   },
   "featured": false,
   "createdAt": "2026-12-02",
@@ -18646,7 +18678,8 @@
    "bodySize": 50,
    "color": "#3A2A14",
    "position": "center",
-   "panel": true
+   "panel": true,
+   "style": "frame"
   },
   "featured": false,
   "createdAt": "2026-12-02",
@@ -18717,7 +18750,8 @@
    "bodySize": 50,
    "color": "#3A2A14",
    "position": "center",
-   "panel": true
+   "panel": true,
+   "style": "frame"
   },
   "featured": false,
   "createdAt": "2026-12-02",
@@ -18788,7 +18822,8 @@
    "bodySize": 50,
    "color": "#3A2A14",
    "position": "center",
-   "panel": true
+   "panel": true,
+   "style": "frame"
   },
   "featured": false,
   "createdAt": "2026-12-02",
@@ -20989,7 +21024,8 @@
    "bodySize": 50,
    "color": "#3A2A14",
    "position": "center",
-   "panel": true
+   "panel": true,
+   "style": "frame"
   },
   "featured": false,
   "createdAt": "2026-12-02",
@@ -21060,7 +21096,8 @@
    "bodySize": 50,
    "color": "#3A2A14",
    "position": "center",
-   "panel": true
+   "panel": true,
+   "style": "frame"
   },
   "featured": false,
   "createdAt": "2026-12-02",
@@ -21131,7 +21168,8 @@
    "bodySize": 50,
    "color": "#3A2A14",
    "position": "center",
-   "panel": true
+   "panel": true,
+   "style": "frame"
   },
   "featured": false,
   "createdAt": "2026-12-02",
@@ -21202,7 +21240,8 @@
    "bodySize": 50,
    "color": "#3A2A14",
    "position": "center",
-   "panel": true
+   "panel": true,
+   "style": "frame"
   },
   "featured": false,
   "createdAt": "2026-12-02",
@@ -21273,7 +21312,8 @@
    "bodySize": 50,
    "color": "#3A2A14",
    "position": "center",
-   "panel": true
+   "panel": true,
+   "style": "frame"
   },
   "featured": false,
   "createdAt": "2026-12-02",
@@ -21699,7 +21739,8 @@
    "bodySize": 50,
    "color": "#3A2A14",
    "position": "center",
-   "panel": true
+   "panel": true,
+   "style": "frame"
   },
   "featured": false,
   "createdAt": "2026-12-02",
@@ -21770,7 +21811,8 @@
    "bodySize": 50,
    "color": "#3A2A14",
    "position": "center",
-   "panel": true
+   "panel": true,
+   "style": "frame"
   },
   "featured": false,
   "createdAt": "2026-12-02",
@@ -21841,7 +21883,8 @@
    "bodySize": 50,
    "color": "#3A2A14",
    "position": "center",
-   "panel": true
+   "panel": true,
+   "style": "frame"
   },
   "featured": false,
   "createdAt": "2026-12-02",
@@ -21912,7 +21955,8 @@
    "bodySize": 50,
    "color": "#3A2A14",
    "position": "center",
-   "panel": true
+   "panel": true,
+   "style": "frame"
   },
   "featured": false,
   "createdAt": "2026-12-02",
@@ -21983,7 +22027,8 @@
    "bodySize": 50,
    "color": "#3A2A14",
    "position": "center",
-   "panel": true
+   "panel": true,
+   "style": "frame"
   },
   "featured": false,
   "createdAt": "2026-12-02",
@@ -27818,5 +27863,293 @@
    "note": "Generated 2026-12-04 via Canva; commercial use per Canva Content License / AI terms"
   },
   "occasion": "new-year"
+ },
+ {
+  "id": "wedding-001",
+  "category": "wedding",
+  "art": {
+   "theme": "flowers",
+   "palette": [
+    "#FFE4EC",
+    "#F7A8C0",
+    "#E85D8A"
+   ],
+   "seed": 3096329
+  },
+  "image": "/cards/photo-wedding-bouquet.webp",
+  "text": {
+   "ko": {
+    "title": "저희 결혼합니다",
+    "body": "2027년 5월 15일 토요일 오후 1시, 행복웨딩홀에서 축복해 주세요."
+   },
+   "en": {
+    "title": "We Are Getting Married",
+    "body": "Please bless us on Saturday, May 15, 2027 at 1 PM, Happiness Wedding Hall."
+   },
+   "ja": {
+    "title": "私たち、結婚します",
+    "body": "2027年5月15日(土)午後1時、ハッピーウェディングホールで祝福してください。"
+   },
+   "zh": {
+    "title": "我们要结婚了",
+    "body": "2027年5月15日（星期六）下午1点，诚邀您在幸福婚礼堂为我们祝福。"
+   },
+   "es": {
+    "title": "Nos casamos",
+    "body": "Acompáñanos el sábado 15 de mayo de 2027 a la 1 p. m. en el Salón Felicidad."
+   },
+   "vi": {
+    "title": "Chúng tôi kết hôn",
+    "body": "Xin hãy chúc phúc cho chúng tôi lúc 13 giờ thứ Bảy, 15/5/2027 tại Nhà hàng tiệc cưới Hạnh Phúc."
+   },
+   "pt": {
+    "title": "Vamos nos casar",
+    "body": "Abençoe-nos no sábado, 15 de maio de 2027, às 13h, no Salão Felicidade."
+   },
+   "id": {
+    "title": "Kami Akan Menikah",
+    "body": "Mohon doa restu pada Sabtu, 15 Mei 2027 pukul 13.00 di Gedung Bahagia."
+   },
+   "fr": {
+    "title": "Nous nous marions",
+    "body": "Venez nous bénir le samedi 15 mai 2027 à 13 h, à la salle Bonheur."
+   },
+   "th": {
+    "title": "เราจะแต่งงานกัน",
+    "body": "ขอเชิญร่วมอวยพรวันเสาร์ที่ 15 พฤษภาคม 2027 เวลา 13.00 น. ณ ห้องจัดเลี้ยงแฮปปี้"
+   }
+  },
+  "layout": {
+   "font": "noto-serif",
+   "titleSize": 80,
+   "bodySize": 44,
+   "color": "#2B2116",
+   "position": "center",
+   "panel": false,
+   "style": "frame"
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Photo-style invitation background generated 2026-12-04 via Canva (text-free); commercial use per Canva Content License / AI terms. Senders can replace it with their own photo."
+  }
+ },
+ {
+  "id": "wedding-002",
+  "category": "wedding",
+  "art": {
+   "theme": "hearts",
+   "palette": [
+    "#FFE8EE",
+    "#FF8FAB",
+    "#E63E6D"
+   ],
+   "seed": 3104248
+  },
+  "image": "/cards/photo-wedding-garden.webp",
+  "text": {
+   "ko": {
+    "title": "결혼식에 초대합니다",
+    "body": "두 사람이 사랑으로 하나 되는 날, 함께해 주세요. 2027년 5월 15일 오후 1시 · 행복웨딩홀"
+   },
+   "en": {
+    "title": "You Are Invited to Our Wedding",
+    "body": "Join us as two become one in love. May 15, 2027, 1 PM · Happiness Wedding Hall"
+   },
+   "ja": {
+    "title": "結婚式のご招待",
+    "body": "ふたりが愛でひとつになる日に、ぜひお越しください。2027年5月15日 午後1時・ハッピーウェディングホール"
+   },
+   "zh": {
+    "title": "婚礼邀请",
+    "body": "在我们因爱结合的日子，敬请光临。2027年5月15日 下午1点 · 幸福婚礼堂"
+   },
+   "es": {
+    "title": "Te invitamos a nuestra boda",
+    "body": "Acompáñanos el día en que dos se unen por amor. 15 de mayo de 2027, 1 p. m. · Salón Felicidad"
+   },
+   "vi": {
+    "title": "Trân trọng kính mời dự lễ cưới",
+    "body": "Mời bạn đến chung vui trong ngày hai chúng tôi nên duyên. 15/5/2027, 13 giờ · Nhà hàng Hạnh Phúc"
+   },
+   "pt": {
+    "title": "Convite de casamento",
+    "body": "Venha celebrar o dia em que dois se tornam um no amor. 15 de maio de 2027, 13h · Salão Felicidade"
+   },
+   "id": {
+    "title": "Undangan Pernikahan",
+    "body": "Hadirlah di hari kami bersatu dalam cinta. 15 Mei 2027, 13.00 · Gedung Bahagia"
+   },
+   "fr": {
+    "title": "Invitation à notre mariage",
+    "body": "Rejoignez-nous le jour où deux cœurs s'unissent. 15 mai 2027, 13 h · Salle Bonheur"
+   },
+   "th": {
+    "title": "ขอเชิญร่วมงานแต่งงาน",
+    "body": "ขอเชิญร่วมยินดีในวันที่เราสองคนรวมเป็นหนึ่งด้วยความรัก 15 พฤษภาคม 2027 เวลา 13.00 น."
+   }
+  },
+  "layout": {
+   "font": "noto-serif",
+   "titleSize": 80,
+   "bodySize": 44,
+   "color": "#2B2116",
+   "position": "center",
+   "panel": false,
+   "style": "frame"
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Photo-style invitation background generated 2026-12-04 via Canva (text-free); commercial use per Canva Content License / AI terms. Senders can replace it with their own photo."
+  }
+ },
+ {
+  "id": "first-birthday-001",
+  "category": "first-birthday",
+  "art": {
+   "theme": "cake",
+   "palette": [
+    "#FFF0F5",
+    "#FFB6C1",
+    "#8E7CC3"
+   ],
+   "seed": 3112167
+  },
+  "image": "/cards/photo-dol-cake.webp",
+  "text": {
+   "ko": {
+    "title": "돌잔치에 초대합니다",
+    "body": "우리 아기의 첫 생일을 함께 축하해 주세요. 2027년 3월 20일 낮 12시 · 행복뷔페"
+   },
+   "en": {
+    "title": "First Birthday Party",
+    "body": "Please celebrate our baby's first birthday with us. March 20, 2027, 12 PM · Happiness Buffet"
+   },
+   "ja": {
+    "title": "1歳の誕生日会のご招待",
+    "body": "赤ちゃんの初めての誕生日を一緒にお祝いしてください。2027年3月20日 正午・ハッピービュッフェ"
+   },
+   "zh": {
+    "title": "周岁宴邀请",
+    "body": "请和我们一起庆祝宝宝的第一个生日。2027年3月20日 中午12点 · 幸福自助餐厅"
+   },
+   "es": {
+    "title": "Primer cumpleaños",
+    "body": "Celebra con nosotros el primer cumpleaños de nuestro bebé. 20 de marzo de 2027, 12 h · Buffet Felicidad"
+   },
+   "vi": {
+    "title": "Mời dự tiệc thôi nôi",
+    "body": "Mời bạn cùng mừng sinh nhật đầu tiên của bé. 20/3/2027, 12 giờ trưa · Nhà hàng Hạnh Phúc"
+   },
+   "pt": {
+    "title": "Primeiro aniversário",
+    "body": "Comemore conosco o primeiro aniversário do nosso bebê. 20 de março de 2027, 12h · Buffet Felicidade"
+   },
+   "id": {
+    "title": "Undangan Ulang Tahun Pertama",
+    "body": "Rayakan ulang tahun pertama buah hati kami bersama kami. 20 Maret 2027, 12.00 · Restoran Bahagia"
+   },
+   "fr": {
+    "title": "Premier anniversaire",
+    "body": "Fêtez avec nous le premier anniversaire de notre bébé. 20 mars 2027, 12 h · Buffet Bonheur"
+   },
+   "th": {
+    "title": "ขอเชิญร่วมงานวันเกิดครบ 1 ขวบ",
+    "body": "มาร่วมฉลองวันเกิดปีแรกของลูกน้อยกับเรา 20 มีนาคม 2027 เวลา 12.00 น. · ร้านแฮปปี้บุฟเฟต์"
+   }
+  },
+  "layout": {
+   "font": "noto-serif",
+   "titleSize": 80,
+   "bodySize": 44,
+   "color": "#2B2116",
+   "position": "center",
+   "panel": false,
+   "style": "frame"
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Photo-style invitation background generated 2026-12-04 via Canva (text-free); commercial use per Canva Content License / AI terms. Senders can replace it with their own photo."
+  }
+ },
+ {
+  "id": "first-birthday-002",
+  "category": "first-birthday",
+  "art": {
+   "theme": "flowers",
+   "palette": [
+    "#FFF1D6",
+    "#FFC857",
+    "#F28C8C"
+   ],
+   "seed": 3120086
+  },
+  "image": "/cards/photo-dol-table.webp",
+  "text": {
+   "ko": {
+    "title": "첫 번째 생일",
+    "body": "건강하게 자라 준 우리 아기의 돌잔치에 초대합니다. 2027년 3월 20일 낮 12시"
+   },
+   "en": {
+    "title": "Our Baby Turns One",
+    "body": "You are invited to the first birthday party of our healthy, growing baby. March 20, 2027, 12 PM"
+   },
+   "ja": {
+    "title": "はじめての誕生日",
+    "body": "すくすく育ったわが子の1歳の誕生日会にご招待します。2027年3月20日 正午"
+   },
+   "zh": {
+    "title": "第一个生日",
+    "body": "诚邀您参加健康成长的宝宝的周岁宴。2027年3月20日 中午12点"
+   },
+   "es": {
+    "title": "Nuestro bebé cumple un año",
+    "body": "Te invitamos al primer cumpleaños de nuestro bebé, que crece sano. 20 de marzo de 2027, 12 h"
+   },
+   "vi": {
+    "title": "Sinh nhật đầu tiên",
+    "body": "Trân trọng kính mời dự tiệc thôi nôi của bé yêu khỏe mạnh. 20/3/2027, 12 giờ trưa"
+   },
+   "pt": {
+    "title": "Nosso bebê faz um ano",
+    "body": "Convidamos você para o primeiro aniversário do nosso bebê, que cresce com saúde. 20 de março de 2027, 12h"
+   },
+   "id": {
+    "title": "Ulang Tahun Pertama",
+    "body": "Kami mengundang Anda ke ulang tahun pertama buah hati kami yang tumbuh sehat. 20 Maret 2027, 12.00"
+   },
+   "fr": {
+    "title": "Notre bébé a un an",
+    "body": "Nous vous invitons au premier anniversaire de notre bébé qui grandit en bonne santé. 20 mars 2027, 12 h"
+   },
+   "th": {
+    "title": "วันเกิดปีแรก",
+    "body": "ขอเชิญร่วมงานวันเกิดครบ 1 ขวบของลูกน้อยที่เติบโตแข็งแรง 20 มีนาคม 2027 เวลา 12.00 น."
+   }
+  },
+  "layout": {
+   "font": "noto-serif",
+   "titleSize": 80,
+   "bodySize": 44,
+   "color": "#2B2116",
+   "position": "center",
+   "panel": false,
+   "style": "frame"
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
+   "note": "Photo-style invitation background generated 2026-12-04 via Canva (text-free); commercial use per Canva Content License / AI terms. Senders can replace it with their own photo."
+  }
  }
 ]
