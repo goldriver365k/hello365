@@ -113,9 +113,9 @@ const ko = {
     imported: '즐겨찾기를 계정으로 가져왔어요',
   },
   auth: {
-    loginTab: '로그인', signupTab: '처음이에요 · 무료 회원가입', loginIntro: '이미 가입하셨다면 이메일만 입력하세요. 컴퓨터에서 가입했어도 휴대폰에서 같은 이메일로 들어올 수 있어요.', loginSubmit: '로그인 메일 받기', notMember: '가입되지 않은 이메일이에요. 처음이시면 무료 회원가입을 해 주세요.', codeHint: '메일의 링크를 누르면 바로 로그인돼요. 메일에 숫자 코드가 있으면 아래에 입력해도 돼요. 링크가 다른 앱에서 열릴 때 편해요.', codeLabel: '메일의 숫자 코드', codeSubmit: '코드로 로그인', codeWrong: '코드가 맞지 않거나 시간이 지났어요. 메일을 다시 받아 주세요.', resend: '메일 다시 받기',
+    loginTab: '로그인', signupTab: '처음이에요 · 무료 회원가입', loginIntro: '가입한 이메일과 비밀번호로 들어오세요. 컴퓨터에서 가입했어도 휴대폰에서 똑같이 로그인할 수 있어요. Gmail·네이버·다음 등 어떤 이메일이든 쓸 수 있어요.', loginSubmit: '로그인', notMember: '이메일 또는 비밀번호가 맞지 않아요. 처음이시면 무료 회원가입을 해 주세요.', password: '비밀번호 (6자 이상)', signupSubmit: '무료로 가입하고 시작하기', pwShort: '비밀번호는 6자 이상으로 입력해 주세요.', alreadyMember: '이미 가입된 이메일이에요. 로그인해 주세요.', forgot: '비밀번호를 잊으셨나요? (메일로 다시 설정)', resetSent: '비밀번호 다시 설정 메일을 보냈어요. 메일의 링크로 들어온 뒤 마이페이지에서 새 비밀번호를 정하세요.', signupIntro: '이메일 확인 없이 바로 가입돼요. Gmail·네이버·다음 등 평소 쓰는 이메일을 쓰세요.', setPwTitle: '비밀번호', setPwDesc: '휴대폰이나 다른 기기에서 이메일과 이 비밀번호로 로그인할 수 있어요.', setPwSave: '비밀번호 저장', pwSaved: '비밀번호를 저장했어요.',
     title: '로그인 / 회원가입',
-    intro: '회원가입은 무료입니다. 비밀번호 없이 이메일로 간편하게 로그인하고, 매일 받아보기와 매일 보내기를 무료로 이용하세요. 인사카드 보내기는 회원가입 없이도 이용할 수 있어요.',
+    intro: '회원가입은 무료입니다. 가입하면 매일 받아보기와 매일 보내기를 무료로 이용하세요. 인사카드 보내기는 회원가입 없이도 이용할 수 있어요.',
     name: '이름 또는 닉네임',
     email: '이메일 주소',
     country: '국가',
@@ -334,9 +334,9 @@ const en: Messages = {
     import: 'Import {n} favorites from this device into my account', imported: 'Favorites imported to your account',
   },
   auth: {
-    loginTab: 'Log in', signupTab: 'New here? Sign up free', loginIntro: 'Already signed up? Just enter your email. You can log in on your phone with the same email you used on your computer.', loginSubmit: 'Email me a login link', notMember: 'This email is not signed up yet. If you are new, please sign up for free.', codeHint: 'Tap the link in the email to log in. If the email shows a number code, you can type it below instead — handy when the link opens in another app.', codeLabel: 'Number code from the email', codeSubmit: 'Log in with code', codeWrong: 'That code is wrong or has expired. Please get a new email.', resend: 'Send the email again',
+    loginTab: 'Log in', signupTab: 'New here? Sign up free', loginIntro: 'Log in with your email and password. You can log in on your phone even if you signed up on a computer. Any email works — Gmail, Outlook, Yahoo and more.', loginSubmit: 'Log in', notMember: 'Email or password is not correct. If you are new, please sign up for free.', password: 'Password (6+ characters)', signupSubmit: 'Sign up free and start', pwShort: 'Please use a password of at least 6 characters.', alreadyMember: 'This email is already signed up. Please log in.', forgot: 'Forgot your password? (Reset by email)', resetSent: 'We sent a password reset email. Open its link, then set a new password on My Page.', signupIntro: 'You are signed up right away — no email confirmation. Use the email you use every day.', setPwTitle: 'Password', setPwDesc: 'Log in on your phone or other devices with your email and this password.', setPwSave: 'Save password', pwSaved: 'Password saved.',
     title: 'Log in / Sign up',
-    intro: 'Sign-up is free. Log in with your email — no password needed — and use daily greetings for free. Sending a card never requires an account.',
+    intro: 'Sign-up is free. Sign up and use daily greetings for free. Sending a card never requires an account.',
     name: 'Name or nickname', email: 'Email address', country: 'Country', timezone: 'Time zone',
     agreeTerms: 'I agree to the Terms of Service (required)', agreePrivacy: 'I agree to the Privacy Policy (required)', agreeMarketing: 'Send me news and offers (optional)',
     submit: 'Email me a login link', sent: 'Login link sent. Please check your inbox.', emailNotReady: 'We can’t send login emails right now while email delivery is being set up. Please try again later. You can send cards right away without an account.', notConfigured: 'Member services are coming soon (server not connected yet).',

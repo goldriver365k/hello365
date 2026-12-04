@@ -131,10 +131,41 @@ function Overview() {
         <p className="mt-3 rounded-xl bg-cream p-3 text-lg">{f(t.my.freeLimits, lim)}</p>
       </section>
       <ChannelConnections />
+      <SetPassword />
       <section className="rounded-3xl bg-white p-5 shadow-card md:col-span-2">
         <button type="button" onClick={deleteAccount} className="min-h-touch rounded-xl border-2 border-[#B3261E] px-5 text-lg font-bold text-[#B3261E]">{t.my.deleteAccount}</button>
       </section>
     </div>
+  );
+}
+
+// Members who joined with an email link (or reset their password by email) set a password here,
+// then log in on any device with email + password.
+function SetPassword() {
+  const { t } = useI18n();
+  const toast = useToast();
+  const [pw, setPw] = useState('');
+  const [err, setErr] = useState('');
+  const [busy, setBusy] = useState(false);
+  async function save(e: FormEvent) {
+    e.preventDefault();
+    if (pw.length < 6) { setErr(t.auth.pwShort); return; }
+    setBusy(true); setErr('');
+    const { error } = await supabase!.auth.updateUser({ password: pw });
+    setBusy(false);
+    if (error) { setErr(error.code === 'weak_password' ? t.auth.pwShort : error.code === 'same_password' ? t.auth.pwSaved : t.common.error); return; }
+    setPw(''); toast(t.auth.pwSaved);
+  }
+  return (
+    <form onSubmit={save} className="space-y-3 rounded-3xl bg-white p-5 shadow-card" noValidate data-testid="set-password">
+      <h2 className="text-[24px] font-bold">{t.auth.setPwTitle}</h2>
+      <p className="text-lg">{t.auth.setPwDesc}</p>
+      <label className="block text-lg font-semibold">{t.auth.password}
+        <input type="password" className="mt-1 w-full rounded-xl border-2 border-sun-light bg-white px-4 py-3 text-lg focus:border-sun focus:outline-none" value={pw} minLength={6} onChange={(e) => setPw(e.target.value)} autoComplete="new-password" />
+      </label>
+      {err && <p role="alert" className="text-lg font-semibold text-[#B3261E]">{err}</p>}
+      <button type="submit" disabled={busy} className="min-h-touch rounded-xl bg-free px-6 text-lg font-bold text-white disabled:opacity-50">{busy ? t.common.loading : t.auth.setPwSave}</button>
+    </form>
   );
 }
 

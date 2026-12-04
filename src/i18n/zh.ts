@@ -56,9 +56,9 @@ export const zh: Messages = {
     import: '把这台设备上的 {n} 个收藏导入我的账户', imported: '收藏已导入账户',
   },
   auth: {
-    loginTab: '登录', signupTab: '首次使用·免费注册', loginIntro: '已注册的用户只需输入邮箱。在电脑上注册后，也可以在手机上用同一邮箱登录。', loginSubmit: '接收登录邮件', notMember: '该邮箱尚未注册。首次使用请先免费注册。', codeHint: '点击邮件中的链接即可登录。如果邮件中有数字验证码，也可以在下方输入，链接在其他应用中打开时更方便。', codeLabel: '邮件中的数字验证码', codeSubmit: '用验证码登录', codeWrong: '验证码错误或已过期，请重新获取邮件。', resend: '重新发送邮件',
+    loginTab: '登录', signupTab: '首次使用·免费注册', loginIntro: '请用注册的邮箱和密码登录。在电脑上注册后，也可以在手机上同样登录。QQ邮箱、163邮箱、Gmail等任何邮箱都可以使用。', loginSubmit: '登录', notMember: '邮箱或密码不正确。首次使用请先免费注册。', password: '密码（至少6位）', signupSubmit: '免费注册并开始', pwShort: '密码至少需要6位。', alreadyMember: '该邮箱已注册，请直接登录。', forgot: '忘记密码？（通过邮件重设）', resetSent: '已发送重设密码邮件。点击邮件中的链接进入后，请在我的页面设置新密码。', signupIntro: '无需邮件验证，立即完成注册。请使用您常用的邮箱。', setPwTitle: '密码', setPwDesc: '在手机或其他设备上，可以用邮箱和此密码登录。', setPwSave: '保存密码', pwSaved: '密码已保存。',
     title: '登录 / 注册',
-    intro: '注册免费。用邮箱登录，无需密码，即可免费使用每日问候。只发送卡片不需要注册。',
+    intro: '注册免费。注册后即可免费使用每日问候。只发送卡片不需要注册。',
     name: '姓名或昵称', email: '邮箱地址', country: '国家/地区', timezone: '时区',
     agreeTerms: '同意服务条款（必选）', agreePrivacy: '同意隐私政策（必选）', agreeMarketing: '接收新闻和活动信息（可选）',
     submit: '发送登录链接到邮箱', sent: '登录链接已发送，请查看邮箱。', emailNotReady: '目前无法发送登录邮件，邮件发送功能正在准备中，请稍后再试。无需注册即可立即发送卡片。', notConfigured: '会员服务即将推出（服务器尚未连接）。',

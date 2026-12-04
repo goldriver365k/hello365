@@ -1,6 +1,6 @@
 import { useState, type FormEvent } from 'react';
 import { LOCALES } from '../lib/locales';
-import { Navigate, useSearchParams } from 'react-router-dom';
+import { Navigate, useNavigate, useSearchParams } from 'react-router-dom';
 import { useI18n } from '../i18n/I18nProvider';
 import { useAuth } from '../lib/auth';
 import { useHead } from '../lib/head';
@@ -19,12 +19,12 @@ export function LoginPage() {
   const region = (navigator.languages ?? [navigator.language]).map((l) => l.split('-')[1]).find((r) => r && r.length === 2)?.toUpperCase();
   const [values, setValues] = useState({ name: '', email: '', country: region ?? LOCALES[lang].region, timezone: tz, terms: false, privacy: false, marketing: false });
   const [params] = useSearchParams();
-  // Returning members (e.g. signed up on a computer, now on a phone) only need their email.
+  // Email + password, no confirmation mail: a member who signed up on a computer logs in on a phone the same way.
   const [mode, setMode] = useState<'login' | 'signup'>(params.get('signup') === '1' ? 'signup' : 'login');
+  const [password, setPassword] = useState('');
   const [state, setState] = useState<'idle' | 'sending' | 'sent' | 'error'>('idle');
   const [err, setErr] = useState('');
-  const [code, setCode] = useState('');
-  const [verifying, setVerifying] = useState(false);
+  const navigate = useNavigate();
   useHead({ title: t.auth.title, lang, path: `/${lang}/login/`, noindex: true });
   if (userId) return <Navigate to={path('my/')} replace />;
 
@@ -36,17 +36,22 @@ export function LoginPage() {
   async function submit(e: FormEvent) {
     e.preventDefault();
     const login = mode === 'login';
-    if (!values.email || (!login && (!values.terms || !values.privacy))) { setErr(t.auth.required); return; }
+    const email = values.email.trim();
+    if (!email || !password || (!login && (!values.terms || !values.privacy))) { setErr(t.auth.required); return; }
+    if (password.length < 6) { setErr(t.auth.pwShort); return; }
     if (!supabase) return;
     setState('sending');
     setErr('');
-    const { error } = await supabase.auth.signInWithOtp({
-      email: values.email.trim(),
-      options: login ? {
-        emailRedirectTo: `${window.location.origin}${path('my/')}`,
-        // Log in only: never create an account without the required consents.
-        shouldCreateUser: false,
-      } : {
+    if (login) {
+      const { error } = await supabase.auth.signInWithPassword({ email, password });
+      if (error) { setState('error'); setErr(error.code === 'invalid_credentials' || error.status === 400 ? t.auth.notMember : error.message); return; }
+      track('login', { method: 'password' });
+      navigate(path('my/'), { replace: true });
+      return;
+    }
+    const { data, error } = await supabase.auth.signUp({
+      email, password,
+      options: {
         emailRedirectTo: `${window.location.origin}${path('my/')}`,
         // Saved to auth.users.raw_user_meta_data; the handle_new_user() trigger copies it into `profiles`.
         data: {
@@ -55,29 +60,26 @@ export function LoginPage() {
         },
       },
     });
-    if (error) {
-      setState('error');
-      if (login && (error.code === 'otp_disabled' || /signups not allowed|user not found/i.test(error.message))) { setErr(t.auth.notMember); return; }
-      // Until a custom SMTP sender is set up, Supabase only mails project members and rate-limits mail — show a friendly note instead of a raw English error.
-      const mailIssue = ['email_address_not_authorized', 'over_email_send_rate_limit'].includes(error.code ?? '') || error.status === 429 || (error.status ?? 0) >= 500;
-      setErr(mailIssue ? t.auth.emailNotReady : error.message);
-      return;
+    // An existing email comes back as an error or as a user with no identities.
+    if (error?.code === 'user_already_exists' || (!error && data.user && data.user.identities?.length === 0)) {
+      setState('error'); setErr(t.auth.alreadyMember); setMode('login'); return;
     }
-    track(login ? 'login_request' : 'sign_up_request', { method: 'email' });
-    setState('sent');
+    if (error) { setState('error'); setErr(error.code === 'weak_password' ? t.auth.pwShort : error.message); return; }
+    track('sign_up', { method: 'password' });
+    if (data.session) navigate(path('my/'), { replace: true });
+    else setState('sent'); // only if the project still requires email confirmation
   }
 
-  // The same email also carries a one-time number code when the email template includes it;
-  // entering it here logs in on this browser even if the link opened in a different app.
-  async function verify(e: FormEvent) {
-    e.preventDefault();
-    const token = code.replace(/\D/g, '');
-    if (!supabase || token.length < 6) { setErr(t.auth.codeWrong); return; }
-    setVerifying(true);
-    setErr('');
-    const { error } = await supabase.auth.verifyOtp({ email: values.email.trim(), token, type: 'email' });
-    setVerifying(false);
-    if (error) setErr(t.auth.codeWrong);
+  async function forgot() {
+    const email = values.email.trim();
+    if (!email) { setErr(t.auth.required); return; }
+    if (!supabase) return;
+    const { error } = await supabase.auth.resetPasswordForEmail(email, { redirectTo: `${window.location.origin}${path('my/')}` });
+    if (error) {
+      const mailIssue = ['email_address_not_authorized', 'over_email_send_rate_limit'].includes(error.code ?? '') || error.status === 429 || (error.status ?? 0) >= 500;
+      setErr(mailIssue ? t.auth.emailNotReady : error.message); return;
+    }
+    setErr(''); setState('sent');
   }
 
   function switchMode(next: 'login' | 'signup') { setMode(next); setErr(''); setState('idle'); }
@@ -97,25 +99,15 @@ export function LoginPage() {
         ))}
       </div>
       {state === 'sent' ? (
-        <div className="space-y-4">
-          <p role="status" className="rounded-2xl bg-free p-5 text-lg font-bold text-white">✉️ {t.auth.sent}</p>
-          <form onSubmit={verify} className="space-y-3 rounded-3xl bg-white p-5 shadow-card" noValidate>
-            <p className="text-lg">{t.auth.codeHint}</p>
-            <label className="block text-lg font-semibold">{t.auth.codeLabel}
-              <input className={`${field} tracking-[0.3em]`} value={code} onChange={(e) => setCode(e.target.value)} inputMode="numeric" autoComplete="one-time-code" maxLength={10} />
-            </label>
-            {err && <p role="alert" className="text-lg font-semibold text-[#B3261E]">{err}</p>}
-            <button type="submit" disabled={verifying} className="min-h-[60px] w-full rounded-2xl bg-free text-btn font-bold text-white disabled:opacity-50">
-              {verifying ? t.common.loading : t.auth.codeSubmit}
-            </button>
-            <button type="button" onClick={() => { setState('idle'); setCode(''); setErr(''); }} className="min-h-touch w-full text-lg font-semibold underline underline-offset-4">{t.auth.resend}</button>
-          </form>
-        </div>
+        <p role="status" className="rounded-2xl bg-free p-5 text-lg font-bold text-white">✉️ {mode === 'login' ? t.auth.resetSent : t.auth.sent}</p>
       ) : mode === 'login' ? (
         <form onSubmit={submit} className="space-y-4 rounded-3xl bg-white p-5 shadow-card" noValidate>
           <p className="text-lg">{t.auth.loginIntro}</p>
           <label className="block text-lg font-semibold">{t.auth.email} *
             <input className={field} type="email" required value={values.email} onChange={(e) => setValues({ ...values, email: e.target.value })} autoComplete="email" inputMode="email" />
+          </label>
+          <label className="block text-lg font-semibold">{t.auth.password} *
+            <input className={field} type="password" required minLength={6} value={password} onChange={(e) => setPassword(e.target.value)} autoComplete="current-password" />
           </label>
           {err && <p role="alert" className="text-lg font-semibold text-[#B3261E]">{err}</p>}
           <button type="submit" disabled={!supabase || state === 'sending'} className="min-h-[60px] w-full rounded-2xl bg-free text-btn font-bold text-white disabled:opacity-50">
@@ -124,14 +116,19 @@ export function LoginPage() {
           {err === t.auth.notMember && (
             <button type="button" onClick={() => switchMode('signup')} className="min-h-touch w-full rounded-2xl border-2 border-free bg-white text-lg font-bold text-free">{t.auth.signupTab}</button>
           )}
+          <button type="button" onClick={forgot} className="min-h-touch w-full text-lg font-semibold underline underline-offset-4">{t.auth.forgot}</button>
         </form>
       ) : (
         <form onSubmit={submit} className="space-y-4 rounded-3xl bg-white p-5 shadow-card" noValidate>
+          <p className="text-lg">{t.auth.signupIntro}</p>
           <label className="block text-lg font-semibold">{t.auth.name}
             <input className={field} value={values.name} maxLength={40} onChange={(e) => setValues({ ...values, name: e.target.value })} autoComplete="nickname" />
           </label>
           <label className="block text-lg font-semibold">{t.auth.email} *
             <input className={field} type="email" required value={values.email} onChange={(e) => setValues({ ...values, email: e.target.value })} autoComplete="email" inputMode="email" />
+          </label>
+          <label className="block text-lg font-semibold">{t.auth.password} *
+            <input className={field} type="password" required minLength={6} value={password} onChange={(e) => setPassword(e.target.value)} autoComplete="new-password" />
           </label>
           <div className="grid grid-cols-2 gap-3">
             <label className="block text-lg font-semibold">{t.auth.country}
@@ -149,7 +146,7 @@ export function LoginPage() {
           ))}
           {err && <p role="alert" className="text-lg font-semibold text-[#B3261E]">{err}</p>}
           <button type="submit" disabled={!supabase || state === 'sending'} className="min-h-[60px] w-full rounded-2xl bg-free text-btn font-bold text-white disabled:opacity-50">
-            {state === 'sending' ? t.common.loading : t.auth.submit}
+            {state === 'sending' ? t.common.loading : t.auth.signupSubmit}
           </button>
           <p className="text-lg font-semibold text-free">✓ {t.auth.noPayment}</p>
           {OAUTH.length > 0 ? (
