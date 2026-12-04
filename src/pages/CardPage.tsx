@@ -11,7 +11,7 @@ import { useFavorites } from '../lib/favorites';
 import { editsFromSearch } from '../lib/share';
 import type { CardEdits } from '../lib/types';
 import { CardCanvas } from '../components/CardCanvas';
-import { CardEditor } from '../components/CardEditor';
+import { CardEditor, TextAdjust } from '../components/CardEditor';
 import { ShareSheet } from '../components/ShareSheet';
 import { CardGrid } from '../components/CardThumb';
 import { HeartIcon } from '../components/Icons';
@@ -58,6 +58,7 @@ export function CardPage() {
             <h1 className="min-w-0 text-[24px] font-bold leading-[1.3] tracking-[-0.02em] sm:text-[28px] [overflow-wrap:anywhere] [word-break:keep-all]">{text.title}</h1>
             {cat && <Link to={path(`${cat.id}/`)} className="inline-flex min-h-touch min-w-touch items-center justify-center rounded-full border border-sun-light bg-white px-4 text-[18px] font-semibold text-sun-deep transition-colors duration-150 hover:border-sun">{cat.name[lang]}</Link>}
           </div>
+          <div className="mt-4"><TextAdjust card={card} edits={edits} onChange={setEdits} /></div>
           <div className="mt-4"><GreetingPicker card={card} edits={edits} onChange={setEdits} onCustom={() => { setEditing(true); setTimeout(() => document.getElementById('card-editor')?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 50); }} /></div>
         </div>
         <div className="md:col-start-2 md:row-span-2 md:row-start-1 md:sticky md:top-24"><ShareSheet card={card} edits={edits} /></div>

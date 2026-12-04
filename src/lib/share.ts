@@ -7,7 +7,7 @@
  * Analytics records the CLICK only — never claims the message was delivered.
  */
 import type { CardEdits, GreetingCard, Lang } from './types';
-import { composeCardFile } from './compose';
+import { FONTS, composeCardFile } from './compose';
 import { LOCALES } from './locales';
 import { track } from './analytics';
 import { recordCardEvent } from './settings';
@@ -29,6 +29,10 @@ export const CHANNEL_ORDER: Record<Lang, ShareChannel[]> = {
 
 const EDIT_KEYS: (keyof CardEdits)[] = ['title', 'body', 'from', 'to'];
 
+/**
+ * Shared link = card + the sender's changes, so the recipient sees exactly the card that was made:
+ * text (title/body/from/to), size (ts/bs), position (pos or x,y), color (c), font (f), background (bg), emoji (st).
+ */
 export function cardUrl(card: GreetingCard, lang: Lang, edits: CardEdits = {}, origin = window.location.origin) {
   const u = new URL(`/${lang}/card/${card.id}/`, origin);
   u.searchParams.set('v', '1'); // recipients see the picture alone (CardViewPage)
@@ -36,15 +40,46 @@ export function cardUrl(card: GreetingCard, lang: Lang, edits: CardEdits = {}, o
     const v = edits[k];
     if (typeof v === 'string' && v.trim()) u.searchParams.set(k, v.slice(0, 200));
   }
+  if (edits.titleSize) u.searchParams.set('ts', String(Math.round(edits.titleSize)));
+  if (edits.bodySize) u.searchParams.set('bs', String(Math.round(edits.bodySize)));
+  if (edits.textOffset) { u.searchParams.set('x', String(Math.round(edits.textOffset.x))); u.searchParams.set('y', String(Math.round(edits.textOffset.y))); }
+  else if (edits.position) u.searchParams.set('pos', edits.position);
+  if (edits.color) u.searchParams.set('c', edits.color.replace('#', ''));
+  if (edits.font) u.searchParams.set('f', edits.font);
+  if (edits.bgCardId) u.searchParams.set('bg', edits.bgCardId);
+  if (edits.stickers?.length) u.searchParams.set('st', edits.stickers.slice(0, 8).map((s) => [s.name, Math.round(s.x), Math.round(s.y), Math.round(s.size)].join('~')).join('_'));
   return u.toString();
 }
 
+const num = (v: string | null, min: number, max: number) => {
+  const n = Number(v);
+  return v !== null && v !== '' && Number.isFinite(n) ? Math.min(max, Math.max(min, Math.round(n))) : undefined;
+};
+
+/** Reads a shared link back into edits. Every value is checked, so a hand-made link cannot break the card. */
 export function editsFromSearch(search: string): CardEdits {
   const p = new URLSearchParams(search);
   const e: CardEdits = {};
   for (const k of EDIT_KEYS) {
     const v = p.get(k);
     if (v) (e as Record<string, string>)[k] = v.slice(0, 200);
+  }
+  const ts = num(p.get('ts'), 44, 132); if (ts) e.titleSize = ts;
+  const bs = num(p.get('bs'), 28, 80); if (bs) e.bodySize = bs;
+  const x = num(p.get('x'), 100, 980), y = num(p.get('y'), 100, 980);
+  if (x !== undefined && y !== undefined) e.textOffset = { x, y };
+  const pos = p.get('pos'); if (pos === 'top' || pos === 'center' || pos === 'bottom') e.position = pos;
+  const c = p.get('c'); if (c && /^[0-9a-fA-F]{6}$/.test(c)) e.color = `#${c.toUpperCase()}`;
+  const f = p.get('f'); if (f && f in FONTS) e.font = f as CardEdits['font'];
+  const bg = p.get('bg'); if (bg && /^[a-z0-9-]{1,40}$/.test(bg)) e.bgCardId = bg;
+  const st = p.get('st');
+  if (st) {
+    const list = st.split('_').slice(0, 8).map((part) => {
+      const [name, sx, sy, size] = part.split('~');
+      const xx = num(sx ?? null, 0, 1080), yy = num(sy ?? null, 0, 1080), ss = num(size ?? null, 40, 600);
+      return name && /^[a-z0-9-]{1,40}$/.test(name) && xx !== undefined && yy !== undefined && ss !== undefined ? { name, x: xx, y: yy, size: ss } : null;
+    }).filter((v): v is NonNullable<typeof v> => v !== null);
+    if (list.length) e.stickers = list;
   }
   return e;
 }

@@ -290,3 +290,19 @@ test('shared link opens the card picture alone (no site menus)', async ({ page }
   await expect(page.locator('footer')).toHaveCount(0);
   await expect(page.locator('[data-channel]')).toHaveCount(0);
 });
+
+test('text size and position are right under the card and travel with the shared link', async ({ page }) => {
+  await page.goto('/ko/card/good-morning-003/');
+  const adjust = page.getByTestId('text-adjust');
+  await expect(adjust).toBeVisible(); // no need to open the editor first
+  await adjust.getByTestId('text-larger').click();
+  await expect(adjust.getByTestId('text-size')).toHaveText('110%');
+  await adjust.getByTestId('move-up').click();
+  await page.evaluate(() => { (window as unknown as { __links: string[] }).__links = []; window.open = (u?: string | URL) => { (window as unknown as { __links: string[] }).__links.push(String(u)); return null; }; });
+  await page.click('[data-channel="whatsapp"]');
+  const link = decodeURIComponent((await page.evaluate(() => (window as unknown as { __links: string[] }).__links[0])).split('text=')[1]);
+  const u = new URL(link);
+  expect(u.searchParams.get('v')).toBe('1');
+  expect(Number(u.searchParams.get('ts'))).toBeGreaterThan(0);
+  expect(u.searchParams.get('y')).not.toBeNull();
+});

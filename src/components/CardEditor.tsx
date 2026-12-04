@@ -1,8 +1,8 @@
 import { lazy, Suspense, useEffect, useRef, useState, type ReactNode } from 'react';
 import { LOCALES } from '../lib/locales';
-import { ImageIcon, Move, Palette, PenLine, Smile } from 'lucide-react';
+import { ArrowDown, ArrowLeft, ArrowRight, ArrowUp, ImageIcon, Move, Palette, PenLine, Smile, Type } from 'lucide-react';
 import { useI18n } from '../i18n/I18nProvider';
-import { fontChoices, fontFor, renderCard } from '../lib/compose';
+import { CARD_SIZE, fontChoices, fontFor, renderCard, renderTextLayer } from '../lib/compose';
 import type { CardEdits, GreetingCard, TextPosition } from '../lib/types';
 import { CARDS } from '../data/cards';
 import { Emoji } from './Emoji';
@@ -38,7 +38,6 @@ export function CardEditor({ card, edits, onChange }: { card: GreetingCard; edit
   const [showLayout, setShowLayout] = useState(false);
   const base = card.text[lang];
   const set = (patch: CardEdits) => onChange({ ...edits, ...patch });
-  const titleSize = edits.titleSize ?? card.layout.titleSize;
   const field = 'mt-1 w-full rounded-xl border-2 border-sun-light bg-white px-4 py-3 text-lg focus:border-sun focus:outline-none';
   const label = 'block text-lg font-semibold';
   const chip = (active: boolean) =>
@@ -94,25 +93,9 @@ export function CardEditor({ card, edits, onChange }: { card: GreetingCard; edit
         ) : (
           <button type="button" className={chip(false)} onClick={() => setShowLayout(true)}>{t.edit.openLayout}</button>
         )}
-        <div>
-          <p className={label}>{t.edit.position}</p>
-          <div className="mt-2 flex flex-wrap gap-2">
-            {(['top', 'center', 'bottom'] as TextPosition[]).map((p) => (
-              <button key={p} type="button" className={chip(!edits.textOffset && (edits.position ?? card.layout.position) === p)}
-                onClick={() => set({ position: p, textOffset: undefined })}>{t.edit[p]}</button>
-            ))}
-          </div>
-        </div>
       </Section>
 
       <Section icon={<Palette size={24} aria-hidden="true" className="text-sun-dark" />} title={t.edit.style}>
-        <div>
-          <p className={label}>{t.edit.size}</p>
-          <div className="mt-2 flex gap-3">
-            <button type="button" className={chip(false)} onClick={() => set({ titleSize: Math.max(48, titleSize - 8), bodySize: Math.max(32, (edits.bodySize ?? card.layout.bodySize) - 4) })}>{t.edit.smaller} A-</button>
-            <button type="button" className={chip(false)} onClick={() => set({ titleSize: Math.min(120, titleSize + 8), bodySize: Math.min(72, (edits.bodySize ?? card.layout.bodySize) + 4) })}>{t.edit.larger} A+</button>
-          </div>
-        </div>
         <div>
           <p className={label}>{t.edit.color}</p>
           <div className="mt-2 flex flex-wrap gap-3">
@@ -136,5 +119,57 @@ export function CardEditor({ card, edits, onChange }: { card: GreetingCard; edit
 
       <button type="button" className="min-h-touch w-full rounded-xl border-2 border-ink/30 text-lg" onClick={() => { onChange({}); setShowLayout(false); }}>{t.edit.reset}</button>
     </div>
+  );
+}
+
+/** Text size and position — shown right under the card so it is easy to find (also carried in shared links). */
+export function TextAdjust({ card, edits, onChange }: { card: GreetingCard; edits: CardEdits; onChange: (e: CardEdits) => void }) {
+  const { t, lang } = useI18n();
+  const set = (patch: CardEdits) => onChange({ ...edits, ...patch });
+  const titleSize = edits.titleSize ?? card.layout.titleSize;
+  const label = 'block text-lg font-semibold';
+  const chip = (active: boolean) =>
+    `min-h-touch rounded-xl border-2 px-4 text-lg font-semibold transition-colors ${active ? 'border-sun bg-free text-white' : 'border-sun-light bg-white hover:border-sun'}`;
+  const sizePct = Math.round((titleSize / card.layout.titleSize) * 100);
+  const resize = (dir: 1 | -1) => set({
+    titleSize: Math.min(132, Math.max(44, titleSize + dir * 8)),
+    bodySize: Math.min(80, Math.max(28, (edits.bodySize ?? card.layout.bodySize) + dir * 4)),
+  });
+  /** Nudge the text block by 40px on the 1080 canvas (starts from where it is drawn now). */
+  const nudge = async (dx: number, dy: number) => {
+    const from: { x: number; y: number } = edits.textOffset ?? await renderTextLayer(card, lang, edits).then((l) => ({ x: l.cx, y: l.cy }));
+    const clamp = (v: number) => Math.min(CARD_SIZE - 100, Math.max(100, Math.round(v)));
+    set({ textOffset: { x: clamp(from.x + dx), y: clamp(from.y + dy) } });
+  };
+  const arrow = 'flex min-h-touch min-w-[56px] items-center justify-center rounded-xl border-2 border-sun-light bg-white hover:border-sun';
+  return (
+    <section aria-labelledby="text-adjust-title" className="space-y-4 rounded-3xl bg-white p-4 shadow-card sm:p-5" data-testid="text-adjust">
+      <h2 id="text-adjust-title" className="flex items-center gap-2 text-xl font-bold"><Type size={24} aria-hidden="true" className="text-sun-dark" /> {t.edit.sizePos}</h2>
+        <div>
+          <p className={label}>{t.edit.size}</p>
+          <div className="mt-2 flex items-center gap-3">
+            <button type="button" className={chip(false)} onClick={() => resize(-1)} data-testid="text-smaller">{t.edit.smaller} A-</button>
+            <span className="min-w-[64px] text-center text-xl font-bold" data-testid="text-size" aria-live="polite">{sizePct}%</span>
+            <button type="button" className={chip(false)} onClick={() => resize(1)} data-testid="text-larger">{t.edit.larger} A+</button>
+          </div>
+        </div>
+        <div>
+          <p className={label}>{t.edit.position}</p>
+          <div className="mt-2 flex flex-wrap gap-2">
+            {(['top', 'center', 'bottom'] as TextPosition[]).map((p) => (
+              <button key={p} type="button" className={chip(!edits.textOffset && (edits.position ?? card.layout.position) === p)}
+                onClick={() => set({ position: p, textOffset: undefined })}>{t.edit[p]}</button>
+            ))}
+          </div>
+          <div className="mt-3 grid w-fit grid-cols-3 gap-2" role="group" aria-label={t.edit.position}>
+            <span />
+            <button type="button" className={arrow} onClick={() => void nudge(0, -40)} aria-label={t.edit.moveUp} data-testid="move-up"><ArrowUp size={26} aria-hidden="true" /></button>
+            <span />
+            <button type="button" className={arrow} onClick={() => void nudge(-40, 0)} aria-label={t.edit.moveLeft}><ArrowLeft size={26} aria-hidden="true" /></button>
+            <button type="button" className={arrow} onClick={() => void nudge(0, 40)} aria-label={t.edit.moveDown} data-testid="move-down"><ArrowDown size={26} aria-hidden="true" /></button>
+            <button type="button" className={arrow} onClick={() => void nudge(40, 0)} aria-label={t.edit.moveRight}><ArrowRight size={26} aria-hidden="true" /></button>
+          </div>
+        </div>
+    </section>
   );
 }
