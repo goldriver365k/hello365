@@ -25,7 +25,7 @@ export function ChipStrip({ label, prev, next, activeKey, children }: { label: s
       <div ref={ref} onScroll={update} tabIndex={0} aria-label={label} data-testid="chip-strip"
         onKeyDown={(e) => { if (e.key === 'ArrowRight') by(1); if (e.key === 'ArrowLeft') by(-1); }}
         style={{ maskImage: mask, WebkitMaskImage: mask }}
-        className="-mx-4 flex min-w-0 flex-1 snap-x snap-proximity gap-2 overflow-x-auto px-4 pb-2 after:block after:w-6 after:shrink-0 after:content-[''] md:mx-0 md:px-1">
+        className="-mx-4 flex min-w-0 flex-1 snap-x snap-proximity gap-2 overflow-x-auto px-4 pb-2 [scrollbar-width:none] after:block after:w-6 after:shrink-0 after:content-[''] md:mx-0 md:px-1">
         {children}
       </div>
       <button type="button" className={arrow} onClick={() => by(1)} disabled={edge.end} aria-label={next}><ChevronRight size={26} aria-hidden="true" /></button>

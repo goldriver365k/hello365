@@ -71,7 +71,7 @@ export function HomePage() {
     { to: path('my/?tab=send'), s: t.services.send, emoji: 'dove', fg: 'text-send-dark', Icon: UserCheck },
   ];
 
-  const iconBtn = 'raised flex min-h-[56px] sm:min-h-[64px] w-[48px] shrink-0 items-center justify-center rounded-[20px] border border-sun-light bg-white transition-[transform,border-color] duration-150 hover:border-sun active:scale-[0.97] sm:w-[56px]';
+  const iconBtn = 'flex min-h-[80px] min-w-0 flex-col items-center justify-center gap-1 rounded-[20px] border border-sun-light bg-white px-1 py-2 text-center text-[18px] font-semibold leading-[1.2] text-ink transition-[transform,border-color] duration-150 [overflow-wrap:anywhere] [word-break:keep-all] hover:border-sun active:scale-[0.97]';
   const panel = 'paper -mx-4 px-4 py-10 sm:mx-0 sm:rounded-[28px] sm:px-8';
   const h2 = 'text-[26px] font-bold leading-[1.28] tracking-[-0.02em] sm:text-[30px]';
   const [rest, setRest] = useState(false);
@@ -79,7 +79,7 @@ export function HomePage() {
   const dateLabel = new Date().toLocaleDateString(lang, { month: 'long', day: 'numeric', weekday: 'short' });
 
   return (
-    <div className="space-y-14 sm:space-y-[72px]">
+    <div className="space-y-10 sm:space-y-[72px]">
       {/* Hero (warm, quiet, card-first): title + search + category chips on the left, today's card on the right.
           On phones the search, the chips and today's card are all visible without scrolling. */}
       <section aria-labelledby="hero-title" className="relative grid gap-4 pt-1 md:grid-cols-[1fr_minmax(0,1.02fr)] md:items-center md:gap-12 md:pt-6">
@@ -112,13 +112,14 @@ export function HomePage() {
             <CardCanvas card={today} lang={lang} eager animated size={720} alt={`${text.title} — ${text.body}`} />
           </Link>
           </div>
-          <div className="mt-3 flex min-w-0 gap-2 sm:gap-3">
-            <Link to={path(`card/${today.id}/`)} className="flex min-h-[56px] sm:min-h-[64px] min-w-0 flex-1 items-center justify-center gap-2 rounded-[20px] bg-free px-3 text-[22px] font-bold text-white transition-[transform,background-color] duration-150 hover:bg-free-dark active:scale-[0.98]">
-              <Send size={24} aria-hidden="true" className="hidden shrink-0 min-[420px]:block" /> <span className="min-w-0 text-center leading-[1.15] [overflow-wrap:anywhere] [word-break:keep-all]">{t.today.send}</span>
-            </Link>
-            <button type="button" onClick={onSave} aria-label={t.today.save} className={iconBtn}><Download size={26} aria-hidden="true" /></button>
-            <button type="button" onClick={() => setOffset((o) => o + 1)} aria-label={t.today.another} className={iconBtn}><RefreshCw size={26} aria-hidden="true" /></button>
-            <button type="button" onClick={() => fav.toggle(today.id)} aria-pressed={fav.has(today.id)} aria-label={t.today.favorite} className={iconBtn}><HeartIcon filled={fav.has(today.id)} /></button>
+          {/* Send gets its own full-width row (it never wraps); save / another / favourite are labelled, not icon-only. */}
+          <Link to={path(`card/${today.id}/`)} className="mt-3 flex min-h-[60px] sm:min-h-[64px] w-full items-center justify-center gap-2 rounded-[20px] bg-free px-4 text-[22px] font-bold text-white transition-[transform,background-color] duration-150 hover:bg-free-dark active:scale-[0.98]">
+            <Send size={24} aria-hidden="true" className="shrink-0" /> <span className="min-w-0 text-center leading-[1.2] [word-break:keep-all]">{t.today.send}</span>
+          </Link>
+          <div className="mt-2 grid grid-cols-3 gap-2 sm:gap-3">
+            <button type="button" onClick={onSave} className={iconBtn}><Download size={26} aria-hidden="true" /><span>{t.today.save}</span></button>
+            <button type="button" onClick={() => setOffset((o) => o + 1)} className={iconBtn}><RefreshCw size={26} aria-hidden="true" /><span>{t.today.another}</span></button>
+            <button type="button" onClick={() => fav.toggle(today.id)} aria-pressed={fav.has(today.id)} className={iconBtn}><HeartIcon filled={fav.has(today.id)} /><span>{t.today.favorite}</span></button>
           </div>
           <p className="mt-2 text-[15px] text-[#5A4A33]">{t.auth.noPayment}</p>
         </div>
