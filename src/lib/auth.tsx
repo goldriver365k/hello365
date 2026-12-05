@@ -1,7 +1,7 @@
 import { takePendingConsent } from './socialAuth';
 import { createContext, useContext, useEffect, useState, type ReactNode } from 'react';
 import type { Session, SupabaseClient } from '@supabase/supabase-js';
-import { getSupabase, isSupabaseConfigured } from './supabaseConfig';
+import { getSupabase, isSupabaseConfigured, mayHaveSession, whenSupabaseLoaded } from './supabaseConfig';
 
 export interface Profile {
   id: string;
@@ -47,7 +47,8 @@ async function recordSocialConsent(supabase: SupabaseClient, s: Session) {
 }
 
 export function AuthProvider({ children }: { children: ReactNode }) {
-  const [ready, setReady] = useState(!isSupabaseConfigured);
+  // Guests (no stored session) are ready at once; the Supabase library loads only for members or once a page needs it.
+  const [ready, setReady] = useState(() => !isSupabaseConfigured || !mayHaveSession());
   const [session, setSession] = useState<Session | null>(null);
   const [profile, setProfile] = useState<Profile | null>(null);
   const [membership, setMembership] = useState<Membership | null>(null);
@@ -72,11 +73,12 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   }
 
   useEffect(() => {
-    // The Supabase library loads after the first render, so it never delays the page.
+    // The Supabase library loads after the first render, so it never delays the page — and only when this browser
+    // may hold a session; otherwise we subscribe as soon as some page (login, my page) loads it.
     let off: (() => void) | undefined;
     let gone = false;
-    void getSupabase().then((supabase) => {
-      if (!supabase || gone) return;
+    const stopWaiting = whenSupabaseLoaded((supabase) => {
+      if (gone) return;
       supabase.auth.getSession().then(async ({ data }) => {
         setSession(data.session);
         await load(data.session);
@@ -89,7 +91,8 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       });
       off = () => sub.subscription.unsubscribe();
     });
-    return () => { gone = true; off?.(); };
+    if (isSupabaseConfigured && mayHaveSession()) void getSupabase();
+    return () => { gone = true; stopWaiting(); off?.(); };
   }, []);
 
   // Premium is decided by the server-maintained `memberships` row (written only by verified payment webhooks).

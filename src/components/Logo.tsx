@@ -8,7 +8,8 @@ export function LogoMark({ size = 40 }: { size?: number }) {
 export function Logo({ compact = false }: { compact?: boolean }) {
   return (
     <span className="inline-flex shrink-0 items-center gap-2">
-      <LogoMark size={compact ? 36 : 46} />
+      {/* On the narrowest phones (<360px) the compact header shows the wordmark only, so nothing overflows. */}
+      <span className={compact ? 'max-[359px]:hidden' : undefined}><LogoMark size={compact ? 36 : 46} /></span>
       <span className="font-logo whitespace-nowrap text-[20px] font-bold leading-none tracking-[-0.02em] min-[400px]:text-[22px] sm:text-[25px]">
         <span className="text-brand-navy">hellocard</span>
         <span className="text-brand-gold">365</span>

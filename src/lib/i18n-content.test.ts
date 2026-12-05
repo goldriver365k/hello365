@@ -40,3 +40,15 @@ describe('line wrapping for scripts without spaces', () => {
     expect(wrapText((s) => s.length * 10, 'Bonne journée à vous', 120)).toEqual(['Bonne', 'journée à', 'vous']);
   });
 });
+
+describe('card font registration', () => {
+  it('reads family, weight and unicode-range from a Google Fonts stylesheet', async () => {
+    const { parseFontFaces } = await import('./locales');
+    const css = `/* [0] */\n@font-face {\n  font-family: 'Noto Sans KR';\n  font-style: normal;\n  font-weight: 700;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/a.woff2) format('woff2');\n  unicode-range: U+f9ca-fa0b, U+ff03-ff05;\n}\n@font-face {\n  font-family: 'Jua';\n  src: url(https://fonts.gstatic.com/s/j.woff2) format('woff2');\n}`;
+    const faces = parseFontFaces(css);
+    expect(faces).toHaveLength(2);
+    expect(faces[0]).toMatchObject({ family: 'Noto Sans KR', descriptors: { weight: '700', style: 'normal', unicodeRange: 'U+f9ca-fa0b, U+ff03-ff05' } });
+    expect(faces[0].src).toContain("format('woff2')");
+    expect(faces[1].family).toBe('Jua');
+  });
+});

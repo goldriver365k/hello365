@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { getSupabase, isSupabaseConfigured } from './supabaseConfig';
+import { isSupabaseConfigured, restGet, restRpc } from './supabaseConfig';
 import { setWatermark } from './compose';
 
 /**
@@ -31,9 +31,8 @@ export function loadSettings(): Promise<SiteSettings> {
   if (cache) return Promise.resolve(cache);
   if (!isSupabaseConfigured) return Promise.resolve((cache = DEFAULT_SETTINGS));
   if (!pending) {
-    pending = getSupabase().then((supabase) =>
-      supabase!.from('system_settings').select('key, value').in('key', ['features', 'free_limits', 'card_watermark', 'ads', 'public_channels']),
-    ).then(({ data }) => {
+    pending = restGet<{ key: string; value: unknown }[]>('system_settings?select=key,value&key=in.(features,free_limits,card_watermark,ads,public_channels)')
+      .then((data) => {
       const s: SiteSettings = structuredClone(DEFAULT_SETTINGS);
       for (const row of data ?? []) {
         const k = row.key as keyof SiteSettings;
@@ -62,5 +61,5 @@ export function useSettings(): SiteSettings {
 /** Anonymous card usage counters (no personal data). */
 export function recordCardEvent(cardId: string, kind: 'views' | 'shares' | 'downloads' | 'favorites') {
   if (!isSupabaseConfigured) return;
-  void getSupabase().then((supabase) => supabase?.rpc('record_card_event', { p_card_id: cardId, p_kind: kind })).then(() => {}, () => {});
+  void restRpc('record_card_event', { p_card_id: cardId, p_kind: kind }).catch(() => {});
 }

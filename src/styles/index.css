@@ -3,12 +3,15 @@
 @tailwind utilities;
 
 /* Logo wordmark only: Montserrat Bold subset (OFL), the letters of "hellocard365.com" — 4.5 KB. */
+/* Stand-in with Pretendard's Latin width and line metrics (computed from the font files), used until Pretendard
+   arrives — the text keeps its size and line breaks when the real font swaps in (no layout shift). */
+@font-face { font-family: 'Pretendard Fallback'; src: local('Arial'), local('ArialMT'), local('Liberation Sans'), local('Helvetica'); size-adjust: 101.21%; ascent-override: 94.07%; descent-override: 23.83%; line-gap-override: 0%; }
 @font-face { font-family: 'HC Logo'; src: url('/fonts/montserrat-logo-700.woff2') format('woff2'); font-weight: 700; font-display: swap; }
 
 @layer base {
   html { font-size: 18px; -webkit-text-size-adjust: 100%; }
   /* UI text: Pretendard for ko/en; languages whose letters it lacks keep their Noto family (no mixed fonts inside a word). */
-  body { @apply bg-cream text-ink antialiased; font-family: 'Pretendard Variable', Pretendard, 'Noto Sans KR', system-ui, sans-serif; }
+  body { @apply bg-cream text-ink antialiased; font-family: 'Pretendard Variable', Pretendard, 'Pretendard Fallback', 'Noto Sans KR', system-ui, sans-serif; }
   /* Korean: break lines between words, never inside one (seniors read whole words). */
   html:lang(ko) body { word-break: keep-all; overflow-wrap: break-word; }
   h1, h2, h3 { text-wrap: balance; }
@@ -19,6 +22,9 @@
   html:lang(vi) body, html:lang(es) body, html:lang(pt) body, html:lang(fr) body, html:lang(id) body { font-family: 'Noto Sans', 'Noto Sans KR', system-ui, sans-serif; }
   html:lang(th) body { font-family: 'Noto Sans Thai', 'Noto Sans', system-ui, sans-serif; line-height: 1.75; }
   button, a, select, input, textarea { touch-action: manipulation; }
+  /* Pre-rendered HTML (search engines, first paint) and the pre-painted cookie bar use the device font, so the first
+     paint does not wait on ~20 Pretendard slices; the app loads Pretendard for its own text. */
+  .prerender, #pre-cookie { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif; }
   /* Display serif (hero title only), per language */
   .font-display { font-family: 'Noto Serif KR', serif; }
   html:lang(en) .font-display, html:lang(es) .font-display, html:lang(vi) .font-display, html:lang(pt) .font-display, html:lang(fr) .font-display, html:lang(id) .font-display { font-family: 'Noto Serif', 'Noto Serif KR', serif; }
@@ -73,7 +79,7 @@
   }
   .print-stack::before { transform: rotate(-4.5deg) translate(-2%, 2%); background: #FBF3E4; }
   .print-stack::after { transform: rotate(3deg) translate(2%, 1%); background: #FFFDF8; }
-  .print-stack > .print { z-index: 1; padding: 9px; border-radius: 16px; transform-style: preserve-3d; will-change: transform; }
+  .print-stack > .print { z-index: 1; padding: 9px; border-radius: 16px; }
   .print-stack > .print::after { inset: 9px; border-radius: 10px; }
 
   /* Raised paper panel for sections. */
@@ -82,21 +88,22 @@
     box-shadow: 0 1px 0 #fff inset, 0 1px 2px rgba(70,45,10,.06), 0 8px 24px -8px rgba(70,45,10,.16);
   }
 
-  /* Pressable primary button: a visible edge underneath that collapses when pressed. */
+  /* Primary button: one quiet, soft shadow (no hard 3D edge); a press answers with a slight scale. */
   a.bg-free, button.bg-free {
-    box-shadow: 0 1px 0 rgba(255,255,255,.18) inset, 0 4px 0 #0F3D27, 0 8px 14px -4px rgba(15,61,39,.45);
-    transition: transform .12s ease, box-shadow .12s ease, background-color .15s ease;
+    box-shadow: 0 1px 2px rgba(15,61,39,.22), 0 6px 16px -8px rgba(15,61,39,.45);
+    transition: transform .12s ease, background-color .15s ease;
   }
-  a.bg-free:active, button.bg-free:active:not(:disabled) {
-    transform: translateY(3px);
-    box-shadow: 0 1px 0 rgba(255,255,255,.18) inset, 0 1px 0 #0F3D27, 0 3px 6px -2px rgba(15,61,39,.4);
-  }
+  a.bg-free:active, button.bg-free:active:not(:disabled) { transform: scale(.98); }
 
   /* Round icon buttons and chips sit slightly above the page. */
-  .raised { box-shadow: 0 1px 0 #fff inset, 0 2px 0 rgba(120,80,20,.14), 0 6px 12px -6px rgba(70,45,10,.22); }
+  .raised { box-shadow: 0 1px 2px rgba(70,45,10,.08), 0 4px 10px -6px rgba(70,45,10,.20); }
+
+  /* Page change: the new page fades in softly (motion-safe only, never on the first load). */
+  @keyframes page-in { from { opacity: .001; } to { opacity: 1; } }
+  @media (prefers-reduced-motion: no-preference) { .page-in { animation: page-in .18s ease-out both; } }
 }
 
 @layer base {
   /* The "table": light from the top, a little darker toward the edges. */
-  body { background-image: radial-gradient(140% 90% at 50% -10%, rgba(255,255,255,.75) 0%, rgba(255,255,255,0) 60%); background-attachment: fixed; }
+  body { background-image: radial-gradient(140% 90% at 50% -10%, rgba(255,255,255,.75) 0%, rgba(255,255,255,0) 60%); }
 }

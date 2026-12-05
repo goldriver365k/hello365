@@ -8,7 +8,11 @@ import { createHash } from 'node:crypto';
 
 const SITE = (process.env.VITE_SITE_URL || process.env.SITE_URL || 'https://hellocard365.com').replace(/\/$/, '');
 const dist = new URL('../dist/', import.meta.url).pathname;
-const template = readFileSync(`${dist}index.html`, 'utf8');
+// The site stylesheet is small (~7 KB gzipped), so every page carries it inline: the first paint needs no
+// extra round trip. (dist/index.html, the offline/SPA fallback the service worker precaches, keeps its <link>.)
+const inlineCss = (html) => html.replace(/<link rel="stylesheet" crossorigin href="(\/assets\/index-[\w-]+\.css)">/, (_, href) =>
+  `<style>${readFileSync(`${dist}${href.slice(1)}`, 'utf8').replace(/<\/style/gi, '<\\/style')}</style>`);
+const template = inlineCss(readFileSync(`${dist}index.html`, 'utf8'));
 const cards = JSON.parse(readFileSync(new URL('../src/data/cards.json', import.meta.url), 'utf8'));
 // Lists show one card per picture (the other messages are chosen on the card page); every card page is still built.
 const uniqueByImage = (list) => { const seen = new Set(); return list.filter((c) => { const k = c.image ?? c.id; if (seen.has(k)) return false; seen.add(k); return true; }); };
@@ -20,7 +24,25 @@ const LANGS = Object.keys(locales);
 // instead of after it has run — the first real render happens sooner.
 const assetFiles = readdirSync(`${dist}assets`);
 const langChunks = Object.fromEntries(LANGS.map((l) => [l, assetFiles.filter((f) => f.startsWith(`card-text-${l}-`) || new RegExp(`^${l}-[\\w-]{8}\\.js$`).test(f))]));
-const preloads = (lang) => langChunks[lang].map((f) => `<link rel="modulepreload" href="/assets/${f}" />`);
+const pageChunk = (name) => assetFiles.find((f) => new RegExp(`^${name}-[\\w-]{8}\\.js$`).test(f));
+const routeChunk = (rest) => (rest === '' ? null : rest.startsWith('card/') ? pageChunk('CardPage')
+  : ['about/', 'guide/', 'privacy/', 'terms/', 'copyright/'].includes(rest) ? pageChunk('InfoPage') : pageChunk('CardListPage'));
+const preloads = (lang, rest) => [...langChunks[lang], routeChunk(rest)].filter(Boolean).map((f) => `<link rel="modulepreload" href="/assets/${f}" />`);
+
+// The cookie question is part of the first paint (same markup as CookieBar in Layout.tsx), so it does not pop in
+// late when the app starts. A tiny inline script shows it only when no choice is saved yet; its buttons already
+// work (they save the choice exactly like the app does, and the app then keeps the bar closed).
+const adsConfigured = /^ca-pub-\d{10,20}$/.test(process.env.VITE_ADSENSE_CLIENT || '');
+const { messagesFor } = await import('../src/i18n/messages.ts');
+const cookieText = {};
+for (const l of LANGS) cookieText[l] = (l === 'ko' || l === 'en' ? messagesFor(l) : (await import(`../src/i18n/${l}.ts`))[l]).cookie;
+const cookieBar = (lang) => {
+  const c = cookieText[lang];
+  const keys = JSON.stringify(['hc365.analytics-consent', ...(adsConfigured ? ['hc365.ads-consent'] : [])]);
+  const pick = (v) => `try{${keys}.forEach(function(k){localStorage.setItem(k,'${v}')})}catch(e){}document.getElementById('pre-cookie').hidden=true;window.dispatchEvent(new CustomEvent('hc365:consent',{detail:'${v}'}))`;
+  return `<div id="pre-cookie" data-lang="${lang}" hidden class="fixed inset-x-0 bottom-[72px] z-40 px-3 xl:bottom-4"><div class="mx-auto flex max-w-3xl flex-col gap-3 rounded-2xl bg-white p-4 shadow-card sm:flex-row sm:items-center"><p class="flex-1 text-lg">${esc(c.text)}</p><div class="flex gap-2"><button type="button" class="min-h-touch rounded-xl bg-free px-5 text-lg font-bold text-white" onclick="${esc(pick('granted'))}">${esc(c.accept)}</button><button type="button" class="min-h-touch rounded-xl border-2 border-ink/30 px-5 text-lg" onclick="${esc(pick('denied'))}">${esc(c.decline)}</button></div></div></div>`
+    + `<script>try{if(${keys}.some(function(k){var v=localStorage.getItem(k);return v!=='granted'&&v!=='denied'}))document.getElementById('pre-cookie').hidden=false}catch(e){}</script>`;
+};
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
@@ -94,7 +116,7 @@ function page({ lang, rest, title, description, body, jsonLd, extra = '', image 
   const full = title.includes('HelloCard365') ? title : `${title} | HelloCard365`;
   const url = `${SITE}/${lang}/${rest}`;
   const head = [
-    ...preloads(lang),
+    ...preloads(lang, rest),
     `<link rel="canonical" href="${url}" />`,
     ...LANGS.map((l) => `<link rel="alternate" hreflang="${l}" href="${SITE}/${l}/${rest}" />`),
     `<link rel="alternate" hreflang="x-default" href="${SITE}/en/${rest}" />`,
@@ -111,6 +133,8 @@ function page({ lang, rest, title, description, body, jsonLd, extra = '', image 
     .replace(/<meta property="og:title" content="[^"]*" \/>/, `<meta property="og:title" content="${esc(full)}" />`)
     .replace(/<meta property="og:image" content="[^"]*" \/>/, (m) => (image ? `<meta property="og:image" content="${image}" />` : m))
     .replace('<!--head-extra-->', head)
+    // the cookie bar sits outside #root, so the app keeps this very element instead of painting a second copy (CookieBar in Layout.tsx)
+    .replace('<!--prerender--></div>', () => `<!--prerender--></div>${cookieBar(lang)}`)
     .replace('<!--prerender-->', `<div class="prerender"><header><a href="/${lang}/">HelloCard365</a></header><main><h1>${esc(title)}</h1><p>${esc(description)}</p>${body}</main></div>`);
   const out = `${dist}${lang}/${rest}index.html`;
   mkdirSync(dirname(out), { recursive: true });

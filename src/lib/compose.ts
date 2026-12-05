@@ -17,11 +17,11 @@ export function setWatermark(w: { show: boolean; text: string; size: number }) {
 }
 
 export const FONTS: Record<FontKey, { family: string; weight: number; scale: number; label: string }> = {
-  'noto-sans': { family: '"Noto Sans KR", "Noto Sans", sans-serif', weight: 700, scale: 1, label: 'Noto Sans KR' },
-  'noto-serif': { family: '"Noto Serif KR", serif', weight: 700, scale: 1, label: 'Noto Serif KR' },
-  gowun: { family: '"Gowun Dodum", sans-serif', weight: 400, scale: 1.02, label: 'Gowun Dodum' },
-  'nanum-pen': { family: '"Nanum Pen Script", cursive', weight: 400, scale: 1.35, label: 'Nanum Pen Script' },
-  jua: { family: '"Jua", sans-serif', weight: 400, scale: 1.05, label: 'Jua' },
+  'noto-sans': { family: '"HC Noto Sans KR", "Noto Sans", sans-serif', weight: 700, scale: 1, label: 'Noto Sans KR' },
+  'noto-serif': { family: '"HC Noto Serif KR", serif', weight: 700, scale: 1, label: 'Noto Serif KR' },
+  gowun: { family: '"HC Gowun Dodum", sans-serif', weight: 400, scale: 1.02, label: 'Gowun Dodum' },
+  'nanum-pen': { family: '"HC Nanum Pen Script", cursive', weight: 400, scale: 1.35, label: 'Nanum Pen Script' },
+  jua: { family: '"HC Jua", sans-serif', weight: 400, scale: 1.05, label: 'Jua' },
 };
 
 type FontSpec = { family: string; weight: number; scale: number; label: string };
@@ -163,13 +163,13 @@ export const FRAME = { x: 56, y: 56, w: 968, h: 612, paper: '#FBF8F2', ink: '#2B
 const isFrame = (card: GreetingCard, edits: CardEdits) => (edits.style ?? card.layout.style) === 'frame';
 
 /** Measures the greeting text block (salutation, title, message, signature) on the 1080 canvas. */
-async function measureText(card: GreetingCard, lang: Lang, edits: CardEdits): Promise<{ block: TextBlock; cy: number }> {
+async function measureText(card: GreetingCard, lang: Lang, edits: CardEdits, waitFonts = true): Promise<{ block: TextBlock; cy: number }> {
   const layout = { ...card.layout, ...stripUndef(edits) };
   const font = fontFor(layout.font as FontKey, lang);
   const { title, body } = resolveText(card, lang, edits);
   const sal = salutation(lang, edits.to);
   const sig = signature(lang, edits.from);
-  await ensureFont(layout.font as FontKey, `${title}${body}${sal}${sig}`, lang);
+  if (waitFonts) await ensureFont(layout.font as FontKey, `${title}${body}${sal}${sig}`, lang);
 
   const m = document.createElement('canvas').getContext('2d')!;
   const fam = (px: number, w = font.weight) => `${w} ${px}px ${font.family}`;
@@ -245,6 +245,12 @@ function drawTextBlock(ctx: CanvasRenderingContext2D, b: TextBlock, cx: number, 
 }
 
 /** Text block as its own transparent canvas (used by the drag editor). Returns 1080-space size. */
+/** Where the message sits now (card pixels) — answered at once with the fonts already loaded, for the move buttons. */
+export async function textCenter(card: GreetingCard, lang: Lang, edits: CardEdits) {
+  const { cy } = await measureText(card, lang, edits, false);
+  return { x: edits.textOffset?.x ?? CARD_SIZE / 2, y: cy };
+}
+
 export async function renderTextLayer(card: GreetingCard, lang: Lang, edits: CardEdits, scale = 1) {
   const { block, cy } = await measureText(card, lang, edits);
   const c = document.createElement('canvas');
@@ -319,8 +325,8 @@ export async function renderCard(
   if (text) drawTextBlock(ctx, text.block, edits.textOffset?.x ?? CARD_SIZE / 2, text.cy);
 
   if (opts.watermark !== false && watermark.show) {
-    try { await document.fonts?.load(`700 ${watermark.size}px "Noto Sans KR"`, watermark.text); } catch { /* system font */ }
-    ctx.font = `700 ${watermark.size}px "Noto Sans KR", sans-serif`;
+    try { await document.fonts?.load(`700 ${watermark.size}px "HC Noto Sans KR"`, watermark.text); } catch { /* system font */ }
+    ctx.font = `700 ${watermark.size}px "HC Noto Sans KR", sans-serif`;
     ctx.textAlign = 'right';
     ctx.textBaseline = 'alphabetic';
     if (frame) {

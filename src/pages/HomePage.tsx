@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { startTransition, useEffect, useMemo, useState } from 'react';
 import { LOCALES } from '../lib/locales';
 import { Link, useNavigate } from 'react-router-dom';
 import { ChevronRight, Download, Pencil, RefreshCw, Search, Send, UserCheck, Zap } from 'lucide-react';
@@ -21,7 +21,6 @@ import { AdSlot } from '../components/AdSlot';
 import { ChipStrip } from '../components/ChipStrip';
 import { InstallCard } from '../components/InstallCard';
 import type { GreetingCard } from '../lib/types';
-import { useTilt } from '../lib/tilt';
 
 export function HomePage() {
   const { t, lang, path } = useI18n();
@@ -30,7 +29,6 @@ export function HomePage() {
   const toast = useToast();
   const popularIds = usePopularCardIds();
   const [offset, setOffset] = useState(0);
-  const tilt = useTilt();
   const today = useMemo(() => todaysCard(PRIMARY_CARDS, new Date(), offset), [offset]);
   const text = today.text[lang];
 
@@ -76,6 +74,8 @@ export function HomePage() {
   const iconBtn = 'raised flex min-h-[56px] sm:min-h-[64px] w-[48px] shrink-0 items-center justify-center rounded-[20px] border border-sun-light bg-white transition-[transform,border-color] duration-150 hover:border-sun active:scale-[0.97] sm:w-[56px]';
   const panel = 'paper -mx-4 px-4 py-10 sm:mx-0 sm:rounded-[28px] sm:px-8';
   const h2 = 'text-[26px] font-bold leading-[1.28] tracking-[-0.02em] sm:text-[30px]';
+  const [rest, setRest] = useState(false);
+  useEffect(() => { startTransition(() => setRest(true)); }, []);
   const dateLabel = new Date().toLocaleDateString(lang, { month: 'long', day: 'numeric', weekday: 'short' });
 
   return (
@@ -105,10 +105,10 @@ export function HomePage() {
             ))}
           </ChipStrip>
         </div>
-        <div key={today.id} className="mx-auto w-full min-w-0 max-w-[min(100%,40vh)] md:max-w-[560px] md:justify-self-end motion-safe:animate-rise">
+        <div key={today.id} className={`mx-auto w-full min-w-0 max-w-[min(100%,40vh)] md:max-w-[560px] md:justify-self-end ${offset > 0 ? 'motion-safe:animate-rise' : ''}`}>
           <h2 id="today-title" className="sr-only md:not-sr-only md:mb-2 md:block md:text-[22px] md:font-bold md:text-sun-deep">{t.today.title}</h2>
-          <div className="print-stack" onPointerMove={tilt.move} onPointerLeave={tilt.reset}>
-          <Link ref={tilt.ref} to={path(`card/${today.id}/`)} className="print" aria-label={`${t.today.send}: ${text.title}`}>
+          <div className="print-stack">
+          <Link to={path(`card/${today.id}/`)} className="print" aria-label={`${t.today.send}: ${text.title}`}>
             <CardCanvas card={today} lang={lang} eager animated size={720} alt={`${text.title} — ${text.body}`} />
           </Link>
           </div>
@@ -124,6 +124,9 @@ export function HomePage() {
         </div>
       </section>
 
+      {/* Everything below the hero renders right after it, in small interruptible slices (startTransition), so the
+          first screen is never held up by one long task. The placeholder keeps the footer below the fold meanwhile. */}
+      {rest ? (<>
       <InstallCard />
 
       <section aria-labelledby="cat-title" className={panel}>
@@ -131,7 +134,7 @@ export function HomePage() {
         <ul className="grid grid-cols-3 gap-2 min-[400px]:grid-cols-4 sm:gap-3 md:grid-cols-6 lg:grid-cols-9" role="list" id="home-cats">
           {LISTED_CATEGORIES.map((c) => (
             <li key={c.id}>
-              <Link to={path(`${c.id}/`)} className="group flex min-h-[104px] flex-col items-center justify-center gap-1.5 rounded-[20px] border border-sun-light/70 bg-white p-1.5 text-center transition-[transform,border-color] duration-200 hover:border-sun motion-safe:hover:-translate-y-0.5">
+              <Link to={path(`${c.id}/`)} className="group flex min-h-[104px] flex-col items-center justify-center gap-1.5 rounded-[20px] border border-sun-light/70 bg-white p-1.5 text-center transition-colors duration-200 hover:border-sun">
                 <Emoji name={c.emoji} size={44} />
                 <span className="max-w-full text-[15px] font-bold leading-tight hyphens-auto [overflow-wrap:anywhere] sm:text-[17px]">{c.name[lang]}</span>
               </Link>
@@ -144,10 +147,10 @@ export function HomePage() {
         <h2 id="svc-title" className={`mb-5 ${h2}`}>{t.services.title}</h2>
         <div className="grid gap-4 md:grid-cols-3">
           {services.map(({ to, s, emoji, fg, Icon }) => (
-            <Link key={to} to={to} className="group flex min-w-0 items-start gap-3 rounded-[20px] border border-sun-light bg-white p-5 transition-[transform,border-color] duration-200 hover:border-sun motion-safe:hover:-translate-y-0.5 sm:gap-4 md:flex-col lg:flex-row">
+            <Link key={to} to={to} className="group flex min-w-0 items-start gap-3 rounded-[20px] border border-sun-light bg-white p-5 transition-colors duration-200 hover:border-sun sm:gap-4 md:flex-col lg:flex-row">
               <span className="flex h-[60px] w-[60px] shrink-0 items-center justify-center rounded-[14px] bg-[#FFF8EC] sm:h-[72px] sm:w-[72px]"><Emoji name={emoji} size={48} /></span>
               <span className="min-w-0 flex-1">
-                <span className="flex items-start justify-between gap-2 text-[22px] font-extrabold leading-[1.35] text-ink [overflow-wrap:anywhere]"><span className="min-w-0">{s.title}</span><ChevronRight size={26} aria-hidden="true" className="shrink-0 text-sun-dark transition-transform motion-safe:group-hover:translate-x-1" /></span>
+                <span className="flex items-start justify-between gap-2 text-[22px] font-extrabold leading-[1.35] text-ink [overflow-wrap:anywhere]"><span className="min-w-0">{s.title}</span><ChevronRight size={26} aria-hidden="true" className="shrink-0 text-sun-dark" /></span>
                 <span className={`mt-2 inline-flex max-w-full items-center gap-1 whitespace-nowrap rounded-full border border-current bg-white px-2.5 py-0.5 text-[15px] font-extrabold leading-tight md:whitespace-normal ${fg}`} data-testid="svc-tag"><Icon size={16} strokeWidth={2.75} aria-hidden="true" className="shrink-0" />{s.tag}</span>
                 <span className="mt-2 block text-[18px] text-[#5A4A33]">{s.desc}</span>
               </span>
@@ -171,12 +174,13 @@ export function HomePage() {
       <section aria-labelledby="popular-title">
         <div className="mb-5 flex items-center justify-between gap-2">
           <h2 id="popular-title" className={`flex items-center gap-2 ${h2}`}><Emoji name="star" size={36} />{t.popular.popular}</h2>
-          <Link to={path('cards/?sort=popular')} className="flex min-h-touch shrink-0 items-center rounded-full px-3 text-[18px] font-semibold text-sun-deep hover:bg-sun-light">{t.popular.seeAll}</Link>
+          <Link to={path('cards/?sort=popular')} className="flex min-h-touch shrink-0 items-center rounded-full px-3 text-[18px] font-semibold text-sun-deep hover:bg-sun-light">{t.popular.seeAll}<span className="sr-only">: {t.popular.popular}</span></Link>
         </div>
         <CardGrid cards={popular} />
       </section>
 
       <AdSlot slot="home_mid" />
+      </>) : <div aria-hidden="true" className="min-h-[150vh]" />}
     </div>
   );
 }

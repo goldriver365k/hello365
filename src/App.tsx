@@ -7,7 +7,7 @@ import { Layout } from './components/Layout';
 import { HomePage } from './pages/HomePage';
 
 // Only the home page ships in the first download; every other page loads when it is opened
-// (and is fetched in the background once the home page is idle, so moving on stays instant).
+// (and is fetched in the background as soon as the visitor starts using the page, so moving on stays instant).
 const loadCardListPage = () => import('./pages/CardListPage').then((m) => ({ default: m.CardListPage }));
 const CardListPage = lazy(loadCardListPage);
 const loadCardPage = () => import('./pages/CardPage').then((m) => ({ default: m.CardPage }));
@@ -30,9 +30,28 @@ const loadNaverCallbackPage = () => import('./pages/NaverCallbackPage').then((m)
 const NaverCallbackPage = lazy(loadNaverCallbackPage);
 
 // About, guide and legal pages carry long text in 10 languages — loaded only when opened.
-const InfoPage = lazy(() => import('./pages/InfoPage').then((m) => ({ default: m.InfoPage })));
+const loadInfoPage = () => import('./pages/InfoPage').then((m) => ({ default: m.InfoPage }));
+const InfoPage = lazy(loadInfoPage);
+const INFO_DOCS = ['about', 'guide', 'privacy', 'terms', 'copyright'] as const;
 
-const WAIT = <p role="status" className="py-16 text-center text-lg">…</p>;
+/**
+ * Fetches the code of the page a visitor lands on before the first render (main.tsx), so the page appears
+ * complete in one go instead of a placeholder that then pushes the footer down.
+ */
+export function preloadRoute(pathname: string, search: string): Promise<unknown> {
+  const [first, second] = pathname.split('/').filter(Boolean);
+  if (first === 'admin') return loadAdminPage();
+  if (first === 'auth') return loadNaverCallbackPage();
+  if (!first || !(LANGS as string[]).includes(first)) return Promise.resolve();
+  if (second === 'card') return new URLSearchParams(search).get('v') === '1' ? loadCardViewPage() : loadCardPage();
+  const page: Record<string, () => Promise<unknown>> = { cards: loadCardListPage, favorites: loadFavoritesPage, login: loadLoginPage, my: loadMyPage, consent: loadConsentPage };
+  if (!second) return Promise.resolve();
+  if ((INFO_DOCS as readonly string[]).includes(second)) return loadInfoPage();
+  return (page[second] ?? loadCardListPage)();
+}
+
+// Placeholder while a page's code loads; tall enough that the footer never jumps into view and back.
+const WAIT = <p role="status" className="min-h-[70vh] py-16 text-center text-lg">…</p>;
 
 function LangShell() {
   const { lang } = useParams();
@@ -56,11 +75,12 @@ function LangShell() {
 
 export function App() {
   useEffect(() => {
-    // Warm up the pages people open next from the home page, after it has finished loading.
-    const warm = () => { void loadCardPage(); void loadCardListPage(); };
-    const w = window as Window & { requestIdleCallback?: (cb: () => void) => number };
-    const t = window.setTimeout(() => (w.requestIdleCallback ? w.requestIdleCallback(warm) : warm()), 2500);
-    return () => window.clearTimeout(t);
+    // Warm up the pages people open next once the visitor starts using the page (first touch, click, key or scroll),
+    // so the code is ready by the time they tap a card — and nothing competes with the first load.
+    const events = ['pointerdown', 'keydown', 'scroll'] as const;
+    const warm = () => { events.forEach((e) => window.removeEventListener(e, warm)); void loadCardPage(); void loadCardListPage(); };
+    events.forEach((e) => window.addEventListener(e, warm, { once: true, passive: true }));
+    return () => events.forEach((e) => window.removeEventListener(e, warm));
   }, []);
   return (
     <Suspense fallback={WAIT}>
@@ -79,7 +99,7 @@ export function App() {
         <Route path="login" element={<LoginPage />} />
         <Route path="my" element={<MyPage />} />
         <Route path="consent/:token" element={<ConsentPage />} />
-        {(['about', 'guide', 'privacy', 'terms', 'copyright'] as const).map((d) => (
+        {INFO_DOCS.map((d) => (
           <Route key={d} path={d} element={<InfoPage doc={d} />} />
         ))}
         <Route path=":category" element={<CardListPage />} />

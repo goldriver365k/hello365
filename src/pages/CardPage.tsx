@@ -50,7 +50,7 @@ export function CardPage() {
       </button>
       {/* Mobile order: card → how to send → tools. Desktop: card + tools on the left, sending on the right. */}
       <div className="grid gap-6 md:grid-cols-2 md:items-start">
-        <div className="md:col-start-1 md:row-start-1">
+        <div className="min-w-0 md:col-start-1 md:row-start-1">
           <div className="rounded-[24px] border border-[rgba(120,80,20,0.10)] bg-white p-2 shadow-[0_10px_30px_rgba(120,80,20,0.14)]">
             <CardCanvas card={card} lang={lang} edits={edits} eager animated size={720} alt={`${text.title} — ${text.body}`} className="!rounded-[18px]" />
           </div>
@@ -62,8 +62,8 @@ export function CardPage() {
           <div className="mt-4"><TextAdjust card={card} edits={edits} onChange={setEdits} /></div>
           <div className="mt-4"><GreetingPicker card={card} edits={edits} onChange={setEdits} onCustom={() => { setEditing(true); setTimeout(() => document.getElementById('card-editor')?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 50); }} /></div>
         </div>
-        <div className="md:col-start-2 md:row-span-2 md:row-start-1 md:sticky md:top-24"><ShareSheet card={card} edits={edits} /></div>
-        <div className="space-y-3 md:col-start-1 md:row-start-2">
+        <div className="min-w-0 md:col-start-2 md:row-span-2 md:row-start-1 md:sticky md:top-24"><ShareSheet card={card} edits={edits} /></div>
+        <div className="min-w-0 space-y-3 md:col-start-1 md:row-start-2">
           <div className="grid grid-cols-2 gap-3">
             <button type="button" onClick={() => fav.toggle(card.id)} aria-pressed={fav.has(card.id)}
               className="flex min-h-[56px] items-center justify-center gap-2 rounded-2xl border-2 border-sun-light bg-white text-lg font-bold">

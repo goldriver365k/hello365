@@ -19,7 +19,7 @@ export default {
       },
       fontFamily: {
         logo: ['"HC Logo"', 'Montserrat', '"Pretendard Variable"', 'system-ui', 'sans-serif'],
-        sans: ['"Pretendard Variable"', 'Pretendard', '"Noto Sans KR"', '"Noto Sans"', 'system-ui', 'sans-serif'],
+        sans: ['"Pretendard Variable"', 'Pretendard', '"Pretendard Fallback"', '"Noto Sans KR"', '"Noto Sans"', 'system-ui', 'sans-serif'],
       },
       fontSize: {
         base: ['18px', '1.65'],

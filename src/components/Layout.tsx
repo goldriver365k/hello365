@@ -1,6 +1,6 @@
-import { useEffect, useState, type ReactNode } from 'react';
+import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { Link, NavLink, useLocation, useNavigate } from 'react-router-dom';
-import { BookOpen, ExternalLink, Heart, Home, LayoutGrid, LogIn, LogOut, Mail, Menu, Sparkles, User, UserPlus, X, type LucideIcon } from 'lucide-react';
+import { BookOpen, ChevronDown, ExternalLink, Globe, Heart, Home, LayoutGrid, LogIn, LogOut, Mail, Menu, Sparkles, User, UserPlus, X, type LucideIcon } from 'lucide-react';
 import { useI18n, LANG_KEY } from '../i18n/I18nProvider';
 import { useAuth } from '../lib/auth';
 import { safeStorage } from '../lib/storage';
@@ -51,10 +51,15 @@ function Header() {
         </nav>
         <div className="flex shrink-0 items-center gap-1.5 min-[400px]:gap-2">
           <label className="sr-only" htmlFor="lang-select">{t.nav.language}</label>
-          <select id="lang-select" value={lang} onChange={(e) => switchLang(e.target.value)}
-            className="min-h-touch w-[88px] cursor-pointer rounded-xl border-2 border-sun-light bg-white px-1 text-lg min-[400px]:w-auto min-[400px]:px-2">
-            {LANGS.map((l) => <option key={l} value={l}>{LOCALES[l].label}</option>)}
-          </select>
+          {/* Compact language picker: globe + native select (sized to the current language, not the longest name). */}
+          <span className="relative flex items-center">
+            <Globe size={20} aria-hidden="true" className="pointer-events-none absolute left-2.5 hidden text-sun-dark sm:block" />
+            <select id="lang-select" value={lang} onChange={(e) => switchLang(e.target.value)}
+              className="min-h-touch w-[88px] cursor-pointer rounded-xl border-2 border-sun-light bg-white px-1 text-lg transition-colors hover:border-sun sm:w-[168px] sm:appearance-none sm:pl-9 sm:pr-7">
+              {LANGS.map((l) => <option key={l} value={l}>{LOCALES[l].label}</option>)}
+            </select>
+            <ChevronDown size={18} aria-hidden="true" className="pointer-events-none absolute right-2 hidden text-ink/60 sm:block" />
+          </span>
           <Link to={path(userId ? 'my/' : 'login/')} className="hidden min-h-touch items-center gap-2 rounded-xl bg-white px-3 text-lg font-semibold shadow-sm sm:flex">
             {userId ? <User size={20} aria-hidden="true" /> : <LogIn size={20} aria-hidden="true" />}{userId ? t.nav.my : t.nav.login}
           </Link>
@@ -163,20 +168,33 @@ function Footer() {
   );
 }
 
+const undecided = () => (analyticsAvailable && analyticsConsent() === null) || (adsConfigured && adConsent() === null);
+const choose = (v: 'granted' | 'denied') => { if (analyticsAvailable) setAnalyticsConsent(v); if (adsConfigured) setAdConsent(v); };
+
 function CookieBar() {
-  const { t } = useI18n();
-  const [show, setShow] = useState((analyticsAvailable && analyticsConsent() === null) || (adsConfigured && adConsent() === null));
+  const { t, lang } = useI18n();
+  const [show, setShow] = useState(undecided);
+  // Pre-rendered pages already painted this bar (scripts/prerender.mjs, outside #root). The app keeps that element
+  // while the language matches, so the page does not paint the same bar twice; its buttons report the choice here.
+  const [pre, setPre] = useState(() => (typeof document === 'undefined' ? null : document.getElementById('pre-cookie')));
   useEffect(() => { initAnalytics(); }, []);
-  if (!show) return null;
+  useEffect(() => {
+    if (!pre) return;
+    if (pre.dataset.lang !== lang) { pre.remove(); setPre(null); return; }
+    const onPick = (e: Event) => { choose((e as CustomEvent<'granted' | 'denied'>).detail); setShow(false); };
+    window.addEventListener('hc365:consent', onPick);
+    return () => window.removeEventListener('hc365:consent', onPick);
+  }, [pre, lang]);
+  if (!show || (pre && pre.dataset.lang === lang)) return null;
   // One simple bar for analytics + ad cookies (no full-screen popup). Declining keeps every feature working.
-  const choose = (v: 'granted' | 'denied') => { if (analyticsAvailable) setAnalyticsConsent(v); if (adsConfigured) setAdConsent(v); setShow(false); };
+  const pick = (v: 'granted' | 'denied') => { choose(v); setShow(false); };
   return (
     <div className="fixed inset-x-0 bottom-[72px] z-40 px-3 xl:bottom-4">
       <div className="mx-auto flex max-w-3xl flex-col gap-3 rounded-2xl bg-white p-4 shadow-card sm:flex-row sm:items-center">
         <p className="flex-1 text-lg">{t.cookie.text}</p>
         <div className="flex gap-2">
-          <button className="min-h-touch rounded-xl bg-free px-5 text-lg font-bold text-white" onClick={() => choose('granted')}>{t.cookie.accept}</button>
-          <button className="min-h-touch rounded-xl border-2 border-ink/30 px-5 text-lg" onClick={() => choose('denied')}>{t.cookie.decline}</button>
+          <button className="min-h-touch rounded-xl bg-free px-5 text-lg font-bold text-white" onClick={() => pick('granted')}>{t.cookie.accept}</button>
+          <button className="min-h-touch rounded-xl border-2 border-ink/30 px-5 text-lg" onClick={() => pick('denied')}>{t.cookie.decline}</button>
         </div>
       </div>
     </div>
@@ -187,12 +205,16 @@ export function Layout({ children }: { children: ReactNode }) {
   const loc = useLocation();
   const { lang } = useI18n();
   useEffect(() => { window.scrollTo(0, 0); trackPage(loc.pathname, lang); }, [loc.pathname, lang]);
+  // Soft fade between pages — only after the visitor moves (the first page appears at once) and only when motion is on.
+  const firstPath = useRef(loc.pathname);
+  const [motion] = useMotionPref();
+  const fade = motion && loc.pathname !== firstPath.current;
   return (
     <>
       <div className="min-h-screen bg-cream text-ink">
         <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:bg-white focus:p-3">Skip to content</a>
         <Header />
-        <main id="main" className="mx-auto max-w-6xl px-4 pb-8 pt-4">{children}</main>
+        <main id="main" key={fade ? loc.pathname : undefined} className={`mx-auto max-w-6xl px-4 pb-8 pt-4 ${fade ? 'page-in' : ''}`}>{children}</main>
         <Footer />
         <BottomNav />
         <CookieBar />

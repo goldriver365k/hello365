@@ -10,7 +10,7 @@ export interface LocaleInfo {
 /** Per-language metadata shared with scripts/prerender.mjs (src/data/locales.json). */
 export const LOCALES = data as unknown as Record<Lang, LocaleInfo>;
 
-/** Extra Google Fonts per language, loaded only when that language is opened (Korean fonts load from index.html). */
+/** Extra Google Fonts per language, loaded only when that language is opened (card-art fonts: registerCardFonts). */
 const LANG_FONT_CSS: Partial<Record<Lang, string>> = {
   en: 'family=Noto+Serif:wght@700',
   ja: 'family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@700',
@@ -22,7 +22,7 @@ const LANG_FONT_CSS: Partial<Record<Lang, string>> = {
   id: 'family=Noto+Sans:wght@400;500;700&family=Noto+Serif:wght@700',
   th: 'family=Noto+Sans+Thai:wght@400;500;700&family=Noto+Serif+Thai:wght@700&family=Noto+Sans:wght@400;700',
 };
-/** Card-art families for Korean cards and the watermark. Loaded only when a card is drawn (not render-blocking). */
+/** Card-art families for Korean cards and the watermark. Registered only when a card is drawn (see registerCardFonts). */
 const CARD_FONT_CSS = 'family=Noto+Sans+KR:wght@400;500;700;800&family=Noto+Serif+KR:wght@700&family=Gowun+Dodum&family=Nanum+Pen+Script&family=Jua';
 const sheetLoads = new Map<string, Promise<void>>();
 function loadSheet(id: string, q: string): Promise<void> {
@@ -48,7 +48,47 @@ function loadSheet(id: string, q: string): Promise<void> {
 /** Resolves once the @font-face rules a card in `lang` needs are present, so document.fonts.load can fetch them. */
 export function loadCardFontCss(lang: Lang): Promise<void> {
   const q = LANG_FONT_CSS[lang];
-  return Promise.all([loadSheet('fonts-card', CARD_FONT_CSS), q ? loadSheet(`fonts-${lang}`, q) : undefined]).then(() => undefined);
+  return Promise.all([registerCardFonts(), q ? loadSheet(`fonts-${lang}`, q) : undefined]).then(() => undefined);
+}
+
+/**
+ * The card-art families are only ever drawn on canvas, so they are registered as FontFace objects instead of
+ * a stylesheet: nothing blocks or restyles the page, and each family downloads only the unicode-range slices
+ * a card's text actually uses (document.fonts.load picks them). They get an "HC " prefix ("HC Jua", see FONTS in
+ * compose.ts) so they never stand in for the page's own font stacks, which also name "Noto Sans KR".
+ */
+let cardFonts: Promise<void> | null = null;
+function registerCardFonts(): Promise<void> {
+  if (typeof document === 'undefined' || typeof FontFace === 'undefined') return Promise.resolve();
+  cardFonts ??= Promise.race([
+    fetch(`https://fonts.googleapis.com/css2?${CARD_FONT_CSS}&display=swap`)
+      .then((r) => (r.ok ? r.text() : ''))
+      .then((css) => {
+        for (const face of parseFontFaces(css)) {
+          try { document.fonts.add(new FontFace(`HC ${face.family}`, face.src, face.descriptors)); } catch { /* skip a bad rule */ }
+        }
+      })
+      .catch(() => undefined),
+    new Promise<void>((resolve) => setTimeout(resolve, 4000)), // never block drawing forever; system fonts are the fallback
+  ]);
+  return cardFonts;
+}
+
+/** Reads the @font-face rules of a Google Fonts stylesheet. */
+export function parseFontFaces(css: string) {
+  const out: { family: string; src: string; descriptors: FontFaceDescriptors }[] = [];
+  for (const [, body] of css.matchAll(/@font-face\s*{([^}]*)}/g)) {
+    const prop = (k: string) => new RegExp(`${k}\\s*:\\s*([^;]+);?`).exec(body)?.[1].trim();
+    const family = prop('font-family')?.replace(/^['"]|['"]$/g, '');
+    const src = prop('src');
+    if (!family || !src) continue;
+    const descriptors: FontFaceDescriptors = { display: 'swap' };
+    const style = prop('font-style'); if (style) descriptors.style = style;
+    const weight = prop('font-weight'); if (weight) descriptors.weight = weight;
+    const range = prop('unicode-range'); if (range) descriptors.unicodeRange = range;
+    out.push({ family, src, descriptors });
+  }
+  return out;
 }
 
 export function ensureLangFonts(lang: Lang) {

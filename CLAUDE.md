@@ -20,6 +20,7 @@
 ```bash
 npm run build && npm test && npm run test:e2e
 ```
+성능·품질 점검: `CHROME_PATH=/opt/pw-browsers/chromium npm run lhci` (Lighthouse CI, `lighthouserc.json` — 접근성·기술·SEO 100, 성능 ≥90 필수 / 목표 95+). `npm run serve:dist`는 Netlify처럼 gzip으로 dist를 서빙(로컬 측정용).
 DB 변경 시 `npm run test:db`(로컬 PostgreSQL), Edge Function 변경 시 `deno check supabase/functions/*/index.ts`.
 
 ## 디자인 규칙
@@ -28,6 +29,7 @@ DB 변경 시 `npm run test:db`(로컬 PostgreSQL), Edge Function 변경 시 `de
 - UI 아이콘은 lucide-react, SNS 로고는 `BrandIcons.tsx`(Simple Icons, 공식 색) — 이모지를 UI 아이콘으로 쓰지 않는다
 - 채움(주요) 버튼은 `bg-free`(#1F6B45) 한 색만 사용(흰 글씨 대비 6.47:1). `bg-sun-dark`(#9C6212)는 로고·링크·아이브로우 등 장식용 — `bg-sun` 위에 흰 글씨 금지
 - 움직임은 `CardCanvas animated`(큰 카드만)와 CSS 소형 전환(`motion-safe:animate-rise`/`animate-drop`, tailwind.config)만, `useMotionPref` 존중 — 첫 화면 속도를 위해 애니메이션 라이브러리는 쓰지 않는다
+- 첫 화면 속도 규칙: 사이트 CSS는 prerender 페이지에 인라인, 쿠키 동의 띠는 prerender가 `#root` 밖에 미리 그리고 앱(`CookieBar`)은 그 요소를 그대로 쓴다. 카드 글꼴은 스타일시트가 아니라 FontFace로 `HC ` 접두 이름(`"HC Jua"` 등)으로 등록 — 페이지 글꼴 스택과 이름이 겹치면 화면이 밀린다(CLS). 손님(세션 없음)은 Supabase 라이브러리를 받지 않고 공개 데이터는 `restGet`/`restRpc`로 읽는다
 - 첫 다운로드는 홈 화면만: 다른 페이지는 `App.tsx`의 `lazy()`, Supabase는 `getSupabase()`(`src/lib/supabaseConfig.ts`)로 필요할 때 불러온다. 홈에 무거운 import를 추가하지 않는다
 - 변경 후 `npx playwright test design-audit --project=desktop` 통과 필수 (6개 너비, axe 심각 오류 0)
 

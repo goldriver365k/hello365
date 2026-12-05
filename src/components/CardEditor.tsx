@@ -2,7 +2,7 @@ import { lazy, Suspense, useEffect, useRef, useState, type ReactNode } from 'rea
 import { LOCALES } from '../lib/locales';
 import { ArrowDown, ArrowLeft, ArrowRight, ArrowUp, Camera, ImageIcon, Move, Palette, PenLine, Smile, Trash2, Type } from 'lucide-react';
 import { useI18n } from '../i18n/I18nProvider';
-import { CARD_SIZE, fontChoices, fontFor, renderCard, renderTextLayer } from '../lib/compose';
+import { CARD_SIZE, fontChoices, fontFor, renderCard, textCenter } from '../lib/compose';
 import type { CardEdits, GreetingCard, TextPosition } from '../lib/types';
 import { CARDS } from '../data/cards';
 import { Emoji } from './Emoji';
@@ -137,7 +137,7 @@ export function TextAdjust({ card, edits, onChange }: { card: GreetingCard; edit
   });
   /** Nudge the text block by 40px on the 1080 canvas (starts from where it is drawn now). */
   const nudge = async (dx: number, dy: number) => {
-    const from: { x: number; y: number } = edits.textOffset ?? await renderTextLayer(card, lang, edits).then((l) => ({ x: l.cx, y: l.cy }));
+    const from: { x: number; y: number } = edits.textOffset ?? await textCenter(card, lang, edits);
     const clamp = (v: number) => Math.min(CARD_SIZE - 100, Math.max(100, Math.round(v)));
     set({ textOffset: { x: clamp(from.x + dx), y: clamp(from.y + dy) } });
   };
@@ -161,7 +161,7 @@ export function TextAdjust({ card, edits, onChange }: { card: GreetingCard; edit
         </div>
         <div>
           <p className={label}>{t.edit.size}</p>
-          <div className="mt-2 flex items-center gap-3">
+          <div className="mt-2 flex flex-wrap items-center gap-3">
             <button type="button" className={chip(false)} onClick={() => resize(-1)} data-testid="text-smaller">{t.edit.smaller} A-</button>
             <span className="min-w-[64px] text-center text-xl font-bold" data-testid="text-size" aria-live="polite">{sizePct}%</span>
             <button type="button" className={chip(false)} onClick={() => resize(1)} data-testid="text-larger">{t.edit.larger} A+</button>
