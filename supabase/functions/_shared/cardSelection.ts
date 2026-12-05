@@ -48,6 +48,11 @@ export function selectCard(input: SelectionInput): string | null {
     const byCat = usable.filter((c) => input.categories.includes(c.category));
     if (byCat.length) pool = byCat;
   }
+  // Holiday and festival cards (Christmas, Diwali, Eid…) only for someone who picked that category, never at random.
+  if (pool === usable) {
+    const everyday = usable.filter((c) => !c.occasion);
+    if (everyday.length) pool = everyday;
+  }
   // Weekday cards only on their own weekday.
   pool = pool.filter((c) => c.weekday === undefined || c.weekday === null || c.weekday === input.localWeekday);
   if (!pool.length) pool = usable;

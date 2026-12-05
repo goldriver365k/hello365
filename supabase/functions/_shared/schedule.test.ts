@@ -94,4 +94,9 @@ describe('selectCard', () => {
   it('fixed mode repeats the chosen card', () => {
     expect(selectCard({ ...base, categories: ['random'], cardMode: 'fixed', fixedCardId: 'h-1' })).toBe('h-1');
   });
+  it('sends festival cards only to people who picked that festival', () => {
+    const withFest = [...cards, { id: 'diwali-001', category: 'diwali', occasion: 'diwali', languages: ['ko', 'hi'] }];
+    for (let seed = 0; seed < 40; seed++) expect(selectCard({ ...base, cards: withFest, seed, categories: ['random'] })).not.toBe('diwali-001');
+    expect(selectCard({ ...base, cards: withFest, language: 'hi', categories: ['diwali'] })).toBe('diwali-001');
+  });
 });
