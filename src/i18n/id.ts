@@ -51,7 +51,7 @@ export const id: Messages = {
     videoNote: 'Beberapa aplikasi pesan menampilkannya sebagai video pendek, bukan foto.', motionOn: 'Nyalakan animasi', motionOff: 'Matikan animasi',
   },
   favorites: {
-    title: 'Favorit', empty: 'Belum ada favorit. Ketuk ♡ di kartu mana saja.', emptyHint: 'Ketuk ♡ di pojok kanan atas gambar kartu untuk menyimpannya di sini.', browse: 'Lihat semua kartu', suggest: 'Bagaimana dengan kartu ini?', loginKeep: 'Masuk agar favorit tetap ada di semua perangkat.',
+    title: 'Favorit', empty: 'Belum ada favorit. Ketuk ♡ di kartu mana saja.', emptyHint: 'Ketuk ♡ di samping nama kartu untuk menyimpannya di sini.', browse: 'Lihat semua kartu', suggest: 'Bagaimana dengan kartu ini?', loginKeep: 'Masuk agar favorit tetap ada di semua perangkat.',
     localNote: 'Tanpa akun, favorit hanya tersimpan di perangkat ini dan bisa hilang jika data browser dihapus.',
     import: 'Pindahkan {n} favorit dari perangkat ini ke akun saya', imported: 'Favorit dipindahkan ke akunmu',
   },

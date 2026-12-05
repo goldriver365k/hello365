@@ -108,7 +108,7 @@ const ko = {
   },
   favorites: {
     title: '즐겨찾기',
-    empty: '아직 즐겨찾기한 카드가 없어요. 카드의 ♡ 버튼을 눌러 보세요.', emptyHint: '카드 그림 오른쪽 위의 ♡를 누르면 여기에 모여요.', browse: '전체 카드 둘러보기', suggest: '이런 카드는 어떠세요?', loginKeep: '로그인하면 다른 기기에서도 즐겨찾기가 유지돼요.',
+    empty: '아직 즐겨찾기한 카드가 없어요. 카드의 ♡ 버튼을 눌러 보세요.', emptyHint: '카드 이름 옆의 ♡를 누르면 여기에 모아 둘 수 있어요.', browse: '전체 카드 둘러보기', suggest: '이런 카드는 어떠세요?', loginKeep: '로그인하면 다른 기기에서도 즐겨찾기가 유지돼요.',
     localNote: '로그인하지 않으면 즐겨찾기가 이 기기에만 저장되며, 브라우저 기록을 지우면 사라질 수 있어요.',
     import: '이 기기의 즐겨찾기 {n}개를 내 계정으로 가져오기',
     imported: '즐겨찾기를 계정으로 가져왔어요',
@@ -331,7 +331,7 @@ const en: Messages = {
     videoNote: 'Some messengers show it as a short video rather than a picture.', motionOn: 'Turn motion on', motionOff: 'Turn motion off',
   },
   favorites: {
-    title: 'Favorites', empty: 'No favorites yet. Tap ♡ on any card.', emptyHint: 'Tap ♡ at the top right of a card picture to keep it here.', browse: 'Browse all cards', suggest: 'How about these?', loginKeep: 'Log in to keep favorites on all your devices.',
+    title: 'Favorites', empty: 'No favorites yet. Tap ♡ on any card.', emptyHint: 'Tap ♡ next to a card’s name to keep it here.', browse: 'Browse all cards', suggest: 'How about these?', loginKeep: 'Log in to keep favorites on all your devices.',
     localNote: 'Without an account, favorites are saved on this device only and may be lost if browser data is cleared.',
     import: 'Import {n} favorites from this device into my account', imported: 'Favorites imported to your account',
   },

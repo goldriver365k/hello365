@@ -51,7 +51,7 @@ export const es: Messages = {
     videoNote: 'Algunas apps lo muestran como un video corto en lugar de una foto.', motionOn: 'Activar animación', motionOff: 'Desactivar animación',
   },
   favorites: {
-    title: 'Favoritos', empty: 'Aún no tienes favoritos. Toca ♡ en cualquier tarjeta.', emptyHint: 'Toca ♡ en la esquina superior derecha de una tarjeta para guardarla aquí.', browse: 'Ver todas las tarjetas', suggest: '¿Qué tal estas?', loginKeep: 'Inicia sesión para conservar tus favoritos en todos tus dispositivos.',
+    title: 'Favoritos', empty: 'Aún no tienes favoritos. Toca ♡ en cualquier tarjeta.', emptyHint: 'Toca ♡ junto al nombre de una tarjeta para guardarla aquí.', browse: 'Ver todas las tarjetas', suggest: '¿Qué tal estas?', loginKeep: 'Inicia sesión para conservar tus favoritos en todos tus dispositivos.',
     localNote: 'Sin cuenta, los favoritos se guardan solo en este dispositivo y pueden perderse si borras los datos del navegador.',
     import: 'Importar {n} favoritos de este dispositivo a mi cuenta', imported: 'Favoritos importados a tu cuenta',
   },

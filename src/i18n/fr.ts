@@ -51,7 +51,7 @@ export const fr: Messages = {
     videoNote: 'Certaines messageries l’affichent comme une courte vidéo plutôt qu’une photo.', motionOn: 'Activer l’animation', motionOff: 'Désactiver l’animation',
   },
   favorites: {
-    title: 'Favoris', empty: 'Aucun favori pour l’instant. Touchez ♡ sur une carte.', emptyHint: 'Touchez ♡ en haut à droite d’une carte pour la garder ici.', browse: 'Voir toutes les cartes', suggest: 'Et celles-ci ?', loginKeep: 'Connectez-vous pour garder vos favoris sur tous vos appareils.',
+    title: 'Favoris', empty: 'Aucun favori pour l’instant. Touchez ♡ sur une carte.', emptyHint: 'Touchez ♡ à côté du nom d’une carte pour la garder ici.', browse: 'Voir toutes les cartes', suggest: 'Et celles-ci ?', loginKeep: 'Connectez-vous pour garder vos favoris sur tous vos appareils.',
     localNote: 'Sans compte, les favoris sont gardés sur cet appareil uniquement et peuvent disparaître si les données du navigateur sont effacées.',
     import: 'Importer {n} favoris de cet appareil dans mon compte', imported: 'Favoris importés dans votre compte',
   },

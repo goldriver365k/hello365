@@ -51,7 +51,7 @@ export const zh: Messages = {
     videoNote: '部分聊天应用会显示为短视频而不是图片。', motionOn: '开启动画', motionOff: '关闭动画',
   },
   favorites: {
-    title: '收藏', empty: '还没有收藏。点击卡片上的 ♡ 即可收藏。', emptyHint: '点击卡片图片右上角的 ♡，就会收藏到这里。', browse: '浏览全部卡片', suggest: '看看这些卡片吧', loginKeep: '登录后，在其他设备上也能保留收藏。',
+    title: '收藏', empty: '还没有收藏。点击卡片上的 ♡ 即可收藏。', emptyHint: '点击卡片名称旁的 ♡，就会收藏到这里。', browse: '浏览全部卡片', suggest: '看看这些卡片吧', loginKeep: '登录后，在其他设备上也能保留收藏。',
     localNote: '未登录时，收藏只保存在这台设备上，清除浏览器数据后可能会丢失。',
     import: '把这台设备上的 {n} 个收藏导入我的账户', imported: '收藏已导入账户',
   },

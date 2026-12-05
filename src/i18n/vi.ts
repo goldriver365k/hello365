@@ -51,7 +51,7 @@ export const vi: Messages = {
     videoNote: 'Một số ứng dụng nhắn tin sẽ hiển thị dưới dạng video ngắn thay vì ảnh.', motionOn: 'Bật chuyển động', motionOff: 'Tắt chuyển động',
   },
   favorites: {
-    title: 'Yêu thích', empty: 'Chưa có thiệp yêu thích. Chạm ♡ trên thiệp bất kỳ.', emptyHint: 'Chạm ♡ ở góc trên bên phải của thiệp để lưu vào đây.', browse: 'Xem tất cả thiệp', suggest: 'Bạn thử xem những thiệp này nhé', loginKeep: 'Đăng nhập để giữ thiệp yêu thích trên mọi thiết bị.',
+    title: 'Yêu thích', empty: 'Chưa có thiệp yêu thích. Chạm ♡ trên thiệp bất kỳ.', emptyHint: 'Chạm ♡ cạnh tên thiệp để lưu vào đây.', browse: 'Xem tất cả thiệp', suggest: 'Bạn thử xem những thiệp này nhé', loginKeep: 'Đăng nhập để giữ thiệp yêu thích trên mọi thiết bị.',
     localNote: 'Khi chưa đăng nhập, thiệp yêu thích chỉ lưu trên thiết bị này và có thể mất nếu xóa dữ liệu trình duyệt.',
     import: 'Chuyển {n} thiệp yêu thích từ thiết bị này vào tài khoản', imported: 'Đã chuyển thiệp yêu thích vào tài khoản',
   },
