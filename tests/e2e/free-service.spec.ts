@@ -163,7 +163,7 @@ test('card page: Korean puts KakaoTalk first; save produces a 1080px PNG', async
   await page.goto('/ko/card/good-morning-001/');
   const first = page.locator('[data-channel]').first();
   await expect(first).toHaveAttribute('data-channel', 'kakao');
-  const [download] = await Promise.all([page.waitForEvent('download'), page.locator('[data-channel=save]').click()]);
+  const [download] = await Promise.all([page.waitForEvent('download'), page.locator('[data-action=save], [data-channel=save]').first().click()]);
   expect(download.suggestedFilename()).toBe('HelloCard365-good-morning-001.png');
   const path = await download.path();
   const fs = await import('node:fs');
@@ -180,6 +180,17 @@ test('card page: English puts WhatsApp first and links use official share URL', 
   await expect(page.locator('[data-channel]').first()).toHaveAttribute('data-channel', /whatsapp|device/);
   const [popup] = await Promise.all([context.waitForEvent('page'), page.locator('[data-channel=whatsapp]').click()]);
   expect(popup.url()).toMatch(/^https:\/\/(wa\.me|api\.whatsapp\.com)\//);
+  await popup.close();
+});
+
+test('card page: Japanese puts LINE first, LINE opens the official share URL, and the preview tags are complete', async ({ page, context }) => {
+  await context.route(/^https:\/\/social-plugins\.line\.me\//, (route) => route.fulfill({ status: 200, contentType: 'text/html', body: 'ok' }));
+  await page.goto('/ja/card/diwali-001/');
+  await expect(page.locator('[data-channel]').first()).toHaveAttribute('data-channel', 'line');
+  await expect(page.locator('meta[property="og:image"]')).toHaveAttribute('content', /\/og\/diwali-001\.jpg$/);
+  await expect(page.locator('meta[property="og:image:alt"]')).toHaveAttribute('content', /.+/);
+  const [popup] = await Promise.all([context.waitForEvent('page'), page.locator('[data-channel=line]').click()]);
+  expect(popup.url()).toMatch(/^https:\/\/social-plugins\.line\.me\/lineit\/share\?url=/);
   await popup.close();
 });
 

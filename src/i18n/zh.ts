@@ -45,7 +45,7 @@ export const zh: Messages = {
     imageShared: '已打开分享窗口',
     kakaoFallback: 'KakaoTalk 分享尚未连接，请在分享窗口中选择 KakaoTalk。',
     photoShared: '带照片的卡片已作为图片文件发送',
-    linkOnly: '这个应用会收到链接。如需附带图片，请先保存图片再添加。',
+    linkOnly: '已通过链接发送，对方会看到卡片图片预览。', line: 'LINE', copyImage: '复制图片', imageCopied: '图片已复制，请在聊天窗口粘贴（Ctrl+V）。',
     iosSaveHint: 'iPhone：长按图片，选择“存储到照片”。',
     video: '发送动态卡片（视频）', videoMaking: '正在制作动态卡片…（5秒）', videoSaved: '动态卡片视频已保存',
     videoNote: '部分聊天应用会显示为短视频而不是图片。', motionOn: '开启动画', motionOff: '关闭动画',

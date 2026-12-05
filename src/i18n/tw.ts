@@ -45,7 +45,7 @@ export const tw: Messages = {
     imageShared: '已開啟分享視窗',
     kakaoFallback: 'KakaoTalk 分享尚未連線，請在分享視窗中選擇 KakaoTalk。',
     photoShared: '帶照片的卡片已作為圖片檔案傳送',
-    linkOnly: '這個應用會收到連結。如需附帶圖片，請先儲存圖片再新增。',
+    linkOnly: '已用連結傳送，對方會看到卡片圖片預覽。', line: 'LINE', copyImage: '複製圖片', imageCopied: '圖片已複製，請在聊天視窗貼上（Ctrl+V）。',
     iosSaveHint: 'iPhone：長按圖片，選擇“儲存到照片”。',
     video: '傳送動態卡片（影片）', videoMaking: '正在製作動態卡片…（5秒）', videoSaved: '動態卡片影片已儲存',
     videoNote: '部分聊天應用會顯示為短影片而不是圖片。', motionOn: '開啟動畫', motionOff: '關閉動畫',

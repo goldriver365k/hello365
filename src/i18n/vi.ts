@@ -45,7 +45,7 @@ export const vi: Messages = {
     imageShared: 'Đã mở bảng chia sẻ',
     kakaoFallback: 'Chưa kết nối chia sẻ KakaoTalk. Hãy chọn KakaoTalk trong bảng chia sẻ.',
     photoShared: 'Thiệp có ảnh của bạn được gửi dưới dạng tệp ảnh',
-    linkOnly: 'Ứng dụng này nhận liên kết. Để kèm ảnh, hãy lưu ảnh trước rồi đính kèm.',
+    linkOnly: 'Đã gửi dưới dạng liên kết — người nhận sẽ thấy ảnh thiệp trong bản xem trước.', line: 'LINE', copyImage: 'Sao chép ảnh', imageCopied: 'Đã sao chép ảnh — hãy dán vào khung chat (Ctrl+V).',
     iosSaveHint: 'iPhone: nhấn giữ ảnh rồi chọn "Lưu vào Ảnh".',
     video: 'Gửi thiệp động (video)', videoMaking: 'Đang tạo thiệp động… (5 giây)', videoSaved: 'Đã lưu video thiệp động',
     videoNote: 'Một số ứng dụng nhắn tin sẽ hiển thị dưới dạng video ngắn thay vì ảnh.', motionOn: 'Bật chuyển động', motionOff: 'Tắt chuyển động',

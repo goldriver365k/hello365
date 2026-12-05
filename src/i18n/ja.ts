@@ -45,7 +45,7 @@ export const ja: Messages = {
     imageShared: '共有画面を開きました',
     kakaoFallback: 'カカオトーク共有はまだ接続されていません。共有画面でカカオトークを選んでください。',
     photoShared: '写真入りのカードは画像ファイルとして送りました',
-    linkOnly: 'このアプリにはリンクが送られます。画像を付けるには、先に保存してから添付してください。',
+    linkOnly: 'リンクで送りました。相手の画面ではカードの画像がプレビューで表示されます。', line: 'LINE', copyImage: '画像をコピー', imageCopied: '画像をコピーしました。トーク画面に貼り付け（Ctrl+V）てください。',
     iosSaveHint: 'iPhone：画像を長押しして「写真に保存」を選んでください。',
     video: '動くカード（動画）で送る', videoMaking: '動くカードを作っています…（5秒）', videoSaved: '動くカードの動画を保存しました',
     videoNote: 'メッセンジャーによっては写真ではなく短い動画として表示されます。', motionOn: '動きをオン', motionOff: '動きをオフ',

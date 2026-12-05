@@ -45,7 +45,7 @@ export const es: Messages = {
     imageShared: 'Se abrió el menú para compartir',
     kakaoFallback: 'KakaoTalk aún no está conectado. Elige KakaoTalk en el menú para compartir.',
     photoShared: 'Las tarjetas con tu foto se envían como imagen',
-    linkOnly: 'Esta app recibe un enlace. Para incluir la imagen, guárdala primero y adjúntala.',
+    linkOnly: 'Enviado como enlace: la imagen de la tarjeta aparece en la vista previa.', line: 'LINE', copyImage: 'Copiar imagen', imageCopied: 'Imagen copiada: pégala en el chat (Ctrl+V).',
     iosSaveHint: 'iPhone: mantén pulsada la imagen y elige "Guardar en Fotos".',
     video: 'Enviar como tarjeta animada (video)', videoMaking: 'Creando tu tarjeta animada… (5 segundos)', videoSaved: 'Video de tarjeta animada guardado',
     videoNote: 'Algunas apps lo muestran como un video corto en lugar de una foto.', motionOn: 'Activar animación', motionOff: 'Desactivar animación',

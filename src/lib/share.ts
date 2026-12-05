@@ -12,21 +12,21 @@ import { LOCALES } from './locales';
 import { track } from './analytics';
 import { recordCardEvent } from './settings';
 
-export type ShareChannel = 'kakao' | 'whatsapp' | 'facebook' | 'messenger' | 'telegram' | 'x' | 'threads' | 'email' | 'sms' | 'device' | 'save' | 'copy';
+export type ShareChannel = 'kakao' | 'whatsapp' | 'facebook' | 'messenger' | 'line' | 'telegram' | 'x' | 'threads' | 'email' | 'sms' | 'device' | 'save' | 'copyImage' | 'copy';
 
 export const CHANNEL_ORDER: Record<Lang, ShareChannel[]> = {
-  ko: ['kakao', 'device', 'sms', 'save', 'whatsapp', 'facebook', 'messenger', 'x', 'threads', 'telegram', 'email', 'copy'],
-  en: ['whatsapp', 'device', 'facebook', 'messenger', 'x', 'threads', 'telegram', 'sms', 'email', 'save', 'copy', 'kakao'],
-  ja: ['device', 'save', 'sms', 'email', 'facebook', 'messenger', 'x', 'threads', 'whatsapp', 'telegram', 'copy', 'kakao'],
-  zh: ['device', 'save', 'copy', 'whatsapp', 'telegram', 'facebook', 'messenger', 'x', 'threads', 'email', 'sms', 'kakao'],
-  es: ['whatsapp', 'device', 'facebook', 'messenger', 'x', 'threads', 'telegram', 'sms', 'email', 'save', 'copy', 'kakao'],
-  vi: ['device', 'messenger', 'x', 'threads', 'facebook', 'save', 'whatsapp', 'telegram', 'sms', 'email', 'copy', 'kakao'],
-  pt: ['whatsapp', 'device', 'facebook', 'messenger', 'x', 'threads', 'telegram', 'sms', 'email', 'save', 'copy', 'kakao'],
-  id: ['whatsapp', 'device', 'facebook', 'messenger', 'x', 'threads', 'telegram', 'save', 'sms', 'email', 'copy', 'kakao'],
-  fr: ['whatsapp', 'device', 'messenger', 'x', 'threads', 'facebook', 'sms', 'email', 'telegram', 'save', 'copy', 'kakao'],
-  th: ['device', 'facebook', 'messenger', 'x', 'threads', 'save', 'whatsapp', 'telegram', 'sms', 'email', 'copy', 'kakao'],
-  tw: ['device', 'save', 'facebook', 'messenger', 'copy', 'sms', 'email', 'x', 'threads', 'whatsapp', 'telegram', 'kakao'],
-  hi: ['whatsapp', 'device', 'facebook', 'save', 'x', 'telegram', 'messenger', 'threads', 'sms', 'email', 'copy', 'kakao'],
+  ko: ['kakao', 'device', 'sms', 'save', 'copyImage', 'whatsapp', 'facebook', 'messenger', 'x', 'threads', 'telegram', 'line', 'email', 'copy'],
+  en: ['whatsapp', 'device', 'facebook', 'messenger', 'x', 'threads', 'telegram', 'sms', 'email', 'save', 'copyImage', 'line', 'copy', 'kakao'],
+  ja: ['line', 'device', 'save', 'copyImage', 'sms', 'email', 'facebook', 'messenger', 'x', 'threads', 'whatsapp', 'telegram', 'copy', 'kakao'],
+  zh: ['device', 'save', 'copyImage', 'copy', 'whatsapp', 'telegram', 'facebook', 'messenger', 'line', 'x', 'threads', 'email', 'sms', 'kakao'],
+  es: ['whatsapp', 'device', 'facebook', 'messenger', 'x', 'threads', 'telegram', 'sms', 'email', 'save', 'copyImage', 'line', 'copy', 'kakao'],
+  vi: ['device', 'messenger', 'x', 'threads', 'facebook', 'save', 'copyImage', 'whatsapp', 'telegram', 'line', 'sms', 'email', 'copy', 'kakao'],
+  pt: ['whatsapp', 'device', 'facebook', 'messenger', 'x', 'threads', 'telegram', 'sms', 'email', 'save', 'copyImage', 'line', 'copy', 'kakao'],
+  id: ['whatsapp', 'device', 'facebook', 'messenger', 'line', 'x', 'threads', 'telegram', 'save', 'copyImage', 'sms', 'email', 'copy', 'kakao'],
+  fr: ['whatsapp', 'device', 'messenger', 'x', 'threads', 'facebook', 'sms', 'email', 'telegram', 'save', 'copyImage', 'line', 'copy', 'kakao'],
+  th: ['line', 'device', 'facebook', 'messenger', 'x', 'threads', 'save', 'copyImage', 'whatsapp', 'telegram', 'sms', 'email', 'copy', 'kakao'],
+  tw: ['line', 'device', 'save', 'copyImage', 'facebook', 'messenger', 'copy', 'sms', 'email', 'x', 'threads', 'whatsapp', 'telegram', 'kakao'],
+  hi: ['whatsapp', 'device', 'facebook', 'save', 'copyImage', 'x', 'telegram', 'messenger', 'threads', 'sms', 'email', 'line', 'copy', 'kakao'],
 };
 
 const EDIT_KEYS: (keyof CardEdits)[] = ['title', 'body', 'from', 'to'];
@@ -93,6 +93,15 @@ export function canShareFiles(): boolean {
     if (typeof navigator === 'undefined' || !navigator.canShare) return false;
     const f = new File([new Uint8Array([0])], 'x.png', { type: 'image/png' });
     return navigator.canShare({ files: [f] });
+  } catch {
+    return false;
+  }
+}
+
+/** Whether the browser can put a picture on the clipboard (desktop Chrome, Edge, Safari, Firefox 127+). */
+export function canCopyImage(): boolean {
+  try {
+    return typeof ClipboardItem !== 'undefined' && !!navigator.clipboard?.write && (!('supports' in ClipboardItem) || (ClipboardItem as unknown as { supports: (t: string) => boolean }).supports('image/png'));
   } catch {
     return false;
   }
@@ -167,6 +176,7 @@ export type ShareOutcome =
   | { kind: 'photo-file' }
   | { kind: 'shared' } // share sheet / app opened (delivery not confirmed)
   | { kind: 'saved' }
+  | { kind: 'image-copied' }
   | { kind: 'copied' }
   | { kind: 'cancelled' }
   | { kind: 'fallback'; reason: 'kakao-not-configured' | 'no-file-share' }
@@ -188,7 +198,7 @@ export async function shareCard(
   try {
     // A card with the sender's own photo cannot travel as a link (the photo never leaves the device):
     // every link channel sends the finished picture file instead.
-    if (edits.photo && ['whatsapp', 'telegram', 'facebook', 'messenger', 'x', 'threads', 'email', 'sms', 'copy'].includes(channel)) {
+    if (edits.photo && ['whatsapp', 'telegram', 'facebook', 'messenger', 'line', 'x', 'threads', 'email', 'sms', 'copy'].includes(channel)) {
       const file = await composeCardFile(card, lang, edits);
       if (navigator.canShare?.({ files: [file] })) { await navigator.share({ files: [file] }); return { kind: 'photo-file' }; }
       downloadFile(file);
@@ -231,6 +241,9 @@ export async function shareCard(
       case 'whatsapp':
         open(`https://wa.me/?text=${encodeURIComponent(link)}`);
         return { kind: 'shared' };
+      case 'line': // LINE Social Plugins share URL (official); opens the LINE app on phones
+        open(`https://social-plugins.line.me/lineit/share?url=${encodeURIComponent(link)}`);
+        return { kind: 'shared' };
       case 'telegram':
         open(`https://t.me/share/url?url=${encodeURIComponent(link)}`);
         return { kind: 'shared' };
@@ -264,6 +277,17 @@ export async function shareCard(
         downloadFile(file);
         track('save_image', { card_id: card.id, category: card.category });
         return { kind: 'saved' };
+      }
+      case 'copyImage': {
+        // Computers: put the finished picture on the clipboard, ready to paste into WhatsApp Web, LINE, Facebook…
+        const file = await composeCardFile(card, lang, edits);
+        try {
+          await navigator.clipboard.write([new ClipboardItem({ [file.type]: file })]);
+          return { kind: 'image-copied' };
+        } catch {
+          downloadFile(file);
+          return { kind: 'saved' };
+        }
       }
       case 'copy':
         await copyText(link);

@@ -19,7 +19,7 @@ test('detailed editor: emoji sticker + background change + drag layout, then 108
   await page.mouse.down();
   await page.mouse.move(box.x + box.width / 2, box.y + box.height * 0.25, { steps: 8 });
   await page.mouse.up();
-  const [download] = await Promise.all([page.waitForEvent('download'), page.locator('[data-channel=save]').click()]);
+  const [download] = await Promise.all([page.waitForEvent('download'), page.locator('[data-action=save], [data-channel=save]').first().click()]);
   const fs = await import('node:fs');
   const buf = fs.readFileSync((await download.path())!);
   expect(buf.readUInt32BE(16)).toBe(1080);

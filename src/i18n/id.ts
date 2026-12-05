@@ -45,7 +45,7 @@ export const id: Messages = {
     imageShared: 'Menu bagikan terbuka',
     kakaoFallback: 'Berbagi KakaoTalk belum tersambung. Pilih KakaoTalk di menu bagikan.',
     photoShared: 'Kartu dengan foto Anda dikirim sebagai file gambar',
-    linkOnly: 'Aplikasi ini menerima tautan. Untuk mengirim gambar, simpan dulu lalu lampirkan.',
+    linkOnly: 'Terkirim sebagai tautan — gambar kartu tampil di pratinjau.', line: 'LINE', copyImage: 'Salin gambar', imageCopied: 'Gambar disalin — tempel di obrolan (Ctrl+V).',
     iosSaveHint: 'iPhone: tekan lama gambar lalu pilih "Simpan ke Foto".',
     video: 'Kirim kartu bergerak (video)', videoMaking: 'Membuat kartu bergerak… (5 detik)', videoSaved: 'Video kartu bergerak disimpan',
     videoNote: 'Beberapa aplikasi pesan menampilkannya sebagai video pendek, bukan foto.', motionOn: 'Nyalakan animasi', motionOff: 'Matikan animasi',
