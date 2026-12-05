@@ -20,6 +20,33 @@ const LUNAR_NEW_YEAR: Record<number, string> = {
 const CHUSEOK: Record<number, string> = {
   2026: '09-25', 2027: '09-15', 2028: '10-03', 2029: '09-22', 2030: '09-12', 2031: '10-01', 2032: '09-19', 2033: '09-08', 2034: '09-27', 2035: '09-16',
 };
+/**
+ * India festivals (Gregorian date of the main day), 2026–2030. Lunar/lunisolar dates from published Hindu calendars
+ * (Drik Panchang and others); Eid al-Fitr in India depends on the moon sighting and may move by a day.
+ * Navratri is listed by its last day (Dussehra / Vijayadashami); the nine nights begin about 9 days earlier.
+ */
+const INDIA_FESTIVALS: Record<string, Record<number, string>> = {
+  holi: { 2026: '03-04', 2027: '03-22', 2028: '03-11', 2029: '03-01', 2030: '03-20' },
+  eid: { 2026: '03-20', 2027: '03-10', 2028: '02-26', 2029: '02-14', 2030: '02-04' },
+  'raksha-bandhan': { 2026: '08-28', 2027: '08-17', 2028: '08-05', 2029: '08-23', 2030: '08-13' },
+  'ganesh-chaturthi': { 2026: '09-14', 2027: '09-04', 2028: '08-23', 2029: '09-11', 2030: '09-01' },
+  navratri: { 2026: '10-20', 2027: '10-09', 2028: '09-27', 2029: '10-16', 2030: '10-06' },
+  diwali: { 2026: '11-08', 2027: '10-29', 2028: '10-17', 2029: '11-05', 2030: '10-26' },
+};
+export const INDIA_FESTIVAL_IDS = ['diwali', 'holi', 'raksha-bandhan', 'india-independence', 'ganesh-chaturthi', 'navratri', 'eid'];
+/** Days before a festival from which it becomes today's card (Navratri: its nine nights). */
+const LEAD: Record<string, number> = { navratri: 10 };
+
+/** India festival coming up within ~10 days (or just passed), for the Indian site's today card. */
+function indiaOccasion(d: Date): GreetingCard['occasion'] | null {
+  let best: string | null = null, bestDays = Infinity;
+  for (const id of INDIA_FESTIVAL_IDS) {
+    const days = daysToEvent(id, d, LEAD[id] ?? 7, 1);
+    if (days !== null && Math.abs(days) < bestDays) { best = id; bestDays = Math.abs(days); } // the nearest one when two overlap
+  }
+  return best as GreetingCard['occasion'] | null;
+}
+
 /** True when `d` is from `before` days ahead of the holiday through `after` days past it. */
 function near(d: Date, mmdd: string | undefined, before = 10, after = 2) {
   if (!mmdd) return false;
@@ -29,7 +56,8 @@ function near(d: Date, mmdd: string | undefined, before = 10, after = 2) {
 }
 
 /** Upcoming occasion within the next ~10 days (or just passed). */
-export function currentOccasion(d = new Date()): GreetingCard['occasion'] | null {
+export function currentOccasion(d = new Date(), region = ''): GreetingCard['occasion'] | null {
+  if (region === 'IN') { const o = indiaOccasion(d); if (o) return o; }
   const m = d.getMonth() + 1, day = d.getDate(), y = d.getFullYear();
   if (near(d, LUNAR_NEW_YEAR[y])) return 'lunar-new-year';
   if (near(d, CHUSEOK[y])) return 'chuseok';
@@ -46,10 +74,12 @@ export function currentOccasion(d = new Date()): GreetingCard['occasion'] | null
  * Occasion categories to feature on the home page right under today's card, a few weeks ahead of each date
  * (most relevant first, at most 2). December → Christmas + New Year.
  */
-export function featuredOccasions(d = new Date()): string[] {
+export function featuredOccasions(d = new Date(), region = ''): string[] {
   const m = d.getMonth() + 1, day = d.getDate(), y = d.getFullYear();
   const out: string[] = [];
   const add = (id: string) => { if (!out.includes(id)) out.push(id); };
+  // India: the next festival within three weeks comes first.
+  if (region === 'IN') for (const id of INDIA_FESTIVAL_IDS) if (near(d, eventDate(id, y), 21, 1) || near(d, eventDate(id, y + 1), 21, 1)) add(id);
   if ((m === 11 && day >= 15) || (m === 12 && day <= 25)) { add('christmas'); add('new-year'); }
   if ((m === 12 && day >= 26) || (m === 1 && day <= 15)) add('new-year');
   if (near(d, LUNAR_NEW_YEAR[y], 21, 2) || near(d, LUNAR_NEW_YEAR[y + 1], 21, 2)) add('lunar-new-year');
@@ -66,8 +96,8 @@ export function featuredOccasions(d = new Date()): string[] {
  * Evening (18:00+) shows an evening card; otherwise a good‑morning card.
  * `offset` lets "show another" step through the pool.
  */
-export function todaysCard(cards: GreetingCard[], d = new Date(), offset = 0): GreetingCard {
-  const occ = currentOccasion(d);
+export function todaysCard(cards: GreetingCard[], d = new Date(), offset = 0, region = ''): GreetingCard {
+  const occ = currentOccasion(d, region);
   const occasionCards = occ ? cards.filter((c) => c.occasion === occ) : [];
   if (occasionCards.length && offset === 0) return occasionCards[localDayIndex(d) % occasionCards.length];
   const pool = cards.filter((c) => c.category === (d.getHours() >= 18 ? 'evening' : 'good-morning'));
@@ -94,7 +124,9 @@ export function weekdayCards(cards: GreetingCard[], d = new Date()) {
 
 /** Main date (MM-DD) of each event category in year `y`. Categories not listed are always shown. */
 function eventDate(id: string, y: number): string | undefined {
+  if (INDIA_FESTIVALS[id]) return INDIA_FESTIVALS[id][y];
   switch (id) {
+    case 'india-independence': return '08-15';
     case 'lunar-new-year': return LUNAR_NEW_YEAR[y];
     case 'chuseok': return CHUSEOK[y];
     case 'valentines': return '02-14';
@@ -116,14 +148,19 @@ export const EVENT_SHOW_AFTER = 7;
  * from menus and card lists. Their pages still open from a shared link.
  */
 export function categoryInSeason(id: string, d = new Date()): boolean {
-  if (!eventDate(id, d.getFullYear())) return true;
+  if (!eventDate(id, d.getFullYear()) && !INDIA_FESTIVALS[id]) return true;
+  return daysToEvent(id, d) !== null;
+}
+
+/** Days until the event's next date within the listing window (negative = just passed), else null. */
+export function daysToEvent(id: string, d = new Date(), before = EVENT_SHOW_BEFORE, after = EVENT_SHOW_AFTER): number | null {
   const today = Date.UTC(d.getFullYear(), d.getMonth(), d.getDate());
   for (const y of [d.getFullYear() - 1, d.getFullYear(), d.getFullYear() + 1]) {
     const mmdd = eventDate(id, y);
     if (!mmdd) continue;
     const [m, day] = mmdd.split('-').map(Number);
     const diff = (Date.UTC(y, m - 1, day) - today) / 86400000;
-    if (diff <= EVENT_SHOW_BEFORE && diff >= -EVENT_SHOW_AFTER) return true;
+    if (diff <= before && diff >= -after) return diff;
   }
-  return false;
+  return null;
 }

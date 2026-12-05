@@ -32,7 +32,8 @@ export interface GreetingCard {
   featured?: boolean;
   createdAt: string;
   weekday?: number; // JS getDay(): 0=Sun..6=Sat
-  occasion?: 'new-year' | 'christmas' | 'holiday' | 'lunar-new-year' | 'chuseok' | 'parents-day' | 'teachers-day' | 'valentines' | 'childrens-day';
+  occasion?: 'new-year' | 'christmas' | 'holiday' | 'lunar-new-year' | 'chuseok' | 'parents-day' | 'teachers-day' | 'valentines' | 'childrens-day'
+    | 'diwali' | 'holi' | 'raksha-bandhan' | 'india-independence' | 'ganesh-chaturthi' | 'navratri' | 'eid';
   season?: 'spring' | 'summer' | 'autumn' | 'winter';
   license: { status: 'placeholder' | 'final'; source: string; note?: string };
 }
@@ -44,6 +45,7 @@ export interface Category {
   order: number;
   name: Record<Lang, string>;
   seo: Record<Lang, { title: string; description: string }>;
+  region?: string; // e.g. 'IN': a country's festival, listed all year on that country's language site (locales.json region)
   invite?: boolean; // invitations (wedding, first birthday): own photo, not in daily receiving
 }
 

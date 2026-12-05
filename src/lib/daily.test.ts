@@ -54,3 +54,24 @@ describe('categoryInSeason', () => {
     for (const id of ['good-morning', 'birthday', 'wedding', 'first-birthday']) expect(categoryInSeason(id, on('2026-07-01'))).toBe(true);
   });
 });
+
+describe('India festivals', () => {
+  const on = (s: string) => new Date(`${s}T12:00:00`);
+  it('makes the festival today\'s card on the Indian site only', () => {
+    expect(currentOccasion(on('2027-10-27'), 'IN')).toBe('diwali'); // 2 days before 2027-10-29
+    expect(currentOccasion(on('2027-10-27'))).toBeNull();
+    expect(currentOccasion(on('2027-08-14'), 'IN')).toBe('india-independence');
+    expect(currentOccasion(on('2027-03-08'), 'IN')).toBe('eid');
+    expect(currentOccasion(on('2027-10-01'), 'IN')).toBe('navratri'); // nine nights before Dussehra 2027-10-09
+    expect(currentOccasion(on('2026-12-20'), 'IN')).toBe('christmas');
+  });
+  it('features the next festival three weeks ahead', () => {
+    expect(featuredOccasions(on('2027-03-01'), 'IN')).toEqual(['holi', 'eid']);
+    expect(featuredOccasions(on('2027-03-01'))).toEqual([]);
+  });
+  it('lists festivals two months ahead on other sites', () => {
+    expect(categoryInSeason('diwali', on('2026-12-05'))).toBe(false);
+    expect(categoryInSeason('diwali', on('2027-09-01'))).toBe(true);
+    expect(categoryInSeason('holi', on('2027-02-01'))).toBe(true);
+  });
+});
