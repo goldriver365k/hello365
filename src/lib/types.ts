@@ -1,5 +1,5 @@
-export type Lang = 'ko' | 'en' | 'ja' | 'zh' | 'es' | 'vi' | 'pt' | 'id' | 'fr' | 'th';
-export const LANGS: Lang[] = ['ko', 'en', 'ja', 'zh', 'es', 'vi', 'pt', 'id', 'fr', 'th'];
+export type Lang = 'ko' | 'en' | 'ja' | 'zh' | 'es' | 'vi' | 'pt' | 'id' | 'fr' | 'th' | 'hi';
+export const LANGS: Lang[] = ['ko', 'en', 'ja', 'zh', 'es', 'vi', 'pt', 'id', 'fr', 'th', 'hi'];
 
 export type ArtTheme =
   | 'sunrise' | 'coffee' | 'flowers' | 'nature' | 'watercolor' | 'sea' | 'leaves' | 'simple'

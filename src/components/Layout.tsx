@@ -126,7 +126,7 @@ function BottomNav() {
 }
 
 /** Width from which the inline menu fits, per language (label length differs a lot); below it the Menu button covers it. */
-const NAV_FROM: Partial<Record<string, string>> = { ja: 'min-[1400px]:flex', id: 'min-[1400px]:flex', th: 'min-[1400px]:flex', es: '2xl:flex', vi: '2xl:flex', pt: '2xl:flex', fr: 'min-[1600px]:flex' };
+const NAV_FROM: Partial<Record<string, string>> = { ja: 'min-[1400px]:flex', id: 'min-[1400px]:flex', th: 'min-[1400px]:flex', hi: 'min-[1400px]:flex', es: '2xl:flex', vi: '2xl:flex', pt: '2xl:flex', fr: 'min-[1600px]:flex' };
 
 export function MotionToggle({ className = '' }: { className?: string }) {
   const { t } = useI18n();

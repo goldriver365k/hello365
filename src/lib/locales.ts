@@ -21,6 +21,7 @@ const LANG_FONT_CSS: Partial<Record<Lang, string>> = {
   fr: 'family=Noto+Sans:wght@400;500;700&family=Noto+Serif:wght@700',
   id: 'family=Noto+Sans:wght@400;500;700&family=Noto+Serif:wght@700',
   th: 'family=Noto+Sans+Thai:wght@400;500;700&family=Noto+Serif+Thai:wght@700&family=Noto+Sans:wght@400;700',
+  hi: 'family=Noto+Sans+Devanagari:wght@400;500;700&family=Noto+Serif+Devanagari:wght@700&family=Noto+Sans:wght@400;700',
 };
 /** Card-art families for Korean cards and the watermark. Registered only when a card is drawn (see registerCardFonts). */
 const CARD_FONT_CSS = 'family=Noto+Sans+KR:wght@400;500;700;800&family=Noto+Serif+KR:wght@700&family=Gowun+Dodum&family=Nanum+Pen+Script&family=Jua';

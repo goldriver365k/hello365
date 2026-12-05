@@ -1,6 +1,6 @@
 // Delivery message strings (email, Telegram) per language. Keep in sync with src/lib/types.ts LANGS.
-export type DLang = 'ko' | 'en' | 'ja' | 'zh' | 'es' | 'vi' | 'pt' | 'id' | 'fr' | 'th';
-export const DLANGS: DLang[] = ['ko', 'en', 'ja', 'zh', 'es', 'vi', 'pt', 'id', 'fr', 'th'];
+export type DLang = 'ko' | 'en' | 'ja' | 'zh' | 'es' | 'vi' | 'pt' | 'id' | 'fr' | 'th' | 'hi';
+export const DLANGS: DLang[] = ['ko', 'en', 'ja', 'zh', 'es', 'vi', 'pt', 'id', 'fr', 'th', 'hi'];
 export const toDLang = (l: string | null | undefined): DLang => (DLANGS as string[]).includes(l ?? '') ? (l as DLang) : 'en';
 
 interface Strings {
@@ -41,4 +41,7 @@ export const DELIVERY: Record<DLang, Strings> = {
   th: { subject: (s) => (s ? `การ์ดอวยพรจาก ${s} 💌` : 'การ์ดอวยพรวันนี้มาถึงแล้ว 💌'), from: (s) => `— ด้วยรัก ${s}`,
         share: 'ส่งการ์ดนี้ให้คนอื่น', visit: 'ไปที่ HelloCard365', manage: 'เปลี่ยนเวลารับ · ยกเลิกการรับ', footer: 'อีเมลนี้ส่งถึงผู้ที่ยินยอมรับการ์ดอวยพรเท่านั้น',
         tgMore: 'ดูการ์ดเพิ่ม · ส่ง', tgSettings: 'ตั้งค่า · ยกเลิก' },
+  hi: { subject: (s) => (s ? `${s} की ओर से आपके लिए शुभकामना कार्ड 💌` : 'आज का शुभकामना कार्ड आ गया 💌'), from: (s) => `— प्यार सहित, ${s}`,
+        share: 'यह कार्ड किसी और को भेजें', visit: 'HelloCard365 पर जाएँ', manage: 'समय बदलें · कार्ड पाना बंद करें', footer: 'यह ईमेल इसलिए भेजा गया है क्योंकि आपने शुभकामना कार्ड पाने की सहमति दी है।',
+        tgMore: 'और कार्ड · भेजें', tgSettings: 'सेटिंग · बंद करें' },
 };

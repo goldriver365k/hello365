@@ -11,12 +11,13 @@ test('pre-rendered category HTML is readable without JavaScript', async ({ reque
 
 test('sitemap and robots', async ({ request }) => {
   const sm = await (await request.get('/sitemap.xml')).text();
-  expect((sm.match(/<loc>/g) ?? []).length).toBe(4610); // (7 pages + 29 categories + 425 cards) × 10 languages
+  expect((sm.match(/<loc>/g) ?? []).length).toBe(5071); // (7 pages + 29 categories + 425 cards) × 11 languages
   expect(sm).not.toContain('/pricing/');
   expect(sm).not.toContain('/admin');
   const robots = await (await request.get('/robots.txt')).text();
   expect(robots).toContain('Disallow: /admin');
   expect(robots).toContain('Disallow: /th/my/'); // every language's private pages
+  expect(robots).toContain('Disallow: /hi/my/');
   expect(robots).toContain('Sitemap: https://hellocard365.com/sitemap.xml');
 });
 

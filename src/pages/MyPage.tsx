@@ -430,6 +430,7 @@ const KIND_LABELS: Record<Lang, string[]> = {
   id: ['Ulang tahun', 'Ulang tahun pernikahan', 'Hari keluarga', 'Hari raya', 'Tahun Baru', 'Natal', 'Lainnya'],
   fr: ['Anniversaire', 'Anniversaire de mariage', 'Fête de famille', 'Jour férié', 'Nouvel An', 'Noël', 'Autre'],
   th: ['วันเกิด', 'วันครบรอบแต่งงาน', 'วันครอบครัว', 'วันหยุดเทศกาล', 'ปีใหม่', 'คริสต์มาส', 'กำหนดเอง'],
+  hi: ['जन्मदिन', 'शादी की सालगिरह', 'पारिवारिक दिन', 'त्योहार', 'नया साल', 'क्रिसमस', 'अपनी तारीख़'],
 };
 const SPECIAL_KINDS = Object.fromEntries(Object.entries(KIND_LABELS).map(([l, names]) => [l, KIND_KEYS.map((key, i) => [key, names[i]] as [string, string])])) as Record<Lang, [string, string][]>;
 

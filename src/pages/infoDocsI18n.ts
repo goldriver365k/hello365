@@ -1,6 +1,6 @@
 /** About / How-it-works pages for ja, zh, es, vi. Legal documents fall back to English (see InfoPage). */
 type Doc = { title: string; description: string; sections: [string, string[]][]; draft?: boolean };
-type Extra = 'ja' | 'zh' | 'es' | 'vi' | 'pt' | 'id' | 'fr' | 'th';
+type Extra = 'ja' | 'zh' | 'es' | 'vi' | 'pt' | 'id' | 'fr' | 'th' | 'hi';
 
 export const LEGAL_FALLBACK_NOTE: Record<Extra, string> = {
   ja: '※ この文書は現在英語版のみです。日本語版は準備中です。',
@@ -11,6 +11,7 @@ export const LEGAL_FALLBACK_NOTE: Record<Extra, string> = {
   id: '※ Saat ini dokumen ini hanya tersedia dalam bahasa Inggris. Versi bahasa Indonesia sedang disiapkan.',
   fr: '※ Ce document n’est pour l’instant disponible qu’en anglais. La version française est en préparation.',
   th: '※ ขณะนี้เอกสารนี้มีเฉพาะภาษาอังกฤษ ฉบับภาษาไทยกำลังจัดทำ',
+  hi: '※ यह दस्तावेज़ अभी सिर्फ़ अंग्रेज़ी में उपलब्ध है। हिन्दी संस्करण तैयार किया जा रहा है।',
 };
 
 export const DRAFT_NOTE_EXTRA: Record<Extra, string> = {
@@ -22,10 +23,17 @@ export const DRAFT_NOTE_EXTRA: Record<Extra, string> = {
   id: '※ Ini adalah draf sebelum peluncuran. Akan difinalkan setelah tinjauan hukum sebelum pengiriman otomatis dibuka.',
   fr: '※ Ceci est une version provisoire avant le lancement. Elle sera finalisée après relecture juridique, avant l’ouverture des envois automatiques.',
   th: '※ นี่คือฉบับร่างก่อนเปิดให้บริการ จะสรุปหลังการตรวจสอบทางกฎหมายก่อนเปิดการส่งอัตโนมัติ',
+  hi: '※ यह सेवा शुरू होने से पहले का प्रारूप है। अपने-आप भेजने की सुविधा शुरू होने से पहले क़ानूनी समीक्षा के बाद इसे अंतिम रूप दिया जाएगा।',
 };
 
 export const DOCS_EXTRA: Record<'about' | 'guide', Partial<Record<Extra, Doc>>> = {
   about: {
+    hi: { title: 'HelloCard365 के बारे में', description: 'HelloCard365 परिवार और दोस्तों को हर दिन प्यार भरी शुभकामनाएँ भेजने की वैश्विक, मुफ़्त कार्ड सेवा है।', sections: [
+      ['HelloCard365 क्या है?', ['हर दिन एक छोटी सी शुभकामना, बढ़ती खुशियाँ। HelloCard365 पर कोई भी सुंदर शुभकामना कार्ड चुनकर WhatsApp, Facebook, Telegram, SMS आदि से भेज सकता है।', 'बड़े अक्षर और सरल स्क्रीन की वजह से बुज़ुर्गों समेत सभी के लिए इस्तेमाल करना आसान है।']],
+      ['सबके लिए मुफ़्त', ['HelloCard365 की सभी सेवाएँ मुफ़्त हैं। साइन अप करते समय कभी भुगतान की जानकारी नहीं माँगी जाती।', 'साइट विज्ञापनों से चलती है। विज्ञापन कभी कार्ड की इमेज में नहीं डाले जाते और शेयर या सेव करने में रुकावट नहीं बनते।']],
+      ['बिना साइन-अप', ['आज का कार्ड, सभी कार्ड, संदेश बदलना, इमेज सेव करना, WhatsApp, Facebook, ईमेल आदि से शेयर करना, और इसी डिवाइस पर पसंदीदा।']],
+      ['मुफ़्त अकाउंट', ['अपने चुने समय पर रोज़ शुभकामना पाना, सहमति देने वालों को रोज़ शुभकामना भेजना, पाने वालों और ख़ास तारीख़ों का प्रबंधन, भेजने का इतिहास और अकाउंट में पसंदीदा।', 'अपने-आप भेजना हर माध्यम के लिए आधिकारिक जुड़ाव तैयार होने पर एक-एक करके शुरू होगा।']],
+    ] },
     ja: { title: 'HelloCard365 について', description: 'HelloCard365 は、家族や友だちに毎日温かいあいさつを届ける、世界向けのあいさつカードサービスです。', sections: [
       ['HelloCard365 とは', ['毎日届ける小さなあいさつ、大きくなる幸せ。HelloCard365 では、誰でも美しいあいさつカードを選んで、WhatsApp・Facebook・Telegram・メールなどで送れます。', '大きな文字とシンプルな画面で、ご年配の方にも使いやすく作りました。']],
       ['すべて無料', ['HelloCard365 のサービスはすべて無料です。登録しても料金や支払い情報は求めません。', 'サイトの広告収入で運営しています。広告はカード画像に入れず、共有や保存を妨げません。']],
@@ -52,6 +60,13 @@ export const DOCS_EXTRA: Record<'about' | 'guide', Partial<Record<Extra, Doc>>> 
     ] },
   },
   guide: {
+    hi: { title: 'कैसे इस्तेमाल करें', description: 'HelloCard365 से शुभकामना कार्ड भेजने और इसे होम स्क्रीन पर जोड़ने का तरीक़ा।', sections: [
+      ['कार्ड भेजना', ['1. शुभकामना का प्रकार चुनें।', '2. अपनी पसंद के कार्ड पर टैप करें।', '3. भेजने का तरीक़ा चुनें (WhatsApp, SMS, …)।', '4. उस ऐप में व्यक्ति चुनकर भेज दें।']],
+      ['संदेश बदलना', ['कार्ड के नीचे "संदेश बदलें" पर टैप करके संदेश, नाम, अक्षर का आकार और रंग बदलें।']],
+      ['इमेज सेव करना', ['"इमेज सेव करें" पर टैप करें। iPhone पर इमेज को दबाकर रखें और "फ़ोटो में सेव करें" चुनें।']],
+      ['होम स्क्रीन पर जोड़ें (वैकल्पिक)', ['Android: मेन्यू (⋮) → "होम स्क्रीन पर जोड़ें"', 'iPhone (Safari): शेयर (□↑) → "होम स्क्रीन पर जोड़ें"', 'इंस्टॉल करना ज़रूरी नहीं है।']],
+      ['रोज़ की शुभकामनाएँ (मुफ़्त अकाउंट)', ['साइन अप के बाद मेरा पेज खोलें, शुभकामना के प्रकार, पाने या भेजने का तरीक़ा, समय और दिन चुनकर सेव करें।', 'दूसरों को कार्ड तभी भेजे जाते हैं जब वे सहमति लिंक पर "सहमत हूँ" दबाते हैं। वे कभी भी कार्ड पाना बंद कर सकते हैं।', 'मुफ़्त सीमा: अपने लिए दिन में एक कार्ड, अधिकतम 3 लोगों को (हर किसी को दिन में एक बार) और 10 ख़ास तारीख़ें। सीमाएँ सूचना देकर बदली जा सकती हैं।']],
+    ] },
     ja: { title: '使い方', description: 'HelloCard365 のカードの送り方と、ホーム画面への追加方法。', sections: [
       ['カードの送り方', ['1. あいさつの種類をタップします。', '2. 気に入ったカードをタップします。', '3. 送り方（WhatsApp、SMS など）をタップします。', '4. 開いたアプリで相手を選んで送信します。']],
       ['文字を変える', ['カードの下の「文字を変える」をタップすると、メッセージ・名前・文字の大きさや色を変えられます。']],

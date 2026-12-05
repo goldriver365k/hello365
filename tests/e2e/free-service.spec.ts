@@ -98,11 +98,11 @@ test('switching language keeps the same page', async ({ page }) => {
   await expect(page.locator('html')).toHaveAttribute('lang', 'vi');
 });
 
-test('language menu offers all 10 languages', async ({ page }) => {
+test('language menu offers all 11 languages', async ({ page }) => {
   await page.goto('/ko/');
   const opts = page.locator('header select option');
-  await expect(opts).toHaveCount(10);
-  await expect(opts).toHaveText(['한국어', 'English', '日本語', '中文', 'Español', 'Tiếng Việt', 'Português', 'Bahasa Indonesia', 'Français', 'ภาษาไทย']);
+  await expect(opts).toHaveCount(11);
+  await expect(opts).toHaveText(['한국어', 'English', '日本語', '中文', 'Español', 'Tiếng Việt', 'Português', 'Bahasa Indonesia', 'Français', 'ภาษาไทย', 'हिन्दी']);
 });
 
 test('category page shows one card per picture and they render', async ({ page }) => {
