@@ -1,5 +1,6 @@
 import { useEffect } from 'react';
 import { LANGS, type Lang } from './types';
+import { LOCALES } from './locales';
 
 export const SITE_URL = ((import.meta.env.VITE_SITE_URL as string | undefined) || 'https://hellocard365.com').replace(/\/$/, '');
 
@@ -40,7 +41,7 @@ export function useHead(o: { title: string; description?: string; lang?: Lang; p
       const rest = o.path.replace(new RegExp(`^/(${LANGS.join('|')})/`), '');
       setLink('canonical', `${SITE_URL}/${o.lang}/${rest}`);
       setMeta('property', 'og:url', `${SITE_URL}/${o.lang}/${rest}`);
-      for (const l of LANGS) setLink('alternate', `${SITE_URL}/${l}/${rest}`, l);
+      for (const l of LANGS) for (const h of LOCALES[l].hreflang ?? [l]) setLink('alternate', `${SITE_URL}/${l}/${rest}`, h);
       setLink('alternate', `${SITE_URL}/en/${rest}`, 'x-default');
     }
   }, [o.title, o.description, o.lang, o.path, o.noindex, o.image]);

@@ -11,13 +11,14 @@ test('pre-rendered category HTML is readable without JavaScript', async ({ reque
 
 test('sitemap and robots', async ({ request }) => {
   const sm = await (await request.get('/sitemap.xml')).text();
-  expect((sm.match(/<loc>/g) ?? []).length).toBe(5918); // (7 pages + 36 categories + 495 cards) × 11 languages
+  expect((sm.match(/<loc>/g) ?? []).length).toBe(6456); // (7 pages + 36 categories + 495 cards) × 12 languages
   expect(sm).not.toContain('/pricing/');
   expect(sm).not.toContain('/admin');
   const robots = await (await request.get('/robots.txt')).text();
   expect(robots).toContain('Disallow: /admin');
   expect(robots).toContain('Disallow: /th/my/'); // every language's private pages
   expect(robots).toContain('Disallow: /hi/my/');
+  expect(robots).toContain('Disallow: /tw/my/');
   expect(robots).toContain('Sitemap: https://hellocard365.com/sitemap.xml');
 });
 
@@ -72,4 +73,24 @@ test('India festival cards: listed all year on the Hindi site, season-gated else
   await page.goto('/en/cards/');
   await expect(page.locator('a[href="/en/christmas/"]').first()).toBeVisible();
   await expect(page.locator('a[href="/en/holi/"]')).toHaveCount(0); // Holi (March) is more than two months away in December
+});
+
+test('Taiwan site: Traditional Chinese pages tagged zh-Hant-TW, linked as zh-TW/zh-HK', async ({ request }) => {
+  const html = await (await request.get('/tw/good-morning/')).text();
+  expect(html).toContain('<html lang="zh-Hant-TW">');
+  expect(html).toContain('<meta property="og:locale" content="zh_TW" />');
+  expect(html).toContain('hreflang="zh-TW" href="https://hellocard365.com/tw/good-morning/"');
+  expect(html).toContain('hreflang="zh-HK" href="https://hellocard365.com/tw/good-morning/"');
+  expect(html).toContain('hreflang="zh-Hans" href="https://hellocard365.com/zh/good-morning/"');
+  expect(html).toContain('早安');
+  expect(html).not.toContain('早上好图片');
+});
+
+test('a Taiwan browser opens the Traditional Chinese site', async ({ browser }) => {
+  const ctx = await browser.newContext({ locale: 'zh-TW' });
+  const page = await ctx.newPage();
+  await page.goto('/');
+  await expect(page).toHaveURL(/\/tw\/$/);
+  await expect(page.locator('html')).toHaveAttribute('lang', 'zh-Hant-TW');
+  await ctx.close();
 });

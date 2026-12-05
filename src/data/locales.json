@@ -69,7 +69,12 @@
   "to": "亲爱的{name}：",
   "fontSample": "你好 Aa",
   "kakaoButton": "查看卡片",
-  "region": "CN"
+  "region": "CN",
+  "hreflang": [
+   "zh",
+   "zh-Hans"
+  ],
+  "htmlLang": "zh-Hans"
  },
  "es": {
   "label": "Español",
@@ -196,5 +201,29 @@
   "fontSample": "नमस्ते Aa",
   "kakaoButton": "कार्ड देखें",
   "region": "IN"
+ },
+ "tw": {
+  "label": "繁體中文",
+  "ogLocale": "zh_TW",
+  "home": [
+   "HelloCard365 — 免費問候卡和早安圖片",
+   "免費問候卡和早安圖片，無需註冊即可傳送。免費註冊後，每天早上自動接收和傳送問候卡。"
+  ],
+  "cards": [
+   "全部問候卡 · 免費傳送",
+   "早安、健康、幸福、感謝、好運、晚安、生日等免費問候卡大全。"
+  ],
+  "cardSuffix": "一鍵傳送這張免費問候卡。",
+  "from": "—— {name} 敬上",
+  "to": "親愛的{name}：",
+  "fontSample": "你好 Aa",
+  "kakaoButton": "檢視卡片",
+  "region": "TW",
+  "htmlLang": "zh-Hant-TW",
+  "hreflang": [
+   "zh-TW",
+   "zh-HK",
+   "zh-Hant"
+  ]
  }
 }

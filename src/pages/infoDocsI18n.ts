@@ -1,10 +1,11 @@
 /** About / How-it-works pages for ja, zh, es, vi. Legal documents fall back to English (see InfoPage). */
 type Doc = { title: string; description: string; sections: [string, string[]][]; draft?: boolean };
-type Extra = 'ja' | 'zh' | 'es' | 'vi' | 'pt' | 'id' | 'fr' | 'th' | 'hi';
+type Extra = 'ja' | 'zh' | 'es' | 'vi' | 'pt' | 'id' | 'fr' | 'th' | 'hi' | 'tw';
 
 export const LEGAL_FALLBACK_NOTE: Record<Extra, string> = {
   ja: '※ この文書は現在英語版のみです。日本語版は準備中です。',
   zh: '※ 本文件目前仅提供英文版，中文版正在准备中。',
+  tw: '※ 本檔案目前僅提供英文版，中文版正在準備中。',
   es: '※ Por ahora este documento solo está disponible en inglés. La versión en español está en preparación.',
   vi: '※ Hiện tài liệu này chỉ có bản tiếng Anh. Bản tiếng Việt đang được chuẩn bị.',
   pt: '※ Por enquanto este documento está disponível só em inglês. A versão em português está sendo preparada.',
@@ -17,6 +18,7 @@ export const LEGAL_FALLBACK_NOTE: Record<Extra, string> = {
 export const DRAFT_NOTE_EXTRA: Record<Extra, string> = {
   ja: '※ この文書はサービス開始前の草案です。自動配信機能の運用前に法的確認を経て確定します。',
   zh: '※ 本文件为上线前草案，将在自动发送功能上线前经法律审核后确定。',
+  tw: '※ 本檔案為上線前草案，將在自動傳送功能上線前經法律稽核後確定。',
   es: '※ Este es un borrador previo al lanzamiento. Se finalizará tras una revisión legal antes de activar los envíos automáticos.',
   vi: '※ Đây là bản nháp trước khi ra mắt. Sẽ được hoàn thiện sau khi rà soát pháp lý trước khi mở tính năng gửi tự động.',
   pt: '※ Este é um rascunho anterior ao lançamento. Será finalizado após revisão jurídica, antes de liberar os envios automáticos.',
@@ -45,6 +47,12 @@ export const DOCS_EXTRA: Record<'about' | 'guide', Partial<Record<Extra, Doc>>> 
       ['完全免费', ['HelloCard365 的所有服务都是免费的。注册时不会要求付费或支付信息。', '网站依靠广告收入运营。广告不会出现在卡片图片中，也不会妨碍分享和保存。']],
       ['无需注册即可使用', ['今日卡片、全部卡片、修改文字、保存图片、分享到各类应用、收藏（保存在本设备）。']],
       ['免费注册后可使用', ['每天接收（在指定时间收到新卡片）、每天发送（自动发送给已同意的家人朋友）、管理收件人和生日纪念日、发送记录、账户收藏。', '自动发送会按正式接入完成的渠道依次开放。']],
+    ] },
+    tw: { title: '關於 HelloCard365', description: 'HelloCard365 是一個面向全球的問候卡服務，每天為家人和朋友送上溫暖的問候。', sections: [
+      ['HelloCard365 是什麼', ['每天一句小問候，幸福越來越多。在 HelloCard365，任何人都可以挑選精美的問候卡，透過 WhatsApp、Facebook、Telegram、郵件等傳送。', '大字型和簡潔的介面，長輩也能輕鬆使用。']],
+      ['完全免費', ['HelloCard365 的所有服務都是免費的。註冊時不會要求付費或支付資訊。', '網站依靠廣告收入運營。廣告不會出現在卡片圖片中，也不會妨礙分享和儲存。']],
+      ['無需註冊即可使用', ['今日卡片、全部卡片、修改文字、儲存圖片、分享到各類應用、收藏（儲存在本裝置）。']],
+      ['免費註冊後可使用', ['每天接收（在指定時間收到新卡片）、每天傳送（自動傳送給已同意的家人朋友）、管理收件人和生日紀念日、傳送記錄、賬戶收藏。', '自動傳送會按正式接入完成的渠道依次開放。']],
     ] },
     es: { title: 'Acerca de HelloCard365', description: 'HelloCard365 es un servicio global de tarjetas de saludo para enviar buenos deseos a tu familia y amigos cada día.', sections: [
       ['¿Qué es HelloCard365?', ['Un pequeño saludo cada día, más felicidad. En HelloCard365 cualquiera puede elegir una tarjeta bonita y enviarla por WhatsApp, Facebook, Telegram, correo y más.', 'Letra grande y pantallas sencillas para que todos, también las personas mayores, la usen con facilidad.']],
@@ -80,6 +88,13 @@ export const DOCS_EXTRA: Record<'about' | 'guide', Partial<Record<Extra, Doc>>> 
       ['保存图片', ['点击“保存图片”。iPhone 请长按图片，选择“存储到照片”。']],
       ['添加到主屏幕（可选）', ['Android：菜单（⋮）→“添加到主屏幕”', 'iPhone（Safari）：分享（□↑）→“添加到主屏幕”', '不安装也可以直接使用。']],
       ['每日问候（免费会员）', ['注册后，在“我的”页面选择问候类型、接收（发送）方式、时间和星期，然后保存。', '发给其他人时，需对方在同意链接中点击“同意”后才会发送。对方可随时取消接收。', '免费额度：自己每天1次，最多3位收件人（每人每天1次），最多10个纪念日。如有变更会提前通知。']],
+    ] },
+    tw: { title: '使用說明', description: 'HelloCard365 問候卡的傳送方法和新增到主螢幕的方法。', sections: [
+      ['如何傳送卡片', ['1. 點選問候型別。', '2. 點選喜歡的卡片。', '3. 點選傳送方式（WhatsApp、簡訊等）。', '4. 在開啟的應用中選擇聯絡人併傳送。']],
+      ['修改文字', ['點選卡片下方的“修改文字”，可以更改內容、名字、文字大小和顏色。']],
+      ['儲存圖片', ['點選“儲存圖片”。iPhone 請長按圖片，選擇“儲存到照片”。']],
+      ['新增到主螢幕（可選）', ['Android：選單（⋮）→“新增到主螢幕”', 'iPhone（Safari）：分享（□↑）→“新增到主螢幕”', '不安裝也可以直接使用。']],
+      ['每日問候（免費會員）', ['註冊後，在“我的”頁面選擇問候型別、接收（傳送）方式、時間和星期，然後儲存。', '發給其他人時，需對方在同意連結中點選“同意”後才會傳送。對方可隨時取消接收。', '免費額度：自己每天1次，最多3位收件人（每人每天1次），最多10個紀念日。如有變更會提前通知。']],
     ] },
     es: { title: 'Cómo funciona', description: 'Cómo enviar una tarjeta de HelloCard365 y añadirla a la pantalla de inicio.', sections: [
       ['Enviar una tarjeta', ['1. Toca un tipo de saludo.', '2. Toca la tarjeta que te guste.', '3. Toca cómo quieres enviarla (WhatsApp, SMS…).', '4. Elige a la persona en esa app y envíala.']],

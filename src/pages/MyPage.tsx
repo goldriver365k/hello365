@@ -424,6 +424,7 @@ const KIND_LABELS: Record<Lang, string[]> = {
   en: ['Birthday', 'Wedding anniversary', 'Family day', 'Holiday', 'New Year', 'Christmas', 'Custom'],
   ja: ['誕生日', '結婚記念日', '家族の記念日', '祝日', 'お正月', 'クリスマス', 'その他'],
   zh: ['生日', '结婚纪念日', '家庭纪念日', '节日', '新年', '圣诞节', '自定义'],
+  tw: ['生日', '結婚紀念日', '家庭紀念日', '節日', '新年', '聖誕節', '自定義'],
   es: ['Cumpleaños', 'Aniversario de boda', 'Día familiar', 'Festivo', 'Año Nuevo', 'Navidad', 'Personalizado'],
   vi: ['Sinh nhật', 'Kỷ niệm ngày cưới', 'Ngày gia đình', 'Ngày lễ', 'Năm mới', 'Giáng sinh', 'Tùy chọn'],
   pt: ['Aniversário', 'Aniversário de casamento', 'Dia da família', 'Feriado', 'Ano Novo', 'Natal', 'Personalizado'],

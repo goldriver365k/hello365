@@ -29,6 +29,7 @@ type FontSpec = { family: string; weight: number; scale: number; label: string }
 const LANG_FONTS: Partial<Record<Lang, { sans: string; serif: string }>> = {
   ja: { sans: '"Noto Sans JP", sans-serif', serif: '"Noto Serif JP", serif' },
   zh: { sans: '"Noto Sans SC", sans-serif', serif: '"Noto Serif SC", serif' },
+  tw: { sans: '"Noto Sans TC", sans-serif', serif: '"Noto Serif TC", serif' },
   vi: { sans: '"Noto Sans", sans-serif', serif: '"Noto Serif", serif' },
   es: { sans: '"Noto Sans", sans-serif', serif: '"Noto Serif", serif' },
   pt: { sans: '"Noto Sans", sans-serif', serif: '"Noto Serif", serif' },

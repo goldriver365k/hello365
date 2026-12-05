@@ -6,6 +6,8 @@ export interface LocaleInfo {
   home: [string, string]; cards: [string, string];
   cardSuffix: string; from: string; to: string;
   fontSample: string; kakaoButton: string; region: string;
+  /** html lang / hreflang when the site code is not a BCP 47 tag (tw → zh-Hant-TW / zh-TW…). */
+  htmlLang?: string; hreflang?: string[];
 }
 /** Per-language metadata shared with scripts/prerender.mjs (src/data/locales.json). */
 export const LOCALES = data as unknown as Record<Lang, LocaleInfo>;
@@ -15,6 +17,7 @@ const LANG_FONT_CSS: Partial<Record<Lang, string>> = {
   en: 'family=Noto+Serif:wght@700',
   ja: 'family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@700',
   zh: 'family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@700',
+  tw: 'family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@700',
   vi: 'family=Noto+Sans:wght@400;500;700&family=Noto+Serif:wght@700',
   es: 'family=Noto+Sans:wght@400;500;700&family=Noto+Serif:wght@700',
   pt: 'family=Noto+Sans:wght@400;500;700&family=Noto+Serif:wght@700',

@@ -52,6 +52,7 @@ const STATIC = {
   'about/': { ko: ['서비스 소개', 'HelloCard365(매일인사365)는 누구나 무료로 이용하는 글로벌 인사카드 서비스입니다. 매일 아침 인사를 무료로 보내고 받아보세요.'], en: ['About HelloCard365', 'HelloCard365 is a global greeting card service for sending warm wishes every day.'],
     ja: ['HelloCard365 について', 'HelloCard365 は、家族や友だちに毎日温かいあいさつを届ける、世界向けの無料あいさつカードサービスです。'],
     zh: ['关于 HelloCard365', 'HelloCard365 是面向全球的免费问候卡服务，每天为家人和朋友送上温暖问候。'],
+    tw: ['關於 HelloCard365', 'HelloCard365 是面向全球的免費問候卡服務，每天為家人和朋友送上溫暖問候。'],
     es: ['Acerca de HelloCard365', 'HelloCard365 es un servicio global y gratuito de tarjetas de saludo para enviar buenos deseos cada día.'],
     vi: ['Giới thiệu HelloCard365', 'HelloCard365 là dịch vụ thiệp chào miễn phí toàn cầu để gửi lời chúc ấm áp mỗi ngày.'],
     pt: ['Sobre o HelloCard365', 'O HelloCard365 é um serviço global e gratuito de cartões para enviar carinho todos os dias.'],
@@ -62,6 +63,7 @@ const STATIC = {
   'guide/': { ko: ['이용안내', 'HelloCard365 인사카드 보내는 방법과 홈 화면 추가 방법 안내.'], en: ['How it works', 'How to send a HelloCard365 greeting card and add it to your home screen.'],
     ja: ['使い方', 'HelloCard365 のカードの送り方と、ホーム画面への追加方法。'],
     zh: ['使用说明', 'HelloCard365 问候卡的发送方法和添加到主屏幕的方法。'],
+    tw: ['使用說明', 'HelloCard365 問候卡的傳送方法和新增到主螢幕的方法。'],
     es: ['Cómo funciona', 'Cómo enviar una tarjeta de HelloCard365 y añadirla a la pantalla de inicio.'],
     vi: ['Hướng dẫn', 'Cách gửi thiệp HelloCard365 và thêm vào màn hình chính.'],
     pt: ['Como funciona', 'Como enviar um cartão do HelloCard365 e adicioná-lo à tela inicial.'],
@@ -72,6 +74,7 @@ const STATIC = {
   'privacy/': { ko: ['개인정보처리방침', 'HelloCard365 개인정보처리방침'], en: ['Privacy Policy', 'HelloCard365 Privacy Policy'],
     ja: ["プライバシーポリシー", "HelloCard365 プライバシーポリシー"],
     zh: ["隐私政策", "HelloCard365 隐私政策"],
+    tw: ["隱私政策", "HelloCard365 隱私政策"],
     es: ["Política de privacidad", "Política de privacidad de HelloCard365"],
     vi: ["Chính sách quyền riêng tư", "Chính sách quyền riêng tư của HelloCard365"],
     pt: ["Política de privacidade", "Política de privacidade do HelloCard365"],
@@ -81,6 +84,7 @@ const STATIC = {
   'terms/': { ko: ['서비스 이용약관', 'HelloCard365 서비스 이용약관'], en: ['Terms of Service', 'HelloCard365 Terms of Service'],
     ja: ["利用規約", "HelloCard365 利用規約"],
     zh: ["服务条款", "HelloCard365 服务条款"],
+    tw: ["服務條款", "HelloCard365 服務條款"],
     es: ["Condiciones de uso", "Condiciones de uso de HelloCard365"],
     vi: ["Điều khoản sử dụng", "Điều khoản sử dụng HelloCard365"],
     pt: ["Termos de uso", "Termos de uso do HelloCard365"],
@@ -90,6 +94,7 @@ const STATIC = {
   'copyright/': { ko: ['저작권 안내', 'HelloCard365 인사카드 이미지 저작권 안내'], en: ['Copyright', 'Copyright information for HelloCard365 greeting cards'],
     ja: ["著作権について", "HelloCard365 あいさつカード画像の著作権について"],
     zh: ["版权说明", "HelloCard365 问候卡图片版权说明"],
+    tw: ["版權說明", "HelloCard365 問候卡圖片版權說明"],
     es: ["Derechos de autor", "Información de derechos de autor de las tarjetas de HelloCard365"],
     vi: ["Bản quyền", "Thông tin bản quyền thiệp HelloCard365"],
     pt: ["Direitos autorais", "Informações de direitos autorais dos cartões HelloCard365"],
@@ -114,13 +119,16 @@ function ogImageFor(card) {
   return existsSync(`${dist}og/${name}`) ? `${SITE}/og/${name}` : null;
 }
 
+/** hreflang values for a language site (locales.json `hreflang`, e.g. tw → zh-TW, zh-HK, zh-Hant). */
+const hreflangs = (l) => locales[l].hreflang ?? [l];
+
 function page({ lang, rest, title, description, body, jsonLd, extra = '', image = null, ogDescription = description }) {
   const full = title.includes('HelloCard365') ? title : `${title} | HelloCard365`;
   const url = `${SITE}/${lang}/${rest}`;
   const head = [
     ...preloads(lang, rest),
     `<link rel="canonical" href="${url}" />`,
-    ...LANGS.map((l) => `<link rel="alternate" hreflang="${l}" href="${SITE}/${l}/${rest}" />`),
+    ...LANGS.flatMap((l) => hreflangs(l).map((h) => `<link rel="alternate" hreflang="${h}" href="${SITE}/${l}/${rest}" />`)),
     `<link rel="alternate" hreflang="x-default" href="${SITE}/en/${rest}" />`,
     `<meta property="og:url" content="${url}" />`,
     `<meta property="og:locale" content="${locales[lang].ogLocale}" />`,
@@ -129,7 +137,7 @@ function page({ lang, rest, title, description, body, jsonLd, extra = '', image 
     jsonLd ? `<script type="application/ld+json">${JSON.stringify(jsonLd).replace(/</g, '\\u003c')}</script>` : '',
   ].join('\n    ');
   let html = template
-    .replace(/<html lang="[^"]*">/, `<html lang="${lang}">`)
+    .replace(/<html lang="[^"]*">/, `<html lang="${locales[lang].htmlLang ?? lang}">`)
     .replace(/<title>[^<]*<\/title>/, `<title>${esc(full)}</title>`)
     .replace(/<meta name="description" content="[^"]*" \/>/, `<meta name="description" content="${esc(description)}" />`)
     .replace(/<meta property="og:title" content="[^"]*" \/>/, `<meta property="og:title" content="${esc(full)}" />`)
@@ -191,7 +199,7 @@ writeFileSync(`${dist}sitemap.xml`, `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 ${urls.map((u) => {
   const rest = u.replace(`${SITE}/`, '').replace(new RegExp(`^(${LANGS.join('|')})/`), '');
-  return `  <url><loc>${u}</loc><lastmod>${today}</lastmod>${LANGS.map((l) => `<xhtml:link rel="alternate" hreflang="${l}" href="${SITE}/${l}/${rest}"/>`).join('')}</url>`;
+  return `  <url><loc>${u}</loc><lastmod>${today}</lastmod>${LANGS.flatMap((l) => hreflangs(l).map((h) => `<xhtml:link rel="alternate" hreflang="${h}" href="${SITE}/${l}/${rest}"/>`)).join('')}</url>`;
 }).join('\n')}
 </urlset>
 `);

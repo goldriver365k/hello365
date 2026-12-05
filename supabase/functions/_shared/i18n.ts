@@ -1,6 +1,6 @@
 // Delivery message strings (email, Telegram) per language. Keep in sync with src/lib/types.ts LANGS.
-export type DLang = 'ko' | 'en' | 'ja' | 'zh' | 'es' | 'vi' | 'pt' | 'id' | 'fr' | 'th' | 'hi';
-export const DLANGS: DLang[] = ['ko', 'en', 'ja', 'zh', 'es', 'vi', 'pt', 'id', 'fr', 'th', 'hi'];
+export type DLang = 'ko' | 'en' | 'ja' | 'zh' | 'es' | 'vi' | 'pt' | 'id' | 'fr' | 'th' | 'hi' | 'tw';
+export const DLANGS: DLang[] = ['ko', 'en', 'ja', 'zh', 'es', 'vi', 'pt', 'id', 'fr', 'th', 'hi', 'tw'];
 export const toDLang = (l: string | null | undefined): DLang => (DLANGS as string[]).includes(l ?? '') ? (l as DLang) : 'en';
 
 interface Strings {
@@ -23,6 +23,9 @@ export const DELIVERY: Record<DLang, Strings> = {
   zh: { subject: (s) => (s ? `${s} 给你发来今日问候卡 💌` : '今日问候卡已送达 💌'), from: (s) => `—— ${s} 敬上`,
         share: '把这张卡片发给别人', visit: '访问 HelloCard365', manage: '更改接收时间 · 取消接收', footer: '此邮件仅发送给已同意接收的用户。',
         tgMore: '查看更多卡片 · 发送', tgSettings: '接收设置 · 取消' },
+  tw: { subject: (s) => (s ? `${s} 給你發來今日問候卡 💌` : '今日問候卡已送達 💌'), from: (s) => `—— ${s} 敬上`,
+        share: '把這張卡片發給別人', visit: '訪問 HelloCard365', manage: '更改接收時間 · 取消接收', footer: '此郵件僅傳送給已同意接收的使用者。',
+        tgMore: '檢視更多卡片 · 傳送', tgSettings: '接收設定 · 取消' },
   es: { subject: (s) => (s ? `Una tarjeta de saludo de ${s} 💌` : 'Llegó tu tarjeta de hoy 💌'), from: (s) => `— Con cariño, ${s}`,
         share: 'Enviar esta tarjeta a alguien', visit: 'Visitar HelloCard365', manage: 'Cambiar hora · Darse de baja', footer: 'Recibes este correo porque aceptaste recibir tarjetas de saludo.',
         tgMore: 'Más tarjetas · Enviar', tgSettings: 'Ajustes · Darse de baja' },
