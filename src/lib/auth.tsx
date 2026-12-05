@@ -1,7 +1,7 @@
 import { takePendingConsent } from './socialAuth';
 import { createContext, useContext, useEffect, useState, type ReactNode } from 'react';
-import type { Session } from '@supabase/supabase-js';
-import { supabase } from './supabase';
+import type { Session, SupabaseClient } from '@supabase/supabase-js';
+import { getSupabase, isSupabaseConfigured } from './supabaseConfig';
 
 export interface Profile {
   id: string;
@@ -33,8 +33,8 @@ const AuthContext = createContext<AuthValue | null>(null);
 
 // After a first Google sign-in the account was created by Supabase without our sign-up form, so the consent
 // shown beside the button (and the browser's language/time zone) is recorded here, once, for new accounts only.
-async function recordSocialConsent(s: Session) {
-  if (!supabase || !s.user.app_metadata?.provider || s.user.app_metadata.provider === 'email') return;
+async function recordSocialConsent(supabase: SupabaseClient, s: Session) {
+  if (!s.user.app_metadata?.provider || s.user.app_metadata.provider === 'email') return;
   const c = takePendingConsent();
   if (!c || Date.now() - c.at > 30 * 60_000) return;
   if (Date.now() - new Date(s.user.created_at).getTime() > 30 * 60_000) return;
@@ -47,12 +47,13 @@ async function recordSocialConsent(s: Session) {
 }
 
 export function AuthProvider({ children }: { children: ReactNode }) {
-  const [ready, setReady] = useState(!supabase);
+  const [ready, setReady] = useState(!isSupabaseConfigured);
   const [session, setSession] = useState<Session | null>(null);
   const [profile, setProfile] = useState<Profile | null>(null);
   const [membership, setMembership] = useState<Membership | null>(null);
 
   async function load(s: Session | null) {
+    const supabase = s ? await getSupabase() : null;
     if (!supabase || !s) {
       setProfile(null);
       setMembership(null);
@@ -71,18 +72,24 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   }
 
   useEffect(() => {
-    if (!supabase) return;
-    supabase.auth.getSession().then(async ({ data }) => {
-      setSession(data.session);
-      await load(data.session);
-      setReady(true);
+    // The Supabase library loads after the first render, so it never delays the page.
+    let off: (() => void) | undefined;
+    let gone = false;
+    void getSupabase().then((supabase) => {
+      if (!supabase || gone) return;
+      supabase.auth.getSession().then(async ({ data }) => {
+        setSession(data.session);
+        await load(data.session);
+        setReady(true);
+      });
+      const { data: sub } = supabase.auth.onAuthStateChange((e, s) => {
+        setSession(s);
+        if (e === 'SIGNED_IN' && s) void recordSocialConsent(supabase, s).then(() => load(s));
+        else void load(s);
+      });
+      off = () => sub.subscription.unsubscribe();
     });
-    const { data: sub } = supabase.auth.onAuthStateChange((e, s) => {
-      setSession(s);
-      if (e === 'SIGNED_IN' && s) void recordSocialConsent(s).then(() => load(s));
-      else void load(s);
-    });
-    return () => sub.subscription.unsubscribe();
+    return () => { gone = true; off?.(); };
   }, []);
 
   // Premium is decided by the server-maintained `memberships` row (written only by verified payment webhooks).
@@ -97,7 +104,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     isAdmin: profile?.role === 'admin', // UI hint only — admin data is protected by RLS / server checks
     refresh: () => load(session),
     signOut: async () => {
-      await supabase?.auth.signOut();
+      await (await getSupabase())?.auth.signOut();
     },
   };
   return <AuthContext.Provider value={value}>{children}</AuthContext.Provider>;

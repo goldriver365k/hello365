@@ -1,6 +1,5 @@
 import { useEffect, useState, type ReactNode } from 'react';
 import { Link, NavLink, useLocation, useNavigate } from 'react-router-dom';
-import { AnimatePresence, motion, MotionConfig } from 'motion/react';
 import { BookOpen, ExternalLink, Heart, Home, LayoutGrid, LogIn, LogOut, Mail, Menu, Sparkles, User, UserPlus, X, type LucideIcon } from 'lucide-react';
 import { useI18n, LANG_KEY } from '../i18n/I18nProvider';
 import { useAuth } from '../lib/auth';
@@ -65,10 +64,9 @@ function Header() {
           </button>
         </div>
       </div>
-      <AnimatePresence>
         {open && (
-          <motion.nav id="main-menu" initial={{ opacity: 0, y: -8 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -8 }} transition={{ duration: 0.18 }}
-            className="border-t border-sun-light bg-white shadow-card">
+          <nav id="main-menu"
+            className="border-t border-sun-light bg-white shadow-card motion-safe:animate-drop">
             <ul className="mx-auto grid max-w-6xl grid-cols-1 gap-2 p-4 sm:grid-cols-2 lg:grid-cols-3">
               <li><MenuItem to={path('cards/')} icon={LayoutGrid} label={t.nav.all} /></li>
               <li><MenuItem to={path('favorites/')} icon={Heart} label={t.nav.favorites} /></li>
@@ -85,9 +83,8 @@ function Header() {
                 </>
               )}
             </ul>
-          </motion.nav>
+          </nav>
         )}
-      </AnimatePresence>
     </header>
   );
 }
@@ -191,7 +188,7 @@ export function Layout({ children }: { children: ReactNode }) {
   const { lang } = useI18n();
   useEffect(() => { window.scrollTo(0, 0); trackPage(loc.pathname, lang); }, [loc.pathname, lang]);
   return (
-    <MotionConfig reducedMotion="user">
+    <>
       <div className="min-h-screen bg-cream text-ink">
         <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:bg-white focus:p-3">Skip to content</a>
         <Header />
@@ -201,6 +198,6 @@ export function Layout({ children }: { children: ReactNode }) {
         <CookieBar />
         <UpdatePrompt />
       </div>
-    </MotionConfig>
+    </>
   );
 }

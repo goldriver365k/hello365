@@ -1,5 +1,5 @@
 import { createContext, useContext, useEffect, type ReactNode } from 'react';
-import { MESSAGES, format, type Messages } from './messages';
+import { messagesFor, format, type Messages } from './messages';
 import { LANGS, type Lang } from '../lib/types';
 import { safeStorage } from '../lib/storage';
 import { ensureLangFonts } from '../lib/locales';
@@ -28,7 +28,7 @@ export function I18nProvider({ lang, children }: { lang: Lang; children: ReactNo
   }, [lang]);
   const value: I18nValue = {
     lang,
-    t: MESSAGES[lang],
+    t: messagesFor(lang),
     f: format,
     path: (p = '') => `/${lang}/${p.replace(/^\//, '')}`,
   };

@@ -1,7 +1,6 @@
 import { useMemo, useState } from 'react';
 import { LOCALES } from '../lib/locales';
 import { Link, useNavigate } from 'react-router-dom';
-import { motion } from 'motion/react';
 import { ChevronRight, Download, Pencil, RefreshCw, Search, Send, UserCheck, Zap } from 'lucide-react';
 import { useI18n } from '../i18n/I18nProvider';
 import { CARDS, PRIMARY_CARDS, cardById } from '../data/cards';
@@ -106,7 +105,7 @@ export function HomePage() {
             ))}
           </ChipStrip>
         </div>
-        <motion.div key={today.id} className="mx-auto w-full min-w-0 max-w-[min(100%,40vh)] md:max-w-[560px] md:justify-self-end" initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.25, ease: [0.22, 1, 0.36, 1] }}>
+        <div key={today.id} className="mx-auto w-full min-w-0 max-w-[min(100%,40vh)] md:max-w-[560px] md:justify-self-end motion-safe:animate-rise">
           <h2 id="today-title" className="sr-only md:not-sr-only md:mb-2 md:block md:text-[22px] md:font-bold md:text-sun-deep">{t.today.title}</h2>
           <div className="print-stack" onPointerMove={tilt.move} onPointerLeave={tilt.reset}>
           <Link ref={tilt.ref} to={path(`card/${today.id}/`)} className="print" aria-label={`${t.today.send}: ${text.title}`}>
@@ -122,7 +121,7 @@ export function HomePage() {
             <button type="button" onClick={() => fav.toggle(today.id)} aria-pressed={fav.has(today.id)} aria-label={t.today.favorite} className={iconBtn}><HeartIcon filled={fav.has(today.id)} /></button>
           </div>
           <p className="mt-2 text-[15px] text-[#5A4A33]">{t.auth.noPayment}</p>
-        </motion.div>
+        </div>
       </section>
 
       <InstallCard />

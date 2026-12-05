@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { functionsUrl, supabase } from './supabase';
+import { functionsUrl, getSupabase } from './supabaseConfig';
 import type { Lang } from './types';
 
 /**
@@ -60,7 +60,7 @@ export async function startSocial(provider: SocialProvider, consent: PendingCons
     window.location.assign(u.toString());
     return;
   }
-  await supabase?.auth.signInWithOAuth({ provider, options: { redirectTo: back } });
+  await (await getSupabase())?.auth.signInWithOAuth({ provider, options: { redirectTo: back } });
 }
 
 /** Naver returned to /auth/naver?code&state — finish on the server and open a Supabase session. */
@@ -68,6 +68,7 @@ export async function finishNaver(code: string, state: string): Promise<{ ok: tr
   const expected = take<string>(NAVER_STATE);
   const consent = take<PendingConsent & { at: number }>(PENDING);
   const lang = (consent?.language ?? 'ko') as Lang;
+  const supabase = await getSupabase();
   if (!expected || expected !== state || !supabase || !functionsUrl) return { ok: false, reason: 'state', lang };
   const res = await fetch(`${functionsUrl}/naver-auth`, {
     method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ code, state, consent }),

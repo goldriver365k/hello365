@@ -4,6 +4,9 @@ export default {
   safelist: ['bg-free', 'bg-receive', 'bg-send'],
   theme: {
     extend: {
+      // Small entry transitions in plain CSS (used with motion-safe:, so reduced-motion users get none).
+      keyframes: { rise: { from: { opacity: '0', transform: 'translateY(8px)' }, to: { opacity: '1', transform: 'none' } }, drop: { from: { opacity: '0', transform: 'translateY(-8px)' }, to: { opacity: '1', transform: 'none' } } },
+      animation: { rise: 'rise .25s cubic-bezier(.22,1,.36,1) both', drop: 'drop .18s ease-out both' },
       colors: {
         cream: '#FFFCF5',
         sun: { DEFAULT: '#E9A23B', dark: '#9C6212', deep: '#6E430A', light: '#F5E5C8' },

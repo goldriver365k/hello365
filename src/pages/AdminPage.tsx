@@ -184,7 +184,7 @@ function CardTool() {
           {LANGS.map((l) => <button key={l} onClick={() => setLang(l)} className={`min-h-touch rounded-lg px-4 text-lg ${lang === l ? 'bg-sun-dark text-white' : 'bg-cream'}`}>{l}</button>)}
         </div>
         <canvas ref={ref} className="w-full rounded-xl" />
-        <p className="mt-2 text-base">라이선스: {card.license.status} · {card.license.source}</p>
+        <p className="mt-2 text-base">라이선스: {card.license.status}{card.license.source ? ` · ${card.license.source}` : ''}</p>
         <div className="mt-3 flex flex-wrap gap-2">
           <button onClick={savePng} className="min-h-touch rounded-xl bg-free px-4 text-lg font-bold text-white">완성 이미지 저장</button>
           {supabase && <button onClick={saveAllComposites} className="min-h-touch rounded-xl bg-send px-4 text-lg font-bold text-white">전체 완성 이미지 업로드</button>}

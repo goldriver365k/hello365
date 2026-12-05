@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link, useNavigate, useSearchParams } from 'react-router-dom';
-import { MESSAGES } from '../i18n/messages';
+import { loadMessages, messagesFor } from '../i18n/messages';
 import { detectLang } from '../i18n/I18nProvider';
 import { finishNaver } from '../lib/socialAuth';
 import type { Lang } from '../lib/types';
@@ -12,7 +12,9 @@ export function NaverCallbackPage() {
   const started = useRef(false);
   const [fail, setFail] = useState<{ lang: Lang; noEmail: boolean } | null>(null);
   const lang = (fail?.lang ?? detectLang()) as Lang;
-  const t = MESSAGES[lang].auth;
+  const [, setMsgs] = useState(0);
+  useEffect(() => { void loadMessages(lang).then(() => setMsgs((n) => n + 1)); }, [lang]);
+  const t = messagesFor(lang).auth;
 
   useEffect(() => {
     if (started.current) return;

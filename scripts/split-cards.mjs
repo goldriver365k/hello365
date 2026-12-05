@@ -7,7 +7,7 @@ const cards = JSON.parse(readFileSync(new URL('../src/data/cards.json', import.m
 const out = new URL('../src/data/generated/', import.meta.url);
 mkdirSync(out, { recursive: true });
 const langs = new Set(cards.flatMap((c) => Object.keys(c.text)));
-writeFileSync(new URL('cards-base.json', out), JSON.stringify(cards.map(({ text, ...rest }) => ({ ...rest, text: {} }))));
+writeFileSync(new URL('cards-base.json', out), JSON.stringify(cards.map(({ text, license, ...rest }) => ({ ...rest, license: { status: license.status }, text: {} }))));
 for (const l of langs) {
   writeFileSync(new URL(`card-text-${l}.json`, out), JSON.stringify(Object.fromEntries(cards.map((c) => [c.id, [c.text[l].title, c.text[l].body]]))));
 }

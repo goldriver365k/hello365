@@ -2,7 +2,7 @@
 // Writes dist/<lang>/<route>/index.html for every public page with real <title>, meta description,
 // canonical, hreflang, Open Graph, JSON-LD and readable body content. React replaces the body on load.
 // Also generates sitemap.xml and robots.txt for SITE_URL (default https://hellocard365.com).
-import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync } from 'node:fs';
 import { dirname } from 'node:path';
 import { createHash } from 'node:crypto';
 
@@ -15,6 +15,12 @@ const uniqueByImage = (list) => { const seen = new Set(); return list.filter((c)
 const categories = JSON.parse(readFileSync(new URL('../src/data/categories.json', import.meta.url), 'utf8'));
 const locales = JSON.parse(readFileSync(new URL('../src/data/locales.json', import.meta.url), 'utf8'));
 const LANGS = Object.keys(locales);
+
+// Each page starts fetching its language's card text (and UI dictionary) together with the main script,
+// instead of after it has run — the first real render happens sooner.
+const assetFiles = readdirSync(`${dist}assets`);
+const langChunks = Object.fromEntries(LANGS.map((l) => [l, assetFiles.filter((f) => f.startsWith(`card-text-${l}-`) || new RegExp(`^${l}-[\\w-]{8}\\.js$`).test(f))]));
+const preloads = (lang) => langChunks[lang].map((f) => `<link rel="modulepreload" href="/assets/${f}" />`);
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
@@ -88,6 +94,7 @@ function page({ lang, rest, title, description, body, jsonLd, extra = '', image 
   const full = title.includes('HelloCard365') ? title : `${title} | HelloCard365`;
   const url = `${SITE}/${lang}/${rest}`;
   const head = [
+    ...preloads(lang),
     `<link rel="canonical" href="${url}" />`,
     ...LANGS.map((l) => `<link rel="alternate" hreflang="${l}" href="${SITE}/${l}/${rest}" />`),
     `<link rel="alternate" hreflang="x-default" href="${SITE}/en/${rest}" />`,

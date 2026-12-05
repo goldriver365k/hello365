@@ -7,9 +7,10 @@ import { detectLang } from './i18n/I18nProvider';
 import { LANGS, type Lang } from './lib/types';
 import { AuthProvider } from './lib/auth';
 import { ToastProvider } from './components/Toast';
-// Pretendard (github.com/orioncactus/pretendard, OFL-1.1): Korean/English UI text. Dynamic subsets load only the glyphs a page uses.
-import 'pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css';
 import './styles/index.css';
+// Pretendard (github.com/orioncactus/pretendard, OFL-1.1): Korean/English UI text. Dynamic subsets load only the glyphs a page uses.
+// Its ~90 @font-face rules load as a separate, non-blocking stylesheet; text shows in the system font until it arrives.
+void import('pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css');
 
 // Load the card text for the language in the URL before the first render,
 // so the pre-rendered page is replaced by a complete one (no empty flash).

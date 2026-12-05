@@ -3,14 +3,6 @@
  * (TypeScript enforces completeness through the `Messages` type).
  */
 import type { Lang } from '../lib/types';
-import { ja } from './ja';
-import { zh } from './zh';
-import { es } from './es';
-import { vi } from './vi';
-import { pt } from './pt';
-import { id } from './id';
-import { fr } from './fr';
-import { th } from './th';
 
 const ko = {
   brand: 'HelloCard365',
@@ -409,7 +401,28 @@ const en: Messages = {
   common: { loading: 'Loading…', error: 'Something went wrong. Please try again.', comingSoon: 'Coming soon', retry: 'Try again', yes: 'Yes', no: 'No', offline: 'You are offline.' },
 };
 
-export const MESSAGES: Record<Lang, Messages> = { ko, en, ja, zh, es, vi, pt, id, fr, th };
+// Korean and English ship with the app; the other dictionaries load only when that language is opened.
+const LOADERS: Partial<Record<Lang, () => Promise<Messages>>> = {
+  ja: () => import('./ja').then((m) => m.ja),
+  zh: () => import('./zh').then((m) => m.zh),
+  es: () => import('./es').then((m) => m.es),
+  vi: () => import('./vi').then((m) => m.vi),
+  pt: () => import('./pt').then((m) => m.pt),
+  id: () => import('./id').then((m) => m.id),
+  fr: () => import('./fr').then((m) => m.fr),
+  th: () => import('./th').then((m) => m.th),
+};
+const loaded: Partial<Record<Lang, Messages>> = { ko, en };
+const pending = new Map<Lang, Promise<void>>();
+export const messagesReady = (lang: Lang) => !!loaded[lang];
+/** Loads one language's UI dictionary (once). */
+export function loadMessages(lang: Lang): Promise<void> {
+  if (loaded[lang]) return Promise.resolve();
+  if (!pending.has(lang)) pending.set(lang, (LOADERS[lang]?.() ?? Promise.resolve(en)).then((m) => { loaded[lang] = m; }));
+  return pending.get(lang)!;
+}
+/** The dictionary for `lang`, or English while it is still loading. */
+export const messagesFor = (lang: Lang): Messages => loaded[lang] ?? en;
 
 export function format(s: string, vars: Record<string, string | number>) {
   return s.replace(/\{(\w+)\}/g, (_, k) => String(vars[k] ?? ''));

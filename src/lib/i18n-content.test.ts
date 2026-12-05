@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import cards from '../data/cards.json';
 import categories from '../data/categories.json';
-import { MESSAGES } from '../i18n/messages';
+import { loadMessages, messagesFor } from '../i18n/messages';
 import { LANGS } from './types';
 import { wrapText } from './compose';
 
@@ -18,8 +18,9 @@ describe('multilingual content', () => {
     for (const c of categories as { id: string; name: Record<string, string>; seo: Record<string, { title: string }> }[])
       for (const l of LANGS) { expect(c.name[l], `${c.id} ${l}`).toBeTruthy(); expect(c.seo[l]?.title).toBeTruthy(); }
   });
-  it('has a UI dictionary per language', () => {
-    for (const l of LANGS) expect(MESSAGES[l].today.title).toBeTruthy();
+  it('has a UI dictionary per language', async () => {
+    for (const l of LANGS) { await loadMessages(l); expect(messagesFor(l).today.title, l).toBeTruthy(); }
+    expect(messagesFor('ja')).not.toBe(messagesFor('en'));
   });
   it('never starts a wrapped CJK line with closing punctuation', () => {
     const lines = wrapText((s) => s.length * 10, 'おはようございます。今日も元気で。', 90);

@@ -5,19 +5,34 @@ import { LANGS, type Lang } from './lib/types';
 import { cardTextReady, loadCardText } from './data/cards';
 import { Layout } from './components/Layout';
 import { HomePage } from './pages/HomePage';
-import { CardListPage } from './pages/CardListPage';
-import { CardPage } from './pages/CardPage';
-import { CardViewPage } from './pages/CardViewPage';
-import { FavoritesPage } from './pages/FavoritesPage';
-import { LoginPage } from './pages/LoginPage';
-import { MyPage } from './pages/MyPage';
-import { ConsentPage } from './pages/ConsentPage';
-import { AdminPage } from './pages/AdminPage';
-import { NotFoundPage } from './pages/NotFoundPage';
-import { NaverCallbackPage } from './pages/NaverCallbackPage';
+
+// Only the home page ships in the first download; every other page loads when it is opened
+// (and is fetched in the background once the home page is idle, so moving on stays instant).
+const loadCardListPage = () => import('./pages/CardListPage').then((m) => ({ default: m.CardListPage }));
+const CardListPage = lazy(loadCardListPage);
+const loadCardPage = () => import('./pages/CardPage').then((m) => ({ default: m.CardPage }));
+const CardPage = lazy(loadCardPage);
+const loadCardViewPage = () => import('./pages/CardViewPage').then((m) => ({ default: m.CardViewPage }));
+const CardViewPage = lazy(loadCardViewPage);
+const loadFavoritesPage = () => import('./pages/FavoritesPage').then((m) => ({ default: m.FavoritesPage }));
+const FavoritesPage = lazy(loadFavoritesPage);
+const loadLoginPage = () => import('./pages/LoginPage').then((m) => ({ default: m.LoginPage }));
+const LoginPage = lazy(loadLoginPage);
+const loadMyPage = () => import('./pages/MyPage').then((m) => ({ default: m.MyPage }));
+const MyPage = lazy(loadMyPage);
+const loadConsentPage = () => import('./pages/ConsentPage').then((m) => ({ default: m.ConsentPage }));
+const ConsentPage = lazy(loadConsentPage);
+const loadAdminPage = () => import('./pages/AdminPage').then((m) => ({ default: m.AdminPage }));
+const AdminPage = lazy(loadAdminPage);
+const loadNotFoundPage = () => import('./pages/NotFoundPage').then((m) => ({ default: m.NotFoundPage }));
+const NotFoundPage = lazy(loadNotFoundPage);
+const loadNaverCallbackPage = () => import('./pages/NaverCallbackPage').then((m) => ({ default: m.NaverCallbackPage }));
+const NaverCallbackPage = lazy(loadNaverCallbackPage);
 
 // About, guide and legal pages carry long text in 10 languages — loaded only when opened.
 const InfoPage = lazy(() => import('./pages/InfoPage').then((m) => ({ default: m.InfoPage })));
+
+const WAIT = <p role="status" className="py-16 text-center text-lg">…</p>;
 
 function LangShell() {
   const { lang } = useParams();
@@ -34,13 +49,21 @@ function LangShell() {
   if (!valid) return <Navigate to={`/${detectLang()}/`} replace />;
   return (
     <I18nProvider lang={lang as Lang}>
-      {viewId ? (ready ? <CardViewPage id={viewId} /> : null) : <Layout>{ready ? <Outlet /> : <p role="status" className="py-16 text-center text-lg">…</p>}</Layout>}
+      {viewId ? (ready ? <Suspense fallback={null}><CardViewPage id={viewId} /></Suspense> : null) : <Layout>{ready ? <Suspense fallback={WAIT}><Outlet /></Suspense> : WAIT}</Layout>}
     </I18nProvider>
   );
 }
 
 export function App() {
+  useEffect(() => {
+    // Warm up the pages people open next from the home page, after it has finished loading.
+    const warm = () => { void loadCardPage(); void loadCardListPage(); };
+    const w = window as Window & { requestIdleCallback?: (cb: () => void) => number };
+    const t = window.setTimeout(() => (w.requestIdleCallback ? w.requestIdleCallback(warm) : warm()), 2500);
+    return () => window.clearTimeout(t);
+  }, []);
   return (
+    <Suspense fallback={WAIT}>
     <Routes>
       <Route path="/" element={<Navigate to={`/${detectLang()}/`} replace />} />
       <Route path="/auth/naver" element={<NaverCallbackPage />} />
@@ -57,11 +80,12 @@ export function App() {
         <Route path="my" element={<MyPage />} />
         <Route path="consent/:token" element={<ConsentPage />} />
         {(['about', 'guide', 'privacy', 'terms', 'copyright'] as const).map((d) => (
-          <Route key={d} path={d} element={<Suspense fallback={<p role="status" className="py-16 text-center text-lg">…</p>}><InfoPage doc={d} /></Suspense>} />
+          <Route key={d} path={d} element={<InfoPage doc={d} />} />
         ))}
         <Route path=":category" element={<CardListPage />} />
         <Route path="*" element={<NotFoundPage />} />
       </Route>
     </Routes>
+    </Suspense>
   );
 }

@@ -279,8 +279,9 @@ export async function renderCard(
     try { bg = await loadImage(edits.photo); } catch { bg = null; }
   }
   if (!bg && bgCard.image) {
-    // thumbnails use the 540px variant; shares/downloads use the full 1080px image
-    const src = size <= 540 ? bgCard.image.replace(/\.webp$/, '-540.webp') : bgCard.image;
+    // On-screen cards up to 720 backing pixels (phones) use the 540px variant; larger screens and
+    // shares/downloads (1080²) use the full image.
+    const src = size <= 720 ? bgCard.image.replace(/\.webp$/, '-540.webp') : bgCard.image;
     try { bg = await loadImage(src); } catch {
       try { bg = await loadImage(bgCard.image); } catch { bg = null; /* fall back to procedural art */ }
     }

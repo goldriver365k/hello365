@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useState } from 'react';
 import { safeStorage } from './storage';
-import { supabase } from './supabase';
+import { getSupabase } from './supabaseConfig';
 import { track } from './analytics';
 import { recordCardEvent } from './settings';
 
@@ -32,9 +32,9 @@ export function useFavorites(userId?: string | null) {
   }, []);
 
   useEffect(() => {
-    if (!userId || !supabase) return;
-    supabase.from('favorites').select('card_id').then(({ data }) => {
-      if (data) setIds(data.map((r: { card_id: string }) => r.card_id));
+    if (!userId) return;
+    void getSupabase().then((supabase) => supabase?.from('favorites').select('card_id')).then((r) => {
+      if (r?.data) setIds(r.data.map((x: { card_id: string }) => x.card_id));
     });
   }, [userId]);
 
@@ -45,6 +45,7 @@ export function useFavorites(userId?: string | null) {
       setIds(next);
       track(has ? 'favorite_remove' : 'favorite_add', { card_id: cardId });
       if (!has) recordCardEvent(cardId, 'favorites');
+      const supabase = userId ? await getSupabase() : null;
       if (userId && supabase) {
         if (has) await supabase.from('favorites').delete().eq('card_id', cardId);
         else await supabase.from('favorites').insert({ user_id: userId, card_id: cardId });
@@ -61,6 +62,7 @@ export function useFavorites(userId?: string | null) {
 /** Moves guest favorites into the member account (called after login). */
 export async function importLocalFavorites(userId: string) {
   const local = getLocalFavorites();
+  const supabase = local.length ? await getSupabase() : null;
   if (!supabase || !local.length) return 0;
   const { error } = await supabase
     .from('favorites')
