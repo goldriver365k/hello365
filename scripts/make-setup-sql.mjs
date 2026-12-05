@@ -5,8 +5,9 @@ import { mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'nod
 
 const root = new URL('../supabase/', import.meta.url);
 const out = new URL('./setup/', root);
-rmSync(out, { recursive: true, force: true });
 mkdirSync(out, { recursive: true });
+// Remove only the generated .sql files (README.md and anything else in the folder stay).
+for (const f of readdirSync(out)) if (f.endsWith('.sql')) rmSync(new URL(`./${f}`, out));
 
 const migrations = readdirSync(new URL('./migrations/', root)).filter((f) => f.endsWith('.sql')).sort();
 const schema = migrations
