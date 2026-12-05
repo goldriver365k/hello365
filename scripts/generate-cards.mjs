@@ -626,9 +626,58 @@ const ADDED7 = {
   ],
 };
 
+// ── 2026-12-05 모든 인사 종류를 서로 다른 그림 10장으로 채우기: 부족한 종류에 카드 추가 ──
+const ADDED8 = {
+  season: [
+    ["즐거운 명절 보내세요","가족과 함께 따뜻하고 넉넉한 명절 되세요.","Happy Holidays","Have a warm and plentiful holiday with your family."], // season-004
+    ["풍성한 한가위 되세요","보름달처럼 둥글고 넉넉한 마음 가득하시길 바랍니다.","Have a Bountiful Harvest Festival","May your heart be full and round like the full moon."], // season-005
+    ["복 많이 받으세요","새해에는 좋은 일만 가득하길 기원합니다.","Wishing You Many Blessings","May the new year bring you nothing but good things."], // season-006
+    ["따뜻한 연말 보내세요","한 해 동안 고마웠어요. 행복한 연말 되세요.","Warm Year-End Wishes","Thank you for this year. Have a happy end of the year."], // season-007
+    ["축하합니다","특별한 날, 반짝이는 기쁨이 함께하길 바랍니다.","Celebrate!","May sparkling joy be with you on this special day."], // season-008
+    ["부처님 오신 날을 축하합니다","자비와 평안이 늘 함께하길 바랍니다.","Happy Buddha's Birthday","May compassion and peace always be with you."], // season-009
+    ["넉넉한 가을 되세요","결실의 계절, 마음도 풍성하시길 바랍니다.","Have a Plentiful Autumn","In this season of harvest, may your heart be rich too."], // season-010
+  ],
+  seasons: [
+    ["봄날의 인사","벚꽃 흩날리는 봄날, 당신의 하루도 꽃처럼 피어나길.","Spring Greetings","On this day of falling cherry blossoms, may your day bloom like a flower."], // seasons-009
+    ["시원한 여름 보내세요","해바라기처럼 환하게 웃는 여름 되세요.","Have a Cool Summer","May your summer be bright and smiling like a sunflower."], // seasons-010
+  ],
+  'lunar-new-year': [
+    ["까치가 전하는 새해 소식","반가운 까치 소리처럼 기쁜 일이 찾아오길 바랍니다.","New Year News from the Magpie","Like the cheerful call of a magpie, may joyful news come your way."], // lunar-new-year-009
+    ["새해 첫 해처럼","새해 첫 해처럼 밝고 힘찬 한 해 되세요.","Like the Year's First Sunrise","May your year be bright and strong like the new year's first sunrise."], // lunar-new-year-010
+  ],
+  chuseok: [
+    ["달토끼의 한가위 인사","둥근 달 아래 온 가족이 웃음 가득한 추석 되세요.","The Moon Rabbit's Chuseok Greeting","Under the round moon, may your whole family share a Chuseok full of laughter."], // chuseok-009
+    ["넉넉한 한가위","잘 익은 감처럼 풍성하고 달콤한 추석 보내세요.","A Plentiful Chuseok","Have a Chuseok as rich and sweet as a ripe persimmon."], // chuseok-010
+  ],
+  'teachers-day': [
+    ["꿈을 날려 주신 선생님","선생님 덕분에 더 높이 꿈꿀 수 있었습니다. 감사합니다.","The Teacher Who Helped My Dreams Fly","Thanks to you, I could dream higher. Thank you."], // teachers-day-009
+    ["스승의 은혜에 감사드립니다","늘 따뜻하게 가르쳐 주셔서 고맙습니다.","Grateful for Your Teaching","Thank you for always teaching with such warmth."], // teachers-day-010
+  ],
+  wedding: [
+    ["사랑의 약속","꽃길 위에서 평생을 약속합니다. 2027년 5월 15일 토요일 오후 1시 · 행복웨딩홀","A Promise of Love","On a path of flowers, we promise a lifetime together. Saturday, May 15, 2027, 1 PM · Happiness Wedding Hall"], // wedding-003
+    ["기쁜 날에 초대합니다","저희 두 사람의 새로운 시작을 축복해 주세요. 2027년 5월 15일 오후 1시","Join Us on Our Happy Day","Please bless the new beginning of the two of us. May 15, 2027, 1 PM"], // wedding-004
+    ["평생을 함께하겠습니다","서로를 아끼며 살겠습니다. 귀한 걸음으로 축복해 주세요. 2027년 5월 15일 오후 1시 · 행복웨딩홀","Together for a Lifetime","We will cherish each other always. Please come and bless us. May 15, 2027, 1 PM · Happiness Wedding Hall"], // wedding-005
+    ["두 사람이 하나 되는 날","소중한 분들을 모시고 결혼합니다. 2027년 5월 15일 토요일 오후 1시","The Day Two Become One","We are getting married in the company of those dear to us. Saturday, May 15, 2027, 1 PM"], // wedding-006
+    ["함께 축배를 들어 주세요","저희의 결혼을 함께 기뻐해 주세요. 2027년 5월 15일 오후 1시 · 행복웨딩홀","Raise a Toast with Us","Please share the joy of our wedding. May 15, 2027, 1 PM · Happiness Wedding Hall"], // wedding-007
+    ["감사의 자리에 모십니다","따뜻한 식사와 함께 기쁨을 나누고 싶습니다. 2027년 5월 15일 오후 1시","Join Us at Our Table","We would love to share our joy with you over a warm meal. May 15, 2027, 1 PM"], // wedding-008
+    ["노을처럼 따뜻하게","노을빛처럼 따뜻한 가정을 이루겠습니다. 2027년 5월 15일 오후 5시 · 행복비치","Warm as the Sunset","We will build a home as warm as the glow of sunset. May 15, 2027, 5 PM · Happiness Beach"], // wedding-009
+    ["결혼 소식을 전합니다","오랜 사랑의 결실을 맺습니다. 오셔서 축복해 주세요. 2027년 5월 15일 오후 1시","Sharing Our Wedding News","Our long love is coming to fruition. Please come and bless us. May 15, 2027, 1 PM"], // wedding-010
+  ],
+  'first-birthday': [
+    ["돌잡이 구경 오세요","우리 아기가 무엇을 잡을지 함께 지켜봐 주세요. 2027년 3월 20일 낮 12시 · 행복뷔페","Come See the Doljabi","Watch with us to see what our baby picks up! March 20, 2027, 12 PM · Happiness Buffet"], // first-birthday-003
+    ["첫 걸음, 첫 생일","아장아장 첫걸음을 뗀 우리 아기의 돌잔치에 초대합니다. 2027년 3월 20일 낮 12시","First Steps, First Birthday","You are invited to the first birthday of our baby, who just took those first wobbly steps. March 20, 2027, 12 PM"], // first-birthday-004
+    ["돌떡 나누는 날","무지개떡처럼 알록달록 행복하게 자라길 함께 빌어 주세요. 2027년 3월 20일 낮 12시","Sharing Birthday Rice Cakes","Wish with us that our baby grows up happy and colorful like rainbow rice cake. March 20, 2027, 12 PM"], // first-birthday-005
+    ["사랑으로 자란 1년","보내 주신 사랑 덕분에 건강하게 첫 생일을 맞았습니다. 2027년 3월 20일 낮 12시 · 행복뷔페","A Year Grown in Love","Thanks to your love, our baby is turning one in good health. March 20, 2027, 12 PM · Happiness Buffet"], // first-birthday-006
+    ["돌상 앞에서 만나요","우리 아기의 첫 생일상에 소중한 분들을 모십니다. 2027년 3월 20일 낮 12시","Meet Us at the Birthday Table","We invite our dear ones to our baby's first birthday table. March 20, 2027, 12 PM"], // first-birthday-007
+    ["하나, 첫 번째 생일","작은 촛불 하나에 큰 기쁨을 담았습니다. 2027년 3월 20일 낮 12시 · 행복뷔페","One: The First Birthday","One little candle holds a big joy. March 20, 2027, 12 PM · Happiness Buffet"], // first-birthday-008
+    ["꿈처럼 자란 우리 아기","포근한 꿈속에서 무럭무럭 자란 아기의 돌잔치에 초대합니다. 2027년 3월 20일 낮 12시","Our Baby, Grown Like a Dream","You are invited to the first birthday of our baby, who grew up in cozy dreams. March 20, 2027, 12 PM"], // first-birthday-009
+    ["한 살 축하해 주세요","한 칸 한 칸 쌓아 온 1년, 함께 축하해 주세요. 2027년 3월 20일 낮 12시","Celebrate Our One-Year-Old","A year built block by block. Please celebrate with us. March 20, 2027, 12 PM"], // first-birthday-010
+  ],
+};
+
 const FRAME_CATEGORIES = new Set(['wedding', 'first-birthday', 'birthday', 'thanks', 'celebrate']);
 
-const groups = [['M', M], ['EXTRA', EXTRA], ['ADDED', ADDED], ['ADDED2', ADDED2], ['ADDED3', ADDED3], ['ADDED4', ADDED4], ['ADDED5', ADDED5], ['ADDED6', ADDED6], ['ADDED7', ADDED7]];
+const groups = [['M', M], ['EXTRA', EXTRA], ['ADDED', ADDED], ['ADDED2', ADDED2], ['ADDED3', ADDED3], ['ADDED4', ADDED4], ['ADDED5', ADDED5], ['ADDED6', ADDED6], ['ADDED7', ADDED7], ['ADDED8', ADDED8]];
 for (const [group, data] of groups) for (const [category, list] of Object.entries(data)) {
   list.forEach((m) => {
     n++;
@@ -670,7 +719,7 @@ for (const [group, data] of groups) for (const [category, list] of Object.entrie
     if (category === 'wedding' || category === 'first-birthday') card.featured = false; // not on the home page's daily lists
     if (FRAME_CATEGORIES.has(category) && !card.layout.style) card.layout = { ...card.layout, style: 'frame' };
     if (category === 'weekday') card.weekday = (i + 1) % 7; // 1=Mon ... 0=Sun (JS getDay)
-    if (category === 'season') card.occasion = ['new-year', 'christmas', 'holiday'][i];
+    if (category === 'season') card.occasion = ['new-year', 'christmas', 'holiday'][i] ?? 'holiday';
     if (category === 'seasons') card.season = ['spring', 'summer', 'autumn', 'winter'][i % 4];
     if (['lunar-new-year', 'chuseok', 'parents-day', 'teachers-day', 'christmas', 'new-year', 'valentines', 'childrens-day'].includes(category)) card.occasion = category;
     if (group !== 'M') card.createdAt = '2026-12-02';
