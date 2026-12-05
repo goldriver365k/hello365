@@ -11,7 +11,7 @@ import { ChannelIcon } from './BrandIcons';
 import { textPosOf } from './CardCanvas';
 import { useToast } from './Toast';
 
-const LINK_ONLY: ShareChannel[] = ['whatsapp', 'facebook', 'messenger', 'telegram', 'email', 'sms'];
+const LINK_ONLY: ShareChannel[] = ['whatsapp', 'facebook', 'messenger', 'telegram', 'x', 'threads', 'email', 'sms'];
 
 export function ShareSheet({ card, edits }: { card: GreetingCard; edits: CardEdits }) {
   const { t, lang } = useI18n();
@@ -64,13 +64,13 @@ export function ShareSheet({ card, edits }: { card: GreetingCard; edits: CardEdi
           {busy === 'device' ? t.share.preparing : t.today.send}
         </button>
       )}
-      <ul className="grid grid-cols-2 gap-3 min-[400px]:grid-cols-3 sm:grid-cols-4 md:grid-cols-2 lg:grid-cols-3" role="list">
+      <ul className="grid grid-cols-2 gap-2 sm:gap-3 min-[400px]:grid-cols-3 sm:grid-cols-4 md:grid-cols-2 lg:grid-cols-3" role="list">
         {order.filter((c) => !(fileShare && c === 'device')).map((ch) => (
           <li key={ch}>
             <button type="button" onClick={() => onShare(ch)} disabled={!!busy} data-channel={ch}
               className="flex w-full min-h-[104px] flex-col items-center justify-center gap-2 rounded-2xl border-2 border-sun-light bg-cream px-1 py-3 transition-colors hover:border-sun hover:bg-white disabled:opacity-60">
               {busy === ch ? <span className="flex h-[52px] w-[52px] items-center justify-center text-2xl" aria-hidden="true">…</span> : <ChannelIcon channel={ch} />}
-              <span className="max-w-full text-balance text-center text-[18px] font-bold leading-tight hyphens-auto [overflow-wrap:anywhere]">{t.share[ch]}</span>
+              <span className="max-w-full text-balance text-center text-[18px] font-bold leading-tight tracking-[-0.03em] hyphens-auto [overflow-wrap:anywhere]">{t.share[ch]}</span>
             </button>
           </li>
         ))}

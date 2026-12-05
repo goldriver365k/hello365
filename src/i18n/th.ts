@@ -40,7 +40,7 @@ export const th: Messages = {
     dragHelp: 'ลากข้อความหรืออีโมจิเพื่อย้าย แตะอีโมจิเพื่อปรับขนาดจากมุม', removeSticker: 'ลบอีโมจิที่เลือก', sizePos: 'ขนาดและตำแหน่งข้อความ', photoAdd: 'ใส่รูปของฉัน', photoChange: 'เปลี่ยนรูป', photoRemove: 'เอารูปออก', photoNote: 'รูปใช้เฉพาะในเครื่องนี้และไม่ถูกอัปโหลด การ์ดที่มีรูปจะส่งเป็นไฟล์รูปภาพ', shape: 'รูปแบบการ์ด', shapeOverlay: 'ข้อความบนรูป', shapeFrame: 'ข้อความใต้รูป', moveUp: 'เลื่อนขึ้น', moveDown: 'เลื่อนลง', moveLeft: 'เลื่อนซ้าย', moveRight: 'เลื่อนขวา', resetLayout: 'คืนตำแหน่งเดิม',
   },
   share: {
-    kakao: 'KakaoTalk', whatsapp: 'WhatsApp', facebook: 'Facebook', messenger: 'Messenger', telegram: 'Telegram', email: 'อีเมล', sms: 'SMS',
+    kakao: 'KakaoTalk', whatsapp: 'WhatsApp', facebook: 'Facebook', messenger: 'เมสเซนเจอร์', telegram: 'Telegram', x: 'X', threads: 'Threads', email: 'อีเมล', sms: 'SMS',
     device: 'แอปอื่น', save: 'บันทึกรูป', copy: 'คัดลอกลิงก์', copied: 'คัดลอกลิงก์แล้ว', saved: 'บันทึกรูปแล้ว', preparing: 'กำลังเตรียมการ์ด…',
     imageShared: 'เปิดเมนูแชร์แล้ว',
     kakaoFallback: 'ยังไม่ได้เชื่อมต่อการแชร์ KakaoTalk กรุณาเลือก KakaoTalk ในเมนูแชร์',

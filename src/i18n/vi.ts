@@ -40,7 +40,7 @@ export const vi: Messages = {
     dragHelp: 'Kéo chữ hoặc biểu tượng để di chuyển. Chạm vào biểu tượng để đổi kích thước ở các góc.', removeSticker: 'Xóa biểu tượng đã chọn', sizePos: 'Cỡ chữ và vị trí', photoAdd: 'Thêm ảnh của tôi', photoChange: 'Đổi ảnh', photoRemove: 'Bỏ ảnh', photoNote: 'Ảnh chỉ dùng trên thiết bị này và không tải lên máy chủ. Thiệp có ảnh sẽ được gửi dưới dạng tệp ảnh.', shape: 'Kiểu thiệp', shapeOverlay: 'Chữ trên hình', shapeFrame: 'Chữ dưới hình', moveUp: 'Lên trên', moveDown: 'Xuống dưới', moveLeft: 'Sang trái', moveRight: 'Sang phải', resetLayout: 'Đặt lại vị trí',
   },
   share: {
-    kakao: 'KakaoTalk', whatsapp: 'WhatsApp', facebook: 'Facebook', messenger: 'Messenger', telegram: 'Telegram', email: 'Email', sms: 'Tin nhắn',
+    kakao: 'KakaoTalk', whatsapp: 'WhatsApp', facebook: 'Facebook', messenger: 'Messenger', telegram: 'Telegram', x: 'X', threads: 'Threads', email: 'Email', sms: 'Tin nhắn',
     device: 'Ứng dụng khác', save: 'Lưu ảnh', copy: 'Sao chép liên kết', copied: 'Đã sao chép liên kết', saved: 'Đã lưu ảnh', preparing: 'Đang chuẩn bị thiệp…',
     imageShared: 'Đã mở bảng chia sẻ',
     kakaoFallback: 'Chưa kết nối chia sẻ KakaoTalk. Hãy chọn KakaoTalk trong bảng chia sẻ.',

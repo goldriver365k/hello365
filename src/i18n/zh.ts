@@ -40,7 +40,7 @@ export const zh: Messages = {
     dragHelp: '拖动文字或表情即可移动。点一下表情，可拖动角落调整大小。', removeSticker: '删除选中的表情', sizePos: '文字大小和位置', photoAdd: '放入我的照片', photoChange: '更换照片', photoRemove: '移除照片', photoNote: '照片只在这台设备上使用，不会上传到服务器。带照片的卡片会以图片文件发送。', shape: '卡片样式', shapeOverlay: '文字在图片上', shapeFrame: '文字在图片下方', moveUp: '上移', moveDown: '下移', moveLeft: '左移', moveRight: '右移', resetLayout: '恢复位置',
   },
   share: {
-    kakao: 'KakaoTalk', whatsapp: 'WhatsApp', facebook: 'Facebook', messenger: 'Messenger', telegram: 'Telegram', email: '邮件', sms: '短信',
+    kakao: 'KakaoTalk', whatsapp: 'WhatsApp', facebook: 'Facebook', messenger: 'Messenger', telegram: 'Telegram', x: 'X', threads: 'Threads', email: '邮件', sms: '短信',
     device: '更多应用', save: '保存图片', copy: '复制链接', copied: '链接已复制', saved: '图片已保存', preparing: '正在准备卡片…',
     imageShared: '已打开分享窗口',
     kakaoFallback: 'KakaoTalk 分享尚未连接，请在分享窗口中选择 KakaoTalk。',

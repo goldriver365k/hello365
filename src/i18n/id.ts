@@ -40,7 +40,7 @@ export const id: Messages = {
     dragHelp: 'Geser tulisan atau emoji untuk memindahkan. Ketuk emoji untuk mengubah ukurannya dari sudut.', removeSticker: 'Hapus emoji terpilih', sizePos: 'Ukuran & posisi tulisan', photoAdd: 'Pasang foto saya', photoChange: 'Ganti foto', photoRemove: 'Hapus foto', photoNote: 'Foto hanya dipakai di perangkat ini dan tidak diunggah. Kartu dengan foto dikirim sebagai file gambar.', shape: 'Gaya kartu', shapeOverlay: 'Tulisan di atas gambar', shapeFrame: 'Tulisan di bawah gambar', moveUp: 'Naik', moveDown: 'Turun', moveLeft: 'Geser ke kiri', moveRight: 'Geser ke kanan', resetLayout: 'Atur ulang posisi',
   },
   share: {
-    kakao: 'KakaoTalk', whatsapp: 'WhatsApp', facebook: 'Facebook', messenger: 'Messenger', telegram: 'Telegram', email: 'Email', sms: 'SMS',
+    kakao: 'KakaoTalk', whatsapp: 'WhatsApp', facebook: 'Facebook', messenger: 'Messenger', telegram: 'Telegram', x: 'X', threads: 'Threads', email: 'Email', sms: 'SMS',
     device: 'Aplikasi lain', save: 'Simpan gambar', copy: 'Salin tautan', copied: 'Tautan disalin', saved: 'Gambar disimpan', preparing: 'Menyiapkan kartu…',
     imageShared: 'Menu bagikan terbuka',
     kakaoFallback: 'Berbagi KakaoTalk belum tersambung. Pilih KakaoTalk di menu bagikan.',

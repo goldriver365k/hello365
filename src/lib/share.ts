@@ -12,19 +12,19 @@ import { LOCALES } from './locales';
 import { track } from './analytics';
 import { recordCardEvent } from './settings';
 
-export type ShareChannel = 'kakao' | 'whatsapp' | 'facebook' | 'messenger' | 'telegram' | 'email' | 'sms' | 'device' | 'save' | 'copy';
+export type ShareChannel = 'kakao' | 'whatsapp' | 'facebook' | 'messenger' | 'telegram' | 'x' | 'threads' | 'email' | 'sms' | 'device' | 'save' | 'copy';
 
 export const CHANNEL_ORDER: Record<Lang, ShareChannel[]> = {
-  ko: ['kakao', 'device', 'sms', 'save', 'whatsapp', 'facebook', 'messenger', 'telegram', 'email', 'copy'],
-  en: ['whatsapp', 'device', 'facebook', 'messenger', 'telegram', 'sms', 'email', 'save', 'copy', 'kakao'],
-  ja: ['device', 'save', 'sms', 'email', 'facebook', 'messenger', 'whatsapp', 'telegram', 'copy', 'kakao'],
-  zh: ['device', 'save', 'copy', 'whatsapp', 'telegram', 'facebook', 'messenger', 'email', 'sms', 'kakao'],
-  es: ['whatsapp', 'device', 'facebook', 'messenger', 'telegram', 'sms', 'email', 'save', 'copy', 'kakao'],
-  vi: ['device', 'messenger', 'facebook', 'save', 'whatsapp', 'telegram', 'sms', 'email', 'copy', 'kakao'],
-  pt: ['whatsapp', 'device', 'facebook', 'messenger', 'telegram', 'sms', 'email', 'save', 'copy', 'kakao'],
-  id: ['whatsapp', 'device', 'facebook', 'messenger', 'telegram', 'save', 'sms', 'email', 'copy', 'kakao'],
-  fr: ['whatsapp', 'device', 'messenger', 'facebook', 'sms', 'email', 'telegram', 'save', 'copy', 'kakao'],
-  th: ['device', 'facebook', 'messenger', 'save', 'whatsapp', 'telegram', 'sms', 'email', 'copy', 'kakao'],
+  ko: ['kakao', 'device', 'sms', 'save', 'whatsapp', 'facebook', 'messenger', 'x', 'threads', 'telegram', 'email', 'copy'],
+  en: ['whatsapp', 'device', 'facebook', 'messenger', 'x', 'threads', 'telegram', 'sms', 'email', 'save', 'copy', 'kakao'],
+  ja: ['device', 'save', 'sms', 'email', 'facebook', 'messenger', 'x', 'threads', 'whatsapp', 'telegram', 'copy', 'kakao'],
+  zh: ['device', 'save', 'copy', 'whatsapp', 'telegram', 'facebook', 'messenger', 'x', 'threads', 'email', 'sms', 'kakao'],
+  es: ['whatsapp', 'device', 'facebook', 'messenger', 'x', 'threads', 'telegram', 'sms', 'email', 'save', 'copy', 'kakao'],
+  vi: ['device', 'messenger', 'x', 'threads', 'facebook', 'save', 'whatsapp', 'telegram', 'sms', 'email', 'copy', 'kakao'],
+  pt: ['whatsapp', 'device', 'facebook', 'messenger', 'x', 'threads', 'telegram', 'sms', 'email', 'save', 'copy', 'kakao'],
+  id: ['whatsapp', 'device', 'facebook', 'messenger', 'x', 'threads', 'telegram', 'save', 'sms', 'email', 'copy', 'kakao'],
+  fr: ['whatsapp', 'device', 'messenger', 'x', 'threads', 'facebook', 'sms', 'email', 'telegram', 'save', 'copy', 'kakao'],
+  th: ['device', 'facebook', 'messenger', 'x', 'threads', 'save', 'whatsapp', 'telegram', 'sms', 'email', 'copy', 'kakao'],
 };
 
 const EDIT_KEYS: (keyof CardEdits)[] = ['title', 'body', 'from', 'to'];
@@ -186,7 +186,7 @@ export async function shareCard(
   try {
     // A card with the sender's own photo cannot travel as a link (the photo never leaves the device):
     // every link channel sends the finished picture file instead.
-    if (edits.photo && ['whatsapp', 'telegram', 'facebook', 'messenger', 'email', 'sms', 'copy'].includes(channel)) {
+    if (edits.photo && ['whatsapp', 'telegram', 'facebook', 'messenger', 'x', 'threads', 'email', 'sms', 'copy'].includes(channel)) {
       const file = await composeCardFile(card, lang, edits);
       if (navigator.canShare?.({ files: [file] })) { await navigator.share({ files: [file] }); return { kind: 'photo-file' }; }
       downloadFile(file);
@@ -231,6 +231,12 @@ export async function shareCard(
         return { kind: 'shared' };
       case 'telegram':
         open(`https://t.me/share/url?url=${encodeURIComponent(link)}`);
+        return { kind: 'shared' };
+      case 'x':
+        open(`https://x.com/intent/post?url=${encodeURIComponent(link)}`);
+        return { kind: 'shared' };
+      case 'threads':
+        open(`https://www.threads.com/intent/post?text=${encodeURIComponent(link)}`);
         return { kind: 'shared' };
       case 'facebook':
         open(`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(link)}`);

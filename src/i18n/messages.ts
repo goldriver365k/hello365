@@ -93,6 +93,8 @@ const ko = {
     facebook: 'Facebook',
     messenger: 'Messenger',
     telegram: 'Telegram',
+    x: 'X',
+    threads: 'Threads',
     email: '이메일',
     sms: '문자',
     device: '다른 앱으로',
@@ -327,7 +329,7 @@ const en: Messages = {
   },
   share: {
     photoShared: 'Cards with your photo are sent as a picture file',
-    kakao: 'KakaoTalk', whatsapp: 'WhatsApp', facebook: 'Facebook', messenger: 'Messenger', telegram: 'Telegram', email: 'Email', sms: 'Text message',
+    kakao: 'KakaoTalk', whatsapp: 'WhatsApp', facebook: 'Facebook', messenger: 'Messenger', telegram: 'Telegram', x: 'X', threads: 'Threads', email: 'Email', sms: 'Text message',
     device: 'More apps', save: 'Save image', copy: 'Copy link', copied: 'Link copied', saved: 'Image saved', preparing: 'Preparing your card…',
     imageShared: 'Share sheet opened',
     kakaoFallback: 'KakaoTalk sharing is not connected yet. Please choose KakaoTalk in the share sheet.',

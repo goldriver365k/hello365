@@ -40,7 +40,7 @@ export const ja: Messages = {
     dragHelp: '文字や絵文字をドラッグして動かせます。絵文字をタップすると角で大きさを変えられます。', removeSticker: '選んだ絵文字を削除', sizePos: '文字の大きさ・位置', photoAdd: '自分の写真を入れる', photoChange: '写真を変える', photoRemove: '写真を外す', photoNote: '写真はこの端末の中だけで使われ、サーバーには送られません。写真入りのカードは画像ファイルとして送られます。', shape: 'カードの形', shapeOverlay: '文字を絵の上に', shapeFrame: '文字を絵の下に', moveUp: '上へ', moveDown: '下へ', moveLeft: '左へ', moveRight: '右へ', resetLayout: '配置を元に戻す',
   },
   share: {
-    kakao: 'カカオトーク', whatsapp: 'WhatsApp', facebook: 'Facebook', messenger: 'Messenger', telegram: 'Telegram', email: 'メール', sms: 'SMS',
+    kakao: 'カカオトーク', whatsapp: 'WhatsApp', facebook: 'Facebook', messenger: 'Messenger', telegram: 'Telegram', x: 'X', threads: 'Threads', email: 'メール', sms: 'SMS',
     device: 'ほかのアプリ', save: '画像を保存', copy: 'リンクをコピー', copied: 'リンクをコピーしました', saved: '画像を保存しました', preparing: 'カードを準備しています…',
     imageShared: '共有画面を開きました',
     kakaoFallback: 'カカオトーク共有はまだ接続されていません。共有画面でカカオトークを選んでください。',

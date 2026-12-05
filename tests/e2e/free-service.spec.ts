@@ -374,3 +374,20 @@ test('in late April, Children\'s Day is listed and Christmas is not', async ({ p
   await expect(cats.getByText('어린이날', { exact: true })).toBeVisible();
   await expect(cats.getByText('크리스마스', { exact: true })).toHaveCount(0);
 });
+
+test('X and Threads share buttons open their official share pages with the card link', async ({ page }) => {
+  await page.goto('/ko/card/love-001/');
+  await expect(page.locator('[data-channel=x] svg path')).toHaveCount(1);
+  await expect(page.locator('[data-channel=threads] svg path')).toHaveCount(1);
+  await page.evaluate(() => { (window as unknown as { __links: string[] }).__links = []; window.open = (u?: string | URL) => { (window as unknown as { __links: string[] }).__links.push(String(u)); return null; }; });
+  await page.click('[data-channel="x"]');
+  await page.click('[data-channel="threads"]');
+  const [x, threads] = await page.evaluate(() => (window as unknown as { __links: string[] }).__links);
+  expect(x).toMatch(/^https:\/\/x\.com\/intent\/post\?url=/);
+  expect(threads).toMatch(/^https:\/\/www\.threads\.com\/intent\/post\?text=/);
+  for (const u of [x, threads]) {
+    const link = decodeURIComponent(u.split('=').slice(1).join('='));
+    expect(link).toContain('/ko/card/love-001/?v=1');
+    expect(link).not.toContain('오늘의 인사카드');
+  }
+});

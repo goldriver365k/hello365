@@ -40,7 +40,7 @@ export const fr: Messages = {
     dragHelp: 'Faites glisser le texte ou les emojis pour les déplacer. Touchez un emoji pour le redimensionner par les coins.', removeSticker: 'Supprimer l’emoji choisi', sizePos: 'Taille et position du texte', photoAdd: 'Ajouter ma photo', photoChange: 'Changer la photo', photoRemove: 'Retirer la photo', photoNote: 'Votre photo reste sur cet appareil et n’est jamais envoyée. Les cartes avec votre photo partent en fichier image.', shape: 'Style de carte', shapeOverlay: 'Texte sur l’image', shapeFrame: 'Texte sous l’image', moveUp: 'Monter', moveDown: 'Descendre', moveLeft: 'Déplacer à gauche', moveRight: 'Déplacer à droite', resetLayout: 'Réinitialiser les positions',
   },
   share: {
-    kakao: 'KakaoTalk', whatsapp: 'WhatsApp', facebook: 'Facebook', messenger: 'Messenger', telegram: 'Telegram', email: 'E-mail', sms: 'SMS',
+    kakao: 'KakaoTalk', whatsapp: 'WhatsApp', facebook: 'Facebook', messenger: 'Messenger', telegram: 'Telegram', x: 'X', threads: 'Threads', email: 'E-mail', sms: 'SMS',
     device: 'Autres applis', save: 'Enregistrer l’image', copy: 'Copier le lien', copied: 'Lien copié', saved: 'Image enregistrée', preparing: 'Préparation de votre carte…',
     imageShared: 'Menu de partage ouvert',
     kakaoFallback: 'Le partage KakaoTalk n’est pas encore connecté. Choisissez KakaoTalk dans le menu de partage.',
