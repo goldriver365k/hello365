@@ -122,7 +122,7 @@ function ogImageFor(card) {
 /** hreflang values for a language site (locales.json `hreflang`, e.g. tw → zh-TW, zh-HK, zh-Hant). */
 const hreflangs = (l) => locales[l].hreflang ?? [l];
 
-function page({ lang, rest, title, description, body, jsonLd, extra = '', image = null, ogDescription = description }) {
+function page({ lang, rest, title, description, body, jsonLd, extra = '', image = null, imageAlt = '', ogDescription = description }) {
   const full = title.includes('HelloCard365') ? title : `${title} | HelloCard365`;
   const url = `${SITE}/${lang}/${rest}`;
   const head = [
@@ -133,7 +133,10 @@ function page({ lang, rest, title, description, body, jsonLd, extra = '', image 
     `<meta property="og:url" content="${url}" />`,
     `<meta property="og:locale" content="${locales[lang].ogLocale}" />`,
     `<meta property="og:description" content="${esc(ogDescription)}" />`,
-    image ? `<meta property="og:image:width" content="600" />\n    <meta property="og:image:height" content="600" />\n    <meta name="twitter:image" content="${image}" />` : '',
+    image ? [`<meta property="og:image:secure_url" content="${image}" />`, '<meta property="og:image:type" content="image/jpeg" />',
+      '<meta property="og:image:width" content="600" />', '<meta property="og:image:height" content="600" />',
+      `<meta property="og:image:alt" content="${esc(imageAlt)}" />`, `<meta name="twitter:image" content="${image}" />`,
+      `<meta name="twitter:image:alt" content="${esc(imageAlt)}" />`].join('\n    ') : '',
     jsonLd ? `<script type="application/ld+json">${JSON.stringify(jsonLd).replace(/</g, '\\u003c')}</script>` : '',
   ].join('\n    ');
   let html = template
@@ -181,10 +184,18 @@ for (const lang of LANGS) {
       jsonLd: { '@context': 'https://schema.org', '@type': 'CreativeWork', name: t.title, text: t.body, inLanguage: lang, isAccessibleForFree: true },
       extra: c.image ?? '', // a new picture counts as a change
       image: ogImageFor(c),
+      imageAlt: `${t.title} — ${t.body}`,
       ogDescription: t.body, // link previews show only the card message, no site promotion
     }));
   }
 }
+
+// Data for netlify/edge-functions/card-preview.ts: previews of shared links that carry the sender's own text/background.
+writeFileSync(`${dist}share-preview.json`, JSON.stringify({
+  og: Object.fromEntries(cards.map((c) => [c.id, ogImageFor(c)]).filter(([, u]) => u)),
+  to: Object.fromEntries(LANGS.map((l) => [l, locales[l].to])),
+  from: Object.fromEntries(LANGS.map((l) => [l, locales[l].from])),
+}));
 
 // ads.txt (AdSense) — only when the publisher ID is configured after approval
 const adClient = process.env.VITE_ADSENSE_CLIENT || '';
