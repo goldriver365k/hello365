@@ -38,7 +38,7 @@ function Header() {
   }
 
   return (
-    <header className="sticky top-0 z-40 border-b border-sun-light/80 bg-cream/90 backdrop-blur-md">
+    <header className="sticky top-0 z-40 border-b border-sun-light/80 bg-cream">
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-2 px-3 py-2 min-[400px]:px-4">
         <Link to={path()} aria-label="HelloCard365 home" className="flex min-h-touch shrink-0 items-center"><Logo compact /></Link>
         <nav aria-label="main" className={`hidden items-center gap-1 ${NAV_FROM[lang] ?? 'xl:flex'}`}>
@@ -103,7 +103,7 @@ function BottomNav() {
     { to: path('my/'), label: t.nav.my, Icon: User },
   ];
   return (
-    <nav aria-label="bottom" className="fixed inset-x-0 bottom-0 z-40 border-t border-sun-light bg-white/95 pb-[env(safe-area-inset-bottom)] shadow-[0_-4px_16px_rgba(120,80,20,0.08)] backdrop-blur xl:hidden">
+    <nav aria-label="bottom" className="fixed inset-x-0 bottom-0 z-40 border-t border-sun-light bg-white pb-[env(safe-area-inset-bottom)] shadow-[0_-4px_16px_rgba(120,80,20,0.08)] xl:hidden">
       <ul className="mx-auto grid max-w-5xl grid-cols-4">
         {items.map(({ to, label, Icon, end }) => (
           <li key={to}>

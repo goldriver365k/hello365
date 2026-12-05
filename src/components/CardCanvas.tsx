@@ -11,6 +11,14 @@ export const textPosOf = (card: GreetingCard, edits?: CardEdits) =>
  * Renders a card to a <canvas>. Lazy: draws only when scrolled into view.
  * `animated` adds a light effect layer on top (large views only), honoring the motion preference.
  */
+// One thumbnail drawing at a time, each started in a fresh task (after a macrotask break).
+let turn: Promise<unknown> = Promise.resolve();
+function inTurn<T>(job: () => Promise<T>): Promise<T> {
+  const next = turn.then(() => new Promise<void>((r) => setTimeout(r, 0))).then(job);
+  turn = next.catch(() => undefined);
+  return next;
+}
+
 export function CardCanvas({
   card, lang, edits, size = 540, eager = false, alt, className = '', animated = false,
 }: { card: GreetingCard; lang: Lang; edits?: CardEdits; size?: number; eager?: boolean; alt: string; className?: string; animated?: boolean }) {
@@ -56,7 +64,8 @@ export function CardCanvas({
     if (!visible || !ref.current) return;
     let cancelled = false;
     const off = document.createElement('canvas');
-    renderCard(off, card, lang, edits, px).then(() => {
+    // Thumbnails take turns (one drawing per task) so a row of cards never becomes one long main-thread task.
+    (eager ? renderCard(off, card, lang, edits, px) as Promise<unknown> : inTurn<unknown>(() => (cancelled ? Promise.resolve() : renderCard(off, card, lang, edits, px)))).then(() => {
       if (cancelled || !ref.current) return;
       const c = ref.current;
       c.width = px;

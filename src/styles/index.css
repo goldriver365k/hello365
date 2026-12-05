@@ -24,6 +24,8 @@
   button, a, select, input, textarea { touch-action: manipulation; }
   /* Pre-rendered HTML (search engines, first paint) and the pre-painted cookie bar use the device font, so the first
      paint does not wait on ~20 Pretendard slices; the app loads Pretendard for its own text. */
+  /* The long link lists in pre-rendered pages (for search engines) are skipped by layout and paint until scrolled to. */
+  .prerender nav, .prerender ul { content-visibility: auto; contain-intrinsic-size: auto 600px; }
   .prerender, #pre-cookie { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif; }
   /* Display serif (hero title only), per language */
   .font-display { font-family: 'Noto Serif KR', serif; }
