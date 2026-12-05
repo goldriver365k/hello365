@@ -14,7 +14,9 @@
     "test:e2e": "playwright test --trace off",
     "icons": "node scripts/render-icons.mjs",
     "seed:cards": "node scripts/seed-cards.mjs",
-    "test:db": "bash scripts/test-db.sh"
+    "test:db": "bash scripts/test-db.sh",
+    "lhci": "lhci autorun",
+    "serve:dist": "node scripts/serve-dist.mjs"
   },
   "engines": {
     "node": ">=20"
@@ -31,12 +33,14 @@
   },
   "devDependencies": {
     "@axe-core/playwright": "4.14.1",
+    "@lhci/cli": "^0.14.0",
     "@playwright/test": "1.63.0",
     "@types/node": "22.10.1",
     "@types/react": "18.3.12",
     "@types/react-dom": "18.3.1",
     "@vitejs/plugin-react": "4.3.4",
     "autoprefixer": "10.4.20",
+    "lighthouse": "^12.8.2",
     "postcss": "8.5.34",
     "tailwindcss": "3.4.15",
     "typescript": "5.6.3",
