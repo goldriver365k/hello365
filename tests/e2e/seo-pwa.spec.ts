@@ -11,7 +11,7 @@ test('pre-rendered category HTML is readable without JavaScript', async ({ reque
 
 test('sitemap and robots', async ({ request }) => {
   const sm = await (await request.get('/sitemap.xml')).text();
-  expect((sm.match(/<loc>/g) ?? []).length).toBe(5071); // (7 pages + 29 categories + 425 cards) × 11 languages
+  expect((sm.match(/<loc>/g) ?? []).length).toBe(5918); // (7 pages + 36 categories + 495 cards) × 11 languages
   expect(sm).not.toContain('/pricing/');
   expect(sm).not.toContain('/admin');
   const robots = await (await request.get('/robots.txt')).text();
@@ -62,4 +62,14 @@ test('card pages carry their own picture as the link preview (SMS, KakaoTalk, Fa
   // The title does not repeat the category name when the card title is the same.
   const gm = await (await request.get('/ko/card/good-morning-003/')).text();
   expect(gm).not.toMatch(/<title>([^<—]+) — \1 \|/);
+});
+
+test('India festival cards: listed all year on the Hindi site, season-gated elsewhere', async ({ page, request }) => {
+  const html = await (await request.get('/hi/diwali/')).text();
+  expect(html).toContain('href="/hi/card/diwali-001/"');
+  await page.goto('/hi/cards/');
+  await expect(page.locator('a[href="/hi/diwali/"]').first()).toBeVisible();
+  await page.goto('/en/cards/');
+  await expect(page.locator('a[href="/en/christmas/"]').first()).toBeVisible();
+  await expect(page.locator('a[href="/en/holi/"]')).toHaveCount(0); // Holi (March) is more than two months away in December
 });

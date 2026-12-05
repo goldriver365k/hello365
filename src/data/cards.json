@@ -32083,5 +32083,5325 @@
    "source": "Canva AI image generation (Magic Media), generated in the HelloCard365 owner's Canva account",
    "note": "Generated 2026-12-04 via Canva; commercial use per Canva Content License / AI terms"
   }
+ },
+ {
+  "id": "diwali-001",
+  "category": "diwali",
+  "art": {
+   "theme": "golden",
+   "palette": [
+    "#FFF6DC",
+    "#F2C14E",
+    "#B8860B"
+   ],
+   "seed": 3373494
+  },
+  "image": "/cards/diwali-001.webp",
+  "text": {
+   "ko": {
+    "title": "행복한 디왈리",
+    "body": "디야 등불의 빛이 집 안 가득 기쁨으로 채워지길 바랍니다."
+   },
+   "en": {
+    "title": "Happy Diwali",
+    "body": "May the light of the diyas fill your home with joy."
+   },
+   "ja": {
+    "title": "ハッピー・ディワリ",
+    "body": "ディヤの灯りが、お家を喜びで満たしますように。"
+   },
+   "zh": {
+    "title": "排灯节快乐",
+    "body": "愿油灯的光芒让您的家充满喜悦。"
+   },
+   "es": {
+    "title": "Feliz Diwali",
+    "body": "Que la luz de las lámparas llene tu hogar de alegría."
+   },
+   "vi": {
+    "title": "Chúc mừng Diwali",
+    "body": "Mong ánh sáng đèn dầu mang niềm vui ngập tràn ngôi nhà bạn."
+   },
+   "pt": {
+    "title": "Feliz Diwali",
+    "body": "Que a luz das lamparinas encha sua casa de alegria."
+   },
+   "id": {
+    "title": "Selamat Diwali",
+    "body": "Semoga cahaya pelita memenuhi rumahmu dengan sukacita."
+   },
+   "fr": {
+    "title": "Joyeux Diwali",
+    "body": "Que la lumière des lampes remplisse votre maison de joie."
+   },
+   "th": {
+    "title": "สุขสันต์วันดิวาลี",
+    "body": "ขอให้แสงตะเกียงเติมบ้านของคุณด้วยความสุข"
+   },
+   "hi": {
+    "title": "दिवाली की शुभकामनाएँ",
+    "body": "दीयों की रोशनी आपके घर को खुशियों से भर दे।"
+   }
+  },
+  "layout": {
+   "font": "noto-serif",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": true,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-05"
+  },
+  "occasion": "diwali"
+ },
+ {
+  "id": "diwali-002",
+  "category": "diwali",
+  "art": {
+   "theme": "night",
+   "palette": [
+    "#1B1035",
+    "#3E2A78",
+    "#FFD27A"
+   ],
+   "seed": 3381413
+  },
+  "image": "/cards/diwali-002.webp",
+  "text": {
+   "ko": {
+    "title": "빛의 축제",
+    "body": "당신의 삶에서 언제나 빛이 어둠을 이기길 바랍니다."
+   },
+   "en": {
+    "title": "Festival of Lights",
+    "body": "May light always win over darkness in your life."
+   },
+   "ja": {
+    "title": "光のお祭り",
+    "body": "あなたの人生で、いつも光が闇に勝ちますように。"
+   },
+   "zh": {
+    "title": "光明的节日",
+    "body": "愿您的生活中，光明永远战胜黑暗。"
+   },
+   "es": {
+    "title": "Festival de las Luces",
+    "body": "Que en tu vida la luz siempre venza a la oscuridad."
+   },
+   "vi": {
+    "title": "Lễ hội Ánh sáng",
+    "body": "Mong ánh sáng luôn chiến thắng bóng tối trong cuộc đời bạn."
+   },
+   "pt": {
+    "title": "Festival das Luzes",
+    "body": "Que na sua vida a luz sempre vença a escuridão."
+   },
+   "id": {
+    "title": "Festival Cahaya",
+    "body": "Semoga terang selalu mengalahkan gelap dalam hidupmu."
+   },
+   "fr": {
+    "title": "La fête des lumières",
+    "body": "Que la lumière l'emporte toujours sur l'obscurité dans votre vie."
+   },
+   "th": {
+    "title": "เทศกาลแห่งแสงสว่าง",
+    "body": "ขอให้แสงสว่างชนะความมืดในชีวิตของคุณเสมอ"
+   },
+   "hi": {
+    "title": "रोशनी का त्योहार",
+    "body": "आपके जीवन में सदा उजाला अंधकार पर जीत पाए।"
+   }
+  },
+  "layout": {
+   "font": "nanum-pen",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#FFFFFF",
+   "position": "top",
+   "panel": true
+  },
+  "featured": true,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-05"
+  },
+  "occasion": "diwali"
+ },
+ {
+  "id": "diwali-003",
+  "category": "diwali",
+  "art": {
+   "theme": "golden",
+   "palette": [
+    "#FFF6DC",
+    "#F2C14E",
+    "#B8860B"
+   ],
+   "seed": 3389332
+  },
+  "image": "/cards/diwali-003.webp",
+  "text": {
+   "ko": {
+    "title": "축복의 디팔리",
+    "body": "건강과 풍요, 행복이 함께하길 기원합니다."
+   },
+   "en": {
+    "title": "Shubh Deepavali",
+    "body": "Wishing you health, wealth and happiness."
+   },
+   "ja": {
+    "title": "祝福のディーパーヴァリ",
+    "body": "健康と豊かさと幸せをお祈りします。"
+   },
+   "zh": {
+    "title": "吉祥排灯节",
+    "body": "祝您健康、富足、幸福。"
+   },
+   "es": {
+    "title": "Bendito Deepavali",
+    "body": "Te deseo salud, prosperidad y felicidad."
+   },
+   "vi": {
+    "title": "Deepavali an lành",
+    "body": "Chúc bạn sức khỏe, sung túc và hạnh phúc."
+   },
+   "pt": {
+    "title": "Abençoado Deepavali",
+    "body": "Desejo a você saúde, prosperidade e felicidade."
+   },
+   "id": {
+    "title": "Deepavali Penuh Berkah",
+    "body": "Semoga sehat, makmur, dan bahagia selalu."
+   },
+   "fr": {
+    "title": "Heureux Deepavali",
+    "body": "Je vous souhaite santé, prospérité et bonheur."
+   },
+   "th": {
+    "title": "ดีปาวลีอันเป็นมงคล",
+    "body": "ขอให้มีสุขภาพดี มั่งคั่ง และมีความสุข"
+   },
+   "hi": {
+    "title": "शुभ दीपावली",
+    "body": "आपको सुख, समृद्धि और अच्छी सेहत मिले।"
+   }
+  },
+  "layout": {
+   "font": "noto-sans",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-05"
+  },
+  "occasion": "diwali"
+ },
+ {
+  "id": "diwali-004",
+  "category": "diwali",
+  "art": {
+   "theme": "flowers",
+   "palette": [
+    "#FFE4EC",
+    "#F7A8C0",
+    "#E85D8A"
+   ],
+   "seed": 3397251
+  },
+  "image": "/cards/diwali-004.webp",
+  "text": {
+   "ko": {
+    "title": "빛나는 등불",
+    "body": "밝히는 등불마다 새로운 희망이 피어나길 바랍니다."
+   },
+   "en": {
+    "title": "Glowing Diyas",
+    "body": "May every lamp you light bring new hope."
+   },
+   "ja": {
+    "title": "輝く灯り",
+    "body": "ともす灯りのひとつひとつに、新しい希望が宿りますように。"
+   },
+   "zh": {
+    "title": "闪耀的油灯",
+    "body": "愿您点亮的每一盏灯都带来新的希望。"
+   },
+   "es": {
+    "title": "Lámparas que brillan",
+    "body": "Que cada lámpara que enciendas traiga nueva esperanza."
+   },
+   "vi": {
+    "title": "Ngọn đèn lung linh",
+    "body": "Mong mỗi ngọn đèn bạn thắp mang đến hy vọng mới."
+   },
+   "pt": {
+    "title": "Lamparinas brilhantes",
+    "body": "Que cada lamparina acesa traga uma nova esperança."
+   },
+   "id": {
+    "title": "Pelita yang Bersinar",
+    "body": "Semoga setiap pelita yang kamu nyalakan membawa harapan baru."
+   },
+   "fr": {
+    "title": "Lampes lumineuses",
+    "body": "Que chaque lampe allumée apporte un nouvel espoir."
+   },
+   "th": {
+    "title": "ตะเกียงเรืองรอง",
+    "body": "ขอให้ตะเกียงทุกดวงที่จุดนำความหวังใหม่มาให้"
+   },
+   "hi": {
+    "title": "जगमगाते दीये",
+    "body": "आपका जलाया हर दीया नई उम्मीद लाए।"
+   }
+  },
+  "layout": {
+   "font": "gowun",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-05"
+  },
+  "occasion": "diwali"
+ },
+ {
+  "id": "diwali-005",
+  "category": "diwali",
+  "art": {
+   "theme": "golden",
+   "palette": [
+    "#FFF6DC",
+    "#F2C14E",
+    "#B8860B"
+   ],
+   "seed": 3405170
+  },
+  "image": "/cards/diwali-005.webp",
+  "text": {
+   "ko": {
+    "title": "달콤한 디왈리",
+    "body": "달콤한 과자와 따뜻한 마음을 함께 보냅니다."
+   },
+   "en": {
+    "title": "A Sweet Diwali",
+    "body": "Sharing sweets and warm wishes with you."
+   },
+   "ja": {
+    "title": "甘いディワリ",
+    "body": "甘いお菓子と温かい気持ちをお届けします。"
+   },
+   "zh": {
+    "title": "甜蜜排灯节",
+    "body": "送上甜点和温暖的祝福。"
+   },
+   "es": {
+    "title": "Un Diwali dulce",
+    "body": "Te envío dulces y mis mejores deseos."
+   },
+   "vi": {
+    "title": "Diwali ngọt ngào",
+    "body": "Gửi bạn những món ngọt và lời chúc ấm áp."
+   },
+   "pt": {
+    "title": "Um Diwali doce",
+    "body": "Envio doces e votos carinhosos para você."
+   },
+   "id": {
+    "title": "Diwali yang Manis",
+    "body": "Mengirim manisan dan ucapan hangat untukmu."
+   },
+   "fr": {
+    "title": "Un doux Diwali",
+    "body": "Je vous envoie des douceurs et mes vœux chaleureux."
+   },
+   "th": {
+    "title": "ดิวาลีแสนหวาน",
+    "body": "ส่งขนมหวานและคำอวยพรอันอบอุ่นมาให้คุณ"
+   },
+   "hi": {
+    "title": "मीठी दिवाली",
+    "body": "मिठाइयों के साथ ढेर सारी शुभकामनाएँ।"
+   }
+  },
+  "layout": {
+   "font": "jua",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "top",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-05"
+  },
+  "occasion": "diwali"
+ },
+ {
+  "id": "diwali-006",
+  "category": "diwali",
+  "art": {
+   "theme": "night",
+   "palette": [
+    "#1B1035",
+    "#3E2A78",
+    "#FFD27A"
+   ],
+   "seed": 3413089
+  },
+  "image": "/cards/diwali-006.webp",
+  "text": {
+   "ko": {
+    "title": "행복의 랑골리",
+    "body": "랑골리처럼 알록달록한 날들이 이어지길 바랍니다."
+   },
+   "en": {
+    "title": "Rangoli of Happiness",
+    "body": "May your days be as colorful as a rangoli."
+   },
+   "ja": {
+    "title": "幸せのランゴーリー",
+    "body": "ランゴーリーのように色とりどりの毎日になりますように。"
+   },
+   "zh": {
+    "title": "幸福的彩绘",
+    "body": "愿您的每一天都像彩绘地画一样缤纷。"
+   },
+   "es": {
+    "title": "Rangoli de felicidad",
+    "body": "Que tus días sean tan coloridos como un rangoli."
+   },
+   "vi": {
+    "title": "Rangoli hạnh phúc",
+    "body": "Mong mỗi ngày của bạn rực rỡ như bức tranh rangoli."
+   },
+   "pt": {
+    "title": "Rangoli de felicidade",
+    "body": "Que seus dias sejam tão coloridos quanto um rangoli."
+   },
+   "id": {
+    "title": "Rangoli Kebahagiaan",
+    "body": "Semoga hari-harimu seindah warna rangoli."
+   },
+   "fr": {
+    "title": "Rangoli du bonheur",
+    "body": "Que vos jours soient aussi colorés qu'un rangoli."
+   },
+   "th": {
+    "title": "รังโกลีแห่งความสุข",
+    "body": "ขอให้ทุกวันของคุณสดใสเหมือนลายรังโกลี"
+   },
+   "hi": {
+    "title": "खुशियों की रंगोली",
+    "body": "आपके दिन रंगोली जैसे रंग-बिरंगे हों।"
+   }
+  },
+  "layout": {
+   "font": "noto-serif",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#FFFFFF",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-05"
+  },
+  "occasion": "diwali"
+ },
+ {
+  "id": "diwali-007",
+  "category": "diwali",
+  "art": {
+   "theme": "golden",
+   "palette": [
+    "#FFF6DC",
+    "#F2C14E",
+    "#B8860B"
+   ],
+   "seed": 3421008
+  },
+  "image": "/cards/diwali-007.webp",
+  "text": {
+   "ko": {
+    "title": "반짝이는 밤",
+    "body": "디왈리의 밤처럼 반짝이는 한 해 되세요."
+   },
+   "en": {
+    "title": "Sparkling Night",
+    "body": "May your year sparkle like Diwali night."
+   },
+   "ja": {
+    "title": "きらめく夜",
+    "body": "ディワリの夜のように輝く一年になりますように。"
+   },
+   "zh": {
+    "title": "闪亮之夜",
+    "body": "愿您的一年像排灯节之夜一样闪耀。"
+   },
+   "es": {
+    "title": "Noche brillante",
+    "body": "Que tu año brille como la noche de Diwali."
+   },
+   "vi": {
+    "title": "Đêm lấp lánh",
+    "body": "Chúc bạn một năm lấp lánh như đêm Diwali."
+   },
+   "pt": {
+    "title": "Noite cintilante",
+    "body": "Que seu ano brilhe como a noite de Diwali."
+   },
+   "id": {
+    "title": "Malam Berkilau",
+    "body": "Semoga tahunmu berkilau seperti malam Diwali."
+   },
+   "fr": {
+    "title": "Nuit scintillante",
+    "body": "Que votre année brille comme la nuit de Diwali."
+   },
+   "th": {
+    "title": "ค่ำคืนระยิบระยับ",
+    "body": "ขอให้ปีของคุณเปล่งประกายเหมือนคืนดิวาลี"
+   },
+   "hi": {
+    "title": "जगमग रात",
+    "body": "आपका साल दिवाली की रात जैसा चमके।"
+   }
+  },
+  "layout": {
+   "font": "nanum-pen",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-05"
+  },
+  "occasion": "diwali"
+ },
+ {
+  "id": "diwali-008",
+  "category": "diwali",
+  "art": {
+   "theme": "flowers",
+   "palette": [
+    "#FFF1D6",
+    "#FFC857",
+    "#F28C8C"
+   ],
+   "seed": 3428927
+  },
+  "image": "/cards/diwali-008.webp",
+  "text": {
+   "ko": {
+    "title": "가족과 함께하는 디왈리",
+    "body": "사랑하는 사람들과 따뜻한 디왈리 보내세요."
+   },
+   "en": {
+    "title": "Diwali with Family",
+    "body": "Have a warm Diwali with the people you love."
+   },
+   "ja": {
+    "title": "家族と過ごすディワリ",
+    "body": "大切な人たちと温かいディワリをお過ごしください。"
+   },
+   "zh": {
+    "title": "与家人共度排灯节",
+    "body": "愿您与心爱的人共度温馨的排灯节。"
+   },
+   "es": {
+    "title": "Diwali en familia",
+    "body": "Disfruta de un cálido Diwali con tus seres queridos."
+   },
+   "vi": {
+    "title": "Diwali bên gia đình",
+    "body": "Chúc bạn một mùa Diwali ấm áp bên người thân yêu."
+   },
+   "pt": {
+    "title": "Diwali em família",
+    "body": "Tenha um Diwali caloroso com quem você ama."
+   },
+   "id": {
+    "title": "Diwali Bersama Keluarga",
+    "body": "Selamat menikmati Diwali yang hangat bersama orang tercinta."
+   },
+   "fr": {
+    "title": "Diwali en famille",
+    "body": "Passez un Diwali chaleureux avec ceux que vous aimez."
+   },
+   "th": {
+    "title": "ดิวาลีกับครอบครัว",
+    "body": "ขอให้มีดิวาลีที่อบอุ่นกับคนที่คุณรัก"
+   },
+   "hi": {
+    "title": "परिवार के साथ दिवाली",
+    "body": "अपनों के साथ प्यार भरी दिवाली मनाएँ।"
+   }
+  },
+  "layout": {
+   "font": "noto-sans",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "top",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-05"
+  },
+  "occasion": "diwali"
+ },
+ {
+  "id": "diwali-009",
+  "category": "diwali",
+  "art": {
+   "theme": "golden",
+   "palette": [
+    "#FFF6DC",
+    "#F2C14E",
+    "#B8860B"
+   ],
+   "seed": 3436846
+  },
+  "image": "/cards/diwali-009.webp",
+  "text": {
+   "ko": {
+    "title": "풍요로운 새해",
+    "body": "새해에는 성공과 풍요가 가득하길 바랍니다."
+   },
+   "en": {
+    "title": "A Prosperous New Year",
+    "body": "May the new year bring you success and prosperity."
+   },
+   "ja": {
+    "title": "実り多き新年",
+    "body": "新しい年が成功と豊かさにあふれますように。"
+   },
+   "zh": {
+    "title": "富足的新年",
+    "body": "愿新的一年带给您成功与富足。"
+   },
+   "es": {
+    "title": "Un próspero año nuevo",
+    "body": "Que el nuevo año te traiga éxito y prosperidad."
+   },
+   "vi": {
+    "title": "Năm mới sung túc",
+    "body": "Mong năm mới mang đến cho bạn thành công và sung túc."
+   },
+   "pt": {
+    "title": "Um ano novo próspero",
+    "body": "Que o novo ano traga sucesso e prosperidade."
+   },
+   "id": {
+    "title": "Tahun Baru yang Makmur",
+    "body": "Semoga tahun baru membawa kesuksesan dan kemakmuran."
+   },
+   "fr": {
+    "title": "Une année prospère",
+    "body": "Que la nouvelle année vous apporte succès et prospérité."
+   },
+   "th": {
+    "title": "ปีใหม่ที่รุ่งเรือง",
+    "body": "ขอให้ปีใหม่นำความสำเร็จและความรุ่งเรืองมาให้"
+   },
+   "hi": {
+    "title": "समृद्ध नव वर्ष",
+    "body": "नया साल आपके लिए सफलता और समृद्धि लाए।"
+   }
+  },
+  "layout": {
+   "font": "gowun",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-05"
+  },
+  "occasion": "diwali"
+ },
+ {
+  "id": "diwali-010",
+  "category": "diwali",
+  "art": {
+   "theme": "night",
+   "palette": [
+    "#1B1035",
+    "#3E2A78",
+    "#FFD27A"
+   ],
+   "seed": 3444765
+  },
+  "image": "/cards/diwali-010.webp",
+  "text": {
+   "ko": {
+    "title": "평화와 빛",
+    "body": "평화와 빛이 늘 당신과 함께하길 바랍니다."
+   },
+   "en": {
+    "title": "Peace and Light",
+    "body": "May peace and light stay with you always."
+   },
+   "ja": {
+    "title": "平和と光",
+    "body": "平和と光がいつもあなたと共にありますように。"
+   },
+   "zh": {
+    "title": "平安与光明",
+    "body": "愿平安与光明永远伴随着您。"
+   },
+   "es": {
+    "title": "Paz y luz",
+    "body": "Que la paz y la luz te acompañen siempre."
+   },
+   "vi": {
+    "title": "Bình an và ánh sáng",
+    "body": "Mong bình an và ánh sáng luôn ở bên bạn."
+   },
+   "pt": {
+    "title": "Paz e luz",
+    "body": "Que a paz e a luz estejam sempre com você."
+   },
+   "id": {
+    "title": "Damai dan Cahaya",
+    "body": "Semoga damai dan cahaya selalu menyertaimu."
+   },
+   "fr": {
+    "title": "Paix et lumière",
+    "body": "Que la paix et la lumière vous accompagnent toujours."
+   },
+   "th": {
+    "title": "สันติและแสงสว่าง",
+    "body": "ขอให้สันติและแสงสว่างอยู่กับคุณตลอดไป"
+   },
+   "hi": {
+    "title": "शांति और प्रकाश",
+    "body": "शांति और प्रकाश सदा आपके साथ रहें।"
+   }
+  },
+  "layout": {
+   "font": "jua",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#FFFFFF",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-05"
+  },
+  "occasion": "diwali"
+ },
+ {
+  "id": "holi-001",
+  "category": "holi",
+  "art": {
+   "theme": "flowers",
+   "palette": [
+    "#FFE4EC",
+    "#F7A8C0",
+    "#E85D8A"
+   ],
+   "seed": 3452684
+  },
+  "image": "/cards/holi-001.webp",
+  "text": {
+   "ko": {
+    "title": "행복한 홀리",
+    "body": "기쁨의 모든 색깔로 당신의 삶이 물들길 바랍니다."
+   },
+   "en": {
+    "title": "Happy Holi",
+    "body": "May your life be filled with every color of joy."
+   },
+   "ja": {
+    "title": "ハッピー・ホーリー",
+    "body": "あなたの人生が、喜びのすべての色で満たされますように。"
+   },
+   "zh": {
+    "title": "洒红节快乐",
+    "body": "愿您的生活充满各种喜悦的色彩。"
+   },
+   "es": {
+    "title": "Feliz Holi",
+    "body": "Que tu vida se llene de todos los colores de la alegría."
+   },
+   "vi": {
+    "title": "Chúc mừng lễ Holi",
+    "body": "Mong cuộc sống của bạn ngập tràn mọi sắc màu niềm vui."
+   },
+   "pt": {
+    "title": "Feliz Holi",
+    "body": "Que sua vida se encha de todas as cores da alegria."
+   },
+   "id": {
+    "title": "Selamat Holi",
+    "body": "Semoga hidupmu dipenuhi semua warna kebahagiaan."
+   },
+   "fr": {
+    "title": "Joyeuse Holi",
+    "body": "Que votre vie se remplisse de toutes les couleurs de la joie."
+   },
+   "th": {
+    "title": "สุขสันต์วันโฮลี",
+    "body": "ขอให้ชีวิตของคุณเต็มไปด้วยสีสันแห่งความสุข"
+   },
+   "hi": {
+    "title": "होली की शुभकामनाएँ",
+    "body": "आपका जीवन खुशियों के हर रंग से भर जाए।"
+   }
+  },
+  "layout": {
+   "font": "noto-serif",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": true,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-05"
+  },
+  "occasion": "holi"
+ },
+ {
+  "id": "holi-002",
+  "category": "holi",
+  "art": {
+   "theme": "watercolor",
+   "palette": [
+    "#F4F1FF",
+    "#C7B8F5",
+    "#F9C6D3"
+   ],
+   "seed": 3460603
+  },
+  "image": "/cards/holi-002.webp",
+  "text": {
+   "ko": {
+    "title": "사랑의 색깔",
+    "body": "사랑과 웃음으로 세상을 물들여요."
+   },
+   "en": {
+    "title": "Colors of Love",
+    "body": "Let's color the world with love and laughter."
+   },
+   "ja": {
+    "title": "愛の色",
+    "body": "愛と笑顔で世界を色どりましょう。"
+   },
+   "zh": {
+    "title": "爱的色彩",
+    "body": "让我们用爱与欢笑为世界上色。"
+   },
+   "es": {
+    "title": "Colores del amor",
+    "body": "Pintemos el mundo de amor y risas."
+   },
+   "vi": {
+    "title": "Sắc màu yêu thương",
+    "body": "Cùng tô màu thế giới bằng tình yêu và tiếng cười."
+   },
+   "pt": {
+    "title": "Cores do amor",
+    "body": "Vamos colorir o mundo com amor e risadas."
+   },
+   "id": {
+    "title": "Warna Cinta",
+    "body": "Mari warnai dunia dengan cinta dan tawa."
+   },
+   "fr": {
+    "title": "Les couleurs de l'amour",
+    "body": "Colorons le monde d'amour et de rires."
+   },
+   "th": {
+    "title": "สีสันแห่งความรัก",
+    "body": "มาระบายโลกด้วยความรักและเสียงหัวเราะกัน"
+   },
+   "hi": {
+    "title": "प्यार के रंग",
+    "body": "आइए, दुनिया को प्यार और हँसी से रंग दें।"
+   }
+  },
+  "layout": {
+   "font": "nanum-pen",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": true,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-05"
+  },
+  "occasion": "holi"
+ },
+ {
+  "id": "holi-003",
+  "category": "holi",
+  "art": {
+   "theme": "cake",
+   "palette": [
+    "#FFF0F5",
+    "#FFB6C1",
+    "#8E7CC3"
+   ],
+   "seed": 3468522
+  },
+  "image": "/cards/holi-003.webp",
+  "text": {
+   "ko": {
+    "title": "색의 축제",
+    "body": "밝고 알록달록한 홀리 보내세요."
+   },
+   "en": {
+    "title": "Festival of Colors",
+    "body": "Wishing you a bright and colorful Holi."
+   },
+   "ja": {
+    "title": "色彩のお祭り",
+    "body": "明るくカラフルなホーリーをお過ごしください。"
+   },
+   "zh": {
+    "title": "色彩的节日",
+    "body": "祝您度过明亮多彩的洒红节。"
+   },
+   "es": {
+    "title": "Festival de los Colores",
+    "body": "Te deseo un Holi brillante y lleno de color."
+   },
+   "vi": {
+    "title": "Lễ hội Sắc màu",
+    "body": "Chúc bạn một mùa Holi rực rỡ sắc màu."
+   },
+   "pt": {
+    "title": "Festival das Cores",
+    "body": "Desejo a você um Holi alegre e colorido."
+   },
+   "id": {
+    "title": "Festival Warna",
+    "body": "Selamat menikmati Holi yang cerah dan penuh warna."
+   },
+   "fr": {
+    "title": "La fête des couleurs",
+    "body": "Je vous souhaite une Holi lumineuse et colorée."
+   },
+   "th": {
+    "title": "เทศกาลแห่งสีสัน",
+    "body": "ขอให้มีวันโฮลีที่สดใสและเต็มไปด้วยสีสัน"
+   },
+   "hi": {
+    "title": "रंगों का त्योहार",
+    "body": "आपको रंग-बिरंगी, उजली होली की शुभकामनाएँ।"
+   }
+  },
+  "layout": {
+   "font": "noto-sans",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "top",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-05"
+  },
+  "occasion": "holi"
+ },
+ {
+  "id": "holi-004",
+  "category": "holi",
+  "art": {
+   "theme": "sunrise",
+   "palette": [
+    "#FFB36B",
+    "#FFDCA8",
+    "#FF7E5F"
+   ],
+   "seed": 3476441
+  },
+  "image": "/cards/holi-004.webp",
+  "text": {
+   "ko": {
+    "title": "봄이 왔어요",
+    "body": "색깔과 미소로 봄을 맞이해요."
+   },
+   "en": {
+    "title": "Spring Is Here",
+    "body": "Welcome spring with colors and smiles."
+   },
+   "ja": {
+    "title": "春が来ました",
+    "body": "色と笑顔で春を迎えましょう。"
+   },
+   "zh": {
+    "title": "春天来了",
+    "body": "用色彩和笑容迎接春天。"
+   },
+   "es": {
+    "title": "Llegó la primavera",
+    "body": "Recibe la primavera con colores y sonrisas."
+   },
+   "vi": {
+    "title": "Mùa xuân đã đến",
+    "body": "Đón mùa xuân bằng sắc màu và nụ cười."
+   },
+   "pt": {
+    "title": "A primavera chegou",
+    "body": "Receba a primavera com cores e sorrisos."
+   },
+   "id": {
+    "title": "Musim Semi Tiba",
+    "body": "Sambut musim semi dengan warna dan senyuman."
+   },
+   "fr": {
+    "title": "Le printemps est là",
+    "body": "Accueillez le printemps avec des couleurs et des sourires."
+   },
+   "th": {
+    "title": "ฤดูใบไม้ผลิมาแล้ว",
+    "body": "ต้อนรับฤดูใบไม้ผลิด้วยสีสันและรอยยิ้ม"
+   },
+   "hi": {
+    "title": "बसंत आया",
+    "body": "रंगों और मुस्कानों से बसंत का स्वागत करें।"
+   }
+  },
+  "layout": {
+   "font": "gowun",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-05"
+  },
+  "occasion": "holi"
+ },
+ {
+  "id": "holi-005",
+  "category": "holi",
+  "art": {
+   "theme": "flowers",
+   "palette": [
+    "#FFF1D6",
+    "#FFC857",
+    "#F28C8C"
+   ],
+   "seed": 3484360
+  },
+  "image": "/cards/holi-005.webp",
+  "text": {
+   "ko": {
+    "title": "기쁨이 톡톡",
+    "body": "오늘 하루 곳곳에 행복이 퍼지길 바랍니다."
+   },
+   "en": {
+    "title": "A Splash of Joy",
+    "body": "May happiness splash all over your day."
+   },
+   "ja": {
+    "title": "喜びのしぶき",
+    "body": "今日一日に、幸せがたくさん広がりますように。"
+   },
+   "zh": {
+    "title": "欢乐四溅",
+    "body": "愿幸福洒满您的一整天。"
+   },
+   "es": {
+    "title": "Un chapuzón de alegría",
+    "body": "Que la felicidad salpique todo tu día."
+   },
+   "vi": {
+    "title": "Niềm vui tung tóe",
+    "body": "Mong hạnh phúc lan tỏa khắp ngày của bạn."
+   },
+   "pt": {
+    "title": "Um respingo de alegria",
+    "body": "Que a felicidade respingue por todo o seu dia."
+   },
+   "id": {
+    "title": "Percikan Bahagia",
+    "body": "Semoga kebahagiaan memercik di sepanjang harimu."
+   },
+   "fr": {
+    "title": "Une pluie de joie",
+    "body": "Que le bonheur éclabousse toute votre journée."
+   },
+   "th": {
+    "title": "ความสุขสาดกระจาย",
+    "body": "ขอให้ความสุขสาดกระจายไปทั่ววันของคุณ"
+   },
+   "hi": {
+    "title": "खुशियों की बौछार",
+    "body": "आपके पूरे दिन पर खुशियों की बौछार हो।"
+   }
+  },
+  "layout": {
+   "font": "jua",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-05"
+  },
+  "occasion": "holi"
+ },
+ {
+  "id": "holi-006",
+  "category": "holi",
+  "art": {
+   "theme": "watercolor",
+   "palette": [
+    "#EFFAF4",
+    "#A8E6CF",
+    "#FFD3B6"
+   ],
+   "seed": 3492279
+  },
+  "image": "/cards/holi-006.webp",
+  "text": {
+   "ko": {
+    "title": "친구와 함께하는 홀리",
+    "body": "색가루 놀이하며 즐거운 추억 만드세요."
+   },
+   "en": {
+    "title": "Holi with Friends",
+    "body": "Play with colors and make sweet memories."
+   },
+   "ja": {
+    "title": "友だちとホーリー",
+    "body": "色をかけ合って、楽しい思い出を作りましょう。"
+   },
+   "zh": {
+    "title": "与朋友共度洒红节",
+    "body": "一起玩色彩，留下甜蜜的回忆。"
+   },
+   "es": {
+    "title": "Holi con amigos",
+    "body": "Juega con colores y crea dulces recuerdos."
+   },
+   "vi": {
+    "title": "Holi cùng bạn bè",
+    "body": "Chơi đùa với sắc màu và tạo kỷ niệm ngọt ngào."
+   },
+   "pt": {
+    "title": "Holi com amigos",
+    "body": "Brinque com as cores e crie doces lembranças."
+   },
+   "id": {
+    "title": "Holi Bersama Teman",
+    "body": "Bermain warna dan ciptakan kenangan manis."
+   },
+   "fr": {
+    "title": "Holi entre amis",
+    "body": "Jouez avec les couleurs et créez de doux souvenirs."
+   },
+   "th": {
+    "title": "โฮลีกับเพื่อน ๆ",
+    "body": "เล่นสาดสีและสร้างความทรงจำแสนหวาน"
+   },
+   "hi": {
+    "title": "दोस्तों के साथ होली",
+    "body": "रंग खेलें और मीठी यादें बनाएँ।"
+   }
+  },
+  "layout": {
+   "font": "noto-serif",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "top",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-05"
+  },
+  "occasion": "holi"
+ },
+ {
+  "id": "holi-007",
+  "category": "holi",
+  "art": {
+   "theme": "cake",
+   "palette": [
+    "#FFF0F5",
+    "#FFB6C1",
+    "#8E7CC3"
+   ],
+   "seed": 3500198
+  },
+  "image": "/cards/holi-007.webp",
+  "text": {
+   "ko": {
+    "title": "오늘은 홀리니까!",
+    "body": "크게 웃으며 오늘의 색깔을 즐기세요."
+   },
+   "en": {
+    "title": "Don't Mind, It's Holi!",
+    "body": "Laugh out loud and enjoy the colors today."
+   },
+   "ja": {
+    "title": "今日はホーリーだから！",
+    "body": "思いきり笑って、今日の色を楽しんで。"
+   },
+   "zh": {
+    "title": "今天是洒红节！",
+    "body": "开怀大笑，尽情享受今天的色彩。"
+   },
+   "es": {
+    "title": "¡No te enojes, es Holi!",
+    "body": "Ríe a carcajadas y disfruta hoy de los colores."
+   },
+   "vi": {
+    "title": "Đừng giận nhé, Holi mà!",
+    "body": "Hãy cười thật to và tận hưởng sắc màu hôm nay."
+   },
+   "pt": {
+    "title": "Não se zangue, é Holi!",
+    "body": "Ria alto e aproveite as cores hoje."
+   },
+   "id": {
+    "title": "Jangan Marah, Ini Holi!",
+    "body": "Tertawalah lepas dan nikmati warna hari ini."
+   },
+   "fr": {
+    "title": "Pas de rancune, c'est Holi !",
+    "body": "Riez aux éclats et profitez des couleurs aujourd'hui."
+   },
+   "th": {
+    "title": "อย่าโกรธนะ วันนี้วันโฮลี!",
+    "body": "หัวเราะดัง ๆ และสนุกกับสีสันวันนี้"
+   },
+   "hi": {
+    "title": "बुरा न मानो, होली है!",
+    "body": "खुलकर हँसें और आज रंगों का आनंद लें।"
+   }
+  },
+  "layout": {
+   "font": "nanum-pen",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-05"
+  },
+  "occasion": "holi"
+ },
+ {
+  "id": "holi-008",
+  "category": "holi",
+  "art": {
+   "theme": "sunrise",
+   "palette": [
+    "#F9D976",
+    "#F39F86",
+    "#E9A23B"
+   ],
+   "seed": 3508117
+  },
+  "image": "/cards/holi-008.webp",
+  "text": {
+   "ko": {
+    "title": "달콤한 구지야",
+    "body": "홀리를 맞아 달콤한 간식과 인사를 보냅니다."
+   },
+   "en": {
+    "title": "Sweet Gujiya",
+    "body": "Sweet treats and sweet wishes for you this Holi."
+   },
+   "ja": {
+    "title": "甘いグジヤ",
+    "body": "ホーリーに、甘いお菓子と甘い願いを届けます。"
+   },
+   "zh": {
+    "title": "甜甜的古吉亚",
+    "body": "洒红节送上甜点和甜蜜的祝福。"
+   },
+   "es": {
+    "title": "Dulce gujiya",
+    "body": "Dulces y buenos deseos para ti en este Holi."
+   },
+   "vi": {
+    "title": "Bánh gujiya ngọt ngào",
+    "body": "Gửi bạn món ngọt và lời chúc ngọt ngào mùa Holi."
+   },
+   "pt": {
+    "title": "Doce gujiya",
+    "body": "Doces e bons votos para você neste Holi."
+   },
+   "id": {
+    "title": "Gujiya yang Manis",
+    "body": "Kudapan manis dan ucapan manis untukmu di hari Holi."
+   },
+   "fr": {
+    "title": "Douce gujiya",
+    "body": "Des douceurs et de doux vœux pour vous en ce jour de Holi."
+   },
+   "th": {
+    "title": "ขนมกุจิยาแสนหวาน",
+    "body": "ส่งขนมหวานและคำอวยพรหวาน ๆ ในวันโฮลี"
+   },
+   "hi": {
+    "title": "मीठी गुझिया",
+    "body": "इस होली पर मीठी गुझिया और मीठी शुभकामनाएँ।"
+   }
+  },
+  "layout": {
+   "font": "noto-sans",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-05"
+  },
+  "occasion": "holi"
+ },
+ {
+  "id": "holi-009",
+  "category": "holi",
+  "art": {
+   "theme": "flowers",
+   "palette": [
+    "#EEE6FF",
+    "#B79CFF",
+    "#F6A6C9"
+   ],
+   "seed": 3516036
+  },
+  "image": "/cards/holi-009.webp",
+  "text": {
+   "ko": {
+    "title": "우정의 색깔",
+    "body": "묵은 다툼은 사라지고 우정은 더 빛나길 바랍니다."
+   },
+   "en": {
+    "title": "Colors of Friendship",
+    "body": "May old quarrels fade and friendships shine."
+   },
+   "ja": {
+    "title": "友情の色",
+    "body": "昔のけんかは消えて、友情がもっと輝きますように。"
+   },
+   "zh": {
+    "title": "友谊的色彩",
+    "body": "愿旧日的争执消散，友谊更加闪亮。"
+   },
+   "es": {
+    "title": "Colores de la amistad",
+    "body": "Que las viejas peleas se borren y la amistad brille."
+   },
+   "vi": {
+    "title": "Sắc màu tình bạn",
+    "body": "Mong giận hờn cũ tan biến, tình bạn thêm rạng rỡ."
+   },
+   "pt": {
+    "title": "Cores da amizade",
+    "body": "Que as velhas brigas se apaguem e a amizade brilhe."
+   },
+   "id": {
+    "title": "Warna Persahabatan",
+    "body": "Semoga pertengkaran lama hilang dan persahabatan bersinar."
+   },
+   "fr": {
+    "title": "Les couleurs de l'amitié",
+    "body": "Que les vieilles querelles s'effacent et que l'amitié brille."
+   },
+   "th": {
+    "title": "สีสันแห่งมิตรภาพ",
+    "body": "ขอให้เรื่องบาดหมางเก่าจางหาย และมิตรภาพสดใส"
+   },
+   "hi": {
+    "title": "दोस्ती के रंग",
+    "body": "पुराने गिले-शिकवे मिटें और दोस्ती चमके।"
+   }
+  },
+  "layout": {
+   "font": "gowun",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "top",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-05"
+  },
+  "occasion": "holi"
+ },
+ {
+  "id": "holi-010",
+  "category": "holi",
+  "art": {
+   "theme": "watercolor",
+   "palette": [
+    "#FDF2E9",
+    "#F8C8A8",
+    "#A8D8EA"
+   ],
+   "seed": 3523955
+  },
+  "image": "/cards/holi-010.webp",
+  "text": {
+   "ko": {
+    "title": "무지개 같은 하루",
+    "body": "모든 색깔이 행운을 가져다주길 바랍니다."
+   },
+   "en": {
+    "title": "A Rainbow Day",
+    "body": "May every color bring you good luck."
+   },
+   "ja": {
+    "title": "虹色の一日",
+    "body": "すべての色が幸運を運んできますように。"
+   },
+   "zh": {
+    "title": "彩虹般的一天",
+    "body": "愿每一种颜色都为您带来好运。"
+   },
+   "es": {
+    "title": "Un día arcoíris",
+    "body": "Que cada color te traiga buena suerte."
+   },
+   "vi": {
+    "title": "Một ngày cầu vồng",
+    "body": "Mong mỗi sắc màu mang đến may mắn cho bạn."
+   },
+   "pt": {
+    "title": "Um dia arco-íris",
+    "body": "Que cada cor traga boa sorte para você."
+   },
+   "id": {
+    "title": "Hari Pelangi",
+    "body": "Semoga setiap warna membawa keberuntungan untukmu."
+   },
+   "fr": {
+    "title": "Une journée arc-en-ciel",
+    "body": "Que chaque couleur vous porte bonheur."
+   },
+   "th": {
+    "title": "วันสีรุ้ง",
+    "body": "ขอให้ทุกสีนำโชคดีมาให้คุณ"
+   },
+   "hi": {
+    "title": "इंद्रधनुषी दिन",
+    "body": "हर रंग आपके लिए सौभाग्य लाए।"
+   }
+  },
+  "layout": {
+   "font": "jua",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-05"
+  },
+  "occasion": "holi"
+ },
+ {
+  "id": "raksha-bandhan-001",
+  "category": "raksha-bandhan",
+  "art": {
+   "theme": "hearts",
+   "palette": [
+    "#FFE8EE",
+    "#FF8FAB",
+    "#E63E6D"
+   ],
+   "seed": 3531874
+  },
+  "image": "/cards/raksha-bandhan-001.webp",
+  "text": {
+   "ko": {
+    "title": "행복한 락샤 반단",
+    "body": "우리 마음을 영원히 이어 주는 사랑의 실."
+   },
+   "en": {
+    "title": "Happy Raksha Bandhan",
+    "body": "A thread of love that ties our hearts forever."
+   },
+   "ja": {
+    "title": "ハッピー・ラクシャ・バンダン",
+    "body": "私たちの心をずっと結ぶ、愛の糸。"
+   },
+   "zh": {
+    "title": "拉克沙班丹节快乐",
+    "body": "一根爱的丝线，把我们的心永远系在一起。"
+   },
+   "es": {
+    "title": "Feliz Raksha Bandhan",
+    "body": "Un hilo de amor que une nuestros corazones para siempre."
+   },
+   "vi": {
+    "title": "Chúc mừng Raksha Bandhan",
+    "body": "Sợi chỉ yêu thương gắn kết trái tim ta mãi mãi."
+   },
+   "pt": {
+    "title": "Feliz Raksha Bandhan",
+    "body": "Um fio de amor que une nossos corações para sempre."
+   },
+   "id": {
+    "title": "Selamat Raksha Bandhan",
+    "body": "Seutas benang cinta yang mengikat hati kita selamanya."
+   },
+   "fr": {
+    "title": "Joyeux Raksha Bandhan",
+    "body": "Un fil d'amour qui lie nos cœurs pour toujours."
+   },
+   "th": {
+    "title": "สุขสันต์วันรักษาบันธัน",
+    "body": "ด้ายแห่งความรักที่ผูกใจเราไว้ตลอดไป"
+   },
+   "hi": {
+    "title": "रक्षाबंधन की शुभकामनाएँ",
+    "body": "प्यार का धागा, जो हमारे दिलों को सदा जोड़े रखे।"
+   }
+  },
+  "layout": {
+   "font": "noto-serif",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "top",
+   "panel": true
+  },
+  "featured": true,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-05"
+  },
+  "occasion": "raksha-bandhan"
+ },
+ {
+  "id": "raksha-bandhan-002",
+  "category": "raksha-bandhan",
+  "art": {
+   "theme": "flowers",
+   "palette": [
+    "#FFF1D6",
+    "#FFC857",
+    "#F28C8C"
+   ],
+   "seed": 3539793
+  },
+  "image": "/cards/raksha-bandhan-002.webp",
+  "text": {
+   "ko": {
+    "title": "사랑하는 오빠·형에게",
+    "body": "늘 나를 지켜 줘서 고마워요."
+   },
+   "en": {
+    "title": "To My Dear Brother",
+    "body": "Thank you for always looking out for me."
+   },
+   "ja": {
+    "title": "大好きな兄弟へ",
+    "body": "いつも見守ってくれてありがとう。"
+   },
+   "zh": {
+    "title": "给亲爱的兄弟",
+    "body": "谢谢你一直照顾我。"
+   },
+   "es": {
+    "title": "Para mi querido hermano",
+    "body": "Gracias por cuidarme siempre."
+   },
+   "vi": {
+    "title": "Gửi anh/em trai thân yêu",
+    "body": "Cảm ơn vì đã luôn che chở cho mình."
+   },
+   "pt": {
+    "title": "Para meu querido irmão",
+    "body": "Obrigado por sempre cuidar de mim."
+   },
+   "id": {
+    "title": "Untuk Saudara Laki-lakiku",
+    "body": "Terima kasih selalu menjagaku."
+   },
+   "fr": {
+    "title": "À mon cher frère",
+    "body": "Merci de toujours veiller sur moi."
+   },
+   "th": {
+    "title": "ถึงพี่ชาย/น้องชายที่รัก",
+    "body": "ขอบคุณที่คอยดูแลกันเสมอ"
+   },
+   "hi": {
+    "title": "प्यारे भाई के लिए",
+    "body": "हमेशा मेरा ख़याल रखने के लिए धन्यवाद।"
+   }
+  },
+  "layout": {
+   "font": "nanum-pen",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": true,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-05"
+  },
+  "occasion": "raksha-bandhan"
+ },
+ {
+  "id": "raksha-bandhan-003",
+  "category": "raksha-bandhan",
+  "art": {
+   "theme": "golden",
+   "palette": [
+    "#FFF6DC",
+    "#F2C14E",
+    "#B8860B"
+   ],
+   "seed": 3547712
+  },
+  "image": "/cards/raksha-bandhan-003.webp",
+  "text": {
+   "ko": {
+    "title": "사랑하는 누나·언니·동생에게",
+    "body": "너는 나의 가장 좋은 친구이자 힘이야."
+   },
+   "en": {
+    "title": "To My Dear Sister",
+    "body": "You are my best friend and my strength."
+   },
+   "ja": {
+    "title": "大好きな姉妹へ",
+    "body": "あなたは私の一番の友だちで、私の力です。"
+   },
+   "zh": {
+    "title": "给亲爱的姐妹",
+    "body": "你是我最好的朋友，也是我的力量。"
+   },
+   "es": {
+    "title": "Para mi querida hermana",
+    "body": "Eres mi mejor amiga y mi fuerza."
+   },
+   "vi": {
+    "title": "Gửi chị/em gái thân yêu",
+    "body": "Bạn là người bạn thân nhất và là sức mạnh của mình."
+   },
+   "pt": {
+    "title": "Para minha querida irmã",
+    "body": "Você é minha melhor amiga e minha força."
+   },
+   "id": {
+    "title": "Untuk Saudara Perempuanku",
+    "body": "Kamu sahabat terbaik dan kekuatanku."
+   },
+   "fr": {
+    "title": "À ma chère sœur",
+    "body": "Tu es ma meilleure amie et ma force."
+   },
+   "th": {
+    "title": "ถึงพี่สาว/น้องสาวที่รัก",
+    "body": "เธอคือเพื่อนที่ดีที่สุดและเป็นพลังของฉัน"
+   },
+   "hi": {
+    "title": "प्यारी बहन के लिए",
+    "body": "तुम मेरी सबसे अच्छी दोस्त और मेरी ताक़त हो।"
+   }
+  },
+  "layout": {
+   "font": "noto-sans",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-05"
+  },
+  "occasion": "raksha-bandhan"
+ },
+ {
+  "id": "raksha-bandhan-004",
+  "category": "raksha-bandhan",
+  "art": {
+   "theme": "watercolor",
+   "palette": [
+    "#FDF2E9",
+    "#F8C8A8",
+    "#A8D8EA"
+   ],
+   "seed": 3555631
+  },
+  "image": "/cards/raksha-bandhan-004.webp",
+  "text": {
+   "ko": {
+    "title": "사랑의 끈",
+    "body": "가까이 있든 멀리 있든, 우리는 늘 함께인 형제자매."
+   },
+   "en": {
+    "title": "A Bond of Love",
+    "body": "Brothers and sisters: together, near or far."
+   },
+   "ja": {
+    "title": "愛のきずな",
+    "body": "近くても遠くても、きょうだいはいつも一緒。"
+   },
+   "zh": {
+    "title": "爱的纽带",
+    "body": "无论远近，兄弟姐妹永远在一起。"
+   },
+   "es": {
+    "title": "Un lazo de amor",
+    "body": "Hermanos y hermanas: juntos, cerca o lejos."
+   },
+   "vi": {
+    "title": "Sợi dây yêu thương",
+    "body": "Anh chị em: luôn bên nhau dù gần hay xa."
+   },
+   "pt": {
+    "title": "Um laço de amor",
+    "body": "Irmãos e irmãs: juntos, perto ou longe."
+   },
+   "id": {
+    "title": "Ikatan Cinta",
+    "body": "Kakak dan adik: selalu bersama, dekat atau jauh."
+   },
+   "fr": {
+    "title": "Un lien d'amour",
+    "body": "Frères et sœurs : ensemble, de près ou de loin."
+   },
+   "th": {
+    "title": "สายใยแห่งรัก",
+    "body": "พี่น้องกัน อยู่ใกล้หรือไกลก็อยู่ด้วยกันเสมอ"
+   },
+   "hi": {
+    "title": "प्यार का बंधन",
+    "body": "भाई-बहन: पास हों या दूर, सदा साथ।"
+   }
+  },
+  "layout": {
+   "font": "gowun",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "top",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-05"
+  },
+  "occasion": "raksha-bandhan"
+ },
+ {
+  "id": "raksha-bandhan-005",
+  "category": "raksha-bandhan",
+  "art": {
+   "theme": "hearts",
+   "palette": [
+    "#FFE8EE",
+    "#FF8FAB",
+    "#E63E6D"
+   ],
+   "seed": 3563550
+  },
+  "image": "/cards/raksha-bandhan-005.webp",
+  "text": {
+   "ko": {
+    "title": "약속의 실",
+    "body": "이 라키에 나의 사랑과 기도를 담았어요."
+   },
+   "en": {
+    "title": "A Thread of Promise",
+    "body": "This rakhi carries my love and prayers for you."
+   },
+   "ja": {
+    "title": "約束の糸",
+    "body": "このラーキーに、私の愛と祈りを込めました。"
+   },
+   "zh": {
+    "title": "承诺之线",
+    "body": "这条圣线承载着我对你的爱与祝福。"
+   },
+   "es": {
+    "title": "Un hilo de promesa",
+    "body": "Este rakhi lleva mi amor y mis oraciones para ti."
+   },
+   "vi": {
+    "title": "Sợi chỉ hứa hẹn",
+    "body": "Sợi rakhi này mang theo tình thương và lời cầu chúc của mình."
+   },
+   "pt": {
+    "title": "Um fio de promessa",
+    "body": "Este rakhi leva meu amor e minhas orações para você."
+   },
+   "id": {
+    "title": "Benang Janji",
+    "body": "Rakhi ini membawa cinta dan doaku untukmu."
+   },
+   "fr": {
+    "title": "Un fil de promesse",
+    "body": "Ce rakhi porte mon amour et mes prières pour toi."
+   },
+   "th": {
+    "title": "ด้ายแห่งคำสัญญา",
+    "body": "ราคีเส้นนี้มีความรักและคำอธิษฐานถึงเธอ"
+   },
+   "hi": {
+    "title": "वचन का धागा",
+    "body": "इस राखी में मेरा प्यार और दुआएँ बँधी हैं।"
+   }
+  },
+  "layout": {
+   "font": "jua",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-05"
+  },
+  "occasion": "raksha-bandhan"
+ },
+ {
+  "id": "raksha-bandhan-006",
+  "category": "raksha-bandhan",
+  "art": {
+   "theme": "flowers",
+   "palette": [
+    "#EEE6FF",
+    "#B79CFF",
+    "#F6A6C9"
+   ],
+   "seed": 3571469
+  },
+  "image": "/cards/raksha-bandhan-006.webp",
+  "text": {
+   "ko": {
+    "title": "어린 시절의 추억",
+    "body": "함께 다투고 웃고 간식을 나누던 날들을 떠올려요."
+   },
+   "en": {
+    "title": "Childhood Memories",
+    "body": "Remembering our squabbles, laughs and sweets together."
+   },
+   "ja": {
+    "title": "子どもの頃の思い出",
+    "body": "けんかして、笑って、お菓子を分けた日々を思い出します。"
+   },
+   "zh": {
+    "title": "童年的回忆",
+    "body": "想起我们一起吵闹、欢笑、分享甜点的日子。"
+   },
+   "es": {
+    "title": "Recuerdos de la infancia",
+    "body": "Recordando nuestras peleas, risas y dulces compartidos."
+   },
+   "vi": {
+    "title": "Kỷ niệm tuổi thơ",
+    "body": "Nhớ những lần cãi nhau, cười đùa và chia kẹo cùng nhau."
+   },
+   "pt": {
+    "title": "Lembranças da infância",
+    "body": "Lembrando nossas brigas, risadas e doces divididos."
+   },
+   "id": {
+    "title": "Kenangan Masa Kecil",
+    "body": "Mengenang pertengkaran, tawa, dan manisan yang kita bagi."
+   },
+   "fr": {
+    "title": "Souvenirs d'enfance",
+    "body": "Je repense à nos chamailleries, nos rires et nos douceurs partagées."
+   },
+   "th": {
+    "title": "ความทรงจำวัยเด็ก",
+    "body": "นึกถึงวันที่เราทะเลาะ หัวเราะ และแบ่งขนมกัน"
+   },
+   "hi": {
+    "title": "बचपन की यादें",
+    "body": "वो झगड़े, वो हँसी और साथ बाँटी मिठाइयाँ याद आती हैं।"
+   }
+  },
+  "layout": {
+   "font": "noto-serif",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-05"
+  },
+  "occasion": "raksha-bandhan"
+ },
+ {
+  "id": "raksha-bandhan-007",
+  "category": "raksha-bandhan",
+  "art": {
+   "theme": "golden",
+   "palette": [
+    "#FFF6DC",
+    "#F2C14E",
+    "#B8860B"
+   ],
+   "seed": 3579388
+  },
+  "image": "/cards/raksha-bandhan-007.webp",
+  "text": {
+   "ko": {
+    "title": "멀리 있어도 가까이",
+    "body": "멀리 있어도 내 라키는 당신 마음에 닿아요."
+   },
+   "en": {
+    "title": "Far Yet Close",
+    "body": "Even from far away, my rakhi reaches your heart."
+   },
+   "ja": {
+    "title": "遠くても近くに",
+    "body": "遠く離れていても、私のラーキーはあなたの心に届きます。"
+   },
+   "zh": {
+    "title": "相隔虽远，心却很近",
+    "body": "即使相隔遥远，我的圣线也能系到你心里。"
+   },
+   "es": {
+    "title": "Lejos pero cerca",
+    "body": "Aunque estés lejos, mi rakhi llega a tu corazón."
+   },
+   "vi": {
+    "title": "Xa mà vẫn gần",
+    "body": "Dù ở xa, sợi rakhi vẫn chạm đến trái tim bạn."
+   },
+   "pt": {
+    "title": "Longe, mas perto",
+    "body": "Mesmo de longe, meu rakhi chega ao seu coração."
+   },
+   "id": {
+    "title": "Jauh tapi Dekat",
+    "body": "Meski jauh, rakhi-ku sampai ke hatimu."
+   },
+   "fr": {
+    "title": "Loin mais proche",
+    "body": "Même de loin, mon rakhi atteint ton cœur."
+   },
+   "th": {
+    "title": "ไกลแต่ใกล้",
+    "body": "แม้อยู่ไกล ราคีของฉันก็ไปถึงใจเธอ"
+   },
+   "hi": {
+    "title": "दूर होकर भी पास",
+    "body": "दूर रहकर भी मेरी राखी तुम्हारे दिल तक पहुँचे।"
+   }
+  },
+  "layout": {
+   "font": "nanum-pen",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "top",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-05"
+  },
+  "occasion": "raksha-bandhan"
+ },
+ {
+  "id": "raksha-bandhan-008",
+  "category": "raksha-bandhan",
+  "art": {
+   "theme": "watercolor",
+   "palette": [
+    "#F4F1FF",
+    "#C7B8F5",
+    "#F9C6D3"
+   ],
+   "seed": 3587307
+  },
+  "image": "/cards/raksha-bandhan-008.webp",
+  "text": {
+   "ko": {
+    "title": "당신을 위한 축복",
+    "body": "건강하고 행복하고 성공하길 바랍니다."
+   },
+   "en": {
+    "title": "Blessings for You",
+    "body": "May you be healthy, happy and successful."
+   },
+   "ja": {
+    "title": "あなたへの祝福",
+    "body": "健康で、幸せで、成功しますように。"
+   },
+   "zh": {
+    "title": "给你的祝福",
+    "body": "愿你健康、快乐、事业有成。"
+   },
+   "es": {
+    "title": "Bendiciones para ti",
+    "body": "Que tengas salud, felicidad y éxito."
+   },
+   "vi": {
+    "title": "Lời chúc cho bạn",
+    "body": "Chúc bạn khỏe mạnh, hạnh phúc và thành công."
+   },
+   "pt": {
+    "title": "Bênçãos para você",
+    "body": "Que você tenha saúde, felicidade e sucesso."
+   },
+   "id": {
+    "title": "Doa untukmu",
+    "body": "Semoga kamu sehat, bahagia, dan sukses."
+   },
+   "fr": {
+    "title": "Des vœux pour toi",
+    "body": "Que tu sois en bonne santé, heureux et comblé de succès."
+   },
+   "th": {
+    "title": "พรสำหรับเธอ",
+    "body": "ขอให้สุขภาพดี มีความสุข และประสบความสำเร็จ"
+   },
+   "hi": {
+    "title": "तुम्हारे लिए दुआएँ",
+    "body": "तुम सदा स्वस्थ, खुश और सफल रहो।"
+   }
+  },
+  "layout": {
+   "font": "noto-sans",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-05"
+  },
+  "occasion": "raksha-bandhan"
+ },
+ {
+  "id": "raksha-bandhan-009",
+  "category": "raksha-bandhan",
+  "art": {
+   "theme": "hearts",
+   "palette": [
+    "#FFE8EE",
+    "#FF8FAB",
+    "#E63E6D"
+   ],
+   "seed": 3595226
+  },
+  "image": "/cards/raksha-bandhan-009.webp",
+  "text": {
+   "ko": {
+    "title": "달콤한 형제자매",
+    "body": "조금은 달콤하고, 조금은 장난스럽고, 많이 사랑해요."
+   },
+   "en": {
+    "title": "A Sweet Sibling Bond",
+    "body": "A little sweet, a little teasing, a lot of love."
+   },
+   "ja": {
+    "title": "甘いきょうだい",
+    "body": "少し甘くて、少しからかって、たくさんの愛。"
+   },
+   "zh": {
+    "title": "甜蜜的手足情",
+    "body": "一点甜蜜，一点打闹，满满的爱。"
+   },
+   "es": {
+    "title": "Un dulce lazo fraternal",
+    "body": "Un poco de dulzura, un poco de bromas y mucho amor."
+   },
+   "vi": {
+    "title": "Tình anh chị em ngọt ngào",
+    "body": "Một chút ngọt, một chút trêu chọc, thật nhiều yêu thương."
+   },
+   "pt": {
+    "title": "Um doce laço de irmãos",
+    "body": "Um pouco de doçura, um pouco de provocação e muito amor."
+   },
+   "id": {
+    "title": "Ikatan Saudara yang Manis",
+    "body": "Sedikit manis, sedikit usil, banyak cinta."
+   },
+   "fr": {
+    "title": "Un doux lien fraternel",
+    "body": "Un peu de douceur, un peu de taquinerie, beaucoup d'amour."
+   },
+   "th": {
+    "title": "พี่น้องแสนหวาน",
+    "body": "หวานนิด แกล้งหน่อย แต่รักมาก"
+   },
+   "hi": {
+    "title": "मीठा भाई-बहन का रिश्ता",
+    "body": "थोड़ी मिठास, थोड़ी नोक-झोंक, ढेर सारा प्यार।"
+   }
+  },
+  "layout": {
+   "font": "gowun",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-05"
+  },
+  "occasion": "raksha-bandhan"
+ },
+ {
+  "id": "raksha-bandhan-010",
+  "category": "raksha-bandhan",
+  "art": {
+   "theme": "flowers",
+   "palette": [
+    "#FFE4EC",
+    "#F7A8C0",
+    "#E85D8A"
+   ],
+   "seed": 3603145
+  },
+  "image": "/cards/raksha-bandhan-010.webp",
+  "text": {
+   "ko": {
+    "title": "언제나 곁에",
+    "body": "언제나 당신 곁에 있을게요."
+   },
+   "en": {
+    "title": "Always by Your Side",
+    "body": "I will always be there for you."
+   },
+   "ja": {
+    "title": "いつもそばに",
+    "body": "いつでもあなたの味方です。"
+   },
+   "zh": {
+    "title": "永远在你身边",
+    "body": "我会永远支持你。"
+   },
+   "es": {
+    "title": "Siempre a tu lado",
+    "body": "Siempre estaré ahí para ti."
+   },
+   "vi": {
+    "title": "Luôn bên cạnh bạn",
+    "body": "Mình sẽ luôn ở bên bạn."
+   },
+   "pt": {
+    "title": "Sempre ao seu lado",
+    "body": "Sempre estarei aqui por você."
+   },
+   "id": {
+    "title": "Selalu di Sisimu",
+    "body": "Aku akan selalu ada untukmu."
+   },
+   "fr": {
+    "title": "Toujours à tes côtés",
+    "body": "Je serai toujours là pour toi."
+   },
+   "th": {
+    "title": "อยู่ข้างเธอเสมอ",
+    "body": "ฉันจะอยู่เคียงข้างเธอเสมอ"
+   },
+   "hi": {
+    "title": "सदा तुम्हारे साथ",
+    "body": "मैं हमेशा तुम्हारे साथ हूँ।"
+   }
+  },
+  "layout": {
+   "font": "jua",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "top",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-05"
+  },
+  "occasion": "raksha-bandhan"
+ },
+ {
+  "id": "india-independence-001",
+  "category": "india-independence",
+  "art": {
+   "theme": "sunrise",
+   "palette": [
+    "#FFB36B",
+    "#FFDCA8",
+    "#FF7E5F"
+   ],
+   "seed": 3611064
+  },
+  "image": "/cards/india-independence-001.webp",
+  "text": {
+   "ko": {
+    "title": "인도 독립기념일을 축하합니다",
+    "body": "8월 15일, 자유의 정신에 경의를 표합니다."
+   },
+   "en": {
+    "title": "Happy Independence Day",
+    "body": "Saluting the spirit of freedom on the 15th of August."
+   },
+   "ja": {
+    "title": "インド独立記念日おめでとう",
+    "body": "8月15日、自由の精神に敬意を表します。"
+   },
+   "zh": {
+    "title": "印度独立日快乐",
+    "body": "8月15日，向自由的精神致敬。"
+   },
+   "es": {
+    "title": "Feliz Día de la Independencia",
+    "body": "Saludamos el espíritu de libertad este 15 de agosto."
+   },
+   "vi": {
+    "title": "Chúc mừng Ngày Độc lập",
+    "body": "Ngày 15 tháng 8, xin tôn vinh tinh thần tự do."
+   },
+   "pt": {
+    "title": "Feliz Dia da Independência",
+    "body": "Saudamos o espírito de liberdade neste 15 de agosto."
+   },
+   "id": {
+    "title": "Selamat Hari Kemerdekaan",
+    "body": "Menghormati semangat kemerdekaan pada 15 Agustus."
+   },
+   "fr": {
+    "title": "Joyeuse fête de l'Indépendance",
+    "body": "Saluons l'esprit de liberté en ce 15 août."
+   },
+   "th": {
+    "title": "สุขสันต์วันประกาศอิสรภาพ",
+    "body": "ขอคารวะจิตวิญญาณแห่งเสรีภาพในวันที่ 15 สิงหาคม"
+   },
+   "hi": {
+    "title": "स्वतंत्रता दिवस की शुभकामनाएँ",
+    "body": "15 अगस्त को आज़ादी की भावना को सलाम।"
+   }
+  },
+  "layout": {
+   "font": "noto-serif",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": true,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-05"
+  },
+  "occasion": "india-independence"
+ },
+ {
+  "id": "india-independence-002",
+  "category": "india-independence",
+  "art": {
+   "theme": "nature",
+   "palette": [
+    "#D7ECFF",
+    "#8FC1E8",
+    "#4E8C5E"
+   ],
+   "seed": 3618983
+  },
+  "image": "/cards/india-independence-002.webp",
+  "text": {
+   "ko": {
+    "title": "인도인의 자부심",
+    "body": "자랑스럽고 기쁜 독립기념일 보내세요."
+   },
+   "en": {
+    "title": "Proud to Be Indian",
+    "body": "Wishing you a proud and joyful Independence Day."
+   },
+   "ja": {
+    "title": "インドを誇りに",
+    "body": "誇らしく喜びに満ちた独立記念日をお過ごしください。"
+   },
+   "zh": {
+    "title": "身为印度人的骄傲",
+    "body": "祝您度过自豪而欢乐的独立日。"
+   },
+   "es": {
+    "title": "Orgullo indio",
+    "body": "Te deseo un Día de la Independencia lleno de orgullo y alegría."
+   },
+   "vi": {
+    "title": "Tự hào là người Ấn Độ",
+    "body": "Chúc bạn một Ngày Độc lập đầy tự hào và niềm vui."
+   },
+   "pt": {
+    "title": "Orgulho de ser indiano",
+    "body": "Desejo um Dia da Independência cheio de orgulho e alegria."
+   },
+   "id": {
+    "title": "Bangga Menjadi Orang India",
+    "body": "Selamat Hari Kemerdekaan yang penuh kebanggaan dan sukacita."
+   },
+   "fr": {
+    "title": "Fiers d'être Indiens",
+    "body": "Je vous souhaite une fête de l'Indépendance fière et joyeuse."
+   },
+   "th": {
+    "title": "ภูมิใจในความเป็นอินเดีย",
+    "body": "ขอให้มีวันประกาศอิสรภาพที่ภาคภูมิใจและมีความสุข"
+   },
+   "hi": {
+    "title": "भारतीय होने पर गर्व",
+    "body": "आपको गर्व और खुशी भरा स्वतंत्रता दिवस मुबारक।"
+   }
+  },
+  "layout": {
+   "font": "nanum-pen",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "top",
+   "panel": true
+  },
+  "featured": true,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-05"
+  },
+  "occasion": "india-independence"
+ },
+ {
+  "id": "india-independence-003",
+  "category": "india-independence",
+  "art": {
+   "theme": "sea",
+   "palette": [
+    "#D8F1FF",
+    "#7FC8F8",
+    "#2E86C1"
+   ],
+   "seed": 3626902
+  },
+  "image": "/cards/india-independence-003.webp",
+  "text": {
+   "ko": {
+    "title": "높이 휘날리는 삼색기",
+    "body": "삼색기가 언제나 높이 휘날리길 바랍니다."
+   },
+   "en": {
+    "title": "The Tricolor Flies High",
+    "body": "May the tricolor always fly high."
+   },
+   "ja": {
+    "title": "高くはためく三色旗",
+    "body": "三色旗がいつまでも高くはためきますように。"
+   },
+   "zh": {
+    "title": "三色旗高高飘扬",
+    "body": "愿三色旗永远高高飘扬。"
+   },
+   "es": {
+    "title": "La bandera tricolor en lo alto",
+    "body": "Que la bandera tricolor ondee siempre en lo alto."
+   },
+   "vi": {
+    "title": "Lá cờ ba màu tung bay",
+    "body": "Mong lá cờ ba màu mãi tung bay trên cao."
+   },
+   "pt": {
+    "title": "A bandeira tricolor no alto",
+    "body": "Que a bandeira tricolor tremule sempre no alto."
+   },
+   "id": {
+    "title": "Tiga Warna Berkibar Tinggi",
+    "body": "Semoga bendera tiga warna selalu berkibar tinggi."
+   },
+   "fr": {
+    "title": "Le drapeau tricolore flotte haut",
+    "body": "Que le drapeau tricolore flotte toujours bien haut."
+   },
+   "th": {
+    "title": "ธงไตรรงค์โบกสะบัด",
+    "body": "ขอให้ธงไตรรงค์โบกสะบัดสูงตลอดไป"
+   },
+   "hi": {
+    "title": "लहराता तिरंगा",
+    "body": "हमारा तिरंगा सदा ऊँचा लहराता रहे।"
+   }
+  },
+  "layout": {
+   "font": "noto-sans",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-05"
+  },
+  "occasion": "india-independence"
+ },
+ {
+  "id": "india-independence-004",
+  "category": "india-independence",
+  "art": {
+   "theme": "simple",
+   "palette": [
+    "#FFF8F0",
+    "#D8B48A",
+    "#8B5E3C"
+   ],
+   "seed": 3634821
+  },
+  "image": "/cards/india-independence-004.webp",
+  "text": {
+   "ko": {
+    "title": "영웅들을 기억하며",
+    "body": "우리에게 자유를 안겨 준 분들을 기억합니다."
+   },
+   "en": {
+    "title": "Remembering Our Heroes",
+    "body": "We remember those who gave us our freedom."
+   },
+   "ja": {
+    "title": "英雄たちを偲んで",
+    "body": "私たちに自由をくれた人々を忘れません。"
+   },
+   "zh": {
+    "title": "缅怀英雄",
+    "body": "我们铭记那些为我们赢得自由的人。"
+   },
+   "es": {
+    "title": "Recordando a nuestros héroes",
+    "body": "Recordamos a quienes nos dieron la libertad."
+   },
+   "vi": {
+    "title": "Tưởng nhớ những anh hùng",
+    "body": "Chúng ta ghi nhớ những người đã mang lại tự do."
+   },
+   "pt": {
+    "title": "Lembrando nossos heróis",
+    "body": "Lembramos aqueles que nos deram a liberdade."
+   },
+   "id": {
+    "title": "Mengenang Para Pahlawan",
+    "body": "Kami mengenang mereka yang memberi kita kemerdekaan."
+   },
+   "fr": {
+    "title": "En mémoire de nos héros",
+    "body": "Nous nous souvenons de ceux qui nous ont donné la liberté."
+   },
+   "th": {
+    "title": "รำลึกถึงวีรชน",
+    "body": "เราระลึกถึงผู้ที่มอบเสรีภาพให้แก่เรา"
+   },
+   "hi": {
+    "title": "वीरों को नमन",
+    "body": "हम उन्हें याद करते हैं जिन्होंने हमें आज़ादी दी।"
+   }
+  },
+  "layout": {
+   "font": "gowun",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-05"
+  },
+  "occasion": "india-independence"
+ },
+ {
+  "id": "india-independence-005",
+  "category": "india-independence",
+  "art": {
+   "theme": "sunrise",
+   "palette": [
+    "#F9D976",
+    "#F39F86",
+    "#E9A23B"
+   ],
+   "seed": 3642740
+  },
+  "image": "/cards/india-independence-005.webp",
+  "text": {
+   "ko": {
+    "title": "다양성 속의 하나",
+    "body": "많은 언어, 하나의 마음, 하나의 나라."
+   },
+   "en": {
+    "title": "Unity in Diversity",
+    "body": "Many languages, one heart, one nation."
+   },
+   "ja": {
+    "title": "多様性の中の統一",
+    "body": "たくさんの言葉、ひとつの心、ひとつの国。"
+   },
+   "zh": {
+    "title": "多元中的团结",
+    "body": "多种语言，一颗心，一个国家。"
+   },
+   "es": {
+    "title": "Unidad en la diversidad",
+    "body": "Muchos idiomas, un corazón, una nación."
+   },
+   "vi": {
+    "title": "Đoàn kết trong đa dạng",
+    "body": "Nhiều ngôn ngữ, một trái tim, một đất nước."
+   },
+   "pt": {
+    "title": "Unidade na diversidade",
+    "body": "Muitas línguas, um coração, uma nação."
+   },
+   "id": {
+    "title": "Bersatu dalam Keberagaman",
+    "body": "Banyak bahasa, satu hati, satu bangsa."
+   },
+   "fr": {
+    "title": "L'unité dans la diversité",
+    "body": "Plusieurs langues, un seul cœur, une seule nation."
+   },
+   "th": {
+    "title": "เอกภาพในความหลากหลาย",
+    "body": "หลายภาษา หนึ่งหัวใจ หนึ่งชาติ"
+   },
+   "hi": {
+    "title": "अनेकता में एकता",
+    "body": "भाषाएँ अनेक, दिल एक, देश एक।"
+   }
+  },
+  "layout": {
+   "font": "jua",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "top",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-05"
+  },
+  "occasion": "india-independence"
+ },
+ {
+  "id": "india-independence-006",
+  "category": "india-independence",
+  "art": {
+   "theme": "nature",
+   "palette": [
+    "#D7ECFF",
+    "#8FC1E8",
+    "#4E8C5E"
+   ],
+   "seed": 3650659
+  },
+  "image": "/cards/india-independence-006.webp",
+  "text": {
+   "ko": {
+    "title": "마음속의 자유",
+    "body": "자유를 소중히 여기며 더 나은 내일을 만들어요."
+   },
+   "en": {
+    "title": "Freedom in Our Hearts",
+    "body": "Let's cherish freedom and build a better tomorrow."
+   },
+   "ja": {
+    "title": "心の中の自由",
+    "body": "自由を大切に、より良い明日を築きましょう。"
+   },
+   "zh": {
+    "title": "心中的自由",
+    "body": "珍惜自由，共创更美好的明天。"
+   },
+   "es": {
+    "title": "Libertad en el corazón",
+    "body": "Valoremos la libertad y construyamos un mañana mejor."
+   },
+   "vi": {
+    "title": "Tự do trong tim",
+    "body": "Hãy trân trọng tự do và xây dựng ngày mai tốt đẹp hơn."
+   },
+   "pt": {
+    "title": "Liberdade no coração",
+    "body": "Vamos valorizar a liberdade e construir um amanhã melhor."
+   },
+   "id": {
+    "title": "Merdeka di Hati",
+    "body": "Mari hargai kemerdekaan dan bangun hari esok yang lebih baik."
+   },
+   "fr": {
+    "title": "La liberté dans nos cœurs",
+    "body": "Chérissons la liberté et construisons un avenir meilleur."
+   },
+   "th": {
+    "title": "เสรีภาพในใจเรา",
+    "body": "มาทะนุถนอมเสรีภาพและสร้างวันพรุ่งนี้ที่ดีกว่า"
+   },
+   "hi": {
+    "title": "दिल में आज़ादी",
+    "body": "आइए, आज़ादी को सँजोएँ और बेहतर कल बनाएँ।"
+   }
+  },
+  "layout": {
+   "font": "noto-serif",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-05"
+  },
+  "occasion": "india-independence"
+ },
+ {
+  "id": "india-independence-007",
+  "category": "india-independence",
+  "art": {
+   "theme": "sea",
+   "palette": [
+    "#D8F1FF",
+    "#7FC8F8",
+    "#2E86C1"
+   ],
+   "seed": 3658578
+  },
+  "image": "/cards/india-independence-007.webp",
+  "text": {
+   "ko": {
+    "title": "자유의 연",
+    "body": "우리의 꿈이 하늘 높이 나는 연처럼 날아오르길."
+   },
+   "en": {
+    "title": "Kites of Freedom",
+    "body": "May our dreams soar like kites in the sky."
+   },
+   "ja": {
+    "title": "自由の凧",
+    "body": "私たちの夢が、空高く舞う凧のように羽ばたきますように。"
+   },
+   "zh": {
+    "title": "自由的风筝",
+    "body": "愿我们的梦想像风筝一样飞上蓝天。"
+   },
+   "es": {
+    "title": "Cometas de libertad",
+    "body": "Que nuestros sueños vuelen alto como cometas en el cielo."
+   },
+   "vi": {
+    "title": "Cánh diều tự do",
+    "body": "Mong ước mơ của ta bay cao như cánh diều trên trời."
+   },
+   "pt": {
+    "title": "Pipas da liberdade",
+    "body": "Que nossos sonhos voem alto como pipas no céu."
+   },
+   "id": {
+    "title": "Layang-layang Kemerdekaan",
+    "body": "Semoga impian kita terbang tinggi seperti layang-layang."
+   },
+   "fr": {
+    "title": "Les cerfs-volants de la liberté",
+    "body": "Que nos rêves s'envolent comme des cerfs-volants dans le ciel."
+   },
+   "th": {
+    "title": "ว่าวแห่งเสรีภาพ",
+    "body": "ขอให้ความฝันของเราลอยสูงเหมือนว่าวบนฟ้า"
+   },
+   "hi": {
+    "title": "आज़ादी की पतंग",
+    "body": "हमारे सपने आसमान में पतंग की तरह ऊँचे उड़ें।"
+   }
+  },
+  "layout": {
+   "font": "nanum-pen",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-05"
+  },
+  "occasion": "india-independence"
+ },
+ {
+  "id": "india-independence-008",
+  "category": "india-independence",
+  "art": {
+   "theme": "simple",
+   "palette": [
+    "#FFF8F0",
+    "#D8B48A",
+    "#8B5E3C"
+   ],
+   "seed": 3666497
+  },
+  "image": "/cards/india-independence-008.webp",
+  "text": {
+   "ko": {
+    "title": "자이 힌드",
+    "body": "가족 모두에게 따뜻한 독립기념일 인사를 전합니다."
+   },
+   "en": {
+    "title": "Jai Hind",
+    "body": "Warm Independence Day greetings to you and your family."
+   },
+   "ja": {
+    "title": "ジャイ・ヒンド",
+    "body": "ご家族の皆さまに、温かい独立記念日のご挨拶を。"
+   },
+   "zh": {
+    "title": "印度万岁",
+    "body": "向您和家人致以温暖的独立日问候。"
+   },
+   "es": {
+    "title": "Jai Hind",
+    "body": "Cálidos saludos del Día de la Independencia para ti y tu familia."
+   },
+   "vi": {
+    "title": "Jai Hind",
+    "body": "Gửi lời chúc Ngày Độc lập ấm áp đến bạn và gia đình."
+   },
+   "pt": {
+    "title": "Jai Hind",
+    "body": "Calorosas saudações do Dia da Independência a você e sua família."
+   },
+   "id": {
+    "title": "Jai Hind",
+    "body": "Salam hangat Hari Kemerdekaan untukmu dan keluarga."
+   },
+   "fr": {
+    "title": "Jai Hind",
+    "body": "Chaleureux vœux de fête de l'Indépendance à vous et à votre famille."
+   },
+   "th": {
+    "title": "ไจ ฮินด์",
+    "body": "ส่งคำอวยพรวันประกาศอิสรภาพอันอบอุ่นถึงคุณและครอบครัว"
+   },
+   "hi": {
+    "title": "जय हिंद",
+    "body": "आपको और आपके परिवार को स्वतंत्रता दिवस की हार्दिक शुभकामनाएँ।"
+   }
+  },
+  "layout": {
+   "font": "noto-sans",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "top",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-05"
+  },
+  "occasion": "india-independence"
+ },
+ {
+  "id": "india-independence-009",
+  "category": "india-independence",
+  "art": {
+   "theme": "sunrise",
+   "palette": [
+    "#FFC3A0",
+    "#FFAFBD",
+    "#FF8C6B"
+   ],
+   "seed": 3674416
+  },
+  "image": "/cards/india-independence-009.webp",
+  "text": {
+   "ko": {
+    "title": "밝은 미래",
+    "body": "우리나라가 해마다 더 튼튼해지길 바랍니다."
+   },
+   "en": {
+    "title": "A Bright Future",
+    "body": "May our country grow stronger every year."
+   },
+   "ja": {
+    "title": "明るい未来",
+    "body": "国が年ごとにもっと強くなりますように。"
+   },
+   "zh": {
+    "title": "光明的未来",
+    "body": "愿祖国一年比一年更加强大。"
+   },
+   "es": {
+    "title": "Un futuro brillante",
+    "body": "Que nuestro país sea más fuerte cada año."
+   },
+   "vi": {
+    "title": "Tương lai tươi sáng",
+    "body": "Mong đất nước ngày càng vững mạnh qua từng năm."
+   },
+   "pt": {
+    "title": "Um futuro brilhante",
+    "body": "Que nosso país fique mais forte a cada ano."
+   },
+   "id": {
+    "title": "Masa Depan Cerah",
+    "body": "Semoga negeri kita makin kuat setiap tahun."
+   },
+   "fr": {
+    "title": "Un avenir radieux",
+    "body": "Que notre pays devienne plus fort chaque année."
+   },
+   "th": {
+    "title": "อนาคตที่สดใส",
+    "body": "ขอให้ประเทศของเราแข็งแกร่งขึ้นทุกปี"
+   },
+   "hi": {
+    "title": "उज्ज्वल भविष्य",
+    "body": "हमारा देश हर साल और मज़बूत बने।"
+   }
+  },
+  "layout": {
+   "font": "gowun",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-05"
+  },
+  "occasion": "india-independence"
+ },
+ {
+  "id": "india-independence-010",
+  "category": "india-independence",
+  "art": {
+   "theme": "nature",
+   "palette": [
+    "#D7ECFF",
+    "#8FC1E8",
+    "#4E8C5E"
+   ],
+   "seed": 3682335
+  },
+  "image": "/cards/india-independence-010.webp",
+  "text": {
+   "ko": {
+    "title": "자유를 축하해요",
+    "body": "행복한 8월 15일 보내세요!"
+   },
+   "en": {
+    "title": "Celebrate Freedom",
+    "body": "Happy 15th of August!"
+   },
+   "ja": {
+    "title": "自由をお祝いしよう",
+    "body": "すてきな8月15日を！"
+   },
+   "zh": {
+    "title": "庆祝自由",
+    "body": "8月15日快乐！"
+   },
+   "es": {
+    "title": "Celebra la libertad",
+    "body": "¡Feliz 15 de agosto!"
+   },
+   "vi": {
+    "title": "Mừng ngày tự do",
+    "body": "Chúc mừng ngày 15 tháng 8!"
+   },
+   "pt": {
+    "title": "Celebre a liberdade",
+    "body": "Feliz 15 de agosto!"
+   },
+   "id": {
+    "title": "Rayakan Kemerdekaan",
+    "body": "Selamat 15 Agustus!"
+   },
+   "fr": {
+    "title": "Célébrons la liberté",
+    "body": "Joyeux 15 août !"
+   },
+   "th": {
+    "title": "ฉลองเสรีภาพ",
+    "body": "สุขสันต์วันที่ 15 สิงหาคม!"
+   },
+   "hi": {
+    "title": "आज़ादी का जश्न",
+    "body": "15 अगस्त मुबारक!"
+   }
+  },
+  "layout": {
+   "font": "jua",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-05"
+  },
+  "occasion": "india-independence"
+ },
+ {
+  "id": "ganesh-chaturthi-001",
+  "category": "ganesh-chaturthi",
+  "art": {
+   "theme": "golden",
+   "palette": [
+    "#FFF6DC",
+    "#F2C14E",
+    "#B8860B"
+   ],
+   "seed": 3690254
+  },
+  "image": "/cards/ganesh-chaturthi-001.webp",
+  "text": {
+   "ko": {
+    "title": "행복한 가네쉬 차투르티",
+    "body": "가네샤 신이 지혜와 기쁨을 내려 주시길 바랍니다."
+   },
+   "en": {
+    "title": "Happy Ganesh Chaturthi",
+    "body": "May Lord Ganesha bless you with wisdom and joy."
+   },
+   "ja": {
+    "title": "ハッピー・ガネーシャ・チャトゥルティ",
+    "body": "ガネーシャ神が知恵と喜びを授けてくださいますように。"
+   },
+   "zh": {
+    "title": "象神节快乐",
+    "body": "愿象神赐予您智慧与喜乐。"
+   },
+   "es": {
+    "title": "Feliz Ganesh Chaturthi",
+    "body": "Que el Señor Ganesha te bendiga con sabiduría y alegría."
+   },
+   "vi": {
+    "title": "Chúc mừng lễ Ganesh",
+    "body": "Mong thần Ganesha ban cho bạn trí tuệ và niềm vui."
+   },
+   "pt": {
+    "title": "Feliz Ganesh Chaturthi",
+    "body": "Que o Senhor Ganesha abençoe você com sabedoria e alegria."
+   },
+   "id": {
+    "title": "Selamat Ganesh Chaturthi",
+    "body": "Semoga Dewa Ganesha memberkatimu dengan kebijaksanaan dan sukacita."
+   },
+   "fr": {
+    "title": "Joyeux Ganesh Chaturthi",
+    "body": "Que le Seigneur Ganesh vous bénisse de sagesse et de joie."
+   },
+   "th": {
+    "title": "สุขสันต์วันคเณศจตุรถี",
+    "body": "ขอให้พระพิฆเนศประทานปัญญาและความสุขแก่คุณ"
+   },
+   "hi": {
+    "title": "गणेश चतुर्थी की शुभकामनाएँ",
+    "body": "भगवान गणेश आपको बुद्धि और आनंद का आशीर्वाद दें।"
+   }
+  },
+  "layout": {
+   "font": "noto-serif",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": true,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-05"
+  },
+  "occasion": "ganesh-chaturthi"
+ },
+ {
+  "id": "ganesh-chaturthi-002",
+  "category": "ganesh-chaturthi",
+  "art": {
+   "theme": "flowers",
+   "palette": [
+    "#FFF1D6",
+    "#FFC857",
+    "#F28C8C"
+   ],
+   "seed": 3698173
+  },
+  "image": "/cards/ganesh-chaturthi-002.webp",
+  "text": {
+   "ko": {
+    "title": "간파티 바파 모리야",
+    "body": "사랑과 정성으로 바파를 집에 모십니다."
+   },
+   "en": {
+    "title": "Ganpati Bappa Morya",
+    "body": "Welcome Bappa home with love and devotion."
+   },
+   "ja": {
+    "title": "ガンパティ・バッパ・モーリヤ",
+    "body": "愛と真心でバッパをお家にお迎えしましょう。"
+   },
+   "zh": {
+    "title": "象神万福",
+    "body": "怀着爱与虔诚，迎接象神回家。"
+   },
+   "es": {
+    "title": "Ganpati Bappa Morya",
+    "body": "Recibe a Bappa en casa con amor y devoción."
+   },
+   "vi": {
+    "title": "Ganpati Bappa Morya",
+    "body": "Đón Bappa về nhà bằng tình yêu và lòng thành kính."
+   },
+   "pt": {
+    "title": "Ganpati Bappa Morya",
+    "body": "Receba Bappa em casa com amor e devoção."
+   },
+   "id": {
+    "title": "Ganpati Bappa Morya",
+    "body": "Sambut Bappa di rumah dengan cinta dan bakti."
+   },
+   "fr": {
+    "title": "Ganpati Bappa Morya",
+    "body": "Accueillez Bappa à la maison avec amour et dévotion."
+   },
+   "th": {
+    "title": "คณปติ บัปปา โมรยา",
+    "body": "ต้อนรับบัปปาสู่บ้านด้วยความรักและศรัทธา"
+   },
+   "hi": {
+    "title": "गणपति बप्पा मोरया",
+    "body": "प्रेम और भक्ति से बप्पा का घर में स्वागत करें।"
+   }
+  },
+  "layout": {
+   "font": "nanum-pen",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": true,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-05"
+  },
+  "occasion": "ganesh-chaturthi"
+ },
+ {
+  "id": "ganesh-chaturthi-003",
+  "category": "ganesh-chaturthi",
+  "art": {
+   "theme": "sunrise",
+   "palette": [
+    "#FFC3A0",
+    "#FFAFBD",
+    "#FF8C6B"
+   ],
+   "seed": 3706092
+  },
+  "image": "/cards/ganesh-chaturthi-003.webp",
+  "text": {
+   "ko": {
+    "title": "장애물을 없애 주는 신",
+    "body": "당신의 길에서 모든 장애물이 사라지길 바랍니다."
+   },
+   "en": {
+    "title": "Remover of Obstacles",
+    "body": "May every obstacle leave your path."
+   },
+   "ja": {
+    "title": "障害を取り除く神",
+    "body": "あなたの道から、すべての障害が消えますように。"
+   },
+   "zh": {
+    "title": "排除障碍之神",
+    "body": "愿您前路上的一切障碍都消失。"
+   },
+   "es": {
+    "title": "El que quita los obstáculos",
+    "body": "Que todos los obstáculos se aparten de tu camino."
+   },
+   "vi": {
+    "title": "Vị thần xua tan trở ngại",
+    "body": "Mong mọi trở ngại đều rời khỏi con đường của bạn."
+   },
+   "pt": {
+    "title": "Aquele que remove obstáculos",
+    "body": "Que todos os obstáculos saiam do seu caminho."
+   },
+   "id": {
+    "title": "Penghalau Rintangan",
+    "body": "Semoga setiap rintangan menjauh dari jalanmu."
+   },
+   "fr": {
+    "title": "Celui qui lève les obstacles",
+    "body": "Que tous les obstacles s'écartent de votre chemin."
+   },
+   "th": {
+    "title": "ผู้ขจัดอุปสรรค",
+    "body": "ขอให้อุปสรรคทั้งหมดหายไปจากเส้นทางของคุณ"
+   },
+   "hi": {
+    "title": "विघ्नहर्ता",
+    "body": "आपकी राह की हर बाधा दूर हो।"
+   }
+  },
+  "layout": {
+   "font": "noto-sans",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "top",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-05"
+  },
+  "occasion": "ganesh-chaturthi"
+ },
+ {
+  "id": "ganesh-chaturthi-004",
+  "category": "ganesh-chaturthi",
+  "art": {
+   "theme": "golden",
+   "palette": [
+    "#2B2116",
+    "#E9A23B",
+    "#FFD27A"
+   ],
+   "seed": 3714011
+  },
+  "image": "/cards/ganesh-chaturthi-004.webp",
+  "text": {
+   "ko": {
+    "title": "달콤한 모닥",
+    "body": "모닥 과자와 함께 좋은 소원을 나눕니다."
+   },
+   "en": {
+    "title": "Sweet Modak",
+    "body": "Sharing modaks and my best wishes with you."
+   },
+   "ja": {
+    "title": "甘いモーダク",
+    "body": "モーダクと一緒に、心からの願いをお届けします。"
+   },
+   "zh": {
+    "title": "甜甜的莫达克",
+    "body": "送上莫达克甜点和最美好的祝愿。"
+   },
+   "es": {
+    "title": "Dulce modak",
+    "body": "Comparto contigo modaks y mis mejores deseos."
+   },
+   "vi": {
+    "title": "Bánh modak ngọt ngào",
+    "body": "Gửi bạn bánh modak và những lời chúc tốt đẹp nhất."
+   },
+   "pt": {
+    "title": "Doce modak",
+    "body": "Compartilho com você modaks e meus melhores votos."
+   },
+   "id": {
+    "title": "Modak yang Manis",
+    "body": "Berbagi modak dan doa terbaik untukmu."
+   },
+   "fr": {
+    "title": "Doux modak",
+    "body": "Je partage avec vous des modaks et mes meilleurs vœux."
+   },
+   "th": {
+    "title": "ขนมโมทกะแสนหวาน",
+    "body": "ส่งขนมโมทกะและคำอวยพรที่ดีที่สุดมาให้คุณ"
+   },
+   "hi": {
+    "title": "मीठे मोदक",
+    "body": "मोदक के साथ आपको ढेरों शुभकामनाएँ।"
+   }
+  },
+  "layout": {
+   "font": "gowun",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#FFFFFF",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-05"
+  },
+  "occasion": "ganesh-chaturthi"
+ },
+ {
+  "id": "ganesh-chaturthi-005",
+  "category": "ganesh-chaturthi",
+  "art": {
+   "theme": "golden",
+   "palette": [
+    "#FFF6DC",
+    "#F2C14E",
+    "#B8860B"
+   ],
+   "seed": 3721930
+  },
+  "image": "/cards/ganesh-chaturthi-005.webp",
+  "text": {
+   "ko": {
+    "title": "새로운 시작",
+    "body": "모든 새 출발이 성공으로 이어지길 바랍니다."
+   },
+   "en": {
+    "title": "A New Beginning",
+    "body": "May every new start be blessed with success."
+   },
+   "ja": {
+    "title": "新しい始まり",
+    "body": "新しい一歩のひとつひとつが成功に恵まれますように。"
+   },
+   "zh": {
+    "title": "崭新的开始",
+    "body": "愿每一个新的开始都顺利成功。"
+   },
+   "es": {
+    "title": "Un nuevo comienzo",
+    "body": "Que cada nuevo comienzo esté bendecido con éxito."
+   },
+   "vi": {
+    "title": "Khởi đầu mới",
+    "body": "Mong mỗi khởi đầu mới đều gặp nhiều thành công."
+   },
+   "pt": {
+    "title": "Um novo começo",
+    "body": "Que cada novo começo seja abençoado com sucesso."
+   },
+   "id": {
+    "title": "Awal yang Baru",
+    "body": "Semoga setiap awal yang baru diberkati kesuksesan."
+   },
+   "fr": {
+    "title": "Un nouveau départ",
+    "body": "Que chaque nouveau départ soit béni par le succès."
+   },
+   "th": {
+    "title": "การเริ่มต้นใหม่",
+    "body": "ขอให้ทุกการเริ่มต้นใหม่ประสบความสำเร็จ"
+   },
+   "hi": {
+    "title": "नई शुरुआत",
+    "body": "आपकी हर नई शुरुआत सफल हो।"
+   }
+  },
+  "layout": {
+   "font": "jua",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-05"
+  },
+  "occasion": "ganesh-chaturthi"
+ },
+ {
+  "id": "ganesh-chaturthi-006",
+  "category": "ganesh-chaturthi",
+  "art": {
+   "theme": "flowers",
+   "palette": [
+    "#EEE6FF",
+    "#B79CFF",
+    "#F6A6C9"
+   ],
+   "seed": 3729849
+  },
+  "image": "/cards/ganesh-chaturthi-006.webp",
+  "text": {
+   "ko": {
+    "title": "지혜의 축복",
+    "body": "지혜와 평화가 집 안 가득하길 바랍니다."
+   },
+   "en": {
+    "title": "Blessings of Wisdom",
+    "body": "May wisdom and peace fill your home."
+   },
+   "ja": {
+    "title": "知恵の祝福",
+    "body": "知恵と平和がお家に満ちますように。"
+   },
+   "zh": {
+    "title": "智慧的祝福",
+    "body": "愿智慧与平安充满您的家。"
+   },
+   "es": {
+    "title": "Bendiciones de sabiduría",
+    "body": "Que la sabiduría y la paz llenen tu hogar."
+   },
+   "vi": {
+    "title": "Phúc lành của trí tuệ",
+    "body": "Mong trí tuệ và bình an ngập tràn ngôi nhà bạn."
+   },
+   "pt": {
+    "title": "Bênçãos de sabedoria",
+    "body": "Que a sabedoria e a paz encham sua casa."
+   },
+   "id": {
+    "title": "Berkah Kebijaksanaan",
+    "body": "Semoga kebijaksanaan dan damai memenuhi rumahmu."
+   },
+   "fr": {
+    "title": "Bénédictions de sagesse",
+    "body": "Que la sagesse et la paix emplissent votre maison."
+   },
+   "th": {
+    "title": "พรแห่งปัญญา",
+    "body": "ขอให้ปัญญาและสันติสุขเต็มบ้านของคุณ"
+   },
+   "hi": {
+    "title": "बुद्धि का आशीर्वाद",
+    "body": "आपके घर में बुद्धि और शांति का वास हो।"
+   }
+  },
+  "layout": {
+   "font": "noto-serif",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "top",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-05"
+  },
+  "occasion": "ganesh-chaturthi"
+ },
+ {
+  "id": "ganesh-chaturthi-007",
+  "category": "ganesh-chaturthi",
+  "art": {
+   "theme": "sunrise",
+   "palette": [
+    "#FFB36B",
+    "#FFDCA8",
+    "#FF7E5F"
+   ],
+   "seed": 3737768
+  },
+  "image": "/cards/ganesh-chaturthi-007.webp",
+  "text": {
+   "ko": {
+    "title": "정성의 축제",
+    "body": "기쁨과 정성이 가득한 열흘 보내세요."
+   },
+   "en": {
+    "title": "A Festival of Devotion",
+    "body": "Wishing you ten days of joy and devotion."
+   },
+   "ja": {
+    "title": "祈りのお祭り",
+    "body": "喜びと祈りにあふれた十日間をお過ごしください。"
+   },
+   "zh": {
+    "title": "虔诚的节日",
+    "body": "祝您度过充满喜悦与虔诚的十天。"
+   },
+   "es": {
+    "title": "Un festival de devoción",
+    "body": "Te deseo diez días de alegría y devoción."
+   },
+   "vi": {
+    "title": "Lễ hội của lòng thành",
+    "body": "Chúc bạn mười ngày tràn đầy niềm vui và lòng thành."
+   },
+   "pt": {
+    "title": "Um festival de devoção",
+    "body": "Desejo dez dias de alegria e devoção."
+   },
+   "id": {
+    "title": "Festival Bakti",
+    "body": "Selamat menikmati sepuluh hari penuh sukacita dan bakti."
+   },
+   "fr": {
+    "title": "Une fête de dévotion",
+    "body": "Je vous souhaite dix jours de joie et de dévotion."
+   },
+   "th": {
+    "title": "เทศกาลแห่งศรัทธา",
+    "body": "ขอให้มีสิบวันที่เต็มไปด้วยความสุขและศรัทธา"
+   },
+   "hi": {
+    "title": "भक्ति का उत्सव",
+    "body": "आपको आनंद और भक्ति भरे दस दिन मुबारक।"
+   }
+  },
+  "layout": {
+   "font": "nanum-pen",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-05"
+  },
+  "occasion": "ganesh-chaturthi"
+ },
+ {
+  "id": "ganesh-chaturthi-008",
+  "category": "ganesh-chaturthi",
+  "art": {
+   "theme": "golden",
+   "palette": [
+    "#2B2116",
+    "#E9A23B",
+    "#FFD27A"
+   ],
+   "seed": 3745687
+  },
+  "image": "/cards/ganesh-chaturthi-008.webp",
+  "text": {
+   "ko": {
+    "title": "행복과 풍요",
+    "body": "집 안에 행복과 풍요가 넘치길 바랍니다."
+   },
+   "en": {
+    "title": "Happiness and Prosperity",
+    "body": "May your home overflow with happiness and prosperity."
+   },
+   "ja": {
+    "title": "幸せと繁栄",
+    "body": "お家に幸せと繁栄があふれますように。"
+   },
+   "zh": {
+    "title": "幸福与富足",
+    "body": "愿您的家充满幸福与富足。"
+   },
+   "es": {
+    "title": "Felicidad y prosperidad",
+    "body": "Que tu hogar rebose de felicidad y prosperidad."
+   },
+   "vi": {
+    "title": "Hạnh phúc và sung túc",
+    "body": "Mong ngôi nhà bạn đầy ắp hạnh phúc và sung túc."
+   },
+   "pt": {
+    "title": "Felicidade e prosperidade",
+    "body": "Que sua casa transborde de felicidade e prosperidade."
+   },
+   "id": {
+    "title": "Bahagia dan Makmur",
+    "body": "Semoga rumahmu berlimpah kebahagiaan dan kemakmuran."
+   },
+   "fr": {
+    "title": "Bonheur et prospérité",
+    "body": "Que votre maison déborde de bonheur et de prospérité."
+   },
+   "th": {
+    "title": "ความสุขและความรุ่งเรือง",
+    "body": "ขอให้บ้านของคุณเปี่ยมด้วยความสุขและความรุ่งเรือง"
+   },
+   "hi": {
+    "title": "सुख और समृद्धि",
+    "body": "आपका घर सुख और समृद्धि से भरा रहे।"
+   }
+  },
+  "layout": {
+   "font": "noto-sans",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#FFFFFF",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-05"
+  },
+  "occasion": "ganesh-chaturthi"
+ },
+ {
+  "id": "ganesh-chaturthi-009",
+  "category": "ganesh-chaturthi",
+  "art": {
+   "theme": "golden",
+   "palette": [
+    "#FFF6DC",
+    "#F2C14E",
+    "#B8860B"
+   ],
+   "seed": 3753606
+  },
+  "image": "/cards/ganesh-chaturthi-009.webp",
+  "text": {
+   "ko": {
+    "title": "가네샤의 축복",
+    "body": "온 가족이 건강하고 행복하길 바랍니다."
+   },
+   "en": {
+    "title": "Ganesha's Blessings",
+    "body": "May your family stay healthy and happy."
+   },
+   "ja": {
+    "title": "ガネーシャの祝福",
+    "body": "ご家族みんなが健康で幸せでありますように。"
+   },
+   "zh": {
+    "title": "象神的祝福",
+    "body": "愿您全家健康快乐。"
+   },
+   "es": {
+    "title": "Las bendiciones de Ganesha",
+    "body": "Que tu familia tenga salud y felicidad."
+   },
+   "vi": {
+    "title": "Phúc lành của Ganesha",
+    "body": "Chúc cả gia đình bạn khỏe mạnh và hạnh phúc."
+   },
+   "pt": {
+    "title": "As bênçãos de Ganesha",
+    "body": "Que sua família tenha saúde e felicidade."
+   },
+   "id": {
+    "title": "Berkah Ganesha",
+    "body": "Semoga keluargamu selalu sehat dan bahagia."
+   },
+   "fr": {
+    "title": "Les bénédictions de Ganesh",
+    "body": "Que votre famille soit en bonne santé et heureuse."
+   },
+   "th": {
+    "title": "พรจากพระพิฆเนศ",
+    "body": "ขอให้ครอบครัวของคุณสุขภาพดีและมีความสุข"
+   },
+   "hi": {
+    "title": "गणेश जी का आशीर्वाद",
+    "body": "आपका पूरा परिवार स्वस्थ और खुश रहे।"
+   }
+  },
+  "layout": {
+   "font": "gowun",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "top",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-05"
+  },
+  "occasion": "ganesh-chaturthi"
+ },
+ {
+  "id": "ganesh-chaturthi-010",
+  "category": "ganesh-chaturthi",
+  "art": {
+   "theme": "flowers",
+   "palette": [
+    "#FFE4EC",
+    "#F7A8C0",
+    "#E85D8A"
+   ],
+   "seed": 3761525
+  },
+  "image": "/cards/ganesh-chaturthi-010.webp",
+  "text": {
+   "ko": {
+    "title": "내년에 또 만나요",
+    "body": "간파티 바파, 내년에 또 빨리 오세요!"
+   },
+   "en": {
+    "title": "Until Next Year",
+    "body": "Ganpati Bappa, come back soon next year!"
+   },
+   "ja": {
+    "title": "また来年",
+    "body": "ガンパティ・バッパ、来年もまた早く来てね！"
+   },
+   "zh": {
+    "title": "明年再见",
+    "body": "象神啊，明年早点再来！"
+   },
+   "es": {
+    "title": "Hasta el próximo año",
+    "body": "¡Ganpati Bappa, vuelve pronto el próximo año!"
+   },
+   "vi": {
+    "title": "Hẹn năm sau",
+    "body": "Ganpati Bappa ơi, năm sau hãy sớm quay lại nhé!"
+   },
+   "pt": {
+    "title": "Até o próximo ano",
+    "body": "Ganpati Bappa, volte logo no próximo ano!"
+   },
+   "id": {
+    "title": "Sampai Tahun Depan",
+    "body": "Ganpati Bappa, datanglah lagi tahun depan!"
+   },
+   "fr": {
+    "title": "À l'année prochaine",
+    "body": "Ganpati Bappa, reviens vite l'année prochaine !"
+   },
+   "th": {
+    "title": "ปีหน้าพบกันใหม่",
+    "body": "คณปติ บัปปา ปีหน้ากลับมาเร็ว ๆ นะ!"
+   },
+   "hi": {
+    "title": "अगले बरस तू जल्दी आ",
+    "body": "गणपति बप्पा, अगले साल जल्दी आना!"
+   }
+  },
+  "layout": {
+   "font": "jua",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-05"
+  },
+  "occasion": "ganesh-chaturthi"
+ },
+ {
+  "id": "navratri-001",
+  "category": "navratri",
+  "art": {
+   "theme": "golden",
+   "palette": [
+    "#FFF6DC",
+    "#F2C14E",
+    "#B8860B"
+   ],
+   "seed": 3769444
+  },
+  "image": "/cards/navratri-001.webp",
+  "text": {
+   "ko": {
+    "title": "행복한 나브라트리",
+    "body": "아홉 밤이 힘과 기쁨을 가져다주길 바랍니다."
+   },
+   "en": {
+    "title": "Happy Navratri",
+    "body": "May the nine nights bring you strength and joy."
+   },
+   "ja": {
+    "title": "ハッピー・ナヴラートリ",
+    "body": "九つの夜が、あなたに力と喜びを運びますように。"
+   },
+   "zh": {
+    "title": "九夜节快乐",
+    "body": "愿这九个夜晚带给您力量与喜悦。"
+   },
+   "es": {
+    "title": "Feliz Navratri",
+    "body": "Que las nueve noches te traigan fuerza y alegría."
+   },
+   "vi": {
+    "title": "Chúc mừng lễ Navratri",
+    "body": "Mong chín đêm mang đến cho bạn sức mạnh và niềm vui."
+   },
+   "pt": {
+    "title": "Feliz Navratri",
+    "body": "Que as nove noites tragam força e alegria a você."
+   },
+   "id": {
+    "title": "Selamat Navratri",
+    "body": "Semoga sembilan malam ini membawa kekuatan dan sukacita."
+   },
+   "fr": {
+    "title": "Joyeux Navratri",
+    "body": "Que les neuf nuits vous apportent force et joie."
+   },
+   "th": {
+    "title": "สุขสันต์วันนวราตรี",
+    "body": "ขอให้เก้าราตรีนำพลังและความสุขมาให้คุณ"
+   },
+   "hi": {
+    "title": "नवरात्रि की शुभकामनाएँ",
+    "body": "नौ रातें आपके जीवन में शक्ति और आनंद लाएँ।"
+   }
+  },
+  "layout": {
+   "font": "noto-serif",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "top",
+   "panel": true
+  },
+  "featured": true,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-05"
+  },
+  "occasion": "navratri"
+ },
+ {
+  "id": "navratri-002",
+  "category": "navratri",
+  "art": {
+   "theme": "night",
+   "palette": [
+    "#1B1035",
+    "#3E2A78",
+    "#FFD27A"
+   ],
+   "seed": 3777363
+  },
+  "image": "/cards/navratri-002.webp",
+  "text": {
+   "ko": {
+    "title": "가르바의 밤",
+    "body": "축제의 불빛 아래서 즐겁게 춤춰요."
+   },
+   "en": {
+    "title": "Garba Nights",
+    "body": "Dance with joy under the festival lights."
+   },
+   "ja": {
+    "title": "ガルバの夜",
+    "body": "お祭りの灯りの下で、楽しく踊りましょう。"
+   },
+   "zh": {
+    "title": "加尔巴之夜",
+    "body": "在节日的灯光下尽情欢舞。"
+   },
+   "es": {
+    "title": "Noches de garba",
+    "body": "Baila con alegría bajo las luces de la fiesta."
+   },
+   "vi": {
+    "title": "Những đêm garba",
+    "body": "Hãy nhảy múa vui vẻ dưới ánh đèn lễ hội."
+   },
+   "pt": {
+    "title": "Noites de garba",
+    "body": "Dance com alegria sob as luzes da festa."
+   },
+   "id": {
+    "title": "Malam Garba",
+    "body": "Menarilah dengan gembira di bawah cahaya festival."
+   },
+   "fr": {
+    "title": "Nuits de garba",
+    "body": "Dansez avec joie sous les lumières de la fête."
+   },
+   "th": {
+    "title": "ค่ำคืนการ์บา",
+    "body": "ร่ายรำอย่างมีความสุขใต้แสงไฟเทศกาล"
+   },
+   "hi": {
+    "title": "गरबा की रातें",
+    "body": "त्योहार की रोशनी में खुशी से झूमें।"
+   }
+  },
+  "layout": {
+   "font": "nanum-pen",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#FFFFFF",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": true,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-05"
+  },
+  "occasion": "navratri"
+ },
+ {
+  "id": "navratri-003",
+  "category": "navratri",
+  "art": {
+   "theme": "flowers",
+   "palette": [
+    "#EEE6FF",
+    "#B79CFF",
+    "#F6A6C9"
+   ],
+   "seed": 3785282
+  },
+  "image": "/cards/navratri-003.webp",
+  "text": {
+   "ko": {
+    "title": "여신의 축복",
+    "body": "어머니 여신께서 용기를 내려 주시길 바랍니다."
+   },
+   "en": {
+    "title": "Blessings of the Goddess",
+    "body": "May the Divine Mother bless you with courage."
+   },
+   "ja": {
+    "title": "女神の祝福",
+    "body": "母なる女神が勇気を授けてくださいますように。"
+   },
+   "zh": {
+    "title": "女神的祝福",
+    "body": "愿圣母女神赐予您勇气。"
+   },
+   "es": {
+    "title": "Bendiciones de la Diosa",
+    "body": "Que la Madre Divina te bendiga con valor."
+   },
+   "vi": {
+    "title": "Phúc lành của Nữ thần",
+    "body": "Mong Thánh Mẫu ban cho bạn lòng can đảm."
+   },
+   "pt": {
+    "title": "Bênçãos da Deusa",
+    "body": "Que a Mãe Divina abençoe você com coragem."
+   },
+   "id": {
+    "title": "Berkah Sang Dewi",
+    "body": "Semoga Sang Ibu Ilahi memberkatimu dengan keberanian."
+   },
+   "fr": {
+    "title": "Bénédictions de la Déesse",
+    "body": "Que la Mère divine vous bénisse de courage."
+   },
+   "th": {
+    "title": "พรจากพระแม่",
+    "body": "ขอให้พระแม่ประทานความกล้าหาญแก่คุณ"
+   },
+   "hi": {
+    "title": "माँ का आशीर्वाद",
+    "body": "माँ दुर्गा आपको साहस का आशीर्वाद दें।"
+   }
+  },
+  "layout": {
+   "font": "noto-sans",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-05"
+  },
+  "occasion": "navratri"
+ },
+ {
+  "id": "navratri-004",
+  "category": "navratri",
+  "art": {
+   "theme": "sunrise",
+   "palette": [
+    "#FFB36B",
+    "#FFDCA8",
+    "#FF7E5F"
+   ],
+   "seed": 3793201
+  },
+  "image": "/cards/navratri-004.webp",
+  "text": {
+   "ko": {
+    "title": "기쁨의 아홉 날",
+    "body": "정성과 행복이 가득한 아흐레 보내세요."
+   },
+   "en": {
+    "title": "Nine Days of Joy",
+    "body": "Wishing you nine days of devotion and happiness."
+   },
+   "ja": {
+    "title": "喜びの九日間",
+    "body": "祈りと幸せにあふれた九日間をお過ごしください。"
+   },
+   "zh": {
+    "title": "欢乐的九天",
+    "body": "祝您度过充满虔诚与幸福的九天。"
+   },
+   "es": {
+    "title": "Nueve días de alegría",
+    "body": "Te deseo nueve días de devoción y felicidad."
+   },
+   "vi": {
+    "title": "Chín ngày vui",
+    "body": "Chúc bạn chín ngày tràn đầy lòng thành và hạnh phúc."
+   },
+   "pt": {
+    "title": "Nove dias de alegria",
+    "body": "Desejo nove dias de devoção e felicidade."
+   },
+   "id": {
+    "title": "Sembilan Hari Bahagia",
+    "body": "Selamat menikmati sembilan hari penuh bakti dan kebahagiaan."
+   },
+   "fr": {
+    "title": "Neuf jours de joie",
+    "body": "Je vous souhaite neuf jours de dévotion et de bonheur."
+   },
+   "th": {
+    "title": "เก้าวันแห่งความสุข",
+    "body": "ขอให้มีเก้าวันที่เปี่ยมด้วยศรัทธาและความสุข"
+   },
+   "hi": {
+    "title": "खुशियों के नौ दिन",
+    "body": "आपको भक्ति और खुशियों भरे नौ दिन मुबारक।"
+   }
+  },
+  "layout": {
+   "font": "gowun",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "top",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-05"
+  },
+  "occasion": "navratri"
+ },
+ {
+  "id": "navratri-005",
+  "category": "navratri",
+  "art": {
+   "theme": "golden",
+   "palette": [
+    "#FFF6DC",
+    "#F2C14E",
+    "#B8860B"
+   ],
+   "seed": 3801120
+  },
+  "image": "/cards/navratri-005.webp",
+  "text": {
+   "ko": {
+    "title": "행복한 두세라",
+    "body": "언제나 선이 악을 이기길 바랍니다."
+   },
+   "en": {
+    "title": "Happy Dussehra",
+    "body": "May good always triumph over evil."
+   },
+   "ja": {
+    "title": "ハッピー・ダシャラー",
+    "body": "いつも善が悪に勝ちますように。"
+   },
+   "zh": {
+    "title": "十胜节快乐",
+    "body": "愿善良永远战胜邪恶。"
+   },
+   "es": {
+    "title": "Feliz Dussehra",
+    "body": "Que el bien siempre triunfe sobre el mal."
+   },
+   "vi": {
+    "title": "Chúc mừng lễ Dussehra",
+    "body": "Mong điều thiện luôn chiến thắng điều ác."
+   },
+   "pt": {
+    "title": "Feliz Dussehra",
+    "body": "Que o bem sempre vença o mal."
+   },
+   "id": {
+    "title": "Selamat Dussehra",
+    "body": "Semoga kebaikan selalu menang atas kejahatan."
+   },
+   "fr": {
+    "title": "Joyeux Dussehra",
+    "body": "Que le bien triomphe toujours du mal."
+   },
+   "th": {
+    "title": "สุขสันต์วันดุสเสห์รา",
+    "body": "ขอให้ความดีชนะความชั่วเสมอ"
+   },
+   "hi": {
+    "title": "दशहरे की शुभकामनाएँ",
+    "body": "सदा बुराई पर अच्छाई की जीत हो।"
+   }
+  },
+  "layout": {
+   "font": "jua",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-05"
+  },
+  "occasion": "navratri"
+ },
+ {
+  "id": "navratri-006",
+  "category": "navratri",
+  "art": {
+   "theme": "night",
+   "palette": [
+    "#1B1035",
+    "#3E2A78",
+    "#FFD27A"
+   ],
+   "seed": 3809039
+  },
+  "image": "/cards/navratri-006.webp",
+  "text": {
+   "ko": {
+    "title": "진실의 승리",
+    "body": "진실과 선함이 당신의 길을 밝혀 주길 바랍니다."
+   },
+   "en": {
+    "title": "Victory of Truth",
+    "body": "May truth and goodness light your way."
+   },
+   "ja": {
+    "title": "真実の勝利",
+    "body": "真実と善があなたの道を照らしますように。"
+   },
+   "zh": {
+    "title": "真理的胜利",
+    "body": "愿真理与善良照亮您的道路。"
+   },
+   "es": {
+    "title": "La victoria de la verdad",
+    "body": "Que la verdad y la bondad iluminen tu camino."
+   },
+   "vi": {
+    "title": "Chiến thắng của sự thật",
+    "body": "Mong sự thật và lòng tốt soi sáng con đường bạn đi."
+   },
+   "pt": {
+    "title": "A vitória da verdade",
+    "body": "Que a verdade e a bondade iluminem seu caminho."
+   },
+   "id": {
+    "title": "Kemenangan Kebenaran",
+    "body": "Semoga kebenaran dan kebaikan menerangi jalanmu."
+   },
+   "fr": {
+    "title": "La victoire de la vérité",
+    "body": "Que la vérité et la bonté éclairent votre chemin."
+   },
+   "th": {
+    "title": "ชัยชนะแห่งความจริง",
+    "body": "ขอให้ความจริงและความดีส่องทางให้คุณ"
+   },
+   "hi": {
+    "title": "सत्य की विजय",
+    "body": "सत्य और अच्छाई आपकी राह रोशन करें।"
+   }
+  },
+  "layout": {
+   "font": "noto-serif",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#FFFFFF",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-05"
+  },
+  "occasion": "navratri"
+ },
+ {
+  "id": "navratri-007",
+  "category": "navratri",
+  "art": {
+   "theme": "flowers",
+   "palette": [
+    "#FFE4EC",
+    "#F7A8C0",
+    "#E85D8A"
+   ],
+   "seed": 3816958
+  },
+  "image": "/cards/navratri-007.webp",
+  "text": {
+   "ko": {
+    "title": "축복의 비자야다샤미",
+    "body": "하시는 모든 일이 잘되길 바랍니다."
+   },
+   "en": {
+    "title": "Shubh Vijayadashami",
+    "body": "Wishing you success in everything you do."
+   },
+   "ja": {
+    "title": "祝福のヴィジャヤダシャミー",
+    "body": "なさることすべてがうまくいきますように。"
+   },
+   "zh": {
+    "title": "吉祥胜利节",
+    "body": "祝您万事顺利。"
+   },
+   "es": {
+    "title": "Bendito Vijayadashami",
+    "body": "Te deseo éxito en todo lo que hagas."
+   },
+   "vi": {
+    "title": "Vijayadashami an lành",
+    "body": "Chúc bạn thành công trong mọi việc."
+   },
+   "pt": {
+    "title": "Abençoado Vijayadashami",
+    "body": "Desejo sucesso em tudo o que você fizer."
+   },
+   "id": {
+    "title": "Vijayadashami Penuh Berkah",
+    "body": "Semoga sukses dalam segala hal yang kamu lakukan."
+   },
+   "fr": {
+    "title": "Heureux Vijayadashami",
+    "body": "Je vous souhaite de réussir dans tout ce que vous entreprenez."
+   },
+   "th": {
+    "title": "วิชัยทศมีอันเป็นมงคล",
+    "body": "ขอให้ประสบความสำเร็จในทุกสิ่งที่ทำ"
+   },
+   "hi": {
+    "title": "शुभ विजयादशमी",
+    "body": "आपको हर काम में सफलता मिले।"
+   }
+  },
+  "layout": {
+   "font": "nanum-pen",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "top",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-05"
+  },
+  "occasion": "navratri"
+ },
+ {
+  "id": "navratri-008",
+  "category": "navratri",
+  "art": {
+   "theme": "sunrise",
+   "palette": [
+    "#F9D976",
+    "#F39F86",
+    "#E9A23B"
+   ],
+   "seed": 3824877
+  },
+  "image": "/cards/navratri-008.webp",
+  "text": {
+   "ko": {
+    "title": "나브라트리의 색깔",
+    "body": "날마다 축제의 색깔로 빛나길 바랍니다."
+   },
+   "en": {
+    "title": "Colors of Navratri",
+    "body": "May every day shine with festive colors."
+   },
+   "ja": {
+    "title": "ナヴラートリの色",
+    "body": "毎日がお祭りの色で輝きますように。"
+   },
+   "zh": {
+    "title": "九夜节的色彩",
+    "body": "愿每一天都闪耀着节日的色彩。"
+   },
+   "es": {
+    "title": "Colores de Navratri",
+    "body": "Que cada día brille con colores festivos."
+   },
+   "vi": {
+    "title": "Sắc màu Navratri",
+    "body": "Mong mỗi ngày đều rực rỡ sắc màu lễ hội."
+   },
+   "pt": {
+    "title": "Cores de Navratri",
+    "body": "Que cada dia brilhe com cores festivas."
+   },
+   "id": {
+    "title": "Warna Navratri",
+    "body": "Semoga setiap hari bersinar dengan warna meriah."
+   },
+   "fr": {
+    "title": "Les couleurs de Navratri",
+    "body": "Que chaque jour brille de couleurs festives."
+   },
+   "th": {
+    "title": "สีสันแห่งนวราตรี",
+    "body": "ขอให้ทุกวันสดใสด้วยสีสันแห่งเทศกาล"
+   },
+   "hi": {
+    "title": "नवरात्रि के रंग",
+    "body": "हर दिन त्योहार के रंगों से चमके।"
+   }
+  },
+  "layout": {
+   "font": "noto-sans",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-05"
+  },
+  "occasion": "navratri"
+ },
+ {
+  "id": "navratri-009",
+  "category": "navratri",
+  "art": {
+   "theme": "golden",
+   "palette": [
+    "#FFF6DC",
+    "#F2C14E",
+    "#B8860B"
+   ],
+   "seed": 3832796
+  },
+  "image": "/cards/navratri-009.webp",
+  "text": {
+   "ko": {
+    "title": "힘과 용기",
+    "body": "모든 어려움을 이겨 내시길 바랍니다."
+   },
+   "en": {
+    "title": "Strength and Courage",
+    "body": "May you overcome every difficulty."
+   },
+   "ja": {
+    "title": "力と勇気",
+    "body": "どんな困難も乗り越えられますように。"
+   },
+   "zh": {
+    "title": "力量与勇气",
+    "body": "愿您克服一切困难。"
+   },
+   "es": {
+    "title": "Fuerza y valor",
+    "body": "Que superes cada dificultad."
+   },
+   "vi": {
+    "title": "Sức mạnh và can đảm",
+    "body": "Mong bạn vượt qua mọi khó khăn."
+   },
+   "pt": {
+    "title": "Força e coragem",
+    "body": "Que você supere todas as dificuldades."
+   },
+   "id": {
+    "title": "Kekuatan dan Keberanian",
+    "body": "Semoga kamu mampu melewati setiap kesulitan."
+   },
+   "fr": {
+    "title": "Force et courage",
+    "body": "Puissiez-vous surmonter toutes les difficultés."
+   },
+   "th": {
+    "title": "พลังและความกล้าหาญ",
+    "body": "ขอให้ผ่านพ้นทุกอุปสรรคไปได้"
+   },
+   "hi": {
+    "title": "शक्ति और साहस",
+    "body": "आप हर कठिनाई पर विजय पाएँ।"
+   }
+  },
+  "layout": {
+   "font": "gowun",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-05"
+  },
+  "occasion": "navratri"
+ },
+ {
+  "id": "navratri-010",
+  "category": "navratri",
+  "art": {
+   "theme": "night",
+   "palette": [
+    "#1B1035",
+    "#3E2A78",
+    "#FFD27A"
+   ],
+   "seed": 3840715
+  },
+  "image": "/cards/navratri-010.webp",
+  "text": {
+   "ko": {
+    "title": "축제의 인사",
+    "body": "가족 모두에게 따뜻한 나브라트리·두세라 인사를 전합니다."
+   },
+   "en": {
+    "title": "Festive Wishes",
+    "body": "Warm Navratri and Dussehra wishes to your family."
+   },
+   "ja": {
+    "title": "お祭りのご挨拶",
+    "body": "ご家族に温かいナヴラートリとダシャラーのご挨拶を。"
+   },
+   "zh": {
+    "title": "节日的祝福",
+    "body": "向您全家致以温暖的九夜节和十胜节祝福。"
+   },
+   "es": {
+    "title": "Deseos festivos",
+    "body": "Cálidos deseos de Navratri y Dussehra para tu familia."
+   },
+   "vi": {
+    "title": "Lời chúc lễ hội",
+    "body": "Gửi lời chúc Navratri và Dussehra ấm áp đến gia đình bạn."
+   },
+   "pt": {
+    "title": "Votos festivos",
+    "body": "Calorosos votos de Navratri e Dussehra para sua família."
+   },
+   "id": {
+    "title": "Ucapan Hari Raya",
+    "body": "Salam hangat Navratri dan Dussehra untuk keluargamu."
+   },
+   "fr": {
+    "title": "Vœux de fête",
+    "body": "Chaleureux vœux de Navratri et de Dussehra à votre famille."
+   },
+   "th": {
+    "title": "คำอวยพรเทศกาล",
+    "body": "ส่งคำอวยพรนวราตรีและดุสเสห์ราอันอบอุ่นถึงครอบครัวของคุณ"
+   },
+   "hi": {
+    "title": "त्योहार की बधाई",
+    "body": "आपके परिवार को नवरात्रि और दशहरे की हार्दिक बधाई।"
+   }
+  },
+  "layout": {
+   "font": "jua",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#FFFFFF",
+   "position": "top",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-05"
+  },
+  "occasion": "navratri"
+ },
+ {
+  "id": "eid-001",
+  "category": "eid",
+  "art": {
+   "theme": "night",
+   "palette": [
+    "#0F1E3D",
+    "#24407A",
+    "#F7E27E"
+   ],
+   "seed": 3848634
+  },
+  "image": "/cards/eid-001.webp",
+  "text": {
+   "ko": {
+    "title": "이드 무바라크",
+    "body": "이드를 맞아 평화와 기쁨, 축복이 함께하길 바랍니다."
+   },
+   "en": {
+    "title": "Eid Mubarak",
+    "body": "Wishing you peace, joy and blessings this Eid."
+   },
+   "ja": {
+    "title": "イード・ムバラク",
+    "body": "イードに、平和と喜びと祝福がありますように。"
+   },
+   "zh": {
+    "title": "开斋节吉庆",
+    "body": "在开斋节，祝您平安、喜乐、蒙福。"
+   },
+   "es": {
+    "title": "Eid Mubarak",
+    "body": "Te deseo paz, alegría y bendiciones en este Eid."
+   },
+   "vi": {
+    "title": "Eid Mubarak",
+    "body": "Chúc bạn bình an, niềm vui và phúc lành trong dịp Eid."
+   },
+   "pt": {
+    "title": "Eid Mubarak",
+    "body": "Desejo paz, alegria e bênçãos neste Eid."
+   },
+   "id": {
+    "title": "Selamat Hari Raya Idulfitri",
+    "body": "Semoga damai, sukacita, dan berkah menyertaimu."
+   },
+   "fr": {
+    "title": "Aïd Moubarak",
+    "body": "Je vous souhaite paix, joie et bénédictions pour l'Aïd."
+   },
+   "th": {
+    "title": "อีดมุบาร็อก",
+    "body": "ขอให้มีสันติสุข ความสุข และพรอันประเสริฐในวันอีด"
+   },
+   "hi": {
+    "title": "ईद मुबारक",
+    "body": "इस ईद पर आपको अमन, खुशी और बरकत मिले।"
+   }
+  },
+  "layout": {
+   "font": "noto-serif",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#FFFFFF",
+   "position": "center",
+   "panel": true
+  },
+  "featured": true,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-05"
+  },
+  "occasion": "eid"
+ },
+ {
+  "id": "eid-002",
+  "category": "eid",
+  "art": {
+   "theme": "golden",
+   "palette": [
+    "#2B2116",
+    "#E9A23B",
+    "#FFD27A"
+   ],
+   "seed": 3856553
+  },
+  "image": "/cards/eid-002.webp",
+  "text": {
+   "ko": {
+    "title": "축복의 이드",
+    "body": "이번 이드가 집 안에 행복을 가져다주길 바랍니다."
+   },
+   "en": {
+    "title": "A Blessed Eid",
+    "body": "May this Eid bring happiness to your home."
+   },
+   "ja": {
+    "title": "祝福のイード",
+    "body": "このイードが、お家に幸せを運びますように。"
+   },
+   "zh": {
+    "title": "蒙福的开斋节",
+    "body": "愿这个开斋节为您的家带来幸福。"
+   },
+   "es": {
+    "title": "Un Eid bendito",
+    "body": "Que este Eid traiga felicidad a tu hogar."
+   },
+   "vi": {
+    "title": "Eid an lành",
+    "body": "Mong lễ Eid này mang hạnh phúc đến ngôi nhà bạn."
+   },
+   "pt": {
+    "title": "Um Eid abençoado",
+    "body": "Que este Eid traga felicidade ao seu lar."
+   },
+   "id": {
+    "title": "Idulfitri Penuh Berkah",
+    "body": "Semoga Idulfitri ini membawa kebahagiaan ke rumahmu."
+   },
+   "fr": {
+    "title": "Un Aïd béni",
+    "body": "Que cet Aïd apporte le bonheur dans votre foyer."
+   },
+   "th": {
+    "title": "อีดอันเป็นสิริมงคล",
+    "body": "ขอให้วันอีดนี้นำความสุขมาสู่บ้านของคุณ"
+   },
+   "hi": {
+    "title": "मुबारक ईद",
+    "body": "यह ईद आपके घर में खुशियाँ लाए।"
+   }
+  },
+  "layout": {
+   "font": "nanum-pen",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#FFFFFF",
+   "position": "top",
+   "panel": true
+  },
+  "featured": true,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-05"
+  },
+  "occasion": "eid"
+ },
+ {
+  "id": "eid-003",
+  "category": "eid",
+  "art": {
+   "theme": "night",
+   "palette": [
+    "#0F1E3D",
+    "#24407A",
+    "#F7E27E"
+   ],
+   "seed": 3864472
+  },
+  "image": "/cards/eid-003.webp",
+  "text": {
+   "ko": {
+    "title": "초승달",
+    "body": "초승달이 떠오르듯 마음에 평화가 가득하길 바랍니다."
+   },
+   "en": {
+    "title": "The Crescent Moon",
+    "body": "As the new moon rises, may your heart be filled with peace."
+   },
+   "ja": {
+    "title": "三日月",
+    "body": "新しい月がのぼるように、心が平和で満たされますように。"
+   },
+   "zh": {
+    "title": "新月",
+    "body": "当新月升起，愿您的心充满平安。"
+   },
+   "es": {
+    "title": "La luna creciente",
+    "body": "Al salir la luna nueva, que tu corazón se llene de paz."
+   },
+   "vi": {
+    "title": "Trăng lưỡi liềm",
+    "body": "Khi trăng non mọc lên, mong lòng bạn tràn đầy bình an."
+   },
+   "pt": {
+    "title": "A lua crescente",
+    "body": "Quando a lua nova surgir, que seu coração se encha de paz."
+   },
+   "id": {
+    "title": "Bulan Sabit",
+    "body": "Saat bulan sabit terbit, semoga hatimu dipenuhi kedamaian."
+   },
+   "fr": {
+    "title": "Le croissant de lune",
+    "body": "Quand se lève la nouvelle lune, que votre cœur s'emplisse de paix."
+   },
+   "th": {
+    "title": "จันทร์เสี้ยว",
+    "body": "เมื่อจันทร์เสี้ยวขึ้น ขอให้ใจของคุณเปี่ยมด้วยสันติสุข"
+   },
+   "hi": {
+    "title": "ईद का चाँद",
+    "body": "जैसे नया चाँद निकले, वैसे आपका दिल सुकून से भर जाए।"
+   }
+  },
+  "layout": {
+   "font": "noto-sans",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#FFFFFF",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-05"
+  },
+  "occasion": "eid"
+ },
+ {
+  "id": "eid-004",
+  "category": "eid",
+  "art": {
+   "theme": "simple",
+   "palette": [
+    "#FFF8F0",
+    "#D8B48A",
+    "#8B5E3C"
+   ],
+   "seed": 3872391
+  },
+  "image": "/cards/eid-004.webp",
+  "text": {
+   "ko": {
+    "title": "가족과 함께하는 이드",
+    "body": "사랑하는 사람들과 따뜻한 이드 보내세요."
+   },
+   "en": {
+    "title": "Eid with Family",
+    "body": "Have a warm Eid with your loved ones."
+   },
+   "ja": {
+    "title": "家族と過ごすイード",
+    "body": "大切な人たちと温かいイードをお過ごしください。"
+   },
+   "zh": {
+    "title": "与家人共度开斋节",
+    "body": "愿您与心爱的人共度温馨的开斋节。"
+   },
+   "es": {
+    "title": "Eid en familia",
+    "body": "Disfruta de un cálido Eid con tus seres queridos."
+   },
+   "vi": {
+    "title": "Eid bên gia đình",
+    "body": "Chúc bạn một mùa Eid ấm áp bên người thân yêu."
+   },
+   "pt": {
+    "title": "Eid em família",
+    "body": "Tenha um Eid caloroso com quem você ama."
+   },
+   "id": {
+    "title": "Lebaran Bersama Keluarga",
+    "body": "Selamat merayakan Lebaran yang hangat bersama orang tercinta."
+   },
+   "fr": {
+    "title": "L'Aïd en famille",
+    "body": "Passez un Aïd chaleureux avec ceux que vous aimez."
+   },
+   "th": {
+    "title": "อีดกับครอบครัว",
+    "body": "ขอให้มีวันอีดที่อบอุ่นกับคนที่คุณรัก"
+   },
+   "hi": {
+    "title": "परिवार के साथ ईद",
+    "body": "अपनों के साथ प्यार भरी ईद मनाएँ।"
+   }
+  },
+  "layout": {
+   "font": "gowun",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-05"
+  },
+  "occasion": "eid"
+ },
+ {
+  "id": "eid-005",
+  "category": "eid",
+  "art": {
+   "theme": "night",
+   "palette": [
+    "#0F1E3D",
+    "#24407A",
+    "#F7E27E"
+   ],
+   "seed": 3880310
+  },
+  "image": "/cards/eid-005.webp",
+  "text": {
+   "ko": {
+    "title": "달콤한 이드",
+    "body": "달콤한 과자와 진심 어린 인사를 보냅니다."
+   },
+   "en": {
+    "title": "A Sweet Eid",
+    "body": "Sharing sweets and heartfelt wishes with you."
+   },
+   "ja": {
+    "title": "甘いイード",
+    "body": "甘いお菓子と心からの願いをお届けします。"
+   },
+   "zh": {
+    "title": "甜蜜的开斋节",
+    "body": "送上甜点和衷心的祝福。"
+   },
+   "es": {
+    "title": "Un Eid dulce",
+    "body": "Te envío dulces y mis deseos más sinceros."
+   },
+   "vi": {
+    "title": "Eid ngọt ngào",
+    "body": "Gửi bạn món ngọt và lời chúc chân thành."
+   },
+   "pt": {
+    "title": "Um Eid doce",
+    "body": "Envio doces e votos sinceros para você."
+   },
+   "id": {
+    "title": "Lebaran yang Manis",
+    "body": "Mengirim kue Lebaran dan ucapan tulus untukmu."
+   },
+   "fr": {
+    "title": "Un doux Aïd",
+    "body": "Je vous envoie des douceurs et mes vœux sincères."
+   },
+   "th": {
+    "title": "อีดแสนหวาน",
+    "body": "ส่งขนมหวานและคำอวยพรจากใจมาให้คุณ"
+   },
+   "hi": {
+    "title": "मीठी ईद",
+    "body": "सेवइयों की मिठास के साथ दिल से मुबारकबाद।"
+   }
+  },
+  "layout": {
+   "font": "jua",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#FFFFFF",
+   "position": "top",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-05"
+  },
+  "occasion": "eid"
+ },
+ {
+  "id": "eid-006",
+  "category": "eid",
+  "art": {
+   "theme": "golden",
+   "palette": [
+    "#2B2116",
+    "#E9A23B",
+    "#FFD27A"
+   ],
+   "seed": 3888229
+  },
+  "image": "/cards/eid-006.webp",
+  "text": {
+   "ko": {
+    "title": "이드의 축복",
+    "body": "당신의 기도가 이루어지길 바랍니다."
+   },
+   "en": {
+    "title": "Blessings of Eid",
+    "body": "May your prayers be answered."
+   },
+   "ja": {
+    "title": "イードの祝福",
+    "body": "あなたの祈りが届きますように。"
+   },
+   "zh": {
+    "title": "开斋节的祝福",
+    "body": "愿您的祈祷得到回应。"
+   },
+   "es": {
+    "title": "Bendiciones de Eid",
+    "body": "Que tus oraciones sean escuchadas."
+   },
+   "vi": {
+    "title": "Phúc lành ngày Eid",
+    "body": "Mong những lời cầu nguyện của bạn thành hiện thực."
+   },
+   "pt": {
+    "title": "Bênçãos do Eid",
+    "body": "Que suas orações sejam atendidas."
+   },
+   "id": {
+    "title": "Berkah Idulfitri",
+    "body": "Semoga doa-doamu dikabulkan."
+   },
+   "fr": {
+    "title": "Bénédictions de l'Aïd",
+    "body": "Que vos prières soient exaucées."
+   },
+   "th": {
+    "title": "พรแห่งวันอีด",
+    "body": "ขอให้คำอธิษฐานของคุณเป็นจริง"
+   },
+   "hi": {
+    "title": "ईद की बरकतें",
+    "body": "आपकी हर दुआ क़बूल हो।"
+   }
+  },
+  "layout": {
+   "font": "noto-serif",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#FFFFFF",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-05"
+  },
+  "occasion": "eid"
+ },
+ {
+  "id": "eid-007",
+  "category": "eid",
+  "art": {
+   "theme": "night",
+   "palette": [
+    "#0F1E3D",
+    "#24407A",
+    "#F7E27E"
+   ],
+   "seed": 3896148
+  },
+  "image": "/cards/eid-007.webp",
+  "text": {
+   "ko": {
+    "title": "평화와 친절",
+    "body": "평화와 친절이 매일을 채우길 바랍니다."
+   },
+   "en": {
+    "title": "Peace and Kindness",
+    "body": "May peace and kindness fill your days."
+   },
+   "ja": {
+    "title": "平和とやさしさ",
+    "body": "平和とやさしさが毎日を満たしますように。"
+   },
+   "zh": {
+    "title": "平安与善良",
+    "body": "愿平安与善良充满您的每一天。"
+   },
+   "es": {
+    "title": "Paz y bondad",
+    "body": "Que la paz y la bondad llenen tus días."
+   },
+   "vi": {
+    "title": "Bình an và tử tế",
+    "body": "Mong bình an và lòng tốt lấp đầy mỗi ngày của bạn."
+   },
+   "pt": {
+    "title": "Paz e bondade",
+    "body": "Que a paz e a bondade encham seus dias."
+   },
+   "id": {
+    "title": "Damai dan Kebaikan",
+    "body": "Semoga damai dan kebaikan mengisi hari-harimu."
+   },
+   "fr": {
+    "title": "Paix et bienveillance",
+    "body": "Que la paix et la bienveillance remplissent vos journées."
+   },
+   "th": {
+    "title": "สันติและความเมตตา",
+    "body": "ขอให้สันติและความเมตตาเติมเต็มทุกวันของคุณ"
+   },
+   "hi": {
+    "title": "अमन और नेकी",
+    "body": "आपके दिन अमन और नेकी से भरे रहें।"
+   }
+  },
+  "layout": {
+   "font": "nanum-pen",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#FFFFFF",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-05"
+  },
+  "occasion": "eid"
+ },
+ {
+  "id": "eid-008",
+  "category": "eid",
+  "art": {
+   "theme": "simple",
+   "palette": [
+    "#FFF8F0",
+    "#D8B48A",
+    "#8B5E3C"
+   ],
+   "seed": 3904067
+  },
+  "image": "/cards/eid-008.webp",
+  "text": {
+   "ko": {
+    "title": "행복한 이드 알피트르",
+    "body": "라마단의 끝을 기쁨으로 축하합니다."
+   },
+   "en": {
+    "title": "Happy Eid al-Fitr",
+    "body": "Celebrating the end of Ramadan with joy."
+   },
+   "ja": {
+    "title": "イード・アル＝フィトルおめでとう",
+    "body": "ラマダンの終わりを喜びとともにお祝いします。"
+   },
+   "zh": {
+    "title": "开斋节快乐",
+    "body": "满怀喜悦，庆祝斋月圆满结束。"
+   },
+   "es": {
+    "title": "Feliz Eid al-Fitr",
+    "body": "Celebrando con alegría el final del Ramadán."
+   },
+   "vi": {
+    "title": "Chúc mừng Eid al-Fitr",
+    "body": "Vui mừng chào đón ngày kết thúc tháng Ramadan."
+   },
+   "pt": {
+    "title": "Feliz Eid al-Fitr",
+    "body": "Celebrando com alegria o fim do Ramadã."
+   },
+   "id": {
+    "title": "Selamat Idulfitri",
+    "body": "Merayakan akhir Ramadan dengan penuh sukacita."
+   },
+   "fr": {
+    "title": "Joyeux Aïd el-Fitr",
+    "body": "Célébrons avec joie la fin du Ramadan."
+   },
+   "th": {
+    "title": "สุขสันต์วันอีดิลฟิฏริ",
+    "body": "ร่วมฉลองการสิ้นสุดเดือนรอมฎอนด้วยความยินดี"
+   },
+   "hi": {
+    "title": "ईद-उल-फ़ितर मुबारक",
+    "body": "खुशी के साथ रमज़ान के पूरे होने का जश्न।"
+   }
+  },
+  "layout": {
+   "font": "noto-sans",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "top",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-05"
+  },
+  "occasion": "eid"
+ },
+ {
+  "id": "eid-009",
+  "category": "eid",
+  "art": {
+   "theme": "night",
+   "palette": [
+    "#0F1E3D",
+    "#24407A",
+    "#F7E27E"
+   ],
+   "seed": 3911986
+  },
+  "image": "/cards/eid-009.webp",
+  "text": {
+   "ko": {
+    "title": "이드의 빛",
+    "body": "이드의 등불이 당신의 길을 밝혀 주길 바랍니다."
+   },
+   "en": {
+    "title": "The Light of Eid",
+    "body": "May the lanterns of Eid light your path."
+   },
+   "ja": {
+    "title": "イードの光",
+    "body": "イードのランタンが、あなたの道を照らしますように。"
+   },
+   "zh": {
+    "title": "开斋节之光",
+    "body": "愿开斋节的灯笼照亮您的道路。"
+   },
+   "es": {
+    "title": "La luz del Eid",
+    "body": "Que los faroles del Eid iluminen tu camino."
+   },
+   "vi": {
+    "title": "Ánh sáng ngày Eid",
+    "body": "Mong những chiếc đèn lồng Eid soi sáng con đường bạn đi."
+   },
+   "pt": {
+    "title": "A luz do Eid",
+    "body": "Que as lanternas do Eid iluminem seu caminho."
+   },
+   "id": {
+    "title": "Cahaya Lebaran",
+    "body": "Semoga lentera Lebaran menerangi jalanmu."
+   },
+   "fr": {
+    "title": "La lumière de l'Aïd",
+    "body": "Que les lanternes de l'Aïd éclairent votre chemin."
+   },
+   "th": {
+    "title": "แสงแห่งวันอีด",
+    "body": "ขอให้โคมไฟวันอีดส่องทางให้คุณ"
+   },
+   "hi": {
+    "title": "ईद की रोशनी",
+    "body": "ईद की लालटेनें आपकी राह रोशन करें।"
+   }
+  },
+  "layout": {
+   "font": "gowun",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#FFFFFF",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-05"
+  },
+  "occasion": "eid"
+ },
+ {
+  "id": "eid-010",
+  "category": "eid",
+  "art": {
+   "theme": "golden",
+   "palette": [
+    "#2B2116",
+    "#E9A23B",
+    "#FFD27A"
+   ],
+   "seed": 3919905
+  },
+  "image": "/cards/eid-010.webp",
+  "text": {
+   "ko": {
+    "title": "이드 인사",
+    "body": "당신과 가족에게 따뜻한 이드 인사를 전합니다."
+   },
+   "en": {
+    "title": "Eid Greetings",
+    "body": "Warm Eid wishes to you and your family."
+   },
+   "ja": {
+    "title": "イードのご挨拶",
+    "body": "あなたとご家族に、温かいイードのご挨拶を。"
+   },
+   "zh": {
+    "title": "开斋节问候",
+    "body": "向您和家人致以温暖的开斋节祝福。"
+   },
+   "es": {
+    "title": "Saludos de Eid",
+    "body": "Cálidos deseos de Eid para ti y tu familia."
+   },
+   "vi": {
+    "title": "Lời chào ngày Eid",
+    "body": "Gửi lời chúc Eid ấm áp đến bạn và gia đình."
+   },
+   "pt": {
+    "title": "Saudações de Eid",
+    "body": "Calorosos votos de Eid a você e sua família."
+   },
+   "id": {
+    "title": "Ucapan Lebaran",
+    "body": "Salam hangat Idulfitri untukmu dan keluarga. Mohon maaf lahir dan batin."
+   },
+   "fr": {
+    "title": "Vœux de l'Aïd",
+    "body": "Chaleureux vœux de l'Aïd à vous et à votre famille."
+   },
+   "th": {
+    "title": "คำอวยพรวันอีด",
+    "body": "ส่งคำอวยพรวันอีดอันอบอุ่นถึงคุณและครอบครัว"
+   },
+   "hi": {
+    "title": "ईद की मुबारकबाद",
+    "body": "आपको और आपके परिवार को ईद की दिली मुबारकबाद।"
+   }
+  },
+  "layout": {
+   "font": "jua",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#FFFFFF",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-05"
+  },
+  "occasion": "eid"
  }
 ]

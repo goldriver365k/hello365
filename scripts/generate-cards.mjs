@@ -564,6 +564,13 @@ const THEMES = {
   'childrens-day': ['animal', 'sunrise', 'flowers', 'cake'],
   wedding: ['flowers', 'hearts'],
   'first-birthday': ['cake', 'flowers'],
+  diwali: ['golden', 'night', 'golden', 'flowers'],
+  holi: ['flowers', 'watercolor', 'cake', 'sunrise'],
+  'raksha-bandhan': ['hearts', 'flowers', 'golden', 'watercolor'],
+  'india-independence': ['sunrise', 'nature', 'sea', 'simple'],
+  'ganesh-chaturthi': ['golden', 'flowers', 'sunrise', 'golden'],
+  navratri: ['golden', 'night', 'flowers', 'sunrise'],
+  eid: ['night', 'golden', 'night', 'simple'],
 };
 const PALETTES = {
   sunrise: [['#FFB36B', '#FFDCA8', '#FF7E5F'], ['#F9D976', '#F39F86', '#E9A23B'], ['#FFC3A0', '#FFAFBD', '#FF8C6B']],
@@ -675,9 +682,98 @@ const ADDED8 = {
   ],
 };
 
+// ── 2026-12-05 인도 축제 카드 (디왈리·홀리·락샤 반단·독립기념일·가네쉬·나브라트리/두세라·이드) ──
+const ADDED9 = {
+  "diwali": [
+    ["행복한 디왈리", "디야 등불의 빛이 집 안 가득 기쁨으로 채워지길 바랍니다.", "Happy Diwali", "May the light of the diyas fill your home with joy."],
+    ["빛의 축제", "당신의 삶에서 언제나 빛이 어둠을 이기길 바랍니다.", "Festival of Lights", "May light always win over darkness in your life."],
+    ["축복의 디팔리", "건강과 풍요, 행복이 함께하길 기원합니다.", "Shubh Deepavali", "Wishing you health, wealth and happiness."],
+    ["빛나는 등불", "밝히는 등불마다 새로운 희망이 피어나길 바랍니다.", "Glowing Diyas", "May every lamp you light bring new hope."],
+    ["달콤한 디왈리", "달콤한 과자와 따뜻한 마음을 함께 보냅니다.", "A Sweet Diwali", "Sharing sweets and warm wishes with you."],
+    ["행복의 랑골리", "랑골리처럼 알록달록한 날들이 이어지길 바랍니다.", "Rangoli of Happiness", "May your days be as colorful as a rangoli."],
+    ["반짝이는 밤", "디왈리의 밤처럼 반짝이는 한 해 되세요.", "Sparkling Night", "May your year sparkle like Diwali night."],
+    ["가족과 함께하는 디왈리", "사랑하는 사람들과 따뜻한 디왈리 보내세요.", "Diwali with Family", "Have a warm Diwali with the people you love."],
+    ["풍요로운 새해", "새해에는 성공과 풍요가 가득하길 바랍니다.", "A Prosperous New Year", "May the new year bring you success and prosperity."],
+    ["평화와 빛", "평화와 빛이 늘 당신과 함께하길 바랍니다.", "Peace and Light", "May peace and light stay with you always."],
+  ],
+  "holi": [
+    ["행복한 홀리", "기쁨의 모든 색깔로 당신의 삶이 물들길 바랍니다.", "Happy Holi", "May your life be filled with every color of joy."],
+    ["사랑의 색깔", "사랑과 웃음으로 세상을 물들여요.", "Colors of Love", "Let's color the world with love and laughter."],
+    ["색의 축제", "밝고 알록달록한 홀리 보내세요.", "Festival of Colors", "Wishing you a bright and colorful Holi."],
+    ["봄이 왔어요", "색깔과 미소로 봄을 맞이해요.", "Spring Is Here", "Welcome spring with colors and smiles."],
+    ["기쁨이 톡톡", "오늘 하루 곳곳에 행복이 퍼지길 바랍니다.", "A Splash of Joy", "May happiness splash all over your day."],
+    ["친구와 함께하는 홀리", "색가루 놀이하며 즐거운 추억 만드세요.", "Holi with Friends", "Play with colors and make sweet memories."],
+    ["오늘은 홀리니까!", "크게 웃으며 오늘의 색깔을 즐기세요.", "Don't Mind, It's Holi!", "Laugh out loud and enjoy the colors today."],
+    ["달콤한 구지야", "홀리를 맞아 달콤한 간식과 인사를 보냅니다.", "Sweet Gujiya", "Sweet treats and sweet wishes for you this Holi."],
+    ["우정의 색깔", "묵은 다툼은 사라지고 우정은 더 빛나길 바랍니다.", "Colors of Friendship", "May old quarrels fade and friendships shine."],
+    ["무지개 같은 하루", "모든 색깔이 행운을 가져다주길 바랍니다.", "A Rainbow Day", "May every color bring you good luck."],
+  ],
+  "raksha-bandhan": [
+    ["행복한 락샤 반단", "우리 마음을 영원히 이어 주는 사랑의 실.", "Happy Raksha Bandhan", "A thread of love that ties our hearts forever."],
+    ["사랑하는 오빠·형에게", "늘 나를 지켜 줘서 고마워요.", "To My Dear Brother", "Thank you for always looking out for me."],
+    ["사랑하는 누나·언니·동생에게", "너는 나의 가장 좋은 친구이자 힘이야.", "To My Dear Sister", "You are my best friend and my strength."],
+    ["사랑의 끈", "가까이 있든 멀리 있든, 우리는 늘 함께인 형제자매.", "A Bond of Love", "Brothers and sisters: together, near or far."],
+    ["약속의 실", "이 라키에 나의 사랑과 기도를 담았어요.", "A Thread of Promise", "This rakhi carries my love and prayers for you."],
+    ["어린 시절의 추억", "함께 다투고 웃고 간식을 나누던 날들을 떠올려요.", "Childhood Memories", "Remembering our squabbles, laughs and sweets together."],
+    ["멀리 있어도 가까이", "멀리 있어도 내 라키는 당신 마음에 닿아요.", "Far Yet Close", "Even from far away, my rakhi reaches your heart."],
+    ["당신을 위한 축복", "건강하고 행복하고 성공하길 바랍니다.", "Blessings for You", "May you be healthy, happy and successful."],
+    ["달콤한 형제자매", "조금은 달콤하고, 조금은 장난스럽고, 많이 사랑해요.", "A Sweet Sibling Bond", "A little sweet, a little teasing, a lot of love."],
+    ["언제나 곁에", "언제나 당신 곁에 있을게요.", "Always by Your Side", "I will always be there for you."],
+  ],
+  "india-independence": [
+    ["인도 독립기념일을 축하합니다", "8월 15일, 자유의 정신에 경의를 표합니다.", "Happy Independence Day", "Saluting the spirit of freedom on the 15th of August."],
+    ["인도인의 자부심", "자랑스럽고 기쁜 독립기념일 보내세요.", "Proud to Be Indian", "Wishing you a proud and joyful Independence Day."],
+    ["높이 휘날리는 삼색기", "삼색기가 언제나 높이 휘날리길 바랍니다.", "The Tricolor Flies High", "May the tricolor always fly high."],
+    ["영웅들을 기억하며", "우리에게 자유를 안겨 준 분들을 기억합니다.", "Remembering Our Heroes", "We remember those who gave us our freedom."],
+    ["다양성 속의 하나", "많은 언어, 하나의 마음, 하나의 나라.", "Unity in Diversity", "Many languages, one heart, one nation."],
+    ["마음속의 자유", "자유를 소중히 여기며 더 나은 내일을 만들어요.", "Freedom in Our Hearts", "Let's cherish freedom and build a better tomorrow."],
+    ["자유의 연", "우리의 꿈이 하늘 높이 나는 연처럼 날아오르길.", "Kites of Freedom", "May our dreams soar like kites in the sky."],
+    ["자이 힌드", "가족 모두에게 따뜻한 독립기념일 인사를 전합니다.", "Jai Hind", "Warm Independence Day greetings to you and your family."],
+    ["밝은 미래", "우리나라가 해마다 더 튼튼해지길 바랍니다.", "A Bright Future", "May our country grow stronger every year."],
+    ["자유를 축하해요", "행복한 8월 15일 보내세요!", "Celebrate Freedom", "Happy 15th of August!"],
+  ],
+  "ganesh-chaturthi": [
+    ["행복한 가네쉬 차투르티", "가네샤 신이 지혜와 기쁨을 내려 주시길 바랍니다.", "Happy Ganesh Chaturthi", "May Lord Ganesha bless you with wisdom and joy."],
+    ["간파티 바파 모리야", "사랑과 정성으로 바파를 집에 모십니다.", "Ganpati Bappa Morya", "Welcome Bappa home with love and devotion."],
+    ["장애물을 없애 주는 신", "당신의 길에서 모든 장애물이 사라지길 바랍니다.", "Remover of Obstacles", "May every obstacle leave your path."],
+    ["달콤한 모닥", "모닥 과자와 함께 좋은 소원을 나눕니다.", "Sweet Modak", "Sharing modaks and my best wishes with you."],
+    ["새로운 시작", "모든 새 출발이 성공으로 이어지길 바랍니다.", "A New Beginning", "May every new start be blessed with success."],
+    ["지혜의 축복", "지혜와 평화가 집 안 가득하길 바랍니다.", "Blessings of Wisdom", "May wisdom and peace fill your home."],
+    ["정성의 축제", "기쁨과 정성이 가득한 열흘 보내세요.", "A Festival of Devotion", "Wishing you ten days of joy and devotion."],
+    ["행복과 풍요", "집 안에 행복과 풍요가 넘치길 바랍니다.", "Happiness and Prosperity", "May your home overflow with happiness and prosperity."],
+    ["가네샤의 축복", "온 가족이 건강하고 행복하길 바랍니다.", "Ganesha's Blessings", "May your family stay healthy and happy."],
+    ["내년에 또 만나요", "간파티 바파, 내년에 또 빨리 오세요!", "Until Next Year", "Ganpati Bappa, come back soon next year!"],
+  ],
+  "navratri": [
+    ["행복한 나브라트리", "아홉 밤이 힘과 기쁨을 가져다주길 바랍니다.", "Happy Navratri", "May the nine nights bring you strength and joy."],
+    ["가르바의 밤", "축제의 불빛 아래서 즐겁게 춤춰요.", "Garba Nights", "Dance with joy under the festival lights."],
+    ["여신의 축복", "어머니 여신께서 용기를 내려 주시길 바랍니다.", "Blessings of the Goddess", "May the Divine Mother bless you with courage."],
+    ["기쁨의 아홉 날", "정성과 행복이 가득한 아흐레 보내세요.", "Nine Days of Joy", "Wishing you nine days of devotion and happiness."],
+    ["행복한 두세라", "언제나 선이 악을 이기길 바랍니다.", "Happy Dussehra", "May good always triumph over evil."],
+    ["진실의 승리", "진실과 선함이 당신의 길을 밝혀 주길 바랍니다.", "Victory of Truth", "May truth and goodness light your way."],
+    ["축복의 비자야다샤미", "하시는 모든 일이 잘되길 바랍니다.", "Shubh Vijayadashami", "Wishing you success in everything you do."],
+    ["나브라트리의 색깔", "날마다 축제의 색깔로 빛나길 바랍니다.", "Colors of Navratri", "May every day shine with festive colors."],
+    ["힘과 용기", "모든 어려움을 이겨 내시길 바랍니다.", "Strength and Courage", "May you overcome every difficulty."],
+    ["축제의 인사", "가족 모두에게 따뜻한 나브라트리·두세라 인사를 전합니다.", "Festive Wishes", "Warm Navratri and Dussehra wishes to your family."],
+  ],
+  "eid": [
+    ["이드 무바라크", "이드를 맞아 평화와 기쁨, 축복이 함께하길 바랍니다.", "Eid Mubarak", "Wishing you peace, joy and blessings this Eid."],
+    ["축복의 이드", "이번 이드가 집 안에 행복을 가져다주길 바랍니다.", "A Blessed Eid", "May this Eid bring happiness to your home."],
+    ["초승달", "초승달이 떠오르듯 마음에 평화가 가득하길 바랍니다.", "The Crescent Moon", "As the new moon rises, may your heart be filled with peace."],
+    ["가족과 함께하는 이드", "사랑하는 사람들과 따뜻한 이드 보내세요.", "Eid with Family", "Have a warm Eid with your loved ones."],
+    ["달콤한 이드", "달콤한 과자와 진심 어린 인사를 보냅니다.", "A Sweet Eid", "Sharing sweets and heartfelt wishes with you."],
+    ["이드의 축복", "당신의 기도가 이루어지길 바랍니다.", "Blessings of Eid", "May your prayers be answered."],
+    ["평화와 친절", "평화와 친절이 매일을 채우길 바랍니다.", "Peace and Kindness", "May peace and kindness fill your days."],
+    ["행복한 이드 알피트르", "라마단의 끝을 기쁨으로 축하합니다.", "Happy Eid al-Fitr", "Celebrating the end of Ramadan with joy."],
+    ["이드의 빛", "이드의 등불이 당신의 길을 밝혀 주길 바랍니다.", "The Light of Eid", "May the lanterns of Eid light your path."],
+    ["이드 인사", "당신과 가족에게 따뜻한 이드 인사를 전합니다.", "Eid Greetings", "Warm Eid wishes to you and your family."],
+  ],
+};
+const INDIA_FESTIVALS = Object.keys(ADDED9);
+
 const FRAME_CATEGORIES = new Set(['wedding', 'first-birthday', 'birthday', 'thanks', 'celebrate']);
 
-const groups = [['M', M], ['EXTRA', EXTRA], ['ADDED', ADDED], ['ADDED2', ADDED2], ['ADDED3', ADDED3], ['ADDED4', ADDED4], ['ADDED5', ADDED5], ['ADDED6', ADDED6], ['ADDED7', ADDED7], ['ADDED8', ADDED8]];
+const groups = [['M', M], ['EXTRA', EXTRA], ['ADDED', ADDED], ['ADDED2', ADDED2], ['ADDED3', ADDED3], ['ADDED4', ADDED4], ['ADDED5', ADDED5], ['ADDED6', ADDED6], ['ADDED7', ADDED7], ['ADDED8', ADDED8], ['ADDED9', ADDED9]];
 for (const [group, data] of groups) for (const [category, list] of Object.entries(data)) {
   list.forEach((m) => {
     n++;
@@ -721,7 +817,7 @@ for (const [group, data] of groups) for (const [category, list] of Object.entrie
     if (category === 'weekday') card.weekday = (i + 1) % 7; // 1=Mon ... 0=Sun (JS getDay)
     if (category === 'season') card.occasion = ['new-year', 'christmas', 'holiday'][i] ?? 'holiday';
     if (category === 'seasons') card.season = ['spring', 'summer', 'autumn', 'winter'][i % 4];
-    if (['lunar-new-year', 'chuseok', 'parents-day', 'teachers-day', 'christmas', 'new-year', 'valentines', 'childrens-day'].includes(category)) card.occasion = category;
+    if (['lunar-new-year', 'chuseok', 'parents-day', 'teachers-day', 'christmas', 'new-year', 'valentines', 'childrens-day', ...INDIA_FESTIVALS].includes(category)) card.occasion = category;
     if (group !== 'M') card.createdAt = '2026-12-02';
     cards.push(card);
   });
