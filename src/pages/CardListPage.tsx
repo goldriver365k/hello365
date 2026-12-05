@@ -3,7 +3,7 @@ import { Link, useParams, useSearchParams } from 'react-router-dom';
 import { LOCALES } from '../lib/locales';
 import { useI18n } from '../i18n/I18nProvider';
 import { CARDS, cardsInCategory, uniqueByImage } from '../data/cards';
-import { CATEGORIES, categoryById } from '../data/categories';
+import { LISTED_CATEGORIES, categoryById, isListed } from '../data/categories';
 import { useHead } from '../lib/head';
 import { CardGrid } from '../components/CardThumb';
 import { AdSlot } from '../components/AdSlot';
@@ -18,7 +18,7 @@ export function CardListPage({ all = false }: { all?: boolean }) {
   const { category = '' } = useParams();
   const { t, lang, path, f } = useI18n();
   const cat = all ? null : categoryById(category);
-  const base = cat ? cardsInCategory(cat.id) : CARDS;
+  const base = cat ? cardsInCategory(cat.id) : CARDS.filter(isListed);
   const [params, setParams] = useSearchParams();
   const sort = (['popular', 'new', 'name'] as const).find((v) => v === params.get('sort')) ?? 'default';
   const q = (params.get('q') ?? '').trim();
@@ -87,7 +87,7 @@ export function CardListPage({ all = false }: { all?: boolean }) {
       <ChipStrip label={t.categories.title} prev={t.popular.prev} next={t.popular.next} activeKey={cat?.id ?? 'all'}>
         <Link to={path('cards/')} aria-current={all ? 'page' : undefined}
           className={`min-h-touch flex shrink-0 snap-start items-center rounded-full border-2 px-4 text-[18px] font-semibold transition-colors ${all ? 'border-free bg-free text-white' : 'border-sun-light bg-white hover:border-sun'}`}>{t.categories.all}</Link>
-        {CATEGORIES.map((c) => (
+        {LISTED_CATEGORIES.map((c) => (
           <Link key={c.id} to={path(`${c.id}/`)} aria-current={cat?.id === c.id ? 'page' : undefined}
             className={`min-h-touch flex shrink-0 snap-start items-center gap-2 rounded-full border-2 py-1 pl-2 pr-4 text-[18px] font-semibold transition-colors ${cat?.id === c.id ? 'border-free bg-free text-white' : 'border-sun-light bg-white hover:border-sun'}`}>
             <Emoji name={c.emoji} size={30} /> {c.name[lang]}

@@ -16,14 +16,15 @@ async function canvasHasContent(page: Page, selector: string) {
   });
 }
 
-test('home shows today card, 3 services, 29 categories without errors', async ({ page }) => {
+test('home shows today card, 3 services, the categories in season without errors', async ({ page }) => {
   const errors = collectErrors(page);
+  await page.clock.setFixedTime(new Date('2026-12-04T10:00:00')); // 29 categories, 6 far-off events hidden
   await page.goto('/ko/');
   await expect(page.getByRole('heading', { name: '오늘의 인사카드' })).toBeVisible();
   await expect(page.getByText('인사카드 보내기').first()).toBeVisible();
   await expect(page.getByText('가입 없이 무료', { exact: true })).toBeVisible();
   await expect(page.getByText('가입 후 무료', { exact: true })).toHaveCount(2);
-  await expect(page.locator('#home-cats li')).toHaveCount(29);
+  await expect(page.locator('#home-cats li')).toHaveCount(23);
   // Order: categories, then "what would you like to do?", then popular cards.
   const tops = await Promise.all(['#cat-title', '#svc-title', '#popular-title'].map((s) => page.locator(s).evaluate((e) => e.getBoundingClientRect().top)));
   expect(tops[0]).toBeLessThan(tops[1]); expect(tops[1]).toBeLessThan(tops[2]);
@@ -78,11 +79,12 @@ for (const [lang, today, send] of [
 ] as const) {
   test(`${lang} home and card page use ${lang} copy and render the card`, async ({ page }) => {
     const errors = collectErrors(page);
+    await page.clock.setFixedTime(new Date('2026-12-04T10:00:00'));
     await page.goto(`/${lang}/`);
     await expect(page.locator('html')).toHaveAttribute('lang', lang);
     await expect(page.getByRole('heading', { name: today })).toBeVisible();
     await expect(page.getByText(send).first()).toBeVisible();
-    await expect(page.locator('#home-cats li')).toHaveCount(29);
+    await expect(page.locator('#home-cats li')).toHaveCount(23);
     await page.goto(`/${lang}/card/family-001/`);
     await expect.poll(() => canvasHasContent(page, 'canvas')).toBeGreaterThan(20);
     expect(errors).toEqual([]);
@@ -351,4 +353,24 @@ test('wedding invitation: text below the picture, own photo replaces it and is s
 test('wedding category page lists the invitation cards', async ({ page }) => {
   await page.goto('/ko/wedding/');
   await expect(page.locator('main a[href*="/card/wedding-001/"]').first()).toBeVisible();
+});
+
+test('far-off events are hidden from menus and lists, but their pages still open', async ({ page }) => {
+  await page.clock.setFixedTime(new Date('2026-12-04T10:00:00'));
+  await page.goto('/ko/');
+  const cats = page.locator('#home-cats');
+  await expect(cats.getByText('크리스마스')).toBeVisible();
+  for (const name of ['어린이날', '스승의날', '발렌타인데이', '추석']) await expect(cats.getByText(name, { exact: true })).toHaveCount(0);
+  await page.goto('/ko/cards/');
+  await expect(page.locator('main a[href*="/card/childrens-day-"]')).toHaveCount(0);
+  await page.goto('/ko/card/childrens-day-001/');
+  await expect.poll(() => canvasHasContent(page, 'main canvas')).toBeGreaterThan(20);
+});
+
+test('in late April, Children\'s Day is listed and Christmas is not', async ({ page }) => {
+  await page.clock.setFixedTime(new Date('2027-04-20T10:00:00'));
+  await page.goto('/ko/');
+  const cats = page.locator('#home-cats');
+  await expect(cats.getByText('어린이날', { exact: true })).toBeVisible();
+  await expect(cats.getByText('크리스마스', { exact: true })).toHaveCount(0);
 });

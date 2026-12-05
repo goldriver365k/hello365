@@ -5,7 +5,7 @@ import { motion } from 'motion/react';
 import { ChevronRight, Download, Pencil, RefreshCw, Search, Send, UserCheck, Zap } from 'lucide-react';
 import { useI18n } from '../i18n/I18nProvider';
 import { CARDS, PRIMARY_CARDS, cardById } from '../data/cards';
-import { CATEGORIES } from '../data/categories';
+import { CATEGORIES, LISTED_CATEGORIES, isListed } from '../data/categories';
 import { featuredOccasions, seasonalCards, todaysCard, weekdayCards } from '../lib/daily';
 import { useHead } from '../lib/head';
 import { useAuth } from '../lib/auth';
@@ -58,8 +58,8 @@ export function HomePage() {
   const seasons = occ.length
     ? occ.map((c) => ({ id: `season-${c.id}`, title: c.name[lang], emoji: c.emoji, cards: take(CARDS.filter((card) => card.category === c.id), 12), seeAll: path(`${c.id}/`) }))
     : [{ id: 'season', title: t.popular.season, emoji: 'leaf', cards: take(seasonalCards(CARDS, new Date(), 24), 12) }];
-  const newest = take([...CARDS].sort((a, b) => b.createdAt.localeCompare(a.createdAt)), 12);
-  const popular = take([...byIds(popularIds), ...CARDS.filter((c) => c.featured), ...weekdayCards(CARDS), ...CARDS], 8);
+  const newest = take(CARDS.filter(isListed).sort((a, b) => b.createdAt.localeCompare(a.createdAt)), 12);
+  const popular = take([...byIds(popularIds).filter(isListed), ...CARDS.filter((c) => c.featured && isListed(c)), ...weekdayCards(CARDS), ...CARDS.filter(isListed)], 8);
 
   const navigate = useNavigate();
   const [q, setQ] = useState('');
@@ -99,7 +99,7 @@ export function HomePage() {
             <button type="submit" className="flex min-h-[48px] shrink-0 items-center rounded-full bg-free px-5 text-[18px] font-bold text-white transition-transform duration-150 hover:bg-free-dark active:scale-[0.97]">{t.home.searchGo}</button>
           </form>
           <ChipStrip label={t.categories.title} prev={t.popular.prev} next={t.popular.next} activeKey="none">
-            {CATEGORIES.map((c) => (
+            {LISTED_CATEGORIES.map((c) => (
               <Link key={c.id} to={path(`${c.id}/`)} className="flex min-h-touch shrink-0 snap-start items-center gap-2 rounded-full border border-sun-light bg-white py-1 pl-2 pr-4 text-[18px] font-semibold transition-colors hover:border-sun">
                 <Emoji name={c.emoji} size={30} /> {c.name[lang]}
               </Link>
@@ -130,7 +130,7 @@ export function HomePage() {
       <section aria-labelledby="cat-title" className={panel}>
         <h2 id="cat-title" className={`mb-5 ${h2}`}>{t.categories.title}</h2>
         <ul className="grid grid-cols-3 gap-2 min-[400px]:grid-cols-4 sm:gap-3 md:grid-cols-6 lg:grid-cols-9" role="list" id="home-cats">
-          {CATEGORIES.map((c) => (
+          {LISTED_CATEGORIES.map((c) => (
             <li key={c.id}>
               <Link to={path(`${c.id}/`)} className="group flex min-h-[104px] flex-col items-center justify-center gap-1.5 rounded-[20px] border border-sun-light/70 bg-white p-1.5 text-center transition-[transform,border-color] duration-200 hover:border-sun motion-safe:hover:-translate-y-0.5">
                 <Emoji name={c.emoji} size={44} />

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import cards from '../data/cards.json';
-import { currentOccasion, featuredOccasions, todaysCard } from './daily';
+import { categoryInSeason, currentOccasion, featuredOccasions, todaysCard } from './daily';
 import type { GreetingCard } from './types';
 
 const at = (s: string) => new Date(`${s}T09:00:00`);
@@ -32,5 +32,25 @@ describe('occasion cards', () => {
     const c = todaysCard(cards as GreetingCard[], at('2026-09-24'));
     expect(c.category).toBe('chuseok');
     expect(todaysCard(cards as GreetingCard[], at('2026-09-24'), 1).category).not.toBe('chuseok'); // "show another" still browses
+  });
+});
+
+describe('categoryInSeason', () => {
+  const on = (iso: string) => new Date(`${iso}T10:00:00`);
+  it('hides events more than two months away', () => {
+    for (const id of ['childrens-day', 'teachers-day', 'parents-day', 'valentines', 'chuseok', 'lunar-new-year']) expect(categoryInSeason(id, on('2026-12-04'))).toBe(false);
+    expect(categoryInSeason('christmas', on('2026-12-04'))).toBe(true);
+    expect(categoryInSeason('new-year', on('2026-12-04'))).toBe(true);
+  });
+  it('shows an event from 60 days before until 7 days after, across the new year', () => {
+    expect(categoryInSeason('lunar-new-year', on('2026-12-08'))).toBe(true); // 2027-02-06 is 60 days away
+    expect(categoryInSeason('valentines', on('2026-12-16'))).toBe(true);
+    expect(categoryInSeason('christmas', on('2027-01-01'))).toBe(true);
+    expect(categoryInSeason('christmas', on('2027-01-02'))).toBe(false);
+    expect(categoryInSeason('new-year', on('2027-01-08'))).toBe(true);
+    expect(categoryInSeason('new-year', on('2027-01-09'))).toBe(false);
+  });
+  it('always shows everyday greetings and invitations', () => {
+    for (const id of ['good-morning', 'birthday', 'wedding', 'first-birthday']) expect(categoryInSeason(id, on('2026-07-01'))).toBe(true);
   });
 });

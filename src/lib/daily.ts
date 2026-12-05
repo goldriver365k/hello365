@@ -91,3 +91,39 @@ export function weekdayCards(cards: GreetingCard[], d = new Date()) {
   const exact = cards.filter((c) => c.weekday === wd);
   return [...exact, ...cards.filter((c) => c.category === 'good-morning' && c.id.endsWith(String(wd + 1).padStart(3, '0')))].slice(0, 4);
 }
+
+/** Main date (MM-DD) of each event category in year `y`. Categories not listed are always shown. */
+function eventDate(id: string, y: number): string | undefined {
+  switch (id) {
+    case 'lunar-new-year': return LUNAR_NEW_YEAR[y];
+    case 'chuseok': return CHUSEOK[y];
+    case 'valentines': return '02-14';
+    case 'childrens-day': return '05-05';
+    case 'parents-day': return '05-08';
+    case 'teachers-day': return '05-15';
+    case 'christmas': return '12-25';
+    case 'new-year': return '01-01';
+    default: return undefined;
+  }
+}
+/** An event category is listed from this many days before its date… */
+export const EVENT_SHOW_BEFORE = 60;
+/** …until this many days after it. */
+export const EVENT_SHOW_AFTER = 7;
+
+/**
+ * Whether a category is listed today: events far away (e.g. Children's Day in December) are hidden
+ * from menus and card lists. Their pages still open from a shared link.
+ */
+export function categoryInSeason(id: string, d = new Date()): boolean {
+  if (!eventDate(id, d.getFullYear())) return true;
+  const today = Date.UTC(d.getFullYear(), d.getMonth(), d.getDate());
+  for (const y of [d.getFullYear() - 1, d.getFullYear(), d.getFullYear() + 1]) {
+    const mmdd = eventDate(id, y);
+    if (!mmdd) continue;
+    const [m, day] = mmdd.split('-').map(Number);
+    const diff = (Date.UTC(y, m - 1, day) - today) / 86400000;
+    if (diff <= EVENT_SHOW_BEFORE && diff >= -EVENT_SHOW_AFTER) return true;
+  }
+  return false;
+}

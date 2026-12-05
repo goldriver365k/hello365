@@ -37,9 +37,10 @@ test('motion effects can be turned off and the choice is remembered', async ({ p
 });
 
 test('3D emoji and brand share icons load', async ({ page }) => {
+  await page.clock.setFixedTime(new Date('2026-12-04T10:00:00'));
   await page.goto('/ko/');
   const imgs = page.locator('#home-cats img');
-  await expect(imgs).toHaveCount(29);
+  await expect(imgs).toHaveCount(23);
   expect(await imgs.first().evaluate((i: HTMLImageElement) => i.src)).toContain('/emoji/');
   await page.goto('/ko/card/love-001/');
   await expect(page.locator('[data-channel=kakao] svg')).toHaveCount(1);
