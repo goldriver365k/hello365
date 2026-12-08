@@ -2,10 +2,11 @@ import { useEffect, useState } from 'react';
 import { LOCALES } from '../lib/locales';
 import { Link, useLocation, useNavigate, useParams } from 'react-router-dom';
 import { useI18n } from '../i18n/I18nProvider';
-import { cardById, cardsInCategory, imageKey, uniqueByImage } from '../data/cards';
+import { CARDS, cardById, cardsInCategory, imageKey, uniqueByImage } from '../data/cards';
 import { GreetingPicker } from '../components/GreetingPicker';
 import { categoryById } from '../data/categories';
 import { SITE_URL, useHead } from '../lib/head';
+import { cardSearchMetadata } from '../lib/cardSeo';
 import { useAuth } from '../lib/auth';
 import { useFavorites } from '../lib/favorites';
 import { editsFromSearch } from '../lib/share';
@@ -35,8 +36,7 @@ export function CardPage() {
   const cat = card ? categoryById(card.category) : undefined;
 
   useHead({
-    title: card ? `${card.text[lang].title} — ${cat?.name[lang] ?? ''}` : t.notFound.title,
-    description: card ? `${card.text[lang].body} ${LOCALES[lang].cardSuffix}` : undefined,
+    ...(card && cat ? cardSearchMetadata(card, lang, cat.name[lang], LOCALES[lang].cardSuffix, CARDS) : { title: t.notFound.title }),
     lang, path: `/${lang}/card/${id}/`, noindex: !card,
     // Same preview picture as the prerendered page (public/og, checked by cardPreview.test.ts).
     image: card?.image ? `${SITE_URL}/og/${card.image.split('/').pop()!.replace(/\.[a-z]+$/, '.jpg')}` : undefined,

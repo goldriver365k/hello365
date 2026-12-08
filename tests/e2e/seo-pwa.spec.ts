@@ -15,11 +15,24 @@ test('sitemap and robots', async ({ request }) => {
   expect(sm).not.toContain('/pricing/');
   expect(sm).not.toContain('/admin');
   const robots = await (await request.get('/robots.txt')).text();
-  expect(robots).toContain('Disallow: /admin');
-  expect(robots).toContain('Disallow: /th/my/'); // every language's private pages
-  expect(robots).toContain('Disallow: /hi/my/');
-  expect(robots).toContain('Disallow: /tw/my/');
+  expect(robots).not.toContain('Disallow:'); // crawlers can read the noindex on the app shell
   expect(robots).toContain('Sitemap: https://hellocard365.com/sitemap.xml');
+  const shell = await (await request.get('/index.html')).text();
+  expect(shell).toContain('<meta name="robots" content="noindex"');
+  expect(sm).not.toContain('<lastmod>');
+  expect(sm).toContain('<image:image><image:loc>https://hellocard365.com/cards/');
+  expect(sm).toContain('hreflang="x-default" href="https://hellocard365.com/en/"');
+});
+
+test('a prerendered card exposes its image and references without JavaScript', async ({ request }) => {
+  const response = await request.get('/en/card/good-morning-003/');
+  expect(response.ok()).toBe(true);
+  const html = await response.text();
+  expect(html).not.toContain('<meta name="robots" content="noindex"');
+  expect(html).toMatch(/<img src="\/cards\/[^"]+"[^>]* alt="[^"]+" width="1080" height="1080"/);
+  expect(html).toContain('"@type":"BreadcrumbList"');
+  expect(html).toContain('"@type":"ImageObject"');
+  expect(html).toContain('name="twitter:title"');
 });
 
 test('favicon.ico is a real icon, not the app page', async ({ request }) => {

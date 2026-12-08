@@ -33,9 +33,13 @@ export function useHead(o: { title: string; description?: string; lang?: Lang; p
     if (o.description) {
       setMeta('name', 'description', o.description);
       setMeta('property', 'og:description', o.description);
+      setMeta('name', 'twitter:description', o.description);
     }
     setMeta('property', 'og:title', full);
-    setMeta('property', 'og:image', o.image ?? `${SITE_URL}/og-image.png`);
+    setMeta('name', 'twitter:title', full);
+    const image = o.image ?? `${SITE_URL}/og-image.png`;
+    setMeta('property', 'og:image', image);
+    setMeta('name', 'twitter:image', image);
     setMeta('name', 'robots', o.noindex ? 'noindex, nofollow' : 'index, follow');
     if (o.path !== undefined && o.lang) {
       const rest = o.path.replace(new RegExp(`^/(${LANGS.join('|')})/`), '');

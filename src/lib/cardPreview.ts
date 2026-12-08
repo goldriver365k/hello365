@@ -43,6 +43,7 @@ export function personalizeCardHtml(html: string, url: URL, data: PreviewData): 
 
   if (title) {
     out = setMeta(out, 'property', 'og:title', title);
+    out = setMeta(out, 'name', 'twitter:title', title);
     out = out.replace(/<title>[^<]*<\/title>/, `<title>${esc(title)}</title>`);
   }
   if (body || to || from) {
@@ -50,6 +51,7 @@ export function personalizeCardHtml(html: string, url: URL, data: PreviewData): 
     const text = [to && fill(data.to[lang], to), body || getMeta(out, 'property', 'og:description'), from && fill(data.from[lang], from)]
       .filter(Boolean).join(' ');
     out = setMeta(out, 'property', 'og:description', text);
+    out = setMeta(out, 'name', 'twitter:description', text);
     out = setMeta(out, 'name', 'description', text);
   }
   if (/^[a-z0-9-]{1,40}$/.test(bg) && data.og[bg]) {
