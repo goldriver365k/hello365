@@ -5,9 +5,11 @@
 import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync } from 'node:fs';
 import { dirname } from 'node:path';
 import { createHash } from 'node:crypto';
+import { fileURLToPath } from 'node:url';
+import { cardSearchMetadata } from '../src/lib/cardSeo.ts';
 
 const SITE = (process.env.VITE_SITE_URL || process.env.SITE_URL || 'https://hellocard365.com').replace(/\/$/, '');
-const dist = new URL('../dist/', import.meta.url).pathname;
+const dist = fileURLToPath(new URL('../dist/', import.meta.url));
 // The site stylesheet is small (~7 KB gzipped), so every page carries it inline: the first paint needs no
 // extra round trip. (dist/index.html, the offline/SPA fallback the service worker precaches, keeps its <link>.)
 const inlineCss = (html) => html.replace(/<link rel="stylesheet" crossorigin href="(\/assets\/index-[\w-]+\.css)">/, (_, href) =>
@@ -17,6 +19,14 @@ const cards = JSON.parse(readFileSync(new URL('../src/data/cards.json', import.m
 // Lists show one card per picture (the other messages are chosen on the card page); every card page is still built.
 const uniqueByImage = (list) => { const seen = new Set(); return list.filter((c) => { const k = c.image ?? c.id; if (seen.has(k)) return false; seen.add(k); return true; }); };
 const categories = JSON.parse(readFileSync(new URL('../src/data/categories.json', import.meta.url), 'utf8'));
+const cardsByCategory = new Map(categories.map((category) => [
+  category.id, cards.filter((card) => card.category === category.id),
+]));
+const images = new Map([...new Set(cards.map((card) => card.image).filter(Boolean))].map((image) => {
+  if (!existsSync(`${dist}${image.slice(1)}`)) throw new Error(`Missing card image: ${image}`);
+  const thumbnail = image.replace(/\.webp$/, '-540.webp');
+  return [image, existsSync(`${dist}${thumbnail.slice(1)}`) && thumbnail !== image ? thumbnail : null];
+}));
 const locales = JSON.parse(readFileSync(new URL('../src/data/locales.json', import.meta.url), 'utf8'));
 const LANGS = Object.keys(locales);
 
@@ -110,8 +120,14 @@ function catNav(lang) {
   return `<nav><ul>${categories.map((c) => `<li><a href="/${lang}/${c.id}/">${esc(c.name[lang])}</a></li>`).join('')}</ul></nav>`;
 }
 
+function siteFooter(lang) {
+  const links = ['cards/', 'about/', 'guide/', 'privacy/', 'terms/', 'copyright/'];
+  return `<footer><ul>${links.map((rest) => `<li><a href="/${lang}/${rest}">${esc((STATIC[rest][lang] ?? STATIC[rest].en)[0])}</a></li>`).join('')}</ul></footer>`;
+}
+
 // url -> short hash of what search engines read on that page (IndexNow sends only pages whose hash changed).
 const pageHashes = {};
+const sitemapImages = new Map();
 /** Link-preview picture for a card (public/og/<picture>.jpg, made by scripts/make-og.py); null → site default. */
 function ogImageFor(card) {
   if (!card.image) return null;
@@ -122,7 +138,7 @@ function ogImageFor(card) {
 /** hreflang values for a language site (locales.json `hreflang`, e.g. tw → zh-TW, zh-HK, zh-Hant). */
 const hreflangs = (l) => locales[l].hreflang ?? [l];
 
-function page({ lang, rest, title, description, body, jsonLd, extra = '', image = null, imageAlt = '', ogDescription = description }) {
+function page({ lang, rest, title, heading = title, description, body, jsonLd, cardImage = null, image = null, imageAlt = '', ogDescription = description }) {
   const full = title.includes('HelloCard365') ? title : `${title} | HelloCard365`;
   const url = `${SITE}/${lang}/${rest}`;
   const head = [
@@ -133,9 +149,12 @@ function page({ lang, rest, title, description, body, jsonLd, extra = '', image 
     `<meta property="og:url" content="${url}" />`,
     `<meta property="og:locale" content="${locales[lang].ogLocale}" />`,
     `<meta property="og:description" content="${esc(ogDescription)}" />`,
+    `<meta name="twitter:title" content="${esc(full)}" />`,
+    `<meta name="twitter:description" content="${esc(ogDescription)}" />`,
+    `<meta name="twitter:image" content="${image ?? `${SITE}/og-image.png`}" />`,
     image ? [`<meta property="og:image:secure_url" content="${image}" />`, '<meta property="og:image:type" content="image/jpeg" />',
       '<meta property="og:image:width" content="600" />', '<meta property="og:image:height" content="600" />',
-      `<meta property="og:image:alt" content="${esc(imageAlt)}" />`, `<meta name="twitter:image" content="${image}" />`,
+      `<meta property="og:image:alt" content="${esc(imageAlt)}" />`,
       `<meta name="twitter:image:alt" content="${esc(imageAlt)}" />`].join('\n    ') : '',
     jsonLd ? `<script type="application/ld+json">${JSON.stringify(jsonLd).replace(/</g, '\\u003c')}</script>` : '',
   ].join('\n    ');
@@ -144,21 +163,31 @@ function page({ lang, rest, title, description, body, jsonLd, extra = '', image 
     .replace(/<title>[^<]*<\/title>/, `<title>${esc(full)}</title>`)
     .replace(/<meta name="description" content="[^"]*" \/>/, `<meta name="description" content="${esc(description)}" />`)
     .replace(/<meta property="og:title" content="[^"]*" \/>/, `<meta property="og:title" content="${esc(full)}" />`)
-    .replace(/<meta property="og:image" content="[^"]*" \/>/, (m) => (image ? `<meta property="og:image" content="${image}" />` : m))
+    .replace(/<meta property="og:image" content="[^"]*" \/>/, `<meta property="og:image" content="${image ?? `${SITE}/og-image.png`}" />`)
+    .replace('<meta name="robots" content="noindex" />', '')
     .replace('<!--head-extra-->', head)
     // the cookie bar sits outside #root, so the app keeps this very element instead of painting a second copy (CookieBar in Layout.tsx)
     .replace('<!--prerender--></div>', () => `<!--prerender--></div>${cookieBar(lang)}`)
-    .replace('<!--prerender-->', `<div class="prerender"><header><a href="/${lang}/">HelloCard365</a></header><main><h1>${esc(title)}</h1><p>${esc(description)}</p>${body}</main></div>`);
+    .replace('<!--prerender-->', `<div class="prerender"><header><a href="/${lang}/">HelloCard365</a></header><main><h1>${esc(heading)}</h1><p>${esc(description)}</p>${body}</main>${siteFooter(lang)}</div>`);
   const out = `${dist}${lang}/${rest}index.html`;
   mkdirSync(dirname(out), { recursive: true });
   writeFileSync(out, html);
-  pageHashes[url] = createHash('sha1').update(JSON.stringify([full, description, body, jsonLd, extra])).digest('hex').slice(0, 12);
+  pageHashes[url] = createHash('sha1').update(JSON.stringify([full, description, body, jsonLd, image])).digest('hex').slice(0, 12);
+  if (cardImage) sitemapImages.set(url, `${SITE}${cardImage}`);
   return `${url}`;
 }
 
 const urls = [];
 for (const lang of LANGS) {
-  const orgLd = { '@context': 'https://schema.org', '@type': 'WebSite', name: 'HelloCard365', alternateName: '매일인사365', url: `${SITE}/${lang}/`, inLanguage: lang };
+  const inLanguage = locales[lang].htmlLang ?? lang;
+  const orgLd = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      { '@type': 'Organization', '@id': `${SITE}/#organization`, name: 'HelloCard365', url: `${SITE}/en/` },
+      { '@type': 'WebSite', name: 'HelloCard365', alternateName: '매일인사365', url: `${SITE}/${lang}/`,
+        inLanguage, publisher: { '@id': `${SITE}/#organization` } },
+    ],
+  };
   for (const [rest, meta] of Object.entries(STATIC)) {
     const [title, description] = meta[lang] ?? meta.en; // legal pages: English until translated
     let body = catNav(lang);
@@ -167,24 +196,42 @@ for (const lang of LANGS) {
     urls.push(page({ lang, rest, title, description, body, jsonLd: rest === '' ? orgLd : null }));
   }
   for (const c of categories) {
-    const list = uniqueByImage(cards.filter((x) => x.category === c.id));
+    const list = uniqueByImage(cardsByCategory.get(c.id));
     urls.push(page({
       lang, rest: `${c.id}/`, title: c.seo[lang].title, description: c.seo[lang].description,
       body: catNav(lang) + cardList(lang, list),
-      jsonLd: { '@context': 'https://schema.org', '@type': 'CollectionPage', name: c.seo[lang].title, inLanguage: lang },
+      jsonLd: { '@context': 'https://schema.org', '@type': 'CollectionPage', name: c.seo[lang].title, inLanguage },
     }));
   }
   for (const c of cards) {
     const cat = categories.find((x) => x.id === c.category);
     const t = c.text[lang];
+    const metadata = cardSearchMetadata(c, lang, cat.name[lang], locales[lang].cardSuffix, cards);
+    const imageAlt = t.title === cat.name[lang] ? t.title : `${t.title} — ${cat.name[lang]}`;
+    const thumbnail = images.get(c.image);
+    const picture = c.image ? `<figure><img src="${esc(c.image)}" ${thumbnail ? `srcset="${esc(thumbnail)} 540w, ${esc(c.image)} 1080w" sizes="(max-width: 640px) 90vw, 540px" ` : ''}alt="${esc(imageAlt)}" width="1080" height="1080" loading="lazy" decoding="async" style="width:100%;max-width:540px;height:auto" /><figcaption>${esc(t.body)}</figcaption></figure>` : '';
+    const siblings = cardsByCategory.get(cat.id).filter((card) => card.id !== c.id);
+    const variants = c.image ? siblings.filter((card) => card.image === c.image) : [];
+    const related = [...variants, ...uniqueByImage(siblings.filter((card) => card.image !== c.image)).slice(0, 2)];
+    const trail = [
+      ['HelloCard365', `/${lang}/`],
+      [cat.name[lang], `/${lang}/${cat.id}/`],
+      [t.title, `/${lang}/card/${c.id}/`],
+    ];
     urls.push(page({
-      lang, rest: `card/${c.id}/`, title: t.title === cat.name[lang] ? t.title : `${t.title} — ${cat.name[lang]}`,
-      description: `${t.body} ${locales[lang].cardSuffix}`,
-      body: `<p><a href="/${lang}/${cat.id}/">${esc(cat.name[lang])}</a></p>`,
-      jsonLd: { '@context': 'https://schema.org', '@type': 'CreativeWork', name: t.title, text: t.body, inLanguage: lang, isAccessibleForFree: true },
-      extra: c.image ?? '', // a new picture counts as a change
+      lang, rest: `card/${c.id}/`, ...metadata,
+      heading: imageAlt,
+      body: `${picture}<p><a href="/${lang}/${cat.id}/">${esc(cat.name[lang])}</a></p>${cardList(lang, related)}`,
+      jsonLd: { '@context': 'https://schema.org', '@graph': [
+        { '@type': 'CreativeWork', name: t.title, text: t.body, inLanguage, isAccessibleForFree: true,
+          ...(c.image ? { image: { '@type': 'ImageObject', contentUrl: `${SITE}${c.image}`, caption: imageAlt, width: 1080, height: 1080 } } : {}) },
+        { '@type': 'BreadcrumbList', itemListElement: trail.map(([name, path], i) => ({
+          '@type': 'ListItem', position: i + 1, name, item: `${SITE}${path}`,
+        })) },
+      ] },
+      cardImage: c.image,
       image: ogImageFor(c),
-      imageAlt: `${t.title} — ${t.body}`,
+      imageAlt,
       ogDescription: t.body, // link previews show only the card message, no site promotion
     }));
   }
@@ -204,25 +251,22 @@ if (/^ca-pub-\d{10,20}$/.test(adClient)) {
   console.log('ads.txt written');
 }
 
-const today = new Date().toISOString().slice(0, 10);
 writeFileSync(`${dist}indexnow-manifest.json`, JSON.stringify(pageHashes));
 writeFileSync(`${dist}sitemap.xml`, `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 ${urls.map((u) => {
   const rest = u.replace(`${SITE}/`, '').replace(new RegExp(`^(${LANGS.join('|')})/`), '');
-  return `  <url><loc>${u}</loc><lastmod>${today}</lastmod>${LANGS.flatMap((l) => hreflangs(l).map((h) => `<xhtml:link rel="alternate" hreflang="${h}" href="${SITE}/${l}/${rest}"/>`)).join('')}</url>`;
+  const image = sitemapImages.get(u);
+  return `  <url><loc>${esc(u)}</loc>${LANGS.flatMap((l) => hreflangs(l).map((h) => `<xhtml:link rel="alternate" hreflang="${h}" href="${esc(`${SITE}/${l}/${rest}`)}"/>`)).join('')}<xhtml:link rel="alternate" hreflang="x-default" href="${esc(`${SITE}/en/${rest}`)}"/>${image ? `<image:image><image:loc>${esc(image)}</image:loc></image:image>` : ''}</url>`;
 }).join('\n')}
 </urlset>
 `);
 writeFileSync(`${dist}robots.txt`, `User-agent: *
 Allow: /
-Disallow: /admin
-${LANGS.flatMap((l) => ['my', 'login', 'favorites', 'consent'].map((p) => `Disallow: /${l}/${p}/`)).join('\n')}
-
 Sitemap: ${SITE}/sitemap.xml
 `);
 // Real 404: Netlify serves dist/404.html with status 404 for unmatched paths; the app then renders NotFoundPage.
 writeFileSync(`${dist}404.html`, template
   .replace(/<title>[^<]*<\/title>/, '<title>Page not found · HelloCard365</title>')
-  .replace('<!--head-extra-->', '<meta name="robots" content="noindex" />'));
+  .replace('<!--head-extra-->', ''));
 console.log(`prerendered ${urls.length} pages for ${SITE}`);
