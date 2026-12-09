@@ -10,10 +10,21 @@ test('pre-rendered category HTML is readable without JavaScript', async ({ reque
 });
 
 test('sitemap and robots', async ({ request }) => {
-  const sm = await (await request.get('/sitemap.xml')).text();
-  expect((sm.match(/<loc>/g) ?? []).length).toBe(6456); // (7 pages + 36 categories + 495 cards) × 12 languages
-  expect(sm).not.toContain('/pricing/');
-  expect(sm).not.toContain('/admin');
+  // sitemap.xml is the index of one sitemap per language
+  const index = await (await request.get('/sitemap.xml')).text();
+  const files = [...index.matchAll(/<loc>https:\/\/hellocard365\.com\/(sitemap-[\w]+\.xml)<\/loc>/g)].map((m) => m[1]);
+  expect(files).toHaveLength(12);
+  let pages = 0, images = 0;
+  for (const f of files) {
+    const sm = await (await request.get(`/${f}`)).text();
+    pages += (sm.match(/<url>/g) ?? []).length;
+    images += (sm.match(/<image:loc>/g) ?? []).length;
+    expect(sm).not.toContain('/pricing/');
+    expect(sm).not.toContain('/admin');
+    expect(sm).toContain('hreflang="x-default"');
+  }
+  expect(pages).toBe(6456); // (7 pages + 36 categories + 495 cards) × 12 languages
+  expect(images).toBeGreaterThan(5940); // every card page's picture, plus the pictures on greeting-type pages
   const robots = await (await request.get('/robots.txt')).text();
   expect(robots).toContain('Disallow: /admin');
   expect(robots).toContain('Disallow: /th/my/'); // every language's private pages
@@ -93,4 +104,18 @@ test('a Taiwan browser opens the Traditional Chinese site', async ({ browser }) 
   await expect(page).toHaveURL(/\/tw\/$/);
   await expect(page.locator('html')).toHaveAttribute('lang', 'zh-Hant-TW');
   await ctx.close();
+});
+
+test('card pictures are real images with a description in the page language (static HTML and the running app)', async ({ page, request }) => {
+  const html = await (await request.get('/fr/card/good-morning-001/')).text();
+  expect(html).toContain('<img src="/cards/photo-gm-coffee.webp"');
+  expect(html).toContain('alt="Bonjour ! — Carte « Bonjour » avec café et une fenêtre"');
+  expect(html).toContain('"@type":"ImageObject"');
+  expect(html).toContain('href="/fr/card/good-morning-002/"'); // related cards
+  await page.goto('/fr/card/good-morning-001/');
+  const img = page.getByTestId('card-img').first();
+  await expect(img).toHaveAttribute('alt', /café et une fenêtre/);
+  await expect(img).toHaveAttribute('src', /\/cards\/photo-gm-coffee(-540)?\.webp$/);
+  await page.goto('/pt/good-morning/');
+  await expect(page.getByTestId('card-img').first()).toHaveAttribute('alt', /Cartão de “Bom dia” com/);
 });

@@ -19,6 +19,10 @@ const uniqueByImage = (list) => { const seen = new Set(); return list.filter((c)
 const categories = JSON.parse(readFileSync(new URL('../src/data/categories.json', import.meta.url), 'utf8'));
 const locales = JSON.parse(readFileSync(new URL('../src/data/locales.json', import.meta.url), 'utf8'));
 const LANGS = Object.keys(locales);
+const { buildCardSeo, imageName } = await import('./seo/card-seo.mjs');
+const { cardSeoTitle, cardImageAlt } = await import('../src/lib/cardSeo.ts');
+const cardSeo = buildCardSeo(cards, categories, LANGS);
+const catOf = Object.fromEntries(categories.map((c) => [c.id, c]));
 
 // Each page starts fetching its language's card text (and UI dictionary) together with the main script,
 // instead of after it has run — the first real render happens sooner.
@@ -103,8 +107,16 @@ const STATIC = {
     th: ["ลิขสิทธิ์", "ข้อมูลลิขสิทธิ์ภาพการ์ดอวยพร HelloCard365"] },
 };
 
+// Lists stay text: their pictures would start downloading before the app (slower first screen on phones), and each
+// card page already shows its own picture as a real <img> (plus the image sitemap). The app's thumbnails are <img> too.
 function cardList(lang, list) {
   return `<ul>${list.map((c) => `<li><a href="/${lang}/card/${c.id}/">${esc(c.text[lang].title)} — ${esc(c.text[lang].body)}</a></li>`).join('')}</ul>`;
+}
+/** Other pictures of the same greeting type (one card per picture), for the card page's related links. */
+function relatedCards(card, n = 6) {
+  const same = uniqueByImage(cards.filter((x) => x.category === card.category && x.image !== card.image));
+  const i = Math.max(0, same.findIndex((x) => x.id > card.id));
+  return [...same.slice(i), ...same.slice(0, i)].slice(0, n);
 }
 function catNav(lang) {
   return `<nav><ul>${categories.map((c) => `<li><a href="/${lang}/${c.id}/">${esc(c.name[lang])}</a></li>`).join('')}</ul></nav>`;
@@ -122,7 +134,7 @@ function ogImageFor(card) {
 /** hreflang values for a language site (locales.json `hreflang`, e.g. tw → zh-TW, zh-HK, zh-Hant). */
 const hreflangs = (l) => locales[l].hreflang ?? [l];
 
-function page({ lang, rest, title, description, body, jsonLd, extra = '', image = null, imageAlt = '', ogDescription = description }) {
+function page({ lang, rest, title, description, body, jsonLd, extra = '', image = null, imageAlt = '', ogDescription = description, images = [] }) {
   const full = title.includes('HelloCard365') ? title : `${title} | HelloCard365`;
   const url = `${SITE}/${lang}/${rest}`;
   const head = [
@@ -153,7 +165,7 @@ function page({ lang, rest, title, description, body, jsonLd, extra = '', image 
   mkdirSync(dirname(out), { recursive: true });
   writeFileSync(out, html);
   pageHashes[url] = createHash('sha1').update(JSON.stringify([full, description, body, jsonLd, extra])).digest('hex').slice(0, 12);
-  return `${url}`;
+  return { url, lang, rest, images };
 }
 
 const urls = [];
@@ -171,21 +183,47 @@ for (const lang of LANGS) {
     urls.push(page({
       lang, rest: `${c.id}/`, title: c.seo[lang].title, description: c.seo[lang].description,
       body: catNav(lang) + cardList(lang, list),
-      jsonLd: { '@context': 'https://schema.org', '@type': 'CollectionPage', name: c.seo[lang].title, inLanguage: lang },
+      jsonLd: { '@context': 'https://schema.org', '@type': 'CollectionPage', name: c.seo[lang].title, description: c.seo[lang].description,
+        inLanguage: locales[lang].htmlLang ?? lang, url: `${SITE}/${lang}/${c.id}/`,
+        mainEntity: { '@type': 'ItemList', numberOfItems: list.length, itemListElement: list.map((x, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE}/${lang}/card/${x.id}/`, name: x.text[lang].title })) } },
+      images: list.filter((x) => x.image).map((x) => `${SITE}${x.image}`),
     }));
   }
   for (const c of cards) {
-    const cat = categories.find((x) => x.id === c.category);
+    const cat = catOf[c.category];
     const t = c.text[lang];
+    const seo = cardSeo[lang][c.id];
+    const alt = cardImageAlt(t.title, seo.pic);
+    const url = `${SITE}/${lang}/card/${c.id}/`;
+    const imgUrl = c.image ? `${SITE}${c.image}` : null;
+    const related = relatedCards(c);
+    const figure = c.image
+      ? `<figure><img src="${c.image}" srcset="${c.image.replace(/\.webp$/, '-540.webp')} 540w, ${c.image} 1080w" sizes="(max-width: 768px) 70vw, 540px" width="1080" height="1080" fetchpriority="high" decoding="async" alt="${esc(alt)}" /><figcaption><strong>${esc(t.title)}</strong> ${esc(t.body)}</figcaption></figure>`
+      : `<p><strong>${esc(t.title)}</strong> ${esc(t.body)}</p>`;
+    const crumbs = `<nav aria-label="breadcrumb"><a href="/${lang}/">HelloCard365</a> › <a href="/${lang}/${cat.id}/">${esc(cat.name[lang])}</a></nav>`;
+    const more = related.length ? `<section><h2>${esc(cat.seo[lang].title)}</h2>${cardList(lang, related)}<p><a href="/${lang}/${cat.id}/">${esc(cat.name[lang])}</a></p></section>` : '';
     urls.push(page({
-      lang, rest: `card/${c.id}/`, title: t.title === cat.name[lang] ? t.title : `${t.title} — ${cat.name[lang]}`,
+      lang, rest: `card/${c.id}/`, title: cardSeoTitle(t.title, cat.name[lang], seo.tag),
       description: `${t.body} ${locales[lang].cardSuffix}`,
-      body: `<p><a href="/${lang}/${cat.id}/">${esc(cat.name[lang])}</a></p>`,
-      jsonLd: { '@context': 'https://schema.org', '@type': 'CreativeWork', name: t.title, text: t.body, inLanguage: lang, isAccessibleForFree: true },
+      body: crumbs + figure + more,
+      jsonLd: { '@context': 'https://schema.org', '@graph': [
+        { '@type': 'CreativeWork', '@id': `${url}#card`, name: t.title, text: t.body, inLanguage: locales[lang].htmlLang ?? lang, isAccessibleForFree: true, url,
+          genre: cat.name[lang], ...(imgUrl ? { image: { '@id': `${url}#image` } } : {}) },
+        ...(imgUrl ? [{ '@type': 'ImageObject', '@id': `${url}#image`, contentUrl: imgUrl, url: imgUrl, width: 1080, height: 1080,
+          encodingFormat: 'image/webp', name: t.title, caption: alt, description: seo.pic, inLanguage: locales[lang].htmlLang ?? lang,
+          thumbnailUrl: `${SITE}${c.image.replace(/\.webp$/, '-540.webp')}`, isAccessibleForFree: true,
+          creator: { '@type': 'Organization', name: 'HelloCard365', url: SITE }, creditText: 'HelloCard365', copyrightNotice: '© HelloCard365',
+          license: `${SITE}/${lang}/copyright/`, acquireLicensePage: `${SITE}/${lang}/copyright/` }] : []),
+        { '@type': 'BreadcrumbList', itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'HelloCard365', item: `${SITE}/${lang}/` },
+          { '@type': 'ListItem', position: 2, name: cat.name[lang], item: `${SITE}/${lang}/${cat.id}/` },
+          { '@type': 'ListItem', position: 3, name: t.title, item: url }] },
+      ] },
       extra: c.image ?? '', // a new picture counts as a change
       image: ogImageFor(c),
-      imageAlt: `${t.title} — ${t.body}`,
+      imageAlt: alt,
       ogDescription: t.body, // link previews show only the card message, no site promotion
+      images: c.image ? [imgUrl] : [],
     }));
   }
 }
@@ -206,13 +244,23 @@ if (/^ca-pub-\d{10,20}$/.test(adClient)) {
 
 const today = new Date().toISOString().slice(0, 10);
 writeFileSync(`${dist}indexnow-manifest.json`, JSON.stringify(pageHashes));
-writeFileSync(`${dist}sitemap.xml`, `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-${urls.map((u) => {
-  const rest = u.replace(`${SITE}/`, '').replace(new RegExp(`^(${LANGS.join('|')})/`), '');
-  return `  <url><loc>${u}</loc><lastmod>${today}</lastmod>${LANGS.flatMap((l) => hreflangs(l).map((h) => `<xhtml:link rel="alternate" hreflang="${h}" href="${SITE}/${l}/${rest}"/>`)).join('')}</url>`;
-}).join('\n')}
+// Sitemaps: sitemap.xml is the index (the address already registered in Search Console); one file per language
+// lists its pages with their language alternates and the card pictures each page shows (Google image sitemap).
+const xmlEsc = (v) => v.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+for (const lang of LANGS) {
+  writeFileSync(`${dist}sitemap-${lang}.xml`, `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+${urls.filter((u) => u.lang === lang).map((u) => `  <url><loc>${xmlEsc(u.url)}</loc><lastmod>${today}</lastmod>${
+  LANGS.flatMap((l) => hreflangs(l).map((h) => `<xhtml:link rel="alternate" hreflang="${h}" href="${SITE}/${l}/${u.rest}"/>`)).join('')
+}<xhtml:link rel="alternate" hreflang="x-default" href="${SITE}/en/${u.rest}"/>${
+  [...new Set(u.images)].map((i) => `<image:image><image:loc>${xmlEsc(i)}</image:loc></image:image>`).join('')}</url>`).join('\n')}
 </urlset>
+`);
+}
+writeFileSync(`${dist}sitemap.xml`, `<?xml version="1.0" encoding="UTF-8"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${LANGS.map((l) => `  <sitemap><loc>${SITE}/sitemap-${l}.xml</loc><lastmod>${today}</lastmod></sitemap>`).join('\n')}
+</sitemapindex>
 `);
 writeFileSync(`${dist}robots.txt`, `User-agent: *
 Allow: /
@@ -225,4 +273,4 @@ Sitemap: ${SITE}/sitemap.xml
 writeFileSync(`${dist}404.html`, template
   .replace(/<title>[^<]*<\/title>/, '<title>Page not found · HelloCard365</title>')
   .replace('<!--head-extra-->', '<meta name="robots" content="noindex" />'));
-console.log(`prerendered ${urls.length} pages for ${SITE}`);
+console.log(`prerendered ${urls.length} pages for ${SITE} (${urls.reduce((n, u) => n + u.images.length, 0)} image entries in ${LANGS.length} language sitemaps)`);

@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { renderCard, renderCardLayers } from '../lib/compose';
 import { CardEffect, drawAnimatedFrame, effectFor } from '../lib/effects';
 import { useMotionPref } from '../lib/motionPref';
+import { cardImageSrc } from '../lib/cardSeo';
 import type { CardEdits, GreetingCard, Lang } from '../lib/types';
 
 export const textPosOf = (card: GreetingCard, edits?: CardEdits) =>
@@ -30,16 +31,18 @@ export function CardCanvas({
   // Backing-store pixels follow the displayed size × device pixel ratio (max 2), so cards stay sharp on phones.
   // `size` is only the first guess before layout is measured. Saving/sharing renders separately at 1080².
   const [px, setPx] = useState(size);
+  const [measured, setMeasured] = useState(false);
   const [drawn, setDrawn] = useState(false);
   useEffect(() => {
     const el = ref.current;
-    if (!el || typeof ResizeObserver === 'undefined') return;
+    if (!el || typeof ResizeObserver === 'undefined') { setMeasured(true); return; }
     let t: ReturnType<typeof setTimeout> | undefined;
     const measure = () => {
       const w = el.offsetWidth; // layout width (ignores entrance transforms)
       if (!w) return;
       const next = Math.min(1080, Math.max(160, Math.round(w * Math.min(window.devicePixelRatio || 1, 2))));
       setPx((cur) => (next > cur || (cur - next) / cur > 0.1 ? next : cur)); // never below the displayed size
+      setMeasured(true);
     };
     const ro = new ResizeObserver(() => { clearTimeout(t); t = setTimeout(measure, 100); });
     measure();
@@ -104,9 +107,18 @@ export function CardCanvas({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [runFx, kind, card.id, lang, editsKey, px]);
 
+  // The card's picture is also a real <img> under the canvas (same file the canvas draws, so no second download):
+  // search engines and screen readers find the picture and its description; people see the finished card on top.
+  // It stays transparent (the canvas covers it anyway) so it never counts as the page's largest paint (LCP).
+  const picture = !edits?.photo && !edits?.bgCardId ? card.image : undefined;
+  const pic = card.text[lang]?.pic;
+  const imgAlt = alt ? (pic ? `${alt} · ${pic}` : alt) : (pic ?? '');
+  const showImg = !!picture && measured && (visible || eager);
+
   return (
     <div className={`relative overflow-hidden rounded-2xl ${className}`}>
-      <canvas ref={ref} width={size} height={size} {...(alt ? { role: 'img', 'aria-label': alt } : { 'aria-hidden': true })} className={`block aspect-square w-full bg-sun-light transition-opacity duration-300 motion-reduce:transition-none ${drawn ? 'opacity-100' : 'opacity-90'}`} />
+      {showImg && <img src={cardImageSrc(picture, px)} alt={imgAlt} width={1080} height={1080} crossOrigin="anonymous" decoding="async" loading={eager ? 'eager' : 'lazy'} draggable={false} className="absolute inset-0 h-full w-full object-cover opacity-0" data-testid="card-img" />}
+      <canvas ref={ref} width={size} height={size} {...(alt && !showImg ? { role: 'img', 'aria-label': alt } : { 'aria-hidden': true })} className={`relative block aspect-square w-full bg-sun-light transition-opacity duration-300 motion-reduce:transition-none ${drawn ? 'opacity-100' : 'opacity-90'}`} />
       {animated && <canvas ref={fxRef} aria-hidden="true" className="pointer-events-none absolute inset-0 h-full w-full" />}
     </div>
   );

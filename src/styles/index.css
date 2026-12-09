@@ -26,6 +26,8 @@
      paint does not wait on ~20 Pretendard slices; the app loads Pretendard for its own text. */
   /* The long link lists in pre-rendered pages (for search engines) are skipped by layout and paint until scrolled to. */
   .prerender nav, .prerender ul { content-visibility: auto; contain-intrinsic-size: auto 600px; }
+  /* A card page's picture in pre-rendered HTML, at the size the app draws it (same file, see srcset in prerender.mjs). */
+  .prerender figure img { width: min(70vw, 540px); height: auto; }
   .prerender, #pre-cookie { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif; }
   /* Display serif (hero title only), per language */
   .font-display { font-family: 'Noto Serif KR', serif; }

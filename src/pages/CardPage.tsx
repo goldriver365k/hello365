@@ -11,6 +11,7 @@ import { useFavorites } from '../lib/favorites';
 import { editsFromSearch } from '../lib/share';
 import type { CardEdits } from '../lib/types';
 import { CardCanvas } from '../components/CardCanvas';
+import { cardSeoTitle } from '../lib/cardSeo';
 import { CardEditor, PhotoPicker, TextAdjust } from '../components/CardEditor';
 import { ShareSheet } from '../components/ShareSheet';
 import { CardGrid } from '../components/CardThumb';
@@ -35,7 +36,7 @@ export function CardPage() {
   const cat = card ? categoryById(card.category) : undefined;
 
   useHead({
-    title: card ? `${card.text[lang].title} — ${cat?.name[lang] ?? ''}` : t.notFound.title,
+    title: card ? cardSeoTitle(card.text[lang].title, cat?.name[lang] ?? '', card.text[lang].tag) : t.notFound.title,
     description: card ? `${card.text[lang].body} ${LOCALES[lang].cardSuffix}` : undefined,
     lang, path: `/${lang}/card/${id}/`, noindex: !card,
     // Same preview picture as the prerendered page (public/og, checked by cardPreview.test.ts).
