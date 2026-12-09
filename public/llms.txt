@@ -1,0 +1,27 @@
+# HelloCard365 (매일인사365)
+
+> HelloCard365 is a free greeting card website. Anyone can pick a card, change the words, and send it through WhatsApp, LINE, KakaoTalk, Facebook, Telegram, email or as a picture file — no sign-up needed to view, edit, save or share. Signing up (free) adds daily cards by notification or email. There are no paid plans.
+
+- Site: https://hellocard365.com
+- Languages: Korean (/ko/), English (/en/), Japanese (/ja/), Simplified Chinese (/zh/), Traditional Chinese – Taiwan (/tw/), Spanish (/es/), Vietnamese (/vi/), Portuguese (/pt/), Indonesian (/id/), French (/fr/), Thai (/th/), Hindi (/hi/)
+- Cards: about 495 greeting cards in 36 greeting types, each at /<lang>/card/<id>/ with its picture, title and message
+- Sitemap: https://hellocard365.com/sitemap.xml (index of one sitemap per language, with card pictures)
+
+## Main pages (English; replace /en/ with another language code)
+
+- [All cards](https://hellocard365.com/en/cards/): every greeting card
+- [Good morning](https://hellocard365.com/en/good-morning/): good morning images and wishes
+- [Days of the week](https://hellocard365.com/en/weekday/): Happy Monday to Happy Sunday
+- [Thank you](https://hellocard365.com/en/thanks/): thank you cards
+- [Birthday](https://hellocard365.com/en/birthday/): birthday cards
+- [Christmas](https://hellocard365.com/en/christmas/): Christmas cards
+- [New Year](https://hellocard365.com/en/new-year/): New Year cards
+- [Lunar New Year](https://hellocard365.com/en/lunar-new-year/): Lunar New Year cards
+- [Diwali](https://hellocard365.com/hi/diwali/): Indian festival cards (Hindi site)
+
+## About
+
+- [About](https://hellocard365.com/en/about/)
+- [How it works](https://hellocard365.com/en/guide/)
+- [Copyright](https://hellocard365.com/en/copyright/): card pictures are made for HelloCard365; sharing a card through the site is free
+- [Privacy](https://hellocard365.com/en/privacy/)

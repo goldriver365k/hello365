@@ -46,6 +46,24 @@ test('PWA manifest and service worker', async ({ page, request }) => {
   expect(m.icons.length).toBeGreaterThanOrEqual(3);
   await page.goto('/ko/');
   await expect.poll(() => page.evaluate(async () => !!(await navigator.serviceWorker.getRegistration())), { timeout: 15_000 }).toBe(true);
+  // page loads go to the network first (each page's own HTML, new deploys at once); the cached app page is only the offline fallback
+  const sw = await (await request.get('/sw.js')).text();
+  expect(sw).not.toContain('createHandlerBoundToURL');
+  expect(sw).toContain('NetworkFirst');
+});
+
+test('every card page is linked from a list page; language sites link to each other; Naver verification tag', async ({ request }) => {
+  const cats = await (await request.get('/ko/good-morning/')).text();
+  expect(cats).toContain('href="/ko/card/good-morning-015/"'); // shares a picture with another card
+  expect(cats).toContain('href="/tw/good-morning/"');
+  expect(cats).toMatch(/<h2>/);
+  const all = await (await request.get('/en/cards/')).text();
+  expect((all.match(/href="\/en\/card\//g) ?? []).length).toBe(495);
+  expect(all).toContain('"@type":"CollectionPage"');
+  const home = await (await request.get('/ko/')).text();
+  expect(home).toContain('content="c701609638d9ccb6c1dbd5546d565c1f0bb50a4a"');
+  expect(home).toContain('"@type":"SearchAction"');
+  expect((await request.get('/llms.txt')).status()).toBe(200);
 });
 
 test('home shows a quiet add-to-home-screen card on phones only, and it stays closed', async ({ page }, testInfo) => {
@@ -66,7 +84,7 @@ test('home shows a quiet add-to-home-screen card on phones only, and it stays cl
 test('card pages carry their own picture as the link preview (SMS, KakaoTalk, Facebook)', async ({ request }) => {
   const html = await (await request.get('/ko/card/christmas-021/')).text();
   expect(html).toContain('<meta property="og:image" content="https://hellocard365.com/og/photo-xmas-velvet.jpg" />');
-  expect(html).not.toContain('og-image.png');
+  expect(html).not.toContain('og-image.jpg');
   expect(html).toContain('<meta property="og:description" content="기쁨과 평화가 가득한 따뜻한 성탄절 되세요." />');
   const img = await request.get('/og/photo-xmas-velvet.jpg');
   expect(img.status()).toBe(200);

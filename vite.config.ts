@@ -28,13 +28,19 @@ export default defineConfig({
       workbox: {
         globPatterns: ['**/*.{js,css,html,svg,png,webp,woff2}'],
         globIgnores: ['og-image.png', 'brand/**', 'cards/**', '**/node_modules/**', '**/PretendardVariable.subset.*', '**/card-text-*'], // card photos are cached on first view (runtimeCaching below)
-        navigateFallback: '/index.html',
+        // Pages come from the network first (each has its own pre-rendered HTML, and a new deploy shows at once);
+        // the cached app page is used only offline (runtimeCaching 'pages' below).
+        navigateFallback: null,
         skipWaiting: true,
         clientsClaim: true,
         cleanupOutdatedCaches: true,
         importScripts: ['/push-sw.js'], // Web Push handlers (public/push-sw.js)
-        navigateFallbackDenylist: [/^\/admin/, /^\/api/, /^\/auth/],
         runtimeCaching: [
+          {
+            urlPattern: ({ request, url }) => request.mode === 'navigate' && !/^\/(admin|api|auth)/.test(url.pathname),
+            handler: 'NetworkFirst',
+            options: { cacheName: 'pages', networkTimeoutSeconds: 5, expiration: { maxEntries: 30, maxAgeSeconds: 60 * 60 * 24 * 7 }, precacheFallback: { fallbackURL: '/index.html' } },
+          },
           {
             // Card images only. Supabase API/auth/payment responses are never cached.
             urlPattern: ({ url }) => /\/cards\/.*\.(webp|png|jpg)$/.test(url.pathname),
