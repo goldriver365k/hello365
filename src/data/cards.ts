@@ -10,7 +10,7 @@ export const CARDS = raw as unknown as GreetingCard[];
 export const cardById = (id: string) => CARDS.find((c) => c.id === id);
 export const cardsInCategory = (cat: string) => CARDS.filter((c) => c.category === cat);
 
-const TEXT_FILES = import.meta.glob<Record<string, [string, string]>>('./generated/card-text-*.json', { import: 'default' });
+const TEXT_FILES = import.meta.glob<Record<string, [string, string, string?, string?]>>('./generated/card-text-*.json', { import: 'default' });
 const loaded = new Map<Lang, Promise<void>>();
 export const cardTextReady = (lang: Lang) => CARDS.length > 0 && CARDS[0].text[lang] !== undefined && messagesReady(lang);
 
@@ -19,8 +19,8 @@ export function loadCardText(lang: Lang): Promise<void> {
   if (!loaded.has(lang)) {
     const file = TEXT_FILES[`./generated/card-text-${lang}.json`];
     // The UI dictionary for that language loads alongside, so one readiness check covers both.
-    loaded.set(lang, Promise.all([(file ? file() : Promise.resolve({} as Record<string, [string, string]>)).then((t) => {
-      for (const c of CARDS) { const v = t[c.id]; if (v) c.text[lang] = { title: v[0], body: v[1] }; }
+    loaded.set(lang, Promise.all([(file ? file() : Promise.resolve({} as Record<string, [string, string, string?, string?]>)).then((t) => {
+      for (const c of CARDS) { const v = t[c.id]; if (v) c.text[lang] = { title: v[0], body: v[1], pic: v[2], tag: v[3] }; }
     }), loadMessages(lang)]).then(() => undefined));
   }
   return loaded.get(lang)!;

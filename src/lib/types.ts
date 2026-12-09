@@ -9,7 +9,7 @@ export type FontKey = 'noto-sans' | 'noto-serif' | 'gowun' | 'nanum-pen' | 'jua'
 export type TextPosition = 'top' | 'center' | 'bottom';
 export type CardStyle = 'overlay' | 'frame';
 
-export interface CardText { title: string; body: string }
+export interface CardText { title: string; body: string; pic?: string; tag?: string } // pic: what the picture shows, tag: keeps page titles unique (src/lib/cardSeo.ts)
 
 export interface CardLayout {
   font: FontKey;
