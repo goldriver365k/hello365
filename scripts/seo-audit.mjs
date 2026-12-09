@@ -86,6 +86,17 @@ for (const f of sitemapFiles) {
   sitemapUrls += (x.match(/<url>/g) ?? []).length;
   sitemapImages += (x.match(/<image:image>/g) ?? []).length;
 }
+// orphan card pages: no link from the language's list pages (home, all cards, greeting types)
+let orphanCards = 0;
+for (const lang of LANGS) {
+  const cardIds = readdirSync(`${dist}${lang}/card`);
+  const linked = new Set();
+  for (const d of readdirSync(`${dist}${lang}`)) {
+    if (d === 'card' || !existsSync(`${dist}${lang}/${d}/index.html`)) continue;
+    for (const m of readFileSync(`${dist}${lang}/${d}/index.html`, 'utf8').matchAll(new RegExp(`href="/${lang}/card/([\\w-]+)/"`, 'g'))) linked.add(m[1]);
+  }
+  orphanCards += cardIds.filter((id) => !linked.has(id)).length;
+}
 const robots = existsSync(`${dist}robots.txt`) ? readFileSync(`${dist}robots.txt`, 'utf8') : '';
 const cardFiles = readdirSync(`${dist}cards`).filter((f) => f.endsWith('.webp') && !f.endsWith('-540.webp'));
 // pictures used by cards that have no motif list yet (their alt text falls back to the greeting type only)
@@ -100,6 +111,7 @@ const summary = {
   pagesWithImg: r.pagesWithImg, cardPages: r.cardPages, cardPagesWithImg: r.cardPagesWithImg,
   imageObjectLd: r.imageObjectLd, imgBroken: r.imgBroken.length,
   missingTitle: r.missingTitle, missingDescription: r.missingDescription, missingH1: r.missingH1,
+  orphanCards,
   duplicateTitles: r.duplicateTitles, duplicateTitleExamples: r.duplicateTitleExamples,
   canonicalErrors: r.canonicalErrors.length, htmlLangErrors: r.htmlLangErrors.length, hreflangErrors: r.hreflangErrors.length,
   robotsBlocksImages: /Disallow:\s*\/(cards|og)\b/.test(robots) || /noimageindex/.test(robots),

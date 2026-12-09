@@ -81,7 +81,7 @@ export function CardListPage({ all = false }: { all?: boolean }) {
         </span>
         <div>
           <h1 className="text-[30px] font-extrabold sm:text-[34px]">{cat ? cat.name[lang] : t.nav.all}</h1>
-          <p className="text-lg">{t.card.step} · {f(t.categories.count, { n: base.length })}</p>
+          <p className="text-lg">{t.card.step} · {f(t.categories.count, { n: uniqueByImage(base).length }) /* pictures, the same count the list shows */}</p>
         </div>
       </header>
       <ChipStrip label={t.categories.title} prev={t.popular.prev} next={t.popular.next} activeKey={cat?.id ?? 'all'}>

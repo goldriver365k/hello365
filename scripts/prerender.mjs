@@ -38,8 +38,9 @@ const preloads = (lang, rest) => [...langChunks[lang], routeChunk(rest)].filter(
 // work (they save the choice exactly like the app does, and the app then keeps the bar closed).
 const adsConfigured = /^ca-pub-\d{10,20}$/.test(process.env.VITE_ADSENSE_CLIENT || '');
 const { messagesFor } = await import('../src/i18n/messages.ts');
-const cookieText = {};
-for (const l of LANGS) cookieText[l] = (l === 'ko' || l === 'en' ? messagesFor(l) : (await import(`../src/i18n/${l}.ts`))[l]).cookie;
+const ui = {};
+for (const l of LANGS) ui[l] = l === 'ko' || l === 'en' ? messagesFor(l) : (await import(`../src/i18n/${l}.ts`))[l];
+const cookieText = Object.fromEntries(LANGS.map((l) => [l, ui[l].cookie]));
 const cookieBar = (lang) => {
   const c = cookieText[lang];
   const keys = JSON.stringify(['hc365.analytics-consent', ...(adsConfigured ? ['hc365.ads-consent'] : [])]);
@@ -131,6 +132,13 @@ function ogImageFor(card) {
   return existsSync(`${dist}og/${name}`) ? `${SITE}/og/${name}` : null;
 }
 
+/** The same page in every other language, as plain links (the app's language menu is a script control). */
+const langNav = (lang, rest) => `<footer><nav aria-label="Language"><ul>${LANGS.filter((l) => l !== lang).map((l) =>
+  `<li><a href="/${l}/${rest}" hreflang="${hreflangs(l)[0]}" lang="${locales[l].htmlLang ?? l}">${esc(locales[l].label)}</a></li>`).join('')}</ul></nav></footer>`;
+const h2 = (text) => `<h2>${esc(text)}</h2>`;
+const itemList = (lang, list) => ({ '@type': 'ItemList', numberOfItems: list.length,
+  itemListElement: list.map((x, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE}/${lang}/card/${x.id}/`, name: x.text[lang].title })) });
+
 /** hreflang values for a language site (locales.json `hreflang`, e.g. tw → zh-TW, zh-HK, zh-Hant). */
 const hreflangs = (l) => locales[l].hreflang ?? [l];
 
@@ -160,7 +168,7 @@ function page({ lang, rest, title, description, body, jsonLd, extra = '', image 
     .replace('<!--head-extra-->', head)
     // the cookie bar sits outside #root, so the app keeps this very element instead of painting a second copy (CookieBar in Layout.tsx)
     .replace('<!--prerender--></div>', () => `<!--prerender--></div>${cookieBar(lang)}`)
-    .replace('<!--prerender-->', `<div class="prerender"><header><a href="/${lang}/">HelloCard365</a></header><main><h1>${esc(title)}</h1><p>${esc(description)}</p>${body}</main></div>`);
+    .replace('<!--prerender-->', `<div class="prerender"><header><a href="/${lang}/">HelloCard365</a></header><main><h1>${esc(title)}</h1><p>${esc(description)}</p>${body}</main>${langNav(lang, rest)}</div>`);
   const out = `${dist}${lang}/${rest}index.html`;
   mkdirSync(dirname(out), { recursive: true });
   writeFileSync(out, html);
@@ -170,23 +178,33 @@ function page({ lang, rest, title, description, body, jsonLd, extra = '', image 
 
 const urls = [];
 for (const lang of LANGS) {
-  const orgLd = { '@context': 'https://schema.org', '@type': 'WebSite', name: 'HelloCard365', alternateName: '매일인사365', url: `${SITE}/${lang}/`, inLanguage: lang };
+  const org = { '@type': 'Organization', '@id': `${SITE}/#org`, name: 'HelloCard365', alternateName: '매일인사365', url: SITE, logo: `${SITE}/icons/icon-512.png` };
+  const homeLd = { '@context': 'https://schema.org', '@graph': [org, { '@type': 'WebSite', name: 'HelloCard365', alternateName: '매일인사365',
+    url: `${SITE}/${lang}/`, inLanguage: locales[lang].htmlLang ?? lang, publisher: { '@id': `${SITE}/#org` },
+    potentialAction: { '@type': 'SearchAction', target: { '@type': 'EntryPoint', urlTemplate: `${SITE}/${lang}/cards/?q={search_term_string}` }, 'query-input': 'required name=search_term_string' } }] };
   for (const [rest, meta] of Object.entries(STATIC)) {
     const [title, description] = meta[lang] ?? meta.en; // legal pages: English until translated
-    let body = catNav(lang);
-    if (rest === '') body += cardList(lang, uniqueByImage(cards.filter((c) => c.featured)));
-    if (rest === 'cards/') body += cardList(lang, uniqueByImage(cards));
-    urls.push(page({ lang, rest, title, description, body, jsonLd: rest === '' ? orgLd : null }));
+    const t = ui[lang];
+    let body = h2(t.categories.title) + catNav(lang);
+    let jsonLd = null;
+    if (rest === '') { body += h2(t.popular.featured) + cardList(lang, uniqueByImage(cards.filter((c) => c.featured))); jsonLd = homeLd; }
+    if (rest === 'cards/') {
+      // every card page is linked here (cards that share a picture differ in their message)
+      body += h2(`${t.nav.all} · ${t.categories.count.replace('{n}', cards.length)}`) + cardList(lang, cards);
+      jsonLd = { '@context': 'https://schema.org', '@type': 'CollectionPage', name: title, description, inLanguage: locales[lang].htmlLang ?? lang,
+        url: `${SITE}/${lang}/cards/`, isPartOf: { '@type': 'WebSite', url: `${SITE}/${lang}/` }, mainEntity: itemList(lang, cards) };
+    }
+    urls.push(page({ lang, rest, title, description, body, jsonLd }));
   }
   for (const c of categories) {
-    const list = uniqueByImage(cards.filter((x) => x.category === c.id));
+    // all cards of the type, so every card page has a link (the app lists one card per picture)
+    const list = cards.filter((x) => x.category === c.id);
     urls.push(page({
       lang, rest: `${c.id}/`, title: c.seo[lang].title, description: c.seo[lang].description,
-      body: catNav(lang) + cardList(lang, list),
+      body: h2(`${c.name[lang]} · ${ui[lang].categories.count.replace('{n}', list.length)}`) + cardList(lang, list) + h2(ui[lang].categories.title) + catNav(lang),
       jsonLd: { '@context': 'https://schema.org', '@type': 'CollectionPage', name: c.seo[lang].title, description: c.seo[lang].description,
-        inLanguage: locales[lang].htmlLang ?? lang, url: `${SITE}/${lang}/${c.id}/`,
-        mainEntity: { '@type': 'ItemList', numberOfItems: list.length, itemListElement: list.map((x, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE}/${lang}/card/${x.id}/`, name: x.text[lang].title })) } },
-      images: list.filter((x) => x.image).map((x) => `${SITE}${x.image}`),
+        inLanguage: locales[lang].htmlLang ?? lang, url: `${SITE}/${lang}/${c.id}/`, mainEntity: itemList(lang, list) },
+      images: [...new Set(list.filter((x) => x.image).map((x) => `${SITE}${x.image}`))],
     }));
   }
   for (const c of cards) {
@@ -201,11 +219,13 @@ for (const lang of LANGS) {
       ? `<figure><img src="${c.image}" srcset="${c.image.replace(/\.webp$/, '-540.webp')} 540w, ${c.image} 1080w" sizes="(max-width: 768px) 70vw, 540px" width="1080" height="1080" fetchpriority="high" decoding="async" alt="${esc(alt)}" /><figcaption><strong>${esc(t.title)}</strong> ${esc(t.body)}</figcaption></figure>`
       : `<p><strong>${esc(t.title)}</strong> ${esc(t.body)}</p>`;
     const crumbs = `<nav aria-label="breadcrumb"><a href="/${lang}/">HelloCard365</a> › <a href="/${lang}/${cat.id}/">${esc(cat.name[lang])}</a></nav>`;
+    const siblings = cards.filter((x) => x.image && x.image === c.image && x.id !== c.id);
+    const same = siblings.length ? `<section>${h2(ui[lang].pick.title)}${cardList(lang, siblings)}</section>` : '';
     const more = related.length ? `<section><h2>${esc(cat.seo[lang].title)}</h2>${cardList(lang, related)}<p><a href="/${lang}/${cat.id}/">${esc(cat.name[lang])}</a></p></section>` : '';
     urls.push(page({
       lang, rest: `card/${c.id}/`, title: cardSeoTitle(t.title, cat.name[lang], seo.tag),
       description: `${t.body} ${locales[lang].cardSuffix}`,
-      body: crumbs + figure + more,
+      body: crumbs + figure + same + more,
       jsonLd: { '@context': 'https://schema.org', '@graph': [
         { '@type': 'CreativeWork', '@id': `${url}#card`, name: t.title, text: t.body, inLanguage: locales[lang].htmlLang ?? lang, isAccessibleForFree: true, url,
           genre: cat.name[lang], ...(imgUrl ? { image: { '@id': `${url}#image` } } : {}) },
