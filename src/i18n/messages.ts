@@ -413,6 +413,14 @@ const LOADERS: Partial<Record<Lang, () => Promise<Messages>>> = {
   th: () => import('./th').then((m) => m.th),
   hi: () => import('./hi').then((m) => m.hi),
   tw: () => import('./tw').then((m) => m.tw),
+  de: () => import('./de').then((m) => m.de),
+  it: () => import('./it').then((m) => m.it),
+  ru: () => import('./ru').then((m) => m.ru),
+  tr: () => import('./tr').then((m) => m.tr),
+  ms: () => import('./ms').then((m) => m.ms),
+  fil: () => import('./fil').then((m) => m.fil),
+  bn: () => import('./bn').then((m) => m.bn),
+  ar: () => import('./ar').then((m) => m.ar),
 };
 const loaded: Partial<Record<Lang, Messages>> = { ko, en };
 const pending = new Map<Lang, Promise<void>>();

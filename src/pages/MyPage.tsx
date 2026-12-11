@@ -432,6 +432,14 @@ const KIND_LABELS: Record<Lang, string[]> = {
   fr: ['Anniversaire', 'Anniversaire de mariage', 'Fête de famille', 'Jour férié', 'Nouvel An', 'Noël', 'Autre'],
   th: ['วันเกิด', 'วันครบรอบแต่งงาน', 'วันครอบครัว', 'วันหยุดเทศกาล', 'ปีใหม่', 'คริสต์มาส', 'กำหนดเอง'],
   hi: ['जन्मदिन', 'शादी की सालगिरह', 'पारिवारिक दिन', 'त्योहार', 'नया साल', 'क्रिसमस', 'अपनी तारीख़'],
+  de: ['Geburtstag', 'Hochzeitstag', 'Familientag', 'Feiertag', 'Neujahr', 'Weihnachten', 'Eigener Termin'],
+  it: ['Compleanno', 'Anniversario di nozze', 'Giornata di famiglia', 'Festività', 'Capodanno', 'Natale', 'Personalizzato'],
+  ru: ['День рождения', 'Годовщина свадьбы', 'Семейная дата', 'Праздник', 'Новый год', 'Рождество', 'Своя дата'],
+  tr: ['Doğum günü', 'Evlilik yıl dönümü', 'Aile günü', 'Bayram', 'Yılbaşı', 'Noel', 'Özel'],
+  ms: ['Hari lahir', 'Ulang tahun perkahwinan', 'Hari keluarga', 'Hari perayaan', 'Tahun Baru', 'Krismas', 'Tersuai'],
+  fil: ['Kaarawan', 'Anibersaryo ng kasal', 'Araw ng pamilya', 'Pista opisyal', 'Bagong Taon', 'Pasko', 'Pasadya'],
+  bn: ['জন্মদিন', 'বিবাহবার্ষিকী', 'পারিবারিক দিন', 'উৎসব', 'নতুন বছর', 'বড়দিন', 'নিজের তারিখ'],
+  ar: ['عيد ميلاد', 'ذكرى الزواج', 'يوم عائلي', 'عطلة رسمية', 'رأس السنة', 'عيد الميلاد المجيد', 'مخصص'],
 };
 const SPECIAL_KINDS = Object.fromEntries(Object.entries(KIND_LABELS).map(([l, names]) => [l, KIND_KEYS.map((key, i) => [key, names[i]] as [string, string])])) as Record<Lang, [string, string][]>;
 

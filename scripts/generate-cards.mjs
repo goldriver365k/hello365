@@ -593,7 +593,7 @@ const FONTS = ['noto-sans', 'noto-serif', 'gowun', 'nanum-pen', 'jua'];
 const DARK_THEMES = new Set(['night']);
 
 // Card text in the other languages lives in scripts/card-i18n/<lang>.mjs (id → [title, body]).
-const I18N_LANGS = ['ja', 'zh', 'es', 'vi', 'pt', 'id', 'fr', 'th', 'hi', 'tw'];
+const I18N_LANGS = ['ja', 'zh', 'es', 'vi', 'pt', 'id', 'fr', 'th', 'hi', 'tw', 'de', 'it', 'ru', 'tr', 'ms', 'fil', 'bn', 'ar'];
 const I18N = {};
 // A language may be split over several files: <lang>.mjs, <lang>-2.mjs, …
 const I18N_FILES = readdirSync(new URL('./card-i18n/', import.meta.url));
