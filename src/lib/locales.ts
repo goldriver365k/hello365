@@ -8,6 +8,8 @@ export interface LocaleInfo {
   fontSample: string; kakaoButton: string; region: string;
   /** html lang / hreflang when the site code is not a BCP 47 tag (tw → zh-Hant-TW / zh-TW…). */
   htmlLang?: string; hreflang?: string[];
+  /** Text direction when not left-to-right (ar → rtl). */
+  dir?: 'rtl';
 }
 /** Per-language metadata shared with scripts/prerender.mjs (src/data/locales.json). */
 export const LOCALES = data as unknown as Record<Lang, LocaleInfo>;
@@ -25,6 +27,14 @@ const LANG_FONT_CSS: Partial<Record<Lang, string>> = {
   id: 'family=Noto+Sans:wght@400;500;700&family=Noto+Serif:wght@700',
   th: 'family=Noto+Sans+Thai:wght@400;500;700&family=Noto+Serif+Thai:wght@700&family=Noto+Sans:wght@400;700',
   hi: 'family=Noto+Sans+Devanagari:wght@400;500;700&family=Noto+Serif+Devanagari:wght@700&family=Noto+Sans:wght@400;700',
+  de: 'family=Noto+Sans:wght@400;500;700&family=Noto+Serif:wght@700',
+  it: 'family=Noto+Sans:wght@400;500;700&family=Noto+Serif:wght@700',
+  ru: 'family=Noto+Sans:wght@400;500;700&family=Noto+Serif:wght@700',
+  tr: 'family=Noto+Sans:wght@400;500;700&family=Noto+Serif:wght@700',
+  ms: 'family=Noto+Sans:wght@400;500;700&family=Noto+Serif:wght@700',
+  fil: 'family=Noto+Sans:wght@400;500;700&family=Noto+Serif:wght@700',
+  bn: 'family=Noto+Sans+Bengali:wght@400;500;700&family=Noto+Serif+Bengali:wght@700&family=Noto+Sans:wght@400;700',
+  ar: 'family=Noto+Sans+Arabic:wght@400;500;700&family=Noto+Naskh+Arabic:wght@700&family=Noto+Sans:wght@400;700',
 };
 /** Card-art families for Korean cards and the watermark. Registered only when a card is drawn (see registerCardFonts). */
 const CARD_FONT_CSS = 'family=Noto+Sans+KR:wght@400;500;700;800&family=Noto+Serif+KR:wght@700&family=Gowun+Dodum&family=Nanum+Pen+Script&family=Jua';

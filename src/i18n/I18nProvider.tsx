@@ -15,7 +15,7 @@ export function detectLang(): Lang {
   const nav = typeof navigator !== 'undefined' ? navigator.languages ?? [navigator.language] : [];
   for (const l of nav) {
     if (/^zh-(tw|hk|mo|hant)/i.test(l)) return 'tw'; // Taiwan / Hong Kong / Macau read Traditional Chinese
-    const code = l.toLowerCase().split('-')[0];
+    const code = ({ tl: 'fil' } as Record<string, string>)[l.toLowerCase().split('-')[0]] ?? l.toLowerCase().split('-')[0];
     if ((LANGS as string[]).includes(code)) return code as Lang;
   }
   return 'en';
@@ -25,7 +25,7 @@ export function I18nProvider({ lang, children }: { lang: Lang; children: ReactNo
   useEffect(() => {
     document.documentElement.lang = LOCALES[lang].htmlLang ?? lang;
     ensureLangFonts(lang);
-    document.documentElement.dir = 'ltr'; // RTL-ready: set 'rtl' for ar/he when added
+    document.documentElement.dir = LOCALES[lang].dir ?? 'ltr'; // RTL for Arabic (locales.json `dir`)
   }, [lang]);
   const value: I18nValue = {
     lang,

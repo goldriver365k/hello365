@@ -13,7 +13,7 @@ test('sitemap and robots', async ({ request }) => {
   // sitemap.xml is the index of one sitemap per language
   const index = await (await request.get('/sitemap.xml')).text();
   const files = [...index.matchAll(/<loc>https:\/\/hellocard365\.com\/(sitemap-[\w]+\.xml)<\/loc>/g)].map((m) => m[1]);
-  expect(files).toHaveLength(12);
+  expect(files).toHaveLength(20);
   let pages = 0, images = 0;
   for (const f of files) {
     const sm = await (await request.get(`/${f}`)).text();
@@ -23,7 +23,7 @@ test('sitemap and robots', async ({ request }) => {
     expect(sm).not.toContain('/admin');
     expect(sm).toContain('hreflang="x-default"');
   }
-  expect(pages).toBe(6456); // (7 pages + 36 categories + 495 cards) × 12 languages
+  expect(pages).toBe(10760); // (7 pages + 36 categories + 495 cards) × 20 languages
   expect(images).toBeGreaterThan(5940); // every card page's picture, plus the pictures on greeting-type pages
   const robots = await (await request.get('/robots.txt')).text();
   expect(robots).toContain('Disallow: /admin');
