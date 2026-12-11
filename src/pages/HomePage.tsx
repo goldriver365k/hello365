@@ -153,7 +153,7 @@ export function HomePage() {
               <span className="flex h-[60px] w-[60px] shrink-0 items-center justify-center rounded-[14px] bg-[#FFF8EC] sm:h-[72px] sm:w-[72px]"><Emoji name={emoji} size={48} /></span>
               <span className="min-w-0 flex-1">
                 <span className="flex items-start justify-between gap-2 text-[22px] font-extrabold leading-[1.35] text-ink [overflow-wrap:anywhere]"><span className="min-w-0">{s.title}</span><ChevronRight size={26} aria-hidden="true" className="shrink-0 text-sun-dark" /></span>
-                <span className={`mt-2 inline-flex max-w-full items-center gap-1 whitespace-nowrap rounded-full border border-current bg-white px-2.5 py-0.5 text-[15px] font-extrabold leading-tight md:whitespace-normal ${fg}`} data-testid="svc-tag"><Icon size={16} strokeWidth={2.75} aria-hidden="true" className="shrink-0" />{s.tag}</span>
+                <span className={`mt-2 inline-flex max-w-full items-center gap-1 rounded-full border border-current bg-white px-2.5 py-0.5 text-[15px] font-extrabold leading-tight ${fg}`} data-testid="svc-tag"><Icon size={16} strokeWidth={2.75} aria-hidden="true" className="shrink-0" />{s.tag}</span>
                 <span className="mt-2 block text-[18px] text-[#5A4A33]">{s.desc}</span>
               </span>
             </Link>
@@ -174,8 +174,8 @@ export function HomePage() {
       {seasons.map((r) => r.cards.length > 0 && <CardRail key={r.id} {...r} />)}
 
       <section aria-labelledby="popular-title">
-        <div className="mb-5 flex items-center justify-between gap-2">
-          <h2 id="popular-title" className={`flex items-center gap-2 ${h2}`}><Emoji name="star" size={36} />{t.popular.popular}</h2>
+        <div className="mb-5 flex flex-wrap items-center justify-between gap-x-2 gap-y-1">
+          <h2 id="popular-title" className={`flex min-w-0 items-center gap-2 ${h2}`}><Emoji name="star" size={36} />{t.popular.popular}</h2>
           <Link to={path('cards/?sort=popular')} className="flex min-h-touch shrink-0 items-center rounded-full px-3 text-[18px] font-semibold text-sun-deep hover:bg-sun-light">{t.popular.seeAll}<span className="sr-only">: {t.popular.popular}</span></Link>
         </div>
         <CardGrid cards={popular} />
