@@ -1,7 +1,7 @@
 import { startTransition, useEffect, useMemo, useState } from 'react';
 import { LOCALES } from '../lib/locales';
 import { Link, useNavigate } from 'react-router-dom';
-import { ChevronRight, Download, Pencil, RefreshCw, Search, Send, UserCheck, Zap } from 'lucide-react';
+import { ChevronRight, Pencil, RefreshCw, Search, Send, UserCheck, Zap } from 'lucide-react';
 import { useI18n } from '../i18n/I18nProvider';
 import { CARDS, PRIMARY_CARDS, cardById } from '../data/cards';
 import { CATEGORIES, isListedFor, listedCategories, regionOf } from '../data/categories';
@@ -118,7 +118,7 @@ export function HomePage() {
             <Send size={24} aria-hidden="true" className="shrink-0" /> <span className="min-w-0 text-center leading-[1.2] [word-break:keep-all]">{t.today.send}</span>
           </Link>
           <div className="mt-2 grid grid-cols-3 gap-2 sm:gap-3">
-            <button type="button" onClick={onSave} className={iconBtn}><Download size={26} aria-hidden="true" /><span>{t.today.save}</span></button>
+            <button type="button" onClick={onSave} className={iconBtn}><span aria-hidden="true" className="text-[26px] leading-none">📥</span><span>{t.today.save}</span></button>
             <button type="button" onClick={() => setOffset((o) => o + 1)} className={iconBtn}><RefreshCw size={26} aria-hidden="true" /><span>{t.today.another}</span></button>
             <button type="button" onClick={() => fav.toggle(today.id)} aria-pressed={fav.has(today.id)} className={iconBtn}><HeartIcon filled={fav.has(today.id)} /><span>{t.today.favorite}</span></button>
           </div>
