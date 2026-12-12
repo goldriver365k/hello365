@@ -22,6 +22,28 @@ function MenuItem({ to, icon: Icon, label, onClick }: { to?: string; icon: Lucid
   return to ? <Link className={cls} to={to}>{inner}</Link> : <button type="button" className={cls} onClick={onClick}>{inner}</button>;
 }
 
+// HelloLife365 홈으로 가는 줄(맨 위). 문구는 이 파일 안에서 20개 언어로 관리한다.
+const HL_BACK: Record<string, string> = {
+  ko: '홈으로 가기', en: 'Back to home', ja: 'ホームへ', zh: '返回首页', tw: '回首頁', es: 'Ir al inicio', vi: 'Về trang chủ', pt: 'Voltar ao início',
+  id: 'Ke beranda', fr: "Retour à l'accueil", th: 'กลับหน้าแรก', hi: 'होम पर जाएँ', de: 'Zur Startseite', it: 'Vai alla home', ru: 'На главную',
+  tr: 'Ana sayfaya dön', ms: 'Kembali ke laman utama', fil: 'Bumalik sa home', bn: 'হোমে ফিরুন', ar: 'العودة إلى الرئيسية',
+};
+
+function HomeBar() {
+  const { lang } = useI18n();
+  return (
+    <div className="bg-[#0e3b2f] px-4">
+      <div className="mx-auto max-w-6xl">
+        <a href="https://hellolife365.com" className="inline-flex min-h-[44px] items-center gap-2 text-base font-bold text-white hover:underline focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-2 focus-visible:outline-[#f2c14e]">
+          <span aria-hidden="true" className="rtl:rotate-180">←</span>
+          <span>HelloLife365</span>
+          <span className="font-medium opacity-90">{HL_BACK[lang] ?? HL_BACK.en}</span>
+        </a>
+      </div>
+    </div>
+  );
+}
+
 function Header() {
   const { t, lang, path } = useI18n();
   const { userId, signOut } = useAuth();
@@ -213,6 +235,7 @@ export function Layout({ children }: { children: ReactNode }) {
     <>
       <div className="min-h-screen bg-cream text-ink">
         <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:bg-white focus:p-3">Skip to content</a>
+        <HomeBar />
         <Header />
         <main id="main" key={fade ? loc.pathname : undefined} className={`mx-auto max-w-6xl px-4 pb-8 pt-4 ${fade ? 'page-in' : ''}`}>{children}</main>
         <Footer />
