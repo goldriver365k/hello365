@@ -35,7 +35,7 @@ function HomeBar() {
     <div className="bg-[#0e3b2f] px-4">
       <div className="mx-auto max-w-6xl">
         <a href="https://hellolife365.com" className="inline-flex min-h-[44px] items-center gap-2 text-base font-bold text-white hover:underline focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-2 focus-visible:outline-[#f2c14e]">
-          <span aria-hidden="true" className="rtl:rotate-180">←</span>
+          <span aria-hidden="true">🏠</span>
           <span>HelloLife365</span>
           <span className="font-medium opacity-90">{HL_BACK[lang] ?? HL_BACK.en}</span>
         </a>
