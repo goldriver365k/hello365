@@ -1,5 +1,62 @@
--- HelloCard365 setup 8: card data part 7 of 9 (safe to run again)
+-- HelloCard365 setup 8: card data part 7 of 10 (safe to run again)
 begin;
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('christmas-004', 'christmas', '{"theme":"golden","palette":["#2B2116","#E9A23B","#FFD27A"],"seed":2581594}'::jsonb, '{"font":"jua","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, 'christmas')
+  on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
+insert into public.card_translations (card_id, language, title, body) values ('christmas-004', 'ko', '따뜻한 성탄절', '당신의 마음에 따뜻한 불빛이 가득하길.')
+  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
+insert into public.card_translations (card_id, language, title, body) values ('christmas-004', 'en', 'A Warm Christmas', 'May your heart glow with warm light.')
+  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
+insert into public.card_translations (card_id, language, title, body) values ('christmas-004', 'ja', '温かいクリスマス', 'あなたの心が温かな灯りで満たされますように。')
+  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
+insert into public.card_translations (card_id, language, title, body) values ('christmas-004', 'zh', '温暖的圣诞', '愿温暖的灯光照亮你的心。')
+  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
+insert into public.card_translations (card_id, language, title, body) values ('christmas-004', 'es', 'Una Navidad cálida', 'Que tu corazón brille con una luz cálida.')
+  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
+insert into public.card_translations (card_id, language, title, body) values ('christmas-004', 'vi', 'Giáng sinh ấm áp', 'Mong trái tim bạn ngập tràn ánh sáng ấm áp.')
+  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
+insert into public.card_translations (card_id, language, title, body) values ('christmas-004', 'pt', 'Um Natal acolhedor', 'Que seu coração brilhe com uma luz quentinha.')
+  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
+insert into public.card_translations (card_id, language, title, body) values ('christmas-004', 'id', 'Natal yang hangat', 'Semoga hatimu bersinar dengan cahaya hangat.')
+  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
+insert into public.card_translations (card_id, language, title, body) values ('christmas-004', 'fr', 'Un Noël chaleureux', 'Que votre cœur brille d’une douce lumière.')
+  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
+insert into public.card_translations (card_id, language, title, body) values ('christmas-004', 'th', 'คริสต์มาสอบอุ่น', 'ขอให้ใจคุณสว่างด้วยแสงไฟอบอุ่น')
+  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
+insert into public.card_translations (card_id, language, title, body) values ('christmas-004', 'hi', 'गर्मजोशी भरा क्रिसमस', 'आपका मन गरम रोशनी से जगमगाए।')
+  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
+insert into public.card_translations (card_id, language, title, body) values ('christmas-004', 'tw', '溫暖的聖誕', '願溫暖的燈光照亮你的心。')
+  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
+insert into public.card_translations (card_id, language, title, body) values ('christmas-004', 'de', 'Ein warmes Weihnachtsfest', 'Dein Herz soll in warmem Licht erstrahlen.')
+  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
+insert into public.card_translations (card_id, language, title, body) values ('christmas-004', 'it', 'Un Natale caloroso', 'Che il tuo cuore brilli di luce calda.')
+  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
+insert into public.card_translations (card_id, language, title, body) values ('christmas-004', 'ru', 'Тёплое Рождество', 'Пусть ваше сердце светится тёплым светом.')
+  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
+insert into public.card_translations (card_id, language, title, body) values ('christmas-004', 'tr', 'Sıcak bir Noel', 'Kalbin sıcak bir ışıkla parlasın.')
+  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
+insert into public.card_translations (card_id, language, title, body) values ('christmas-004', 'ms', 'Krismas yang hangat', 'Semoga hati anda bercahaya dengan cahaya hangat.')
+  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
+insert into public.card_translations (card_id, language, title, body) values ('christmas-004', 'fil', 'Isang mainit na Pasko', 'Nawa''y kumislap ang puso mo sa mainit na liwanag.')
+  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
+insert into public.card_translations (card_id, language, title, body) values ('christmas-004', 'bn', 'একটি উষ্ণ বড়দিন', 'উষ্ণ আলোয় আপনার হৃদয় জ্বলজ্বল করুক।')
+  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
+insert into public.card_translations (card_id, language, title, body) values ('christmas-004', 'ar', 'عيد ميلاد دافئ', 'ليتوهج قلبك بنور دافئ.')
+  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
+insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
+  values ('christmas-004', 'background', null, '/cards/theme-xmas-gold.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-02 via Canva; commercial use per Canva Content License / AI terms')
+  on conflict (card_id, kind, language) do nothing;
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('christmas-005', 'christmas', '{"theme":"snow","palette":["#EAF4FF","#B8D8F8","#2C5F8A"],"seed":2589513}'::jsonb, '{"font":"noto-serif","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, 'christmas')
+  on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
+insert into public.card_translations (card_id, language, title, body) values ('christmas-005', 'ko', '메리 크리스마스', '올 한 해 정말 고마웠어요.')
+  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
+insert into public.card_translations (card_id, language, title, body) values ('christmas-005', 'en', 'Merry Christmas', 'Thank you for everything this year.')
+  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
+insert into public.card_translations (card_id, language, title, body) values ('christmas-005', 'ja', 'メリークリスマス', '今年も本当にありがとう。')
+  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
+insert into public.card_translations (card_id, language, title, body) values ('christmas-005', 'zh', '圣诞快乐', '谢谢你这一年的陪伴。')
+  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
+insert into public.card_translations (card_id, language, title, body) values ('christmas-005', 'es', 'Feliz Navidad', 'Gracias por todo este año.')
+  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('christmas-005', 'vi', 'Giáng sinh an lành', 'Cảm ơn bạn vì tất cả trong năm qua.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('christmas-005', 'pt', 'Feliz Natal', 'Obrigado por tudo neste ano.')
@@ -2508,61 +2565,4 @@ insert into public.card_translations (card_id, language, title, body) values ('c
 insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
   values ('christmas-020', 'background', null, '/cards/theme-xmas-candy.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-04 via Canva; commercial use per Canva Content License / AI terms')
   on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('new-year-015', 'new-year', '{"theme":"golden","palette":["#FFF6DC","#F2C14E","#B8860B"],"seed":3017139}'::jsonb, '{"font":"noto-sans","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, 'new-year')
-  on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
-insert into public.card_translations (card_id, language, title, body) values ('new-year-015', 'ko', '새해 첫 해돋이', '떠오르는 해처럼 힘찬 한 해 되세요.')
-  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
-insert into public.card_translations (card_id, language, title, body) values ('new-year-015', 'en', 'The First Sunrise', 'May your year begin as strong as the rising sun.')
-  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
-insert into public.card_translations (card_id, language, title, body) values ('new-year-015', 'ja', '初日の出', '昇る朝日のように力強い一年を。')
-  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
-insert into public.card_translations (card_id, language, title, body) values ('new-year-015', 'zh', '新年第一缕阳光', '愿你的新年像初升的太阳一样充满力量。')
-  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
-insert into public.card_translations (card_id, language, title, body) values ('new-year-015', 'es', 'El primer amanecer', 'Que tu año empiece con la fuerza del sol naciente.')
-  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
-insert into public.card_translations (card_id, language, title, body) values ('new-year-015', 'vi', 'Bình minh đầu năm', 'Chúc bạn một năm mạnh mẽ như mặt trời mọc.')
-  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
-insert into public.card_translations (card_id, language, title, body) values ('new-year-015', 'pt', 'O primeiro nascer do sol', 'Que seu ano comece forte como o sol nascente.')
-  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
-insert into public.card_translations (card_id, language, title, body) values ('new-year-015', 'id', 'Matahari Terbit Pertama', 'Semoga tahunmu dimulai sekuat matahari terbit.')
-  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
-insert into public.card_translations (card_id, language, title, body) values ('new-year-015', 'fr', 'Le premier lever de soleil', 'Que votre année commence avec la force du soleil levant.')
-  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
-insert into public.card_translations (card_id, language, title, body) values ('new-year-015', 'th', 'แสงแรกของปีใหม่', 'ขอให้ปีนี้แข็งแรงเหมือนดวงอาทิตย์ยามเช้า')
-  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
-insert into public.card_translations (card_id, language, title, body) values ('new-year-015', 'hi', 'पहला सूर्योदय', 'आपका साल उगते सूरज जैसी ताक़त से शुरू हो।')
-  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
-insert into public.card_translations (card_id, language, title, body) values ('new-year-015', 'tw', '新年第一縷陽光', '願你的新年像初升的太陽一樣充滿力量。')
-  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
-insert into public.card_translations (card_id, language, title, body) values ('new-year-015', 'de', 'Der erste Sonnenaufgang', 'Dein Jahr soll so kraftvoll beginnen wie die aufgehende Sonne.')
-  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
-insert into public.card_translations (card_id, language, title, body) values ('new-year-015', 'it', 'La prima alba', 'Che il tuo anno inizi forte come il sole che sorge.')
-  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
-insert into public.card_translations (card_id, language, title, body) values ('new-year-015', 'ru', 'Первый рассвет', 'Пусть ваш год начнётся таким же сильным, как восходящее солнце.')
-  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
-insert into public.card_translations (card_id, language, title, body) values ('new-year-015', 'tr', 'İlk gün doğumu', 'Yılın doğan güneş kadar güçlü başlasın.')
-  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
-insert into public.card_translations (card_id, language, title, body) values ('new-year-015', 'ms', 'Matahari terbit pertama', 'Semoga tahun anda bermula sekuat matahari yang terbit.')
-  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
-insert into public.card_translations (card_id, language, title, body) values ('new-year-015', 'fil', 'Ang unang pagsikat ng araw', 'Nawa''y magsimula ang taon mo nang kasinglakas ng sumisikat na araw.')
-  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
-insert into public.card_translations (card_id, language, title, body) values ('new-year-015', 'bn', 'প্রথম সূর্যোদয়', 'উদীয়মান সূর্যের মতো শক্তিশালীভাবে আপনার বছর শুরু হোক।')
-  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
-insert into public.card_translations (card_id, language, title, body) values ('new-year-015', 'ar', 'أول شروق', 'ليبدأ عامك قويًا كالشمس الطالعة.')
-  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
-insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('new-year-015', 'background', null, '/cards/theme-ny-seasunrise.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-04 via Canva; commercial use per Canva Content License / AI terms')
-  on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('new-year-016', 'new-year', '{"theme":"flowers","palette":["#FFE4EC","#F7A8C0","#E85D8A"],"seed":3025058}'::jsonb, '{"font":"gowun","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, 'new-year')
-  on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
-insert into public.card_translations (card_id, language, title, body) values ('new-year-016', 'ko', '까치가 전하는 기쁜 소식', '새해에는 반가운 소식만 가득하길.')
-  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
-insert into public.card_translations (card_id, language, title, body) values ('new-year-016', 'en', 'Good News from the Magpies', 'May the new year bring you only good news.')
-  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
-insert into public.card_translations (card_id, language, title, body) values ('new-year-016', 'ja', 'カササギが運ぶ吉報', '新年はうれしい知らせばかりでありますように。')
-  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
-insert into public.card_translations (card_id, language, title, body) values ('new-year-016', 'zh', '喜鹊报喜', '愿新的一年只有好消息。')
-  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
-insert into public.card_translations (card_id, language, title, body) values ('new-year-016', 'es', 'Buenas noticias de las urracas', 'Que el año nuevo te traiga solo buenas noticias.')
-  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 commit;

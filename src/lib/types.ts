@@ -33,7 +33,7 @@ export interface GreetingCard {
   createdAt: string;
   weekday?: number; // JS getDay(): 0=Sun..6=Sat
   occasion?: 'new-year' | 'christmas' | 'holiday' | 'lunar-new-year' | 'chuseok' | 'parents-day' | 'teachers-day' | 'valentines' | 'childrens-day'
-    | 'diwali' | 'holi' | 'raksha-bandhan' | 'india-independence' | 'ganesh-chaturthi' | 'navratri' | 'eid';
+    | 'diwali' | 'holi' | 'raksha-bandhan' | 'india-independence' | 'ganesh-chaturthi' | 'navratri' | 'eid' | 'sankranti' | 'republic-day';
   season?: 'spring' | 'summer' | 'autumn' | 'winter';
   license: { status: 'placeholder' | 'final'; source: string; note?: string };
 }

@@ -23,7 +23,7 @@ test('sitemap and robots', async ({ request }) => {
     expect(sm).not.toContain('/admin');
     expect(sm).toContain('hreflang="x-default"');
   }
-  expect(pages).toBe(10760); // (7 pages + 36 categories + 495 cards) × 20 languages
+  expect(pages).toBe(11200); // (7 pages + 38 categories + 515 cards) × 20 languages
   expect(images).toBeGreaterThan(5940); // every card page's picture, plus the pictures on greeting-type pages
   const robots = await (await request.get('/robots.txt')).text();
   expect(robots).toContain('Disallow: /admin');
@@ -58,7 +58,7 @@ test('every card page is linked from a list page; language sites link to each ot
   expect(cats).toContain('href="/tw/good-morning/"');
   expect(cats).toMatch(/<h2>/);
   const all = await (await request.get('/en/cards/')).text();
-  expect((all.match(/href="\/en\/card\//g) ?? []).length).toBe(495);
+  expect((all.match(/href="\/en\/card\//g) ?? []).length).toBe(515);
   expect(all).toContain('"@type":"CollectionPage"');
   const home = await (await request.get('/ko/')).text();
   expect(home).toContain('content="c701609638d9ccb6c1dbd5546d565c1f0bb50a4a"');

@@ -1,0 +1,23 @@
+// Filipino — India: Makar Sankranti/Pongal/Lohri and Republic Day cards (card id → [title, body])
+export default {
+  'sankranti-001': ["Maligayang Makar Sankranti", "Nawa'y lumipad nang kasintaas ng mga saranggola ang iyong mga pangarap ngayon."],
+  'sankranti-002': ["Maligayang Pongal", "Nawa'y mag-umapaw sa saya ang iyong tahanan, gaya ng palayok ng Pongal."],
+  'sankranti-003': ["Maligayang Lohri", "Nawa'y magdala ng saya at kasaganaan sa iyong tahanan ang init ng siga."],
+  'sankranti-004': ["Matamis na Pagbati ng Til-Gul", "Kumain ng matamis, magsalita nang matamis, at magkaroon ng matamis na taon."],
+  'sankranti-005': ["Ani ng Kaligayahan", "Nawa'y magdala sa iyo ang panahon ng anihan ng tamis at kasaganaan."],
+  'sankranti-006': ["Pagbati sa Pongal", "Hangad ko ang masaganang ani at masayang tahanan."],
+  'sankranti-007': ["Tara, Magpalipad ng Saranggola", "Isang makulay na Uttarayan na puno ng saya at tawanan."],
+  'sankranti-008': ["Salamat sa Ani", "Salamat sa mga magsasaka at hayop na nagpapakain sa ating lahat."],
+  'sankranti-009': ["Matamis na Pagbati ng Sankranti", "Sa pagsisimula ng bagong paglalakbay ng araw, nawa'y sumaiyo ang kalusugan at tagumpay."],
+  'sankranti-010': ["Gabi ng Lohri", "Magtipon tayo sa paligid ng apoy at salubungin ang magagandang araw."],
+  'republic-day-001': ["Maligayang Araw ng Republika", "Nawa'y laging iwagayway nang mataas at buong pagmamalaki ang tatlong-kulay na watawat."],
+  'republic-day-002': ["Pagbati sa Araw ng Republika", "Isang masayang Araw ng Republika para sa iyo at sa iyong pamilya."],
+  'republic-day-003': ["Ipagdiwang ang Republika", "Sama-sama nating ipagdiwang nang masaya ang diwa ng bansa."],
+  'republic-day-004': ["Ipinagmamalaki ang India", "Pagbati sa Araw ng Republika na puno ng pagmamalaki at saya."],
+  'republic-day-005': ["Saffron, Puti at Berde", "Tapang, kapayapaan at pag-unlad sa bawat araw."],
+  'republic-day-006': ["Inaalala ang Ating mga Bayani", "Salamat sa lahat ng nagtayo ng republika."],
+  'republic-day-007': ["Pagkakaisa sa Pagkakaiba-iba", "Maraming wika, maraming kulay, iisang India."],
+  'republic-day-008': ["Kapayapaan at Kalayaan", "Nawa'y mapuno ng kapayapaan at pagkakasundo ang bansa at ang iyong tahanan."],
+  'republic-day-009': ["Jai Hind", "Maligayang Araw ng Republika sa iyo at sa iyong mga mahal sa buhay."],
+  'republic-day-010': ["Maliwanag na Kinabukasan", "Nawa'y lalong lumiwanag ang bansa at ang iyong buhay bawat taon."],
+};

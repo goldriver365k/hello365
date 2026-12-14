@@ -24,7 +24,7 @@ test('home shows today card, 3 services, the categories in season without errors
   await expect(page.getByText('인사카드 보내기').first()).toBeVisible();
   await expect(page.getByText('가입 없이 무료', { exact: true })).toBeVisible();
   await expect(page.getByText('가입 후 무료', { exact: true })).toHaveCount(2);
-  await expect(page.locator('#home-cats li')).toHaveCount(23);
+  await expect(page.locator('#home-cats li')).toHaveCount(25);
   // Order: categories, then "what would you like to do?", then popular cards.
   const tops = await Promise.all(['#cat-title', '#svc-title', '#popular-title'].map((s) => page.locator(s).evaluate((e) => e.getBoundingClientRect().top)));
   expect(tops[0]).toBeLessThan(tops[1]); expect(tops[1]).toBeLessThan(tops[2]);
@@ -93,7 +93,7 @@ for (const [lang, today, send] of [
     await expect(page.locator('html')).toHaveAttribute('lang', ({ zh: 'zh-Hans', tw: 'zh-Hant-TW' } as Record<string, string>)[lang] ?? lang);
     await expect(page.getByRole('heading', { name: today })).toBeVisible();
     await expect(page.getByText(send).first()).toBeVisible();
-    await expect(page.locator('#home-cats li')).toHaveCount(23);
+    await expect(page.locator('#home-cats li')).toHaveCount(25);
     await page.goto(`/${lang}/card/family-001/`);
     await expect.poll(() => canvasHasContent(page, 'canvas')).toBeGreaterThan(20);
     expect(errors).toEqual([]);

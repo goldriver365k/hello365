@@ -3967,5 +3967,227 @@
     "description": "بطاقات تهنئة العيد مجانية للإرسال فورًا دون تسجيل."
    }
   }
+ },
+ {
+  "id": "sankranti",
+  "icon": "🌾",
+  "emoji": "sheaf-of-rice",
+  "order": 37,
+  "region": "IN",
+  "name": {
+   "ko": "마카르 상크란티·퐁갈",
+   "en": "Makar Sankranti & Pongal",
+   "ja": "マカル・サンクランティ",
+   "zh": "摩羯节",
+   "es": "Makar Sankranti",
+   "vi": "Lễ Makar Sankranti",
+   "pt": "Makar Sankranti",
+   "id": "Makar Sankranti",
+   "fr": "Makar Sankranti",
+   "th": "มกรสังกรานติ",
+   "hi": "मकर संक्रांति",
+   "tw": "摩羯節",
+   "de": "Makar Sankranti",
+   "it": "Makar Sankranti",
+   "ru": "Макар-Санкранти",
+   "tr": "Makar Sankranti",
+   "ms": "Ponggal & Sankranti",
+   "fil": "Makar Sankranti",
+   "bn": "মকর সংক্রান্তি",
+   "ar": "ماكار سانكرانتي"
+  },
+  "seo": {
+   "ko": {
+    "title": "마카르 상크란티·퐁갈·로리 카드 · 무료 인사 카드",
+    "description": "인도의 수확 축제 마카르 상크란티·퐁갈·로리 무료 인사 카드. 연, 사탕수수, 모닥불 그림. 회원가입 없이 바로 보내세요."
+   },
+   "en": {
+    "title": "Happy Makar Sankranti, Pongal & Lohri Images — Free Cards",
+    "description": "Free Happy Makar Sankranti, Pongal and Lohri wishes images with kites, sugarcane and bonfires. Send on WhatsApp, no sign-up."
+   },
+   "ja": {
+    "title": "マカル・サンクランティカード・無料あいさつカード",
+    "description": "無料のマカル・サンクランティカード。登録なしですぐに送れます。"
+   },
+   "zh": {
+    "title": "摩羯节贺卡 · 免费问候卡",
+    "description": "免费摩羯节贺卡，无需注册，立即发送。"
+   },
+   "es": {
+    "title": "Tarjetas de Makar Sankranti — Saludos gratis",
+    "description": "Tarjetas de Makar Sankranti gratis para enviar al instante, sin registro."
+   },
+   "vi": {
+    "title": "Thiệp Lễ Makar Sankranti — Lời chúc miễn phí",
+    "description": "Thiệp Lễ Makar Sankranti miễn phí, gửi ngay không cần đăng ký."
+   },
+   "pt": {
+    "title": "Cartões de Makar Sankranti — Saudações grátis",
+    "description": "Cartões de Makar Sankranti grátis para enviar na hora, sem cadastro."
+   },
+   "id": {
+    "title": "Kartu Makar Sankranti — Ucapan Gratis",
+    "description": "Kartu ucapan Makar Sankranti gratis, kirim langsung tanpa daftar."
+   },
+   "fr": {
+    "title": "Cartes Makar Sankranti — Vœux gratuits",
+    "description": "Cartes de vœux Makar Sankranti gratuites à envoyer tout de suite, sans inscription."
+   },
+   "th": {
+    "title": "การ์ดมกรสังกรานติ — คำอวยพรฟรี",
+    "description": "การ์ดอวยพรมกรสังกรานติฟรี ส่งได้ทันทีไม่ต้องสมัคร"
+   },
+   "hi": {
+    "title": "मकर संक्रांति की शुभकामनाएँ इमेज — पोंगल, लोहड़ी कार्ड",
+    "description": "पतंग, तिल-गुड़ और अलाव वाले मुफ़्त मकर संक्रांति, पोंगल और लोहड़ी शुभकामना कार्ड। बिना साइन-अप WhatsApp पर भेजें।"
+   },
+   "tw": {
+    "title": "摩羯節賀卡 · 免費問候卡",
+    "description": "免費摩羯節賀卡，無需註冊，立即傳送。"
+   },
+   "de": {
+    "title": "Makar Sankranti-Karten — Kostenlose Grüße",
+    "description": "Kostenlose Makar Sankranti-Grußkarten zum sofortigen Versenden, ohne Anmeldung."
+   },
+   "it": {
+    "title": "Cartoline di Makar Sankranti — Auguri gratis",
+    "description": "Cartoline di auguri per Makar Sankranti gratuite da inviare subito, senza registrazione."
+   },
+   "ru": {
+    "title": "Открытки на Макар-Санкранти — бесплатные поздравления",
+    "description": "Бесплатные открытки на Макар-Санкранти: отправляйте сразу, без регистрации."
+   },
+   "tr": {
+    "title": "Makar Sankranti Kartları — Ücretsiz Tebrikler",
+    "description": "Kayıt gerektirmeden hemen gönderebileceğiniz ücretsiz Makar Sankranti tebrik kartları."
+   },
+   "ms": {
+    "title": "Kad Ponggal & Makar Sankranti — Ucapan Percuma",
+    "description": "Kad ucapan Selamat Hari Ponggal, Makar Sankranti dan Lohri percuma dengan wau, tebu dan periuk Ponggal. Hantar segera tanpa daftar."
+   },
+   "fil": {
+    "title": "Mga Makar Sankranti Card — Libreng Pagbati",
+    "description": "Libreng Makar Sankranti greeting card na maipapadala agad, walang kailangang pagpaparehistro."
+   },
+   "bn": {
+    "title": "মকর সংক্রান্তি কার্ড — বিনামূল্যে শুভেচ্ছা",
+    "description": "নিবন্ধন ছাড়াই এখনই পাঠানোর জন্য বিনামূল্যে মকর সংক্রান্তির শুভেচ্ছা কার্ড।"
+   },
+   "ar": {
+    "title": "بطاقات ماكار سانكرانتي — تهانٍ مجانية",
+    "description": "بطاقات تهنئة ماكار سانكرانتي مجانية للإرسال فورًا دون تسجيل."
+   }
+  }
+ },
+ {
+  "id": "republic-day",
+  "icon": "🏛️",
+  "emoji": "classical-building",
+  "order": 38,
+  "region": "IN",
+  "name": {
+   "ko": "인도 공화국의 날",
+   "en": "India Republic Day",
+   "ja": "インド共和国記念日",
+   "zh": "印度共和国日",
+   "es": "Día de la República de la India",
+   "vi": "Ngày Cộng hòa Ấn Độ",
+   "pt": "Dia da República da Índia",
+   "id": "Hari Republik India",
+   "fr": "Fête de la République de l’Inde",
+   "th": "วันสาธารณรัฐอินเดีย",
+   "hi": "गणतंत्र दिवस",
+   "tw": "印度共和國日",
+   "de": "Tag der Republik Indien",
+   "it": "Festa della Repubblica indiana",
+   "ru": "День Республики Индии",
+   "tr": "Hindistan Cumhuriyet Günü",
+   "ms": "Hari Republik India",
+   "fil": "Araw ng Republika ng India",
+   "bn": "প্রজাতন্ত্র দিবস",
+   "ar": "يوم الجمهورية الهندي"
+  },
+  "seo": {
+   "ko": {
+    "title": "인도 공화국의 날 카드 · 무료 인사 카드",
+    "description": "1월 26일 인도 공화국의 날 무료 인사 카드. 삼색기, 인도 문, 불꽃놀이 그림. 회원가입 없이 바로 보내세요."
+   },
+   "en": {
+    "title": "Happy Republic Day Images 2027 — Free Wishes Cards",
+    "description": "Free Happy Republic Day wishes images with the tricolour, India Gate and fireworks. Send on WhatsApp, no sign-up."
+   },
+   "ja": {
+    "title": "インド共和国記念日カード・無料あいさつカード",
+    "description": "無料のインド共和国記念日カード。登録なしですぐに送れます。"
+   },
+   "zh": {
+    "title": "印度共和国日贺卡 · 免费问候卡",
+    "description": "免费印度共和国日贺卡，无需注册，立即发送。"
+   },
+   "es": {
+    "title": "Tarjetas de Día de la República de la India — Saludos gratis",
+    "description": "Tarjetas de Día de la República de la India gratis para enviar al instante, sin registro."
+   },
+   "vi": {
+    "title": "Thiệp Ngày Cộng hòa Ấn Độ — Lời chúc miễn phí",
+    "description": "Thiệp Ngày Cộng hòa Ấn Độ miễn phí, gửi ngay không cần đăng ký."
+   },
+   "pt": {
+    "title": "Cartões de Dia da República da Índia — Saudações grátis",
+    "description": "Cartões de Dia da República da Índia grátis para enviar na hora, sem cadastro."
+   },
+   "id": {
+    "title": "Kartu Hari Republik India — Ucapan Gratis",
+    "description": "Kartu ucapan Hari Republik India gratis, kirim langsung tanpa daftar."
+   },
+   "fr": {
+    "title": "Cartes Fête de la République de l’Inde — Vœux gratuits",
+    "description": "Cartes de vœux Fête de la République de l’Inde gratuites à envoyer tout de suite, sans inscription."
+   },
+   "th": {
+    "title": "การ์ดวันสาธารณรัฐอินเดีย — คำอวยพรฟรี",
+    "description": "การ์ดอวยพรวันสาธารณรัฐอินเดียฟรี ส่งได้ทันทีไม่ต้องสมัคร"
+   },
+   "hi": {
+    "title": "गणतंत्र दिवस की शुभकामनाएँ इमेज 2027 — मुफ़्त कार्ड",
+    "description": "तिरंगे, इंडिया गेट और आतिशबाज़ी वाले मुफ़्त गणतंत्र दिवस शुभकामना कार्ड। बिना साइन-अप WhatsApp पर भेजें।"
+   },
+   "tw": {
+    "title": "印度共和國日賀卡 · 免費問候卡",
+    "description": "免費印度共和國日賀卡，無需註冊，立即傳送。"
+   },
+   "de": {
+    "title": "Tag der Republik Indien-Karten — Kostenlose Grüße",
+    "description": "Kostenlose Tag der Republik Indien-Grußkarten zum sofortigen Versenden, ohne Anmeldung."
+   },
+   "it": {
+    "title": "Cartoline di Festa della Repubblica indiana — Auguri gratis",
+    "description": "Cartoline di auguri per Festa della Repubblica indiana gratuite da inviare subito, senza registrazione."
+   },
+   "ru": {
+    "title": "Открытки на День Республики Индии — бесплатные поздравления",
+    "description": "Бесплатные открытки на День Республики Индии: отправляйте сразу, без регистрации."
+   },
+   "tr": {
+    "title": "Hindistan Cumhuriyet Günü Kartları — Ücretsiz Tebrikler",
+    "description": "Kayıt gerektirmeden hemen gönderebileceğiniz ücretsiz Hindistan Cumhuriyet Günü tebrik kartları."
+   },
+   "ms": {
+    "title": "Kad Hari Republik India — Ucapan Percuma",
+    "description": "Kad ucapan Hari Republik India percuma untuk dihantar segera tanpa perlu mendaftar."
+   },
+   "fil": {
+    "title": "Mga Araw ng Republika ng India Card — Libreng Pagbati",
+    "description": "Libreng Araw ng Republika ng India greeting card na maipapadala agad, walang kailangang pagpaparehistro."
+   },
+   "bn": {
+    "title": "প্রজাতন্ত্র দিবস কার্ড — বিনামূল্যে শুভেচ্ছা",
+    "description": "নিবন্ধন ছাড়াই এখনই পাঠানোর জন্য বিনামূল্যে প্রজাতন্ত্র দিবসর শুভেচ্ছা কার্ড।"
+   },
+   "ar": {
+    "title": "بطاقات يوم الجمهورية الهندي — تهانٍ مجانية",
+    "description": "بطاقات تهنئة يوم الجمهورية الهندي مجانية للإرسال فورًا دون تسجيل."
+   }
+  }
  }
 ]

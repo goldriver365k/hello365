@@ -1,0 +1,23 @@
+// Bahasa Melayu — India: Makar Sankranti/Pongal/Lohri and Republic Day cards (card id → [title, body])
+export default {
+  'sankranti-001': ["Selamat Makar Sankranti", "Semoga impian anda terbang setinggi wau hari ini."],
+  'sankranti-002': ["Selamat Hari Ponggal", "Semoga rumah anda melimpah kegembiraan, seperti periuk Ponggal."],
+  'sankranti-003': ["Selamat Lohri", "Semoga kehangatan unggun api membawa kegembiraan dan kemewahan ke rumah anda."],
+  'sankranti-004': ["Ucapan Manis Til-Gul", "Makan yang manis, cakap yang manis, dan semoga setahun penuh manis."],
+  'sankranti-005': ["Tuaian Kebahagiaan", "Semoga musim menuai ini membawa kemanisan dan kemewahan."],
+  'sankranti-006': ["Salam Ponggal", "Semoga hasil tuaian melimpah dan rumah penuh bahagia."],
+  'sankranti-007': ["Jom Main Wau", "Selamat menyambut Uttarayan yang penuh warna, keseronokan dan gelak tawa."],
+  'sankranti-008': ["Bersyukur atas Tuaian", "Terima kasih kepada petani dan lembu yang memberi kita makan."],
+  'sankranti-009': ["Ucapan Manis Sankranti", "Ketika matahari memulakan perjalanan baharu, semoga sihat dan berjaya."],
+  'sankranti-010': ["Malam Lohri", "Mari berkumpul di sekeliling api dan sambut hari-hari baik."],
+  'republic-day-001': ["Selamat Hari Republik", "Semoga bendera tiga warna sentiasa berkibar tinggi dan megah."],
+  'republic-day-002': ["Salam Hari Republik", "Semoga anda sekeluarga menyambut Hari Republik dengan gembira."],
+  'republic-day-003': ["Mari Raikan Republik", "Mari raikan semangat negara dengan penuh gembira."],
+  'republic-day-004': ["Bangga dengan India", "Salam Hari Republik yang penuh kebanggaan dan kegembiraan untuk anda."],
+  'republic-day-005': ["Jingga, Putih dan Hijau", "Keberanian, keamanan dan kemajuan untuk setiap hari."],
+  'republic-day-006': ["Mengenang Para Wira", "Terima kasih kepada semua yang membina republik ini."],
+  'republic-day-007': ["Perpaduan dalam Kepelbagaian", "Banyak bahasa, banyak warna, satu India."],
+  'republic-day-008': ["Damai dan Merdeka", "Semoga kedamaian dan keharmonian memenuhi negara dan rumah anda."],
+  'republic-day-009': ["Jai Hind", "Selamat Hari Republik untuk anda dan orang tersayang."],
+  'republic-day-010': ["Masa Depan yang Cerah", "Semoga negara dan hidup anda semakin cerah setiap tahun."],
+};
