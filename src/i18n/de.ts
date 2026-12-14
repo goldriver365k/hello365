@@ -32,10 +32,8 @@ export const de: Messages = {
     about: '{pic}. Schicken Sie sie an Familie, Freunde oder Bekannte, denen Sie eine Freude machen möchten. Kostenlos und ohne Anmeldung: direkt per WhatsApp oder einem anderen Messenger teilen oder als Bild speichern. Für dasselbe Bild können Sie auch einen anderen Text wählen.',
   },
   hlJoin: {
-    title1: 'Gesünder, glücklicher,',
-    title2: 'jung für 365 Tage.',
-    badge: 'Kostenlose Mitgliedschaft',
-    sub: 'Von Gesundheit, Bewegung, Gehirntraining und digitalem Lernen bis zu Reisen und Hobbys.\nErleben Sie jeden Tag Neues mit HelloLife365.',
+    heading: 'Kostenlos anmelden',
+    visit: 'Zu HelloLife365',
     name: 'Name',
     contact: 'E-Mail-Adresse oder Telefonnummer',
     note: 'Kein Passwort nötig. Telefonnummern werden mit der Landesvorwahl Ihres Standorts gespeichert. Mit der Anmeldung stimmen Sie zu, dass Name und Kontakt nur für Neuigkeiten verwendet werden.',

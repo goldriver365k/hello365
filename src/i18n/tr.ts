@@ -32,10 +32,8 @@ export const tr: Messages = {
     about: '{pic}. Ailenize, arkadaşlarınıza ya da tanıdıklarınıza selam göndermek istediğinizde paylaşın. Ücretsiz ve üyelik gerektirmez: doğrudan WhatsApp veya başka bir mesajlaşma uygulamasıyla gönderin ya da resim olarak kaydedin. Aynı resim için başka bir mesaj da seçebilirsiniz.',
   },
   hlJoin: {
-    title1: 'Daha sağlıklı, daha mutlu,',
-    title2: '365 gün genç.',
-    badge: 'Ücretsiz üyelik',
-    sub: 'Sağlıktan, egzersizden, zihin oyunlarından ve dijital öğrenmeden seyahate ve hobilere kadar.\nHer gün yeni bir keyfi HelloLife365 ile yaşayın.',
+    heading: 'Ücretsiz üyelik',
+    visit: 'HelloLife365\'e git',
     name: 'Ad',
     contact: 'E-posta adresi veya telefon numarası',
     note: 'Şifre gerekmez. Telefon numarası, bağlandığınız ülkenin ülke koduyla kaydedilir. Üye olarak adınızın ve iletişim bilginizin yalnızca haber göndermek için kullanılmasını kabul etmiş olursunuz.',

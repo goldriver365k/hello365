@@ -32,10 +32,8 @@ export const it: Messages = {
     about: '{pic}. Inviala a familiari, amici o conoscenti a cui vuoi fare un pensiero. È gratis e senza registrazione: condividila subito su WhatsApp o un’altra app di messaggi, oppure salvala come immagine. Puoi anche scegliere un altro messaggio per la stessa immagine.',
   },
   hlJoin: {
-    title1: 'Più sano, più felice,',
-    title2: 'giovane 365 giorni.',
-    badge: 'Iscrizione gratuita',
-    sub: 'Dalla salute, dall\'esercizio, dai giochi per la mente e dall\'apprendimento digitale ai viaggi e agli hobby.\nGodi ogni giorno di una novità con HelloLife365.',
+    heading: 'Iscrizione gratuita',
+    visit: 'Vai a HelloLife365',
     name: 'Nome',
     contact: 'Email o numero di telefono',
     note: 'Nessuna password. Il telefono viene salvato con il prefisso del tuo paese. Iscrivendoti accetti che nome e contatto siano usati solo per inviarti novità.',

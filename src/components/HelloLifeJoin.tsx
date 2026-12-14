@@ -1,11 +1,11 @@
 import { useState } from 'react';
 import { ExternalLink } from 'lucide-react';
 import { useI18n } from '../i18n/I18nProvider';
-import { HELLOLIFE_PRIVACY, joinHelloLife, joinedName, parseContact, rememberJoined } from '../lib/helloLife';
+import { HELLOLIFE_HOME, HELLOLIFE_PRIVACY, joinHelloLife, joinedName, parseContact, rememberJoined } from '../lib/helloLife';
 
 /**
- * The HelloLife365 free sign-up box (the same one as on hellolife365.com's front page): name + email or phone,
- * no password. It adds the visitor to HelloLife365's member list, so joining here is joining there.
+ * The free sign-up box at the top of the home page (the same list as hellolife365.com's front page): name +
+ * email or phone, no password. It adds the visitor to HelloLife365's member list, so joining here is joining there.
  */
 export function HelloLifeJoin() {
   const { t, lang } = useI18n();
@@ -36,17 +36,12 @@ export function HelloLifeJoin() {
     } else setMsg({ text: r === 'net' ? j.net : j.fail, ok: false });
   };
 
-  const field = 'mt-1 block min-h-[56px] w-full rounded-2xl border border-sun-light bg-white px-4 text-[18px] focus:border-sun focus:outline-none';
+  const field = 'mt-1 block min-h-[56px] w-full rounded-2xl border border-sun-light bg-white px-4 text-[18px] shadow-[0_4px_14px_rgba(120,80,20,0.06)] focus:border-sun focus:outline-none';
   return (
-    <section aria-labelledby="hl-join-title" data-testid="hellolife-join"
-      className="relative rounded-[28px] border border-[#CFE6D8] bg-[#F3FAF5] p-5 sm:p-8">
-      <p className="text-[16px] font-bold tracking-[0.02em] text-free-dark">HelloLife365 · {j.badge}</p>
-      <h2 id="hl-join-title" className="mt-1 text-[26px] font-bold leading-[1.25] tracking-[-0.02em] sm:text-[30px]">
-        {j.title1}<br />{j.title2}
-      </h2>
-      <p className="mt-2 whitespace-pre-line text-[18px] leading-[1.6] text-[#4A4A3A]">{j.sub}</p>
+    <section aria-labelledby="hl-join-title" data-testid="hellolife-join" className="relative">
+      <h2 id="hl-join-title" className="text-[24px] font-bold leading-[1.3] tracking-[-0.02em] sm:text-[28px]">{j.heading}</h2>
       {!done && (
-        <form onSubmit={submit} noValidate className="mt-4 grid gap-3 sm:grid-cols-2">
+        <form onSubmit={submit} noValidate className="mt-2 grid gap-3 sm:grid-cols-2">
           <label className="block text-[18px] font-semibold">{j.name}
             <input value={name} onChange={(e) => setName(e.target.value)} maxLength={40} autoComplete="name" className={field} data-testid="hl-name" />
           </label>
@@ -55,20 +50,33 @@ export function HelloLifeJoin() {
           </label>
           <input type="text" tabIndex={-1} aria-hidden="true" autoComplete="off" value={trap} onChange={(e) => setTrap(e.target.value)}
             className="pointer-events-none absolute left-0 top-0 h-px w-px overflow-hidden opacity-0 [clip:rect(0,0,0,0)]" name="website" />
-          <p className="text-[16px] leading-[1.55] text-[#4A4A3A] sm:col-span-2">
-            {j.note}{' '}
-            <a href={HELLOLIFE_PRIVACY} target="_blank" rel="noopener" className="inline-flex min-h-touch items-center gap-1 font-semibold text-free-dark underline">
-              {j.privacy}<ExternalLink size={16} aria-hidden="true" />
-            </a>
-          </p>
           <button type="submit" disabled={busy} data-testid="hl-submit"
-            className="min-h-[60px] rounded-[20px] bg-free px-6 text-[22px] font-bold text-white transition-[transform,background-color] duration-150 hover:bg-free-dark active:scale-[0.98] disabled:opacity-70 sm:col-span-2 sm:justify-self-start">
+            className="min-h-[60px] min-w-0 rounded-[20px] bg-free px-4 py-2 text-[22px] leading-[1.2] [overflow-wrap:anywhere] font-bold text-white transition-[transform,background-color] duration-150 hover:bg-free-dark active:scale-[0.98] disabled:opacity-70">
             {j.btn}
           </button>
+          <Visit label={j.visit} />
         </form>
       )}
       <p role="status" aria-live="polite" data-testid="hl-msg"
         className={`text-[18px] font-semibold ${msg ? 'mt-3' : ''} ${msg?.ok ? 'text-free-dark' : 'text-[#B42318]'}`}>{msg?.text}</p>
+      {done ? <div className="mt-3"><Visit label={j.visit} /></div> : (
+        <p className="mt-2 text-[15px] leading-[1.5] text-[#5A4A33]">
+          {j.note}{' '}
+          <a href={HELLOLIFE_PRIVACY} target="_blank" rel="noopener" className="inline-flex min-h-touch items-center gap-1 font-semibold text-free-dark underline">
+            {j.privacy}<ExternalLink size={16} aria-hidden="true" />
+          </a>
+        </p>
+      )}
     </section>
+  );
+}
+
+/** The only HelloLife365 element on the page besides the form: a plain shortcut to hellolife365.com. */
+function Visit({ label }: { label: string }) {
+  return (
+    <a href={HELLOLIFE_HOME} target="_blank" rel="noopener" data-testid="hl-visit"
+      className="flex min-h-[60px] min-w-0 items-center justify-center gap-2 rounded-[20px] border-2 border-free bg-white px-4 py-2 text-center text-[20px] leading-[1.2] [overflow-wrap:anywhere] font-bold text-free-dark transition-colors hover:bg-[#EEF7F1]">
+      {label}<ExternalLink size={20} aria-hidden="true" />
+    </a>
   );
 }

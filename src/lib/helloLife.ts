@@ -6,6 +6,7 @@
  */
 const HL_URL = 'https://uffrpnqfmecwzwuauktn.supabase.co';
 const HL_KEY = 'sb_publishable_2kcT5KK3T6lriBImLkpMLw_HdzzJvM3';
+export const HELLOLIFE_HOME = 'https://hellolife365.com/';
 export const HELLOLIFE_PRIVACY = 'https://hellolife365.com/privacy/';
 
 /** Where the sign-up came from (HelloLife365's `signups.source`). */

@@ -32,10 +32,8 @@ export const fil: Messages = {
     about: '{pic}. Ipadala ito sa pamilya, kaibigan o kakilala kapag gusto mong mangumusta. Libre at walang sign-up: i-share agad sa Messenger o ibang messaging app, o i-save bilang larawan. Puwede ka ring pumili ng ibang mensahe para sa parehong larawan.',
   },
   hlJoin: {
-    title1: 'Mas malusog, mas masaya,',
-    title2: 'bata 365 araw.',
-    badge: 'Libreng pagiging miyembro',
-    sub: 'Mula sa kalusugan, ehersisyo, laro sa isip at digital na pag-aaral hanggang sa paglalakbay at libangan.\nMasiyahan sa bago araw-araw kasama ang HelloLife365.',
+    heading: 'Libreng pag-sign up',
+    visit: 'Pumunta sa HelloLife365',
     name: 'Pangalan',
     contact: 'Email o numero ng telepono',
     note: 'Hindi kailangan ng password. Ang numero ng telepono ay sine-save kasama ang country code ng pinag-access-an mo. Sa pag-sign up, pumapayag kang gamitin ang pangalan at contact mo para lang sa pagpapadala ng balita.',

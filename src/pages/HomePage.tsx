@@ -1,7 +1,7 @@
 import { startTransition, useEffect, useMemo, useState } from 'react';
 import { LOCALES } from '../lib/locales';
-import { Link, useNavigate } from 'react-router-dom';
-import { ChevronRight, Pencil, RefreshCw, Search, Send, UserCheck, Zap } from 'lucide-react';
+import { Link } from 'react-router-dom';
+import { ChevronRight, Pencil, RefreshCw, Send, UserCheck, Zap } from 'lucide-react';
 import { useI18n } from '../i18n/I18nProvider';
 import { CARDS, PRIMARY_CARDS, cardById } from '../data/cards';
 import { CATEGORIES, isListedFor, listedCategories, regionOf } from '../data/categories';
@@ -18,7 +18,6 @@ import { Emoji } from '../components/Emoji';
 import { HeartIcon } from '../components/Icons';
 import { useToast } from '../components/Toast';
 import { AdSlot } from '../components/AdSlot';
-import { ChipStrip } from '../components/ChipStrip';
 import { InstallCard } from '../components/InstallCard';
 import { HelloLifeJoin } from '../components/HelloLifeJoin';
 import type { GreetingCard } from '../lib/types';
@@ -60,8 +59,6 @@ export function HomePage() {
   const newest = take(CARDS.filter(isListed).sort((a, b) => b.createdAt.localeCompare(a.createdAt)), 12);
   const popular = take([...byIds(popularIds).filter(isListed), ...CARDS.filter((c) => c.featured && isListed(c)), ...weekdayCards(CARDS), ...CARDS.filter(isListed)], 8);
 
-  const navigate = useNavigate();
-  const [q, setQ] = useState('');
   async function onSave() {
     const r = await shareCard('save', today, lang, {});
     if (r.kind === 'saved') toast(t.share.saved);
@@ -91,21 +88,7 @@ export function HomePage() {
             <h1 id="hero-title" className="text-[26px] font-bold leading-[1.15] tracking-[-0.03em] sm:text-[40px] lg:text-[50px]">{t.home.heroTitle}</h1>
             <p className="hidden max-w-[34rem] text-[18px] leading-[1.6] text-[#5A4A33] md:block">{t.today.lead}</p>
           </div>
-          <form role="search" onSubmit={(e) => { e.preventDefault(); navigate(path(`cards/${q.trim() ? `?q=${encodeURIComponent(q.trim())}` : ''}`)); }}
-            className="flex min-h-[60px] items-center gap-2 rounded-full border border-sun-light bg-white p-1.5 pl-5 shadow-[0_4px_14px_rgba(120,80,20,0.08)] focus-within:border-sun">
-            <Search size={22} aria-hidden="true" className="shrink-0 text-sun-deep" />
-            <label htmlFor="home-search" className="sr-only">{t.list.search}</label>
-            <input id="home-search" type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder={t.list.search} enterKeyHint="search"
-              className="min-w-0 flex-1 bg-transparent text-[18px] placeholder:text-[#76664F] focus:outline-none" data-testid="home-search" />
-            <button type="submit" className="flex min-h-[48px] shrink-0 items-center rounded-full bg-free px-5 text-[18px] font-bold text-white transition-transform duration-150 hover:bg-free-dark active:scale-[0.97]">{t.home.searchGo}</button>
-          </form>
-          <ChipStrip label={t.categories.title} prev={t.popular.prev} next={t.popular.next} activeKey="none">
-            {listedCategories(lang).map((c) => (
-              <Link key={c.id} to={path(`${c.id}/`)} className="flex min-h-touch shrink-0 snap-start items-center gap-2 rounded-full border border-sun-light bg-white py-1 pl-2 pr-4 text-[18px] font-semibold transition-colors hover:border-sun">
-                <Emoji name={c.emoji} size={30} /> {c.name[lang]}
-              </Link>
-            ))}
-          </ChipStrip>
+          <HelloLifeJoin />
         </div>
         <div key={today.id} className={`mx-auto w-full min-w-0 max-w-[min(100%,40vh)] md:max-w-[560px] md:justify-self-end ${offset > 0 ? 'motion-safe:animate-rise' : ''}`}>
           <h2 id="today-title" className="sr-only md:not-sr-only md:mb-2 md:block md:text-[22px] md:font-bold md:text-sun-deep">{t.today.title}</h2>
@@ -130,7 +113,6 @@ export function HomePage() {
       {/* Everything below the hero renders right after it, in small interruptible slices (startTransition), so the
           first screen is never held up by one long task. The placeholder keeps the footer below the fold meanwhile. */}
       {rest ? (<>
-      <HelloLifeJoin />
       <InstallCard />
 
       <section aria-labelledby="cat-title" className={panel}>

@@ -33,10 +33,8 @@ export const fr: Messages = {
     about: '{pic}. Envoyez-la à votre famille, à vos amis ou à toute personne à qui vous voulez faire plaisir. C’est gratuit et sans inscription : partagez-la directement sur WhatsApp ou une autre messagerie, ou enregistrez-la en image. Vous pouvez aussi choisir un autre message pour la même image.',
   },
   hlJoin: {
-    title1: 'Plus sain, plus heureux,',
-    title2: 'jeune 365 jours par an.',
-    badge: 'Adhésion gratuite',
-    sub: 'De la santé, de l\'exercice, des jeux de mémoire et de l\'apprentissage du numérique aux voyages et aux loisirs.\nProfitez chaque jour d\'une nouveauté avec HelloLife365.',
+    heading: 'Inscription gratuite',
+    visit: 'Aller sur HelloLife365',
     name: 'Nom',
     contact: 'Adresse e-mail ou numéro de téléphone',
     note: 'Pas de mot de passe. Le numéro est enregistré avec l\'indicatif de votre pays. En vous inscrivant, vous acceptez que votre nom et vos coordonnées servent uniquement à vous envoyer des nouvelles.',

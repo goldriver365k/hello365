@@ -33,10 +33,8 @@ export const vi: Messages = {
     about: '{pic}. Hãy gửi cho gia đình, bạn bè hay người quen khi bạn muốn gửi lời hỏi thăm. Miễn phí, không cần đăng ký: gửi ngay qua Messenger hoặc ứng dụng nhắn tin khác, hay lưu thành ảnh. Bạn cũng có thể chọn lời chúc khác cho cùng bức tranh.',
   },
   hlJoin: {
-    title1: 'Khỏe hơn, vui hơn,',
-    title2: 'trẻ hơn suốt 365 ngày.',
-    badge: 'Thành viên miễn phí',
-    sub: 'Từ sức khỏe, vận động, trò chơi trí não, học kỹ thuật số đến du lịch và sở thích.\nCùng HelloLife365 tận hưởng điều mới mẻ mỗi ngày.',
+    heading: 'Đăng ký thành viên miễn phí',
+    visit: 'Đến HelloLife365',
     name: 'Họ tên',
     contact: 'Email hoặc số điện thoại',
     note: 'Không cần mật khẩu. Số điện thoại được lưu cùng mã quốc gia của nơi bạn truy cập. Khi đăng ký, bạn đồng ý họ tên và thông tin liên lạc chỉ dùng để gửi tin.',

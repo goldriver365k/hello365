@@ -33,10 +33,8 @@ export const id: Messages = {
     about: '{pic}. Kirimkan kepada keluarga, teman, atau kenalan saat ingin menyampaikan salam. Gratis tanpa daftar: bagikan langsung lewat WhatsApp atau aplikasi pesan lain, atau simpan sebagai gambar. Anda juga bisa memilih ucapan lain untuk gambar yang sama.',
   },
   hlJoin: {
-    title1: 'Lebih sehat, lebih bahagia,',
-    title2: 'muda 365 hari.',
-    badge: 'Keanggotaan gratis',
-    sub: 'Dari kesehatan, olahraga, permainan otak, dan belajar digital hingga perjalanan dan hobi.\nNikmati hal baru setiap hari bersama HelloLife365.',
+    heading: 'Daftar anggota gratis',
+    visit: 'Buka HelloLife365',
     name: 'Nama',
     contact: 'Email atau nomor telepon',
     note: 'Tanpa kata sandi. Nomor telepon disimpan bersama kode negara tempat Anda mengakses. Dengan mendaftar, Anda setuju nama dan kontak hanya dipakai untuk mengirim kabar.',

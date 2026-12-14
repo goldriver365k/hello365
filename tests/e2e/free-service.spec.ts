@@ -35,11 +35,8 @@ test('home shows today card, 3 services, the categories in season without errors
   expect(errors).toEqual([]);
 });
 
-test('home search goes to all cards with the query; "make your own" opens the editor', async ({ page }) => {
-  await page.goto('/ko/');
-  await page.getByTestId('home-search').fill('생일');
-  await page.getByTestId('home-search').press('Enter');
-  await expect(page).toHaveURL(/\/ko\/cards\/\?q=%EC%83%9D%EC%9D%BC/);
+test('card search keeps the query in the URL; "make your own" opens the editor', async ({ page }) => {
+  await page.goto('/ko/cards/?q=%EC%83%9D%EC%9D%BC');
   await expect(page.getByTestId('list-search')).toHaveValue('생일');
   await page.goto('/ko/');
   await expect(page.locator('#newest-title')).toBeVisible();

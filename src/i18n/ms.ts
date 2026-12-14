@@ -32,10 +32,8 @@ export const ms: Messages = {
     about: '{pic}. Hantarkan kepada keluarga, rakan atau kenalan apabila anda ingin mengirim ucapan. Percuma tanpa daftar: kongsi terus melalui WhatsApp atau aplikasi mesej lain, atau simpan sebagai gambar. Anda juga boleh memilih ucapan lain untuk gambar yang sama.',
   },
   hlJoin: {
-    title1: 'Lebih sihat, lebih ceria,',
-    title2: 'muda 365 hari.',
-    badge: 'Keahlian percuma',
-    sub: 'Daripada kesihatan, senaman, permainan otak dan pembelajaran digital hingga pelancongan dan hobi.\nNikmati sesuatu yang baharu setiap hari bersama HelloLife365.',
+    heading: 'Daftar ahli percuma',
+    visit: 'Pergi ke HelloLife365',
     name: 'Nama',
     contact: 'E-mel atau nombor telefon',
     note: 'Tiada kata laluan. Nombor telefon disimpan bersama kod negara tempat anda mengakses. Dengan mendaftar, anda bersetuju nama dan hubungan hanya digunakan untuk menghantar berita.',

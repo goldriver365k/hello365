@@ -12,7 +12,12 @@ test('home HelloLife365 box adds the visitor to the HelloLife365 list', async ({
   });
   await page.goto('/ko/');
   const box = page.getByTestId('hellolife-join');
-  await expect(box.getByRole('heading', { name: /더 젊게 사는 365일/ })).toBeVisible();
+  await expect(box.getByRole('heading', { name: '무료 회원가입' })).toBeVisible();
+  // In the hero, where the search bar and category chips were; HelloLife365 itself is only a shortcut.
+  await expect(page.getByTestId('home-search')).toHaveCount(0);
+  await expect(page.getByTestId('hl-visit')).toHaveAttribute('href', 'https://hellolife365.com/');
+  const [heroTop, boxTop] = await Promise.all(['#hero-title', '[data-testid=hellolife-join]'].map((q) => page.locator(q).evaluate((e) => e.getBoundingClientRect().top)));
+  expect(boxTop - heroTop).toBeLessThan(400);
   await box.getByTestId('hl-submit').click();
   await expect(page.getByTestId('hl-msg')).toHaveText('이름을 입력해 주세요.');
   await page.getByTestId('hl-name').fill('홍길동');
