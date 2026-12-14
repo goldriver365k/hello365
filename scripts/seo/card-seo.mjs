@@ -8,7 +8,7 @@ import { MOTIF_WORDS } from './motif-words.mjs';
 const read = (p) => JSON.parse(readFileSync(new URL(p, import.meta.url), 'utf8'));
 export const IMAGE_MOTIFS = read('../../src/data/imageMotifs.json');
 
-const AND = { ko: ', ', en: ' and ', ja: 'と', zh: '和', tw: '和', es: ' y ', vi: ' và ', pt: ' e ', id: ' dan ', fr: ' et ', th: 'และ', hi: ' और ' };
+const AND = { ko: ', ', en: ' and ', ja: 'と', zh: '和', tw: '和', es: ' y ', vi: ' và ', pt: ' e ', id: ' dan ', fr: ' et ', th: 'และ', hi: ' और ', de: ' und ', it: ' e ', ru: ' и ', tr: ' ve ', ms: ' dan ', fil: ' at ', bn: ' ও ', ar: ' و' };
 const SEP = { ja: '、', zh: '、', tw: '、', th: ' ' };
 // Korean "and": 과 after a final consonant, 와 after a vowel (커피와 창가, 크리스마스 리스와 문)
 const koAnd = (w) => { const c = w.charCodeAt(w.length - 1) - 0xac00; return c >= 0 && c < 11172 && c % 28 ? '과 ' : '와 '; };
@@ -23,10 +23,12 @@ const WITH = {
   ko: '{m} 그림의 {cat} 인사카드', en: '{cat} card with {m}', ja: '{m}の{cat}カード', zh: '有{m}的{cat}问候卡', tw: '有{m}的{cat}問候卡',
   es: 'Tarjeta de «{cat}» con {m}', vi: 'Thiệp {cat} với {m}', pt: 'Cartão de “{cat}” com {m}', id: 'Kartu {cat} dengan {m}',
   fr: 'Carte « {cat} » avec {m}', th: 'การ์ด{cat} ภาพ{m}', hi: '{m} वाला {cat} कार्ड',
+  de: '{cat}-Karte mit {m}', it: 'Cartolina «{cat}» con {m}', ru: 'Открытка «{cat}» с изображением: {m}', tr: '{m} görselli {cat} kartı', ms: 'Kad {cat} dengan {m}', fil: '{cat} card na may {m}', bn: '{m} সহ {cat} কার্ড', ar: 'بطاقة {cat} مع {m}',
 };
 const PLAIN = {
   ko: '{cat} 인사카드', en: '{cat} greeting card', ja: '{cat}のあいさつカード', zh: '{cat}问候卡', tw: '{cat}問候卡', es: 'Tarjeta de «{cat}»',
   vi: 'Thiệp {cat}', pt: 'Cartão de “{cat}”', id: 'Kartu ucapan {cat}', fr: 'Carte « {cat} »', th: 'การ์ดอวยพร{cat}', hi: '{cat} शुभकामना कार्ड',
+  de: '{cat}-Grußkarte', it: 'Cartolina «{cat}»', ru: 'Открытка «{cat}»', tr: '{cat} tebrik kartı', ms: 'Kad ucapan {cat}', fil: '{cat} greeting card', bn: '{cat} শুভেচ্ছা কার্ড', ar: 'بطاقة تهنئة {cat}',
 };
 const fill = (tpl, vars) => tpl.replace(/\{(\w+)\}/g, (_, k) => vars[k]);
 

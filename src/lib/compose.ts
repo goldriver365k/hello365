@@ -37,6 +37,14 @@ const LANG_FONTS: Partial<Record<Lang, { sans: string; serif: string }>> = {
   id: { sans: '"Noto Sans", sans-serif', serif: '"Noto Serif", serif' },
   th: { sans: '"Noto Sans Thai", "Noto Sans", sans-serif', serif: '"Noto Serif Thai", "Noto Serif", serif' },
   hi: { sans: '"Noto Sans Devanagari", "Noto Sans", sans-serif', serif: '"Noto Serif Devanagari", "Noto Serif", serif' },
+  de: { sans: '"Noto Sans", sans-serif', serif: '"Noto Serif", serif' },
+  it: { sans: '"Noto Sans", sans-serif', serif: '"Noto Serif", serif' },
+  ru: { sans: '"Noto Sans", sans-serif', serif: '"Noto Serif", serif' },
+  tr: { sans: '"Noto Sans", sans-serif', serif: '"Noto Serif", serif' },
+  ms: { sans: '"Noto Sans", sans-serif', serif: '"Noto Serif", serif' },
+  fil: { sans: '"Noto Sans", sans-serif', serif: '"Noto Serif", serif' },
+  bn: { sans: '"Noto Sans Bengali", "Noto Sans", sans-serif', serif: '"Noto Serif Bengali", "Noto Serif", serif' },
+  ar: { sans: '"Noto Sans Arabic", "Noto Sans", sans-serif', serif: '"Noto Naskh Arabic", "Noto Serif", serif' },
 };
 /** Font choices shown in the editor: languages without Korean display fonts get sans + serif only. */
 export function fontChoices(lang: Lang): FontKey[] {

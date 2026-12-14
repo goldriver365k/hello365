@@ -4,6 +4,7 @@ import type { Lang } from '../lib/types';
 import { NotFoundPage } from './NotFoundPage';
 import { DOCS_EXTRA, DRAFT_NOTE_EXTRA, LEGAL_FALLBACK_NOTE } from './infoDocsI18n';
 import { DOCS_EXTRA2 } from './infoDocsI18n2';
+import { DOCS_EXTRA3, DRAFT_NOTE3, LEGAL_FALLBACK_NOTE3 } from './infoDocsI18n3';
 import { LEGAL_DOCS } from './legalDocsI18n';
 
 const CONTACT = 'goldriver365@gmail.com';
@@ -11,6 +12,7 @@ type Doc = { title: string; description: string; sections: [string, string[]][];
 
 const DRAFT_NOTE: Record<Lang, string> = {
   ...DRAFT_NOTE_EXTRA,
+  ...DRAFT_NOTE3,
   ko: '※ 본 문서는 서비스 출시 전 초안입니다. 자동 발송 기능 운영 전 법률 검토 후 확정됩니다.',
   en: '※ This is a pre-launch draft. It will be finalized after legal review before automated delivery goes live.',
 };
@@ -110,6 +112,8 @@ Object.assign(DOCS.about, DOCS_EXTRA.about);
 Object.assign(DOCS.guide, DOCS_EXTRA.guide);
 Object.assign(DOCS.about, DOCS_EXTRA2.about as unknown as Partial<Record<Lang, Doc>>);
 Object.assign(DOCS.guide, DOCS_EXTRA2.guide as unknown as Partial<Record<Lang, Doc>>);
+Object.assign(DOCS.about, DOCS_EXTRA3.about);
+Object.assign(DOCS.guide, DOCS_EXTRA3.guide);
 Object.assign(DOCS.privacy, LEGAL_DOCS.privacy);
 Object.assign(DOCS.terms, LEGAL_DOCS.terms);
 Object.assign(DOCS.copyright, LEGAL_DOCS.copyright);
@@ -123,7 +127,7 @@ export function InfoPage({ doc }: { doc: keyof typeof DOCS }) {
   return (
     <article className="mx-auto max-w-3xl space-y-6">
       <h1 className="text-[30px] font-extrabold">{d.title}</h1>
-      {!own && lang !== 'en' && lang !== 'ko' && <p className="rounded-2xl border-2 border-sun-light bg-white p-4 text-lg">{LEGAL_FALLBACK_NOTE[lang]}</p>}
+      {!own && lang !== 'en' && lang !== 'ko' && <p className="rounded-2xl border-2 border-sun-light bg-white p-4 text-lg">{{ ...LEGAL_FALLBACK_NOTE, ...LEGAL_FALLBACK_NOTE3 }[lang]}</p>}
       {d.draft && <p className="rounded-2xl border-2 border-sun bg-white p-4 text-lg">{DRAFT_NOTE[lang]}</p>}
       {d.sections.map(([h, ps]) => (
         <section key={h} className="space-y-2">

@@ -1,6 +1,6 @@
 // Delivery message strings (email, Telegram) per language. Keep in sync with src/lib/types.ts LANGS.
-export type DLang = 'ko' | 'en' | 'ja' | 'zh' | 'es' | 'vi' | 'pt' | 'id' | 'fr' | 'th' | 'hi' | 'tw';
-export const DLANGS: DLang[] = ['ko', 'en', 'ja', 'zh', 'es', 'vi', 'pt', 'id', 'fr', 'th', 'hi', 'tw'];
+export type DLang = 'ko' | 'en' | 'ja' | 'zh' | 'es' | 'vi' | 'pt' | 'id' | 'fr' | 'th' | 'hi' | 'tw' | 'de' | 'it' | 'ru' | 'tr' | 'ms' | 'fil' | 'bn' | 'ar';
+export const DLANGS: DLang[] = ['ko', 'en', 'ja', 'zh', 'es', 'vi', 'pt', 'id', 'fr', 'th', 'hi', 'tw', 'de', 'it', 'ru', 'tr', 'ms', 'fil', 'bn', 'ar'];
 export const toDLang = (l: string | null | undefined): DLang => (DLANGS as string[]).includes(l ?? '') ? (l as DLang) : 'en';
 
 interface Strings {
@@ -47,4 +47,28 @@ export const DELIVERY: Record<DLang, Strings> = {
   hi: { subject: (s) => (s ? `${s} की ओर से आपके लिए शुभकामना कार्ड 💌` : 'आज का शुभकामना कार्ड आ गया 💌'), from: (s) => `— प्यार सहित, ${s}`,
         share: 'यह कार्ड किसी और को भेजें', visit: 'HelloCard365 पर जाएँ', manage: 'समय बदलें · कार्ड पाना बंद करें', footer: 'यह ईमेल इसलिए भेजा गया है क्योंकि आपने शुभकामना कार्ड पाने की सहमति दी है।',
         tgMore: 'और कार्ड · भेजें', tgSettings: 'सेटिंग · बंद करें' },
+  de: { subject: (s) => (s ? `Eine Grußkarte von ${s} 💌` : 'Die Grußkarte des Tages ist da 💌'), from: (s) => `— Herzlich, ${s}`,
+        share: 'Diese Karte an jemanden senden', visit: 'HelloCard365 besuchen', manage: 'Zeit ändern · Abbestellen', footer: 'Sie erhalten diese E-Mail, weil Sie dem Empfang von Grußkarten zugestimmt haben.',
+        tgMore: 'Weitere Karten · Senden', tgSettings: 'Einstellungen · Abbestellen' },
+  it: { subject: (s) => (s ? `Una cartolina da ${s} 💌` : 'La cartolina di oggi è arrivata 💌'), from: (s) => `— Con affetto, ${s}`,
+        share: 'Invia questa cartolina a qualcuno', visit: 'Visita HelloCard365', manage: 'Cambia orario · Annulla l’iscrizione', footer: 'Ricevi questa email perché hai acconsentito a ricevere cartoline di auguri.',
+        tgMore: 'Altre cartoline · Invia', tgSettings: 'Impostazioni · Annulla l’iscrizione' },
+  ru: { subject: (s) => (s ? `Открытка от ${s} 💌` : 'Открытка дня уже здесь 💌'), from: (s) => `— С любовью, ${s}`,
+        share: 'Отправить эту открытку другому человеку', visit: 'Перейти на HelloCard365', manage: 'Изменить время · Отписаться', footer: 'Вы получили это письмо, потому что согласились получать открытки.',
+        tgMore: 'Ещё открытки · Отправить', tgSettings: 'Настройки · Отписаться' },
+  tr: { subject: (s) => (s ? `${s} size bir tebrik kartı gönderdi 💌` : 'Günün tebrik kartı geldi 💌'), from: (s) => `— Sevgiyle, ${s}`,
+        share: 'Bu kartı başkasına gönder', visit: 'HelloCard365’i ziyaret et', manage: 'Saati değiştir · Aboneliği bırak', footer: 'Bu e-postayı tebrik kartı almayı kabul ettiğiniz için alıyorsunuz.',
+        tgMore: 'Daha fazla kart · Gönder', tgSettings: 'Ayarlar · Aboneliği bırak' },
+  ms: { subject: (s) => (s ? `Kad ucapan daripada ${s} 💌` : 'Kad ucapan hari ini telah tiba 💌'), from: (s) => `— Salam sayang, ${s}`,
+        share: 'Hantar kad ini kepada seseorang', visit: 'Lawati HelloCard365', manage: 'Tukar masa · Berhenti melanggan', footer: 'Anda menerima e-mel ini kerana anda bersetuju menerima kad ucapan.',
+        tgMore: 'Lagi kad · Hantar', tgSettings: 'Tetapan · Berhenti melanggan' },
+  fil: { subject: (s) => (s ? `Greeting card mula kay ${s} 💌` : 'Narito na ang greeting card ngayong araw 💌'), from: (s) => `— Nagmamahal, ${s}`,
+        share: 'Ipadala ang card na ito sa iba', visit: 'Bisitahin ang HelloCard365', manage: 'Palitan ang oras · Mag-unsubscribe', footer: 'Natatanggap mo ang email na ito dahil pumayag kang tumanggap ng mga greeting card.',
+        tgMore: 'Iba pang card · Ipadala', tgSettings: 'Mga setting · Mag-unsubscribe' },
+  bn: { subject: (s) => (s ? `${s}-এর পাঠানো একটি শুভেচ্ছা কার্ড 💌` : 'আজকের শুভেচ্ছা কার্ড এসেছে 💌'), from: (s) => `— ভালোবাসায়, ${s}`,
+        share: 'এই কার্ড অন্য কাউকে পাঠান', visit: 'HelloCard365 দেখুন', manage: 'সময় বদলান · সাবস্ক্রিপশন বাতিল', footer: 'আপনি শুভেচ্ছা কার্ড পেতে সম্মত হয়েছেন বলে এই ইমেইল পাচ্ছেন।',
+        tgMore: 'আরও কার্ড · পাঠান', tgSettings: 'সেটিংস · বাতিল করুন' },
+  ar: { subject: (s) => (s ? `بطاقة تهنئة من ${s} 💌` : 'وصلت بطاقة تهنئة اليوم 💌'), from: (s) => `— مع المحبة، ${s}`,
+        share: 'أرسل هذه البطاقة إلى شخص ما', visit: 'زيارة HelloCard365', manage: 'تغيير الوقت · إلغاء الاشتراك', footer: 'تصلك هذه الرسالة لأنك وافقت على استلام بطاقات التهنئة.',
+        tgMore: 'المزيد من البطاقات · إرسال', tgSettings: 'الإعدادات · إلغاء الاشتراك' },
 };

@@ -77,6 +77,14 @@ for (const [lang, today, send] of [
   ['fr', 'Carte du jour', 'Envoyer une carte'],
   ['th', 'การ์ดวันนี้', 'ส่งการ์ดอวยพร'],
   ['tw', '今日卡片', '傳送問候卡'],
+  ['de', 'Karte des Tages', 'Grußkarte senden'],
+  ['it', 'Cartolina del giorno', 'Invia una cartolina'],
+  ['ru', 'Открытка дня', 'Отправить открытку'],
+  ['tr', 'Günün kartı', 'Tebrik kartı gönder'],
+  ['ms', 'Kad hari ini', 'Hantar kad ucapan'],
+  ['fil', 'Card Ngayong Araw', 'Magpadala ng Greeting Card'],
+  ['bn', 'আজকের কার্ড', 'শুভেচ্ছা কার্ড পাঠান'],
+  ['ar', 'بطاقة اليوم', 'أرسل بطاقة تهنئة'],
 ] as const) {
   test(`${lang} home and card page use ${lang} copy and render the card`, async ({ page }) => {
     const errors = collectErrors(page);
@@ -99,11 +107,11 @@ test('switching language keeps the same page', async ({ page }) => {
   await expect(page.locator('html')).toHaveAttribute('lang', 'vi');
 });
 
-test('language menu offers all 12 languages', async ({ page }) => {
+test('language menu offers all 20 languages', async ({ page }) => {
   await page.goto('/ko/');
   const opts = page.locator('header select option');
-  await expect(opts).toHaveCount(12);
-  await expect(opts).toHaveText(['한국어', 'English', '日本語', '中文', 'Español', 'Tiếng Việt', 'Português', 'Bahasa Indonesia', 'Français', 'ภาษาไทย', 'हिन्दी', '繁體中文']);
+  await expect(opts).toHaveCount(20);
+  await expect(opts).toHaveText(['한국어', 'English', '日本語', '中文', 'Español', 'Tiếng Việt', 'Português', 'Bahasa Indonesia', 'Français', 'ภาษาไทย', 'हिन्दी', '繁體中文', 'Deutsch', 'Italiano', 'Русский', 'Türkçe', 'Bahasa Melayu', 'Filipino', 'বাংলা', 'العربية']);
 });
 
 test('category page shows one card per picture and they render', async ({ page }) => {

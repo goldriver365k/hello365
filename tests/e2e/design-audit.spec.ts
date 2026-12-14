@@ -9,7 +9,7 @@ import AxeBuilder from '@axe-core/playwright';
  */
 const WIDTHS = [360, 390, 430, 768, 1024, 1280, 1440];
 const PAGES = ['/ko/', '/en/', '/ko/good-morning/', '/ko/card/love-001/', '/ko/login/', '/ko/my/?tab=receive', '/ko/my/?tab=send', '/ko/favorites/', '/ko/guide/', '/admin',
-  ...['ja', 'zh', 'es', 'vi', 'pt', 'id', 'fr', 'th', 'hi', 'tw'].flatMap((l) => [`/${l}/`, `/${l}/card/family-001/`, `/${l}/login/`])];
+  ...['ja', 'zh', 'es', 'vi', 'pt', 'id', 'fr', 'th', 'hi', 'tw', 'de', 'it', 'ru', 'tr', 'ms', 'fil', 'bn', 'ar'].flatMap((l) => [`/${l}/`, `/${l}/card/family-001/`, `/${l}/login/`])];
 
 test.describe('design audit', () => {
   test.beforeEach(({}, info) => { test.skip(info.project.name !== 'desktop', 'runs once with explicit viewports'); });

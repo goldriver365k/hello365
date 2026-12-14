@@ -99,6 +99,62 @@
 
 [[redirects]]
   from = "/"
+  to = "/de/"
+  status = 302
+  force = true
+  conditions = { Language = ["de"] }
+
+[[redirects]]
+  from = "/"
+  to = "/it/"
+  status = 302
+  force = true
+  conditions = { Language = ["it"] }
+
+[[redirects]]
+  from = "/"
+  to = "/ru/"
+  status = 302
+  force = true
+  conditions = { Language = ["ru"] }
+
+[[redirects]]
+  from = "/"
+  to = "/tr/"
+  status = 302
+  force = true
+  conditions = { Language = ["tr"] }
+
+[[redirects]]
+  from = "/"
+  to = "/ms/"
+  status = 302
+  force = true
+  conditions = { Language = ["ms"] }
+
+[[redirects]]
+  from = "/"
+  to = "/fil/"
+  status = 302
+  force = true
+  conditions = { Language = ["fil", "tl"] }
+
+[[redirects]]
+  from = "/"
+  to = "/bn/"
+  status = 302
+  force = true
+  conditions = { Language = ["bn"] }
+
+[[redirects]]
+  from = "/"
+  to = "/ar/"
+  status = 302
+  force = true
+  conditions = { Language = ["ar"] }
+
+[[redirects]]
+  from = "/"
   to = "/en/"
   status = 302
   force = true

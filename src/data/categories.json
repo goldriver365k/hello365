@@ -15,7 +15,15 @@
    "fr": "Bonjour",
    "th": "สวัสดีตอนเช้า",
    "hi": "सुप्रभात",
-   "tw": "早安"
+   "tw": "早安",
+   "de": "Guten Morgen",
+   "it": "Buongiorno",
+   "ru": "Доброе утро",
+   "tr": "Günaydın",
+   "ms": "Selamat Pagi",
+   "fil": "Magandang Umaga",
+   "bn": "শুভ সকাল",
+   "ar": "صباح الخير"
   },
   "seo": {
    "ko": {
@@ -65,6 +73,38 @@
    "tw": {
     "title": "早安圖片 · 免費早安問候卡",
     "description": "免費的早安圖片和問候語，一鍵分享到WhatsApp、Facebook等應用。每天送上新的早安卡片。"
+   },
+   "de": {
+    "title": "Guten-Morgen-Bilder & Karten — Kostenlose Morgengrüße",
+    "description": "Kostenlose Guten-Morgen-Bilder, Karten und Sprüche, die du mit einem Tippen per WhatsApp, Facebook und Telegram teilen kannst."
+   },
+   "it": {
+    "title": "Immagini e cartoline di buongiorno — Auguri del mattino gratis",
+    "description": "Immagini, cartoline e messaggi di buongiorno gratuiti da condividere con un tocco su WhatsApp, Facebook e Telegram."
+   },
+   "ru": {
+    "title": "Картинки и открытки «Доброе утро» — бесплатные пожелания",
+    "description": "Бесплатные картинки, открытки и пожелания «Доброе утро»: делитесь в WhatsApp, Facebook и Telegram одним касанием."
+   },
+   "tr": {
+    "title": "Günaydın Görselleri ve Kartları — Ücretsiz Sabah Dilekleri",
+    "description": "WhatsApp, Facebook ve Telegram’da tek dokunuşla paylaşabileceğiniz ücretsiz günaydın görselleri, kartları ve mesajları."
+   },
+   "ms": {
+    "title": "Gambar & Kad Selamat Pagi — Ucapan Pagi Percuma",
+    "description": "Gambar, kad dan mesej selamat pagi percuma yang boleh dikongsi melalui WhatsApp, Facebook dan Telegram dengan satu ketikan."
+   },
+   "fil": {
+    "title": "Mga Larawan at Card ng Magandang Umaga — Libreng Bati sa Umaga",
+    "description": "Libreng larawan, card at mensahe ng magandang umaga na maibabahagi sa WhatsApp, Facebook at Telegram sa isang tap."
+   },
+   "bn": {
+    "title": "শুভ সকালের ছবি ও কার্ড — বিনামূল্যে সকালের শুভেচ্ছা",
+    "description": "WhatsApp, Facebook ও Telegram-এ এক ট্যাপে শেয়ার করার মতো বিনামূল্যে শুভ সকালের ছবি, কার্ড ও বার্তা।"
+   },
+   "ar": {
+    "title": "صور وبطاقات صباح الخير — تهاني الصباح المجانية",
+    "description": "صور وبطاقات ورسائل صباح الخير مجانية يمكنك مشاركتها عبر WhatsApp وFacebook وTelegram بلمسة واحدة."
    }
   },
   "emoji": "sunrise"
@@ -85,7 +125,15 @@
    "fr": "Bonne journée",
    "th": "ขอให้เป็นวันที่ดี",
    "hi": "शुभ दिन",
-   "tw": "祝你愉快"
+   "tw": "祝你愉快",
+   "de": "Schönen Tag",
+   "it": "Buona giornata",
+   "ru": "Хорошего дня",
+   "tr": "İyi Günler",
+   "ms": "Selamat Sejahtera",
+   "fil": "Magandang Araw",
+   "bn": "শুভ দিন",
+   "ar": "يوم سعيد"
   },
   "seo": {
    "ko": {
@@ -135,6 +183,38 @@
    "tw": {
     "title": "祝你今天愉快圖片 · 每日問候",
     "description": "免費的“祝你今天愉快”問候卡，把每天的好心情送給家人朋友。"
+   },
+   "de": {
+    "title": "Schönen-Tag-Bilder — Kostenlose Tagesgrüße",
+    "description": "Kostenlose „Hab einen schönen Tag“-Karten und Tagesgrüße zum Teilen mit einem Tippen."
+   },
+   "it": {
+    "title": "Immagini di buona giornata — Auguri quotidiani gratis",
+    "description": "Cartoline di «buona giornata» e auguri quotidiani gratuiti da condividere con un tocco."
+   },
+   "ru": {
+    "title": "Картинки «Хорошего дня» — бесплатные пожелания на каждый день",
+    "description": "Бесплатные открытки «Хорошего дня» и ежедневные пожелания — отправляйте одним касанием."
+   },
+   "tr": {
+    "title": "İyi Günler Görselleri — Ücretsiz Günlük Dilekler",
+    "description": "Tek dokunuşla paylaşabileceğiniz ücretsiz “iyi günler” kartları ve günlük dilekler."
+   },
+   "ms": {
+    "title": "Gambar Selamat Hari — Ucapan Harian Percuma",
+    "description": "Kad \"semoga hari anda indah\" dan ucapan harian percuma untuk dikongsi dengan satu ketikan."
+   },
+   "fil": {
+    "title": "Mga Larawan ng Magandang Araw — Libreng Pang-araw-araw na Bati",
+    "description": "Libreng \"magandang araw\" na card at pang-araw-araw na bati na maibabahagi sa isang tap."
+   },
+   "bn": {
+    "title": "শুভ দিনের ছবি — বিনামূল্যে প্রতিদিনের শুভেচ্ছা",
+    "description": "এক ট্যাপে শেয়ার করার মতো বিনামূল্যে “আপনার দিনটি ভালো কাটুক” কার্ড ও প্রতিদিনের শুভেচ্ছা।"
+   },
+   "ar": {
+    "title": "صور يوم سعيد — تهاني يومية مجانية",
+    "description": "بطاقات «أتمنى لك يومًا سعيدًا» وتهاني يومية مجانية للمشاركة بلمسة واحدة."
    }
   },
   "emoji": "sun-face"
@@ -155,7 +235,15 @@
    "fr": "Santé",
    "th": "สุขภาพ",
    "hi": "स्वास्थ्य",
-   "tw": "健康"
+   "tw": "健康",
+   "de": "Gesundheit",
+   "it": "Salute",
+   "ru": "Здоровье",
+   "tr": "Sağlık",
+   "ms": "Kesihatan",
+   "fil": "Kalusugan",
+   "bn": "স্বাস্থ্য",
+   "ar": "الصحة"
   },
   "seo": {
    "ko": {
@@ -205,6 +293,38 @@
    "tw": {
     "title": "祝你健康 · 健康祝福卡",
     "description": "免費的健康祝福卡片，送上“身體健康”“保重身體”的溫暖問候。"
+   },
+   "de": {
+    "title": "Gesundheitswünsche — Grußkarten für Gesundheit",
+    "description": "Kostenlose Genesungs- und Bleib-gesund-Karten für Familie und Freunde."
+   },
+   "it": {
+    "title": "Auguri di buona salute — Cartoline per la salute",
+    "description": "Cartoline gratuite di pronta guarigione e di buona salute da condividere con famiglia e amici."
+   },
+   "ru": {
+    "title": "Пожелания здоровья — открытки о здоровье",
+    "description": "Бесплатные открытки «Выздоравливай» и «Будь здоров» для семьи и друзей."
+   },
+   "tr": {
+    "title": "Sağlık Dilekleri — Sağlık Tebrik Kartları",
+    "description": "Aileniz ve arkadaşlarınızla paylaşmak için ücretsiz geçmiş olsun ve sağlıklı kal kartları."
+   },
+   "ms": {
+    "title": "Ucapan Kesihatan — Kad Ucapan Kesihatan",
+    "description": "Kad semoga lekas sembuh dan kekal sihat percuma untuk dikongsi dengan keluarga dan rakan."
+   },
+   "fil": {
+    "title": "Mga Bati sa Kalusugan — Greeting Card para sa Kalusugan",
+    "description": "Libreng get-well at stay-healthy na greeting card para sa pamilya at mga kaibigan."
+   },
+   "bn": {
+    "title": "সুস্থতার শুভেচ্ছা — স্বাস্থ্য শুভেচ্ছা কার্ড",
+    "description": "পরিবার ও বন্ধুদের সঙ্গে শেয়ার করার জন্য বিনামূল্যে সুস্থ হয়ে ওঠা ও সুস্থ থাকার কার্ড।"
+   },
+   "ar": {
+    "title": "أمنيات الصحة — بطاقات تهنئة بالصحة",
+    "description": "بطاقات مجانية للشفاء العاجل والصحة الدائمة لمشاركتها مع العائلة والأصدقاء."
    }
   },
   "emoji": "herb"
@@ -225,7 +345,15 @@
    "fr": "Bonheur",
    "th": "ความสุข",
    "hi": "खुशी",
-   "tw": "幸福"
+   "tw": "幸福",
+   "de": "Glück",
+   "it": "Felicità",
+   "ru": "Счастье",
+   "tr": "Mutluluk",
+   "ms": "Kebahagiaan",
+   "fil": "Kaligayahan",
+   "bn": "সুখ",
+   "ar": "السعادة"
   },
   "seo": {
    "ko": {
@@ -275,6 +403,38 @@
    "tw": {
     "title": "幸福快樂圖片 · 幸福祝福卡",
     "description": "免費的幸福祝福卡，祝你今天開心快樂。"
+   },
+   "de": {
+    "title": "Glückliche-Tage-Bilder — Glückskarten",
+    "description": "Kostenlose Bilder und Wünsche, die jemandem den Tag verschönern."
+   },
+   "it": {
+    "title": "Immagini di giornata felice — Cartoline di felicità",
+    "description": "Immagini e auguri gratuiti per rendere più bella la giornata di qualcuno."
+   },
+   "ru": {
+    "title": "Картинки «Счастливого дня» — открытки о счастье",
+    "description": "Бесплатные картинки и пожелания, которые украсят чей-то день."
+   },
+   "tr": {
+    "title": "Mutlu Gün Görselleri — Mutluluk Kartları",
+    "description": "Birinin gününü güzelleştirecek ücretsiz görseller ve dilekler."
+   },
+   "ms": {
+    "title": "Gambar Hari Bahagia — Kad Kebahagiaan",
+    "description": "Gambar dan ucapan percuma untuk menceriakan hari seseorang."
+   },
+   "fil": {
+    "title": "Mga Larawan ng Masayang Araw — Card ng Kaligayahan",
+    "description": "Libreng larawan at bati na magpapasaya sa araw ng isang tao."
+   },
+   "bn": {
+    "title": "সুখের দিনের ছবি — সুখের শুভেচ্ছা কার্ড",
+    "description": "কারও দিনকে উজ্জ্বল করার জন্য বিনামূল্যে ছবি ও শুভেচ্ছা।"
+   },
+   "ar": {
+    "title": "صور يوم سعيد — بطاقات السعادة",
+    "description": "صور وتهانٍ مجانية تُدخل البهجة على يوم أحدهم."
    }
   },
   "emoji": "smile"
@@ -295,7 +455,15 @@
    "fr": "Merci",
    "th": "ขอบคุณ",
    "hi": "धन्यवाद",
-   "tw": "感謝"
+   "tw": "感謝",
+   "de": "Danke",
+   "it": "Grazie",
+   "ru": "Спасибо",
+   "tr": "Teşekkürler",
+   "ms": "Terima Kasih",
+   "fil": "Salamat",
+   "bn": "ধন্যবাদ",
+   "ar": "شكرًا"
   },
   "seo": {
    "ko": {
@@ -345,6 +513,38 @@
    "tw": {
     "title": "感謝卡 · 免費感恩問候",
     "description": "免費感謝卡片，表達你的感恩與謝意。"
+   },
+   "de": {
+    "title": "Danke-Bilder & Karten — Kostenlose Dankesworte",
+    "description": "Kostenlose Danke-Bilder, Karten und Nachrichten, um deine Dankbarkeit zu zeigen — per WhatsApp, Facebook oder SMS mit einem Tippen teilen."
+   },
+   "it": {
+    "title": "Immagini e cartoline di ringraziamento — Messaggi di gratitudine gratis",
+    "description": "Immagini, cartoline e messaggi di ringraziamento gratuiti per mostrare la tua gratitudine: condividili su WhatsApp, Facebook o SMS con un tocco."
+   },
+   "ru": {
+    "title": "Картинки и открытки «Спасибо» — бесплатные слова благодарности",
+    "description": "Бесплатные картинки, открытки и сообщения с благодарностью — отправляйте в WhatsApp, Facebook или SMS одним касанием."
+   },
+   "tr": {
+    "title": "Teşekkür Görselleri ve Kartları — Ücretsiz Minnet Mesajları",
+    "description": "Minnetinizi göstermek için ücretsiz teşekkür görselleri, kartları ve mesajları — WhatsApp, Facebook veya SMS ile tek dokunuşla paylaşın."
+   },
+   "ms": {
+    "title": "Gambar & Kad Terima Kasih — Mesej Penghargaan Percuma",
+    "description": "Gambar, kad dan mesej terima kasih percuma untuk menzahirkan penghargaan anda — kongsi melalui WhatsApp, Facebook atau SMS dengan satu ketikan."
+   },
+   "fil": {
+    "title": "Mga Larawan at Card ng Salamat — Libreng Mensahe ng Pasasalamat",
+    "description": "Libreng larawan, card at mensahe ng salamat para ipakita ang iyong pasasalamat — ibahagi sa WhatsApp, Facebook o text sa isang tap."
+   },
+   "bn": {
+    "title": "ধন্যবাদের ছবি ও কার্ড — বিনামূল্যে কৃতজ্ঞতার বার্তা",
+    "description": "কৃতজ্ঞতা জানাতে বিনামূল্যে ধন্যবাদের ছবি, কার্ড ও বার্তা — WhatsApp, Facebook বা এসএমএসে এক ট্যাপে শেয়ার করুন।"
+   },
+   "ar": {
+    "title": "صور وبطاقات شكرًا — رسائل امتنان مجانية",
+    "description": "صور وبطاقات ورسائل شكر مجانية للتعبير عن امتنانك — شاركها عبر WhatsApp أو Facebook أو الرسائل بلمسة واحدة."
    }
   },
   "emoji": "folded-hands"
@@ -365,7 +565,15 @@
    "fr": "Bonne chance",
    "th": "โชคดี",
    "hi": "शुभकामना",
-   "tw": "好運"
+   "tw": "好運",
+   "de": "Viel Glück",
+   "it": "Buona fortuna",
+   "ru": "Удачи",
+   "tr": "İyi Şanslar",
+   "ms": "Semoga Berjaya",
+   "fil": "Good Luck",
+   "bn": "শুভকামনা",
+   "ar": "حظًا سعيدًا"
   },
   "seo": {
    "ko": {
@@ -415,6 +623,38 @@
    "tw": {
     "title": "好運祝福 · 幸運問候卡",
     "description": "免費的好運祝福卡，祝你心想事成、好運連連。"
+   },
+   "de": {
+    "title": "Viel-Glück-Wünsche — Glückskarten",
+    "description": "Kostenlose Viel-Glück-Karten mit vierblättrigen Kleeblättern und goldenen Wünschen."
+   },
+   "it": {
+    "title": "Auguri di buona fortuna — Cartoline portafortuna",
+    "description": "Cartoline gratuite di buona fortuna con quadrifogli e auguri dorati."
+   },
+   "ru": {
+    "title": "Пожелания удачи — открытки на удачу",
+    "description": "Бесплатные открытки «Удачи» с четырёхлистным клевером и золотыми пожеланиями."
+   },
+   "tr": {
+    "title": "İyi Şans Dilekleri — Şans Kartları",
+    "description": "Dört yapraklı yonca ve altın dileklerle ücretsiz iyi şans kartları."
+   },
+   "ms": {
+    "title": "Ucapan Semoga Berjaya — Kad Tuah",
+    "description": "Kad semoga berjaya percuma dengan semanggi empat daun dan ucapan emas."
+   },
+   "fil": {
+    "title": "Mga Bati ng Good Luck — Card ng Swerte",
+    "description": "Libreng good luck card na may four-leaf clover at gintong pagbati."
+   },
+   "bn": {
+    "title": "শুভকামনার বার্তা — সৌভাগ্যের কার্ড",
+    "description": "চার পাতার ক্লোভার ও সোনালি শুভেচ্ছাসহ বিনামূল্যে শুভকামনার কার্ড।"
+   },
+   "ar": {
+    "title": "أمنيات الحظ السعيد — بطاقات الحظ",
+    "description": "بطاقات حظ سعيد مجانية مع البرسيم رباعي الأوراق وتمنيات ذهبية."
    }
   },
   "emoji": "clover"
@@ -435,7 +675,15 @@
    "fr": "Amour",
    "th": "ความรัก",
    "hi": "प्यार",
-   "tw": "愛情"
+   "tw": "愛情",
+   "de": "Liebe",
+   "it": "Amore",
+   "ru": "Любовь",
+   "tr": "Aşk",
+   "ms": "Cinta",
+   "fil": "Pag-ibig",
+   "bn": "ভালোবাসা",
+   "ar": "الحب"
   },
   "seo": {
    "ko": {
@@ -485,6 +733,38 @@
    "tw": {
     "title": "愛的問候卡 · 我愛你圖片",
     "description": "免費的愛情卡片，向心愛的人說“我愛你”。"
+   },
+   "de": {
+    "title": "Liebeskarten — Kostenlose „Ich liebe dich“-Bilder",
+    "description": "Kostenlose Liebes- und Vermiss-dich-Karten für einen besonderen Menschen."
+   },
+   "it": {
+    "title": "Cartoline d’amore — Immagini «ti amo» gratis",
+    "description": "Cartoline d’amore e di «mi manchi» gratuite da inviare a una persona speciale."
+   },
+   "ru": {
+    "title": "Открытки о любви — бесплатные картинки «Я люблю тебя»",
+    "description": "Бесплатные открытки о любви и «Скучаю» для особенного человека."
+   },
+   "tr": {
+    "title": "Aşk Kartları — Ücretsiz “Seni Seviyorum” Görselleri",
+    "description": "Özel birine göndermek için ücretsiz aşk ve özledim kartları."
+   },
+   "ms": {
+    "title": "Kad Cinta — Gambar \"Saya Cinta Awak\" Percuma",
+    "description": "Kad cinta dan rindu percuma untuk dihantar kepada insan istimewa."
+   },
+   "fil": {
+    "title": "Mga Love Card — Libreng Larawan ng \"I Love You\"",
+    "description": "Libreng love at miss-you card na maipapadala sa espesyal na tao."
+   },
+   "bn": {
+    "title": "ভালোবাসার কার্ড — বিনামূল্যে “ভালোবাসি” ছবি",
+    "description": "বিশেষ কাউকে পাঠানোর জন্য বিনামূল্যে ভালোবাসা ও মিস করার কার্ড।"
+   },
+   "ar": {
+    "title": "بطاقات الحب — صور «أحبك» مجانية",
+    "description": "بطاقات حب واشتياق مجانية لإرسالها إلى شخص عزيز."
    }
   },
   "emoji": "heart"
@@ -505,7 +785,15 @@
    "fr": "Amitié",
    "th": "มิตรภาพ",
    "hi": "दोस्ती",
-   "tw": "友誼"
+   "tw": "友誼",
+   "de": "Freundschaft",
+   "it": "Amicizia",
+   "ru": "Дружба",
+   "tr": "Dostluk",
+   "ms": "Persahabatan",
+   "fil": "Pagkakaibigan",
+   "bn": "বন্ধুত্ব",
+   "ar": "الصداقة"
   },
   "seo": {
    "ko": {
@@ -555,6 +843,38 @@
    "tw": {
     "title": "友誼卡 · 給朋友的問候",
     "description": "免費的友誼卡片，送給你最好的朋友。"
+   },
+   "de": {
+    "title": "Freundschaftskarten — Kostenlose Grüße für Freunde",
+    "description": "Kostenlose Freundschaftskarten, um Freunden zu danken und sie aufzumuntern."
+   },
+   "it": {
+    "title": "Cartoline di amicizia — Messaggi gratis per gli amici",
+    "description": "Cartoline di amicizia gratuite per ringraziare e rallegrare i tuoi amici."
+   },
+   "ru": {
+    "title": "Открытки о дружбе — бесплатные сообщения для друзей",
+    "description": "Бесплатные открытки о дружбе, чтобы поблагодарить и поддержать друзей."
+   },
+   "tr": {
+    "title": "Dostluk Kartları — Arkadaşlar İçin Ücretsiz Mesajlar",
+    "description": "Arkadaşlarınıza teşekkür etmek ve moral vermek için ücretsiz dostluk kartları."
+   },
+   "ms": {
+    "title": "Kad Persahabatan — Mesej Percuma untuk Rakan",
+    "description": "Kad persahabatan percuma untuk berterima kasih dan memberi semangat kepada rakan."
+   },
+   "fil": {
+    "title": "Mga Card ng Pagkakaibigan — Libreng Mensahe para sa mga Kaibigan",
+    "description": "Libreng friendship greeting card para magpasalamat at magpasaya ng mga kaibigan."
+   },
+   "bn": {
+    "title": "বন্ধুত্বের কার্ড — বন্ধুদের জন্য বিনামূল্যে বার্তা",
+    "description": "বন্ধুদের ধন্যবাদ জানাতে ও উৎসাহ দিতে বিনামূল্যে বন্ধুত্বের শুভেচ্ছা কার্ড।"
+   },
+   "ar": {
+    "title": "بطاقات الصداقة — رسائل مجانية للأصدقاء",
+    "description": "بطاقات صداقة مجانية لشكر الأصدقاء وتشجيعهم."
    }
   },
   "emoji": "handshake"
@@ -575,7 +895,15 @@
    "fr": "Encouragements",
    "th": "กำลังใจ",
    "hi": "हौसला",
-   "tw": "加油"
+   "tw": "加油",
+   "de": "Kopf hoch",
+   "it": "Coraggio",
+   "ru": "Не унывай",
+   "tr": "Moral",
+   "ms": "Semangat",
+   "fil": "Lakas ng Loob",
+   "bn": "সাহস",
+   "ar": "شدّ حيلك"
   },
   "seo": {
    "ko": {
@@ -625,6 +953,38 @@
    "tw": {
     "title": "加油卡 · 鼓勵的話",
     "description": "免費的加油鼓勵卡，為你在乎的人打氣。"
+   },
+   "de": {
+    "title": "Aufmunterungskarten — Kostenlose Mutmacher",
+    "description": "Kostenlose „Du schaffst das“- und Ermutigungskarten."
+   },
+   "it": {
+    "title": "Cartoline di incoraggiamento — Messaggi di sostegno gratis",
+    "description": "Cartoline gratuite «ce la puoi fare» e di incoraggiamento."
+   },
+   "ru": {
+    "title": "Открытки поддержки — бесплатные слова ободрения",
+    "description": "Бесплатные открытки «Ты справишься» и слова поддержки."
+   },
+   "tr": {
+    "title": "Moral Kartları — Ücretsiz Cesaret Mesajları",
+    "description": "Ücretsiz “yapabilirsin” ve cesaret verme kartları."
+   },
+   "ms": {
+    "title": "Kad Semangat — Mesej Galakan Percuma",
+    "description": "Kad \"awak boleh\" dan kad galakan percuma."
+   },
+   "fil": {
+    "title": "Mga Cheer Up Card — Libreng Mensahe ng Panghihikayat",
+    "description": "Libreng \"kaya mo 'yan\" at panghihikayat na card."
+   },
+   "bn": {
+    "title": "সাহস জোগানোর কার্ড — বিনামূল্যে উৎসাহের বার্তা",
+    "description": "বিনামূল্যে “তুমি পারবে” ও উৎসাহের কার্ড।"
+   },
+   "ar": {
+    "title": "بطاقات التشجيع — رسائل تحفيز مجانية",
+    "description": "بطاقات مجانية «أنت قادر» وبطاقات تشجيع."
    }
   },
   "emoji": "megaphone"
@@ -645,7 +1005,15 @@
    "fr": "Réconfort",
    "th": "ปลอบใจ",
    "hi": "सांत्वना",
-   "tw": "安慰"
+   "tw": "安慰",
+   "de": "Trost",
+   "it": "Conforto",
+   "ru": "Утешение",
+   "tr": "Teselli",
+   "ms": "Penghiburan",
+   "fil": "Pang-aaliw",
+   "bn": "সান্ত্বনা",
+   "ar": "المواساة"
   },
   "seo": {
    "ko": {
@@ -695,6 +1063,38 @@
    "tw": {
     "title": "安慰卡 · 慰問的話",
     "description": "免費的安慰與慰問卡片，在難過時陪伴對方。"
+   },
+   "de": {
+    "title": "Trost- & Anteilnahmekarten — Kostenlose Worte",
+    "description": "Kostenlose Ich-denke-an-dich- und Trostkarten für schwere Tage."
+   },
+   "it": {
+    "title": "Cartoline di conforto e vicinanza — Messaggi gratis",
+    "description": "Cartoline gratuite «ti penso» e di conforto per i giorni difficili."
+   },
+   "ru": {
+    "title": "Открытки утешения и сочувствия — бесплатные слова",
+    "description": "Бесплатные открытки «Думаю о тебе» и утешения на трудные дни."
+   },
+   "tr": {
+    "title": "Teselli ve Başsağlığı Kartları — Ücretsiz Mesajlar",
+    "description": "Zor günler için ücretsiz seni düşünüyorum ve teselli kartları."
+   },
+   "ms": {
+    "title": "Kad Penghiburan & Takziah — Mesej Percuma",
+    "description": "Kad \"saya memikirkan awak\" dan kad penghiburan percuma untuk hari yang sukar."
+   },
+   "fil": {
+    "title": "Mga Card ng Pang-aaliw at Pakikiramay — Libreng Mensahe",
+    "description": "Libreng \"iniisip kita\" at pang-aliw na card para sa mahihirap na araw."
+   },
+   "bn": {
+    "title": "সান্ত্বনা ও সমবেদনার কার্ড — বিনামূল্যে বার্তা",
+    "description": "কঠিন দিনের জন্য বিনামূল্যে “তোমার কথা ভাবছি” ও সান্ত্বনার কার্ড।"
+   },
+   "ar": {
+    "title": "بطاقات المواساة والتعزية — رسائل مجانية",
+    "description": "بطاقات «أفكر فيك» والمواساة المجانية للأيام الصعبة."
    }
   },
   "emoji": "hug"
@@ -715,7 +1115,15 @@
    "fr": "Anniversaire",
    "th": "วันเกิด",
    "hi": "जन्मदिन",
-   "tw": "生日"
+   "tw": "生日",
+   "de": "Geburtstag",
+   "it": "Compleanno",
+   "ru": "День рождения",
+   "tr": "Doğum Günü",
+   "ms": "Hari Lahir",
+   "fil": "Kaarawan",
+   "bn": "জন্মদিন",
+   "ar": "عيد الميلاد"
   },
   "seo": {
    "ko": {
@@ -765,6 +1173,38 @@
    "tw": {
     "title": "生日賀卡 · 生日快樂圖片",
     "description": "免費的生日賀卡和生日快樂圖片，馬上就能傳送。"
+   },
+   "de": {
+    "title": "Geburtstagskarten — Kostenlose Geburtstagsbilder",
+    "description": "Kostenlose Geburtstagskarten und Glückwünsche."
+   },
+   "it": {
+    "title": "Cartoline di compleanno — Immagini di buon compleanno gratis",
+    "description": "Cartoline di compleanno e messaggi di auguri gratuiti."
+   },
+   "ru": {
+    "title": "Открытки с днём рождения — бесплатные картинки",
+    "description": "Бесплатные открытки с днём рождения и поздравления."
+   },
+   "tr": {
+    "title": "Doğum Günü Kartları — Ücretsiz Doğum Günü Görselleri",
+    "description": "Ücretsiz doğum günü kartları ve tebrik mesajları."
+   },
+   "ms": {
+    "title": "Kad Hari Lahir — Gambar Selamat Hari Lahir Percuma",
+    "description": "Kad hari lahir dan mesej tahniah percuma."
+   },
+   "fil": {
+    "title": "Mga Birthday Greeting Card — Libreng Larawan ng Happy Birthday",
+    "description": "Libreng birthday greeting card at mensahe ng pagbati."
+   },
+   "bn": {
+    "title": "জন্মদিনের শুভেচ্ছা কার্ড — বিনামূল্যে শুভ জন্মদিনের ছবি",
+    "description": "বিনামূল্যে জন্মদিনের শুভেচ্ছা কার্ড ও অভিনন্দন বার্তা।"
+   },
+   "ar": {
+    "title": "بطاقات عيد الميلاد — صور عيد ميلاد سعيد مجانية",
+    "description": "بطاقات تهنئة بعيد الميلاد ورسائل تهنئة مجانية."
    }
   },
   "emoji": "cake"
@@ -785,7 +1225,15 @@
    "fr": "Félicitations",
    "th": "แสดงความยินดี",
    "hi": "बधाई",
-   "tw": "祝賀"
+   "tw": "祝賀",
+   "de": "Feiern",
+   "it": "Festeggiare",
+   "ru": "Поздравляем",
+   "tr": "Kutlama",
+   "ms": "Meraikan",
+   "fil": "Pagdiriwang",
+   "bn": "উদযাপন",
+   "ar": "احتفال"
   },
   "seo": {
    "ko": {
@@ -835,6 +1283,38 @@
    "tw": {
     "title": "祝賀卡 · 恭喜圖片",
     "description": "免費的祝賀卡片：升學、結婚、畢業、開業等。"
+   },
+   "de": {
+    "title": "Glückwunschkarten — Kostenlose Feierbilder",
+    "description": "Kostenlose Glückwunschkarten zu Hochzeit, Jubiläum und Erfolgen."
+   },
+   "it": {
+    "title": "Cartoline di congratulazioni — Immagini di festa gratis",
+    "description": "Cartoline di congratulazioni gratuite per matrimoni, anniversari e traguardi."
+   },
+   "ru": {
+    "title": "Поздравительные открытки — бесплатные праздничные картинки",
+    "description": "Бесплатные поздравительные открытки к свадьбе, юбилею и достижениям."
+   },
+   "tr": {
+    "title": "Tebrik Kartları — Ücretsiz Kutlama Görselleri",
+    "description": "Düğün, yıl dönümü ve başarılar için ücretsiz tebrik kartları."
+   },
+   "ms": {
+    "title": "Kad Tahniah — Gambar Perayaan Percuma",
+    "description": "Kad tahniah percuma untuk perkahwinan, ulang tahun dan pencapaian."
+   },
+   "fil": {
+    "title": "Mga Congratulations Card — Libreng Larawan ng Pagdiriwang",
+    "description": "Libreng congratulations card para sa kasal, anibersaryo at mga tagumpay."
+   },
+   "bn": {
+    "title": "অভিনন্দন কার্ড — বিনামূল্যে উদযাপনের ছবি",
+    "description": "বিয়ে, বার্ষিকী ও সাফল্যের জন্য বিনামূল্যে অভিনন্দন কার্ড।"
+   },
+   "ar": {
+    "title": "بطاقات التهنئة — صور احتفال مجانية",
+    "description": "بطاقات تهنئة مجانية للأعراس والذكريات السنوية والإنجازات."
    }
   },
   "emoji": "confetti"
@@ -855,7 +1335,15 @@
    "fr": "Bonsoir",
    "th": "สวัสดีตอนเย็น",
    "hi": "शुभ संध्या",
-   "tw": "晚上好"
+   "tw": "晚上好",
+   "de": "Guten Abend",
+   "it": "Buonasera",
+   "ru": "Добрый вечер",
+   "tr": "İyi Akşamlar",
+   "ms": "Selamat Petang",
+   "fil": "Magandang Gabi",
+   "bn": "শুভ সন্ধ্যা",
+   "ar": "مساء الخير"
   },
   "seo": {
    "ko": {
@@ -905,6 +1393,38 @@
    "tw": {
     "title": "晚上好圖片 · 晚間問候卡",
     "description": "免費的晚上好問候卡，一天結束時送上關懷。"
+   },
+   "de": {
+    "title": "Guten-Abend-Bilder — Abendgrüße",
+    "description": "Kostenlose Guten-Abend- und Gute-Nacht-Bilder für einen herzlichen Tagesausklang."
+   },
+   "it": {
+    "title": "Immagini di buonasera — Cartoline della sera",
+    "description": "Immagini gratuite di buonasera e buonanotte per chiudere la giornata con calore."
+   },
+   "ru": {
+    "title": "Картинки «Добрый вечер» — вечерние открытки",
+    "description": "Бесплатные картинки «Добрый вечер» и «Спокойной ночи», чтобы тепло завершить день."
+   },
+   "tr": {
+    "title": "İyi Akşamlar Görselleri — Akşam Kartları",
+    "description": "Günü sıcak bir şekilde bitirmek için ücretsiz iyi akşamlar ve iyi geceler görselleri."
+   },
+   "ms": {
+    "title": "Gambar Selamat Petang — Kad Ucapan Petang",
+    "description": "Gambar selamat petang dan selamat malam percuma untuk menamatkan hari dengan mesra."
+   },
+   "fil": {
+    "title": "Mga Larawan ng Magandang Gabi — Greeting Card sa Gabi",
+    "description": "Libreng larawan ng magandang gabi at good night para tapusin ang araw nang mainit."
+   },
+   "bn": {
+    "title": "শুভ সন্ধ্যার ছবি — সন্ধ্যার শুভেচ্ছা কার্ড",
+    "description": "দিনটি উষ্ণভাবে শেষ করতে বিনামূল্যে শুভ সন্ধ্যা ও শুভ রাত্রির ছবি।"
+   },
+   "ar": {
+    "title": "صور مساء الخير — بطاقات المساء",
+    "description": "صور مساء الخير وتصبح على خير المجانية لإنهاء اليوم بدفء."
    }
   },
   "emoji": "moon"
@@ -925,7 +1445,15 @@
    "fr": "Bonne nuit",
    "th": "ราตรีสวัสดิ์",
    "hi": "शुभ रात्रि",
-   "tw": "晚安"
+   "tw": "晚安",
+   "de": "Gute Nacht",
+   "it": "Buonanotte",
+   "ru": "Спокойной ночи",
+   "tr": "İyi Geceler",
+   "ms": "Selamat Malam",
+   "fil": "Good Night",
+   "bn": "শুভ রাত্রি",
+   "ar": "تصبح على خير"
   },
   "seo": {
    "ko": {
@@ -975,6 +1503,38 @@
    "tw": {
     "title": "晚安圖片 · 晚安卡片",
     "description": "免費的晚安圖片和祝福，送上甜美的夢。"
+   },
+   "de": {
+    "title": "Gute-Nacht-Bilder — Kostenlose Süße-Träume-Karten",
+    "description": "Kostenlose Gute-Nacht-Bilder und Wünsche für süße Träume."
+   },
+   "it": {
+    "title": "Immagini di buonanotte — Cartoline «sogni d’oro» gratis",
+    "description": "Immagini di buonanotte e auguri di sogni d’oro gratuiti."
+   },
+   "ru": {
+    "title": "Картинки «Спокойной ночи» — бесплатные открытки «Сладких снов»",
+    "description": "Бесплатные картинки «Спокойной ночи» и пожелания сладких снов."
+   },
+   "tr": {
+    "title": "İyi Geceler Görselleri — Ücretsiz Tatlı Rüyalar Kartları",
+    "description": "Ücretsiz iyi geceler görselleri ve tatlı rüyalar dilekleri."
+   },
+   "ms": {
+    "title": "Gambar Selamat Malam — Kad Mimpi Indah Percuma",
+    "description": "Gambar selamat malam dan ucapan mimpi indah percuma."
+   },
+   "fil": {
+    "title": "Mga Larawan ng Good Night — Libreng Sweet Dreams Card",
+    "description": "Libreng larawan ng good night at bati ng sweet dreams."
+   },
+   "bn": {
+    "title": "শুভ রাত্রির ছবি — বিনামূল্যে মিষ্টি স্বপ্নের কার্ড",
+    "description": "বিনামূল্যে শুভ রাত্রির ছবি ও মিষ্টি স্বপ্নের শুভেচ্ছা।"
+   },
+   "ar": {
+    "title": "صور تصبح على خير — بطاقات أحلام سعيدة مجانية",
+    "description": "صور تصبح على خير وتمنيات أحلام سعيدة مجانية."
    }
   },
   "emoji": "night"
@@ -995,7 +1555,15 @@
    "fr": "Jours de la semaine",
    "th": "ทักทายตามวัน",
    "hi": "हफ़्ते के दिन",
-   "tw": "每週問候"
+   "tw": "每週問候",
+   "de": "Wochentage",
+   "it": "Giorni della settimana",
+   "ru": "Дни недели",
+   "tr": "Haftanın Günleri",
+   "ms": "Hari dalam Seminggu",
+   "fil": "Mga Araw ng Linggo",
+   "bn": "সপ্তাহের দিন",
+   "ar": "أيام الأسبوع"
   },
   "seo": {
    "ko": {
@@ -1045,6 +1613,38 @@
    "tw": {
     "title": "每週七天問候卡",
     "description": "從週一到週日，每天都有免費的問候卡。"
+   },
+   "de": {
+    "title": "Schönen Montag bis Sonntag — Grüße für jeden Tag",
+    "description": "Schönen Montag, schönen Freitag, schönes Wochenende: kostenlose Bilder und Wünsche für jeden Wochentag, mit einem Tippen geteilt."
+   },
+   "it": {
+    "title": "Buon lunedì e buona domenica — Auguri per ogni giorno",
+    "description": "Buon lunedì, buon venerdì, buon weekend: immagini e auguri gratuiti per ogni giorno della settimana, da condividere con un tocco."
+   },
+   "ru": {
+    "title": "Хорошего понедельника и воскресенья — пожелания на каждый день",
+    "description": "Хорошего понедельника, пятницы и выходных: бесплатные картинки и пожелания на каждый день недели — отправляйте одним касанием."
+   },
+   "tr": {
+    "title": "Hayırlı Pazartesi’den Pazar’a — Her Gün İçin Dilekler",
+    "description": "Hayırlı pazartesi, hayırlı cumalar, iyi hafta sonları: haftanın her günü için tek dokunuşla paylaşılan ücretsiz görseller ve dilekler."
+   },
+   "ms": {
+    "title": "Selamat Hari Isnin hingga Ahad — Ucapan Setiap Hari",
+    "description": "Selamat hari Isnin, selamat hari Jumaat, selamat hujung minggu: gambar dan ucapan percuma untuk setiap hari dalam seminggu, kongsi dengan satu ketikan."
+   },
+   "fil": {
+    "title": "Happy Lunes hanggang Linggo — Bati para sa Bawat Araw",
+    "description": "Happy Monday, Happy Friday, happy weekend: libreng larawan at bati para sa bawat araw ng linggo na maibabahagi sa isang tap."
+   },
+   "bn": {
+    "title": "শুভ সোমবার থেকে রবিবার — প্রতিদিনের শুভেচ্ছা",
+    "description": "শুভ সোমবার, শুভ শুক্রবার, শুভ সপ্তাহান্ত: সপ্তাহের প্রতিটি দিনের জন্য এক ট্যাপে শেয়ার করার মতো বিনামূল্যে ছবি ও শুভেচ্ছা।"
+   },
+   "ar": {
+    "title": "اثنين سعيد حتى أحد سعيد — تهانٍ لكل يوم",
+    "description": "اثنين سعيد، جمعة مباركة، عطلة أسبوع سعيدة: صور وتهانٍ مجانية لكل يوم من الأسبوع للمشاركة بلمسة واحدة."
    }
   },
   "emoji": "calendar"
@@ -1065,7 +1665,15 @@
    "fr": "Saisons",
    "th": "ฤดูกาล",
    "hi": "मौसम की शुभकामनाएँ",
-   "tw": "四季問候"
+   "tw": "四季問候",
+   "de": "Jahreszeiten",
+   "it": "Stagioni",
+   "ru": "Времена года",
+   "tr": "Mevsimler",
+   "ms": "Musim",
+   "fil": "Mga Panahon",
+   "bn": "ঋতু",
+   "ar": "الفصول"
   },
   "seo": {
    "ko": {
@@ -1115,6 +1723,38 @@
    "tw": {
     "title": "四季問候卡 · 春夏秋冬",
     "description": "免費的春夏秋冬季節問候卡。"
+   },
+   "de": {
+    "title": "Jahreszeiten-Grußkarten — Frühling bis Winter",
+    "description": "Kostenlose Grüße für Frühling, Sommer, Herbst und Winter."
+   },
+   "it": {
+    "title": "Cartoline di auguri stagionali — Dalla primavera all’inverno",
+    "description": "Auguri stagionali gratuiti per primavera, estate, autunno e inverno."
+   },
+   "ru": {
+    "title": "Открытки по временам года — от весны до зимы",
+    "description": "Бесплатные открытки к весне, лету, осени и зиме."
+   },
+   "tr": {
+    "title": "Mevsim Tebrik Kartları — İlkbahardan Kışa",
+    "description": "İlkbahar, yaz, sonbahar ve kış için ücretsiz mevsim dilekleri."
+   },
+   "ms": {
+    "title": "Kad Ucapan Bermusim — Dari Musim Bunga hingga Musim Sejuk",
+    "description": "Ucapan bermusim percuma untuk musim bunga, panas, luruh dan sejuk."
+   },
+   "fil": {
+    "title": "Mga Seasonal Greeting Card — Mula Tagsibol hanggang Taglamig",
+    "description": "Libreng seasonal na bati para sa tagsibol, tag-init, taglagas at taglamig."
+   },
+   "bn": {
+    "title": "ঋতুর শুভেচ্ছা কার্ড — বসন্ত থেকে শীত",
+    "description": "বসন্ত, গ্রীষ্ম, শরৎ ও শীতের জন্য বিনামূল্যে ঋতুর শুভেচ্ছা।"
+   },
+   "ar": {
+    "title": "بطاقات تهنئة الفصول — من الربيع إلى الشتاء",
+    "description": "تهانٍ مجانية بفصول الربيع والصيف والخريف والشتاء."
    }
   },
   "emoji": "leaf"
@@ -1135,7 +1775,15 @@
    "fr": "Fêtes",
    "th": "เทศกาล",
    "hi": "त्योहार",
-   "tw": "節日"
+   "tw": "節日",
+   "de": "Feiertage",
+   "it": "Festività",
+   "ru": "Праздники",
+   "tr": "Bayramlar ve Tatiller",
+   "ms": "Hari Perayaan",
+   "fil": "Mga Pista Opisyal",
+   "bn": "ছুটি ও উৎসব",
+   "ar": "الأعياد والعطلات"
   },
   "seo": {
    "ko": {
@@ -1185,6 +1833,38 @@
    "tw": {
     "title": "節日賀卡 · 新年與聖誕",
     "description": "免費的新年、聖誕和節日問候卡。"
+   },
+   "de": {
+    "title": "Feiertagskarten — Neujahr & Weihnachten",
+    "description": "Kostenlose Neujahrs-, Weihnachts- und Feiertagskarten."
+   },
+   "it": {
+    "title": "Cartoline per le feste — Capodanno e Natale",
+    "description": "Cartoline gratuite di Capodanno, Natale e delle feste."
+   },
+   "ru": {
+    "title": "Праздничные открытки — Новый год и Рождество",
+    "description": "Бесплатные открытки к Новому году, Рождеству и другим праздникам."
+   },
+   "tr": {
+    "title": "Bayram ve Tatil Kartları — Yılbaşı ve Noel",
+    "description": "Ücretsiz yılbaşı, Noel ve tatil kartları."
+   },
+   "ms": {
+    "title": "Kad Hari Perayaan — Tahun Baru & Krismas",
+    "description": "Kad Tahun Baru, Krismas dan hari perayaan percuma."
+   },
+   "fil": {
+    "title": "Mga Holiday Greeting Card — Bagong Taon at Pasko",
+    "description": "Libreng Bagong Taon, Pasko at holiday greeting card."
+   },
+   "bn": {
+    "title": "ছুটির শুভেচ্ছা কার্ড — নতুন বছর ও বড়দিন",
+    "description": "বিনামূল্যে নতুন বছর, বড়দিন ও ছুটির শুভেচ্ছা কার্ড।"
+   },
+   "ar": {
+    "title": "بطاقات الأعياد — رأس السنة وعيد الميلاد",
+    "description": "بطاقات مجانية لرأس السنة وعيد الميلاد والأعياد."
    }
   },
   "emoji": "party"
@@ -1206,7 +1886,15 @@
    "fr": "Bon rétablissement",
    "th": "หายป่วยไวๆ",
    "hi": "जल्द स्वस्थ हों",
-   "tw": "早日康復"
+   "tw": "早日康復",
+   "de": "Gute Besserung",
+   "it": "Pronta guarigione",
+   "ru": "Выздоравливай",
+   "tr": "Geçmiş Olsun",
+   "ms": "Lekas Sembuh",
+   "fil": "Pagaling Ka",
+   "bn": "সুস্থ হয়ে উঠুন",
+   "ar": "الشفاء العاجل"
   },
   "seo": {
    "ko": {
@@ -1256,6 +1944,38 @@
    "tw": {
     "title": "早日康復卡 · 慰問祝福",
     "description": "送給生病的家人朋友的免費早日康復祝福卡。"
+   },
+   "de": {
+    "title": "Gute-Besserung-Karten — Kostenlose Genesungswünsche",
+    "description": "Kostenlose Gute-Besserung-Karten und Nachrichten für Familie und Freunde."
+   },
+   "it": {
+    "title": "Cartoline di pronta guarigione — Auguri di guarigione gratis",
+    "description": "Cartoline e messaggi di pronta guarigione gratuiti per famiglia e amici."
+   },
+   "ru": {
+    "title": "Открытки «Выздоравливай» — бесплатные пожелания скорейшего выздоровления",
+    "description": "Бесплатные открытки и сообщения с пожеланием скорейшего выздоровления для родных и друзей."
+   },
+   "tr": {
+    "title": "Geçmiş Olsun Kartları — Ücretsiz Şifa Dilekleri",
+    "description": "Aile ve arkadaşlar için ücretsiz geçmiş olsun kartları ve mesajları."
+   },
+   "ms": {
+    "title": "Kad Lekas Sembuh — Ucapan Pemulihan Percuma",
+    "description": "Kad dan mesej lekas sembuh percuma untuk keluarga dan rakan."
+   },
+   "fil": {
+    "title": "Mga Get Well Card — Libreng Bati ng Paggaling",
+    "description": "Libreng get well soon card at mensahe para sa pamilya at mga kaibigan."
+   },
+   "bn": {
+    "title": "সুস্থ হয়ে ওঠার কার্ড — বিনামূল্যে আরোগ্যের শুভেচ্ছা",
+    "description": "পরিবার ও বন্ধুদের জন্য বিনামূল্যে দ্রুত সুস্থ হয়ে ওঠার কার্ড ও বার্তা।"
+   },
+   "ar": {
+    "title": "بطاقات الشفاء العاجل — تمنيات الشفاء المجانية",
+    "description": "بطاقات ورسائل شفاء عاجل مجانية للعائلة والأصدقاء."
    }
   }
  },
@@ -1276,7 +1996,15 @@
    "fr": "Famille",
    "th": "ครอบครัว",
    "hi": "परिवार",
-   "tw": "家人"
+   "tw": "家人",
+   "de": "Familie",
+   "it": "Famiglia",
+   "ru": "Семья",
+   "tr": "Aile",
+   "ms": "Keluarga",
+   "fil": "Pamilya",
+   "bn": "পরিবার",
+   "ar": "العائلة"
   },
   "seo": {
    "ko": {
@@ -1326,6 +2054,38 @@
    "tw": {
     "title": "給家人的問候卡 · 母親節父親節",
     "description": "送給媽媽、爸爸、爺爺奶奶和孩子的免費家庭問候卡。"
+   },
+   "de": {
+    "title": "Familienkarten — Kostenlose Grüße für Mama, Papa & Großeltern",
+    "description": "Kostenlose Grußkarten für Mama, Papa, Großeltern und Kinder."
+   },
+   "it": {
+    "title": "Cartoline per la famiglia — Messaggi gratis per mamma, papà e nonni",
+    "description": "Cartoline di auguri gratuite per mamma, papà, nonni e figli."
+   },
+   "ru": {
+    "title": "Открытки для семьи — бесплатные слова для мамы, папы и бабушек с дедушками",
+    "description": "Бесплатные открытки для мамы, папы, бабушек, дедушек и детей."
+   },
+   "tr": {
+    "title": "Aile Kartları — Anne, Baba ve Büyükler İçin Ücretsiz Mesajlar",
+    "description": "Anne, baba, büyükanne, büyükbaba ve çocuklar için ücretsiz tebrik kartları."
+   },
+   "ms": {
+    "title": "Kad Keluarga — Mesej Percuma untuk Ibu, Ayah & Datuk Nenek",
+    "description": "Kad ucapan percuma untuk ibu, ayah, datuk, nenek dan anak-anak."
+   },
+   "fil": {
+    "title": "Mga Family Card — Libreng Mensahe para kay Nanay, Tatay at mga Lolo't Lola",
+    "description": "Libreng greeting card para kay nanay, tatay, mga lolo't lola at mga anak."
+   },
+   "bn": {
+    "title": "পারিবারিক কার্ড — মা, বাবা ও দাদা-দাদির জন্য বিনামূল্যে বার্তা",
+    "description": "মা, বাবা, দাদা-দাদি, নানা-নানি ও সন্তানদের জন্য বিনামূল্যে শুভেচ্ছা কার্ড।"
+   },
+   "ar": {
+    "title": "بطاقات العائلة — رسائل مجانية للأم والأب والأجداد",
+    "description": "بطاقات تهنئة مجانية للأم والأب والأجداد والأبناء."
    }
   }
  },
@@ -1346,7 +2106,15 @@
    "fr": "Nouvel An lunaire",
    "th": "ตรุษจีน",
    "hi": "चंद्र नववर्ष",
-   "tw": "春節"
+   "tw": "春節",
+   "de": "Mondneujahr",
+   "it": "Capodanno lunare",
+   "ru": "Лунный Новый год",
+   "tr": "Ay Yeni Yılı",
+   "ms": "Tahun Baru Cina",
+   "fil": "Lunar New Year",
+   "bn": "চান্দ্র নববর্ষ",
+   "ar": "رأس السنة القمرية"
   },
   "seo": {
    "ko": {
@@ -1396,6 +2164,38 @@
    "tw": {
     "title": "2027春節賀卡 · 羊年新春祝福",
     "description": "送給家人朋友的免費2027羊年春節賀卡和新春祝福圖片。"
+   },
+   "de": {
+    "title": "Mondneujahrskarten 2027 — Grüße zum Jahr der Ziege",
+    "description": "Kostenlose Mondneujahrskarten und Bilder 2027 zum Jahr der Ziege, mit Wünschen für Familie und Freunde."
+   },
+   "it": {
+    "title": "Cartoline di Capodanno lunare 2027 — Auguri per l’anno della Capra",
+    "description": "Cartoline e immagini gratuite per il Capodanno lunare 2027, anno della Capra, con auguri per famiglia e amici."
+   },
+   "ru": {
+    "title": "Открытки на Лунный Новый год 2027 — поздравления в год Козы",
+    "description": "Бесплатные открытки и картинки к Лунному Новому году 2027, году Козы, с пожеланиями для семьи и друзей."
+   },
+   "tr": {
+    "title": "Ay Yeni Yılı 2027 Kartları — Keçi Yılı Dilekleri",
+    "description": "Aile ve arkadaşlara dileklerle, Keçi Yılı için ücretsiz Ay Yeni Yılı 2027 kartları ve görselleri."
+   },
+   "ms": {
+    "title": "Kad Tahun Baru Cina 2027 — Ucapan Tahun Kambing",
+    "description": "Kad dan gambar Tahun Baru Cina 2027 percuma untuk Tahun Kambing, dengan ucapan untuk keluarga dan rakan."
+   },
+   "fil": {
+    "title": "Mga Lunar New Year 2027 Card — Bati para sa Taon ng Kambing",
+    "description": "Libreng Lunar New Year 2027 card at larawan para sa Taon ng Kambing, may mga bati para sa pamilya at mga kaibigan."
+   },
+   "bn": {
+    "title": "চান্দ্র নববর্ষ ২০২৭ কার্ড — ছাগলের বছরের শুভেচ্ছা",
+    "description": "পরিবার ও বন্ধুদের জন্য শুভেচ্ছাসহ ছাগলের বছরের বিনামূল্যে চান্দ্র নববর্ষ ২০২৭ কার্ড ও ছবি।"
+   },
+   "ar": {
+    "title": "بطاقات رأس السنة القمرية 2027 — تهاني عام الماعز",
+    "description": "بطاقات وصور مجانية لرأس السنة القمرية 2027، عام الماعز، مع تمنيات للعائلة والأصدقاء."
    }
   }
  },
@@ -1416,7 +2216,15 @@
    "fr": "Chuseok et lune des moissons",
    "th": "ชูซอก · ไหว้พระจันทร์",
    "hi": "चुसॉक और पूर्णिमा",
-   "tw": "中秋"
+   "tw": "中秋",
+   "de": "Chuseok & Mondfest",
+   "it": "Chuseok e Luna del raccolto",
+   "ru": "Чхусок и праздник Луны",
+   "tr": "Chuseok ve Hasat Ayı",
+   "ms": "Chuseok & Bulan Menuai",
+   "fil": "Chuseok at Harvest Moon",
+   "bn": "চুসোক ও ফসলের চাঁদ",
+   "ar": "تشوسوك وقمر الحصاد"
   },
   "seo": {
    "ko": {
@@ -1466,6 +2274,38 @@
    "tw": {
     "title": "中秋賀卡 · 中秋祝福",
     "description": "免費的中秋節賀卡和祝福語。"
+   },
+   "de": {
+    "title": "Chuseok- & Mondfest-Karten — Kostenlose Erntemond-Wünsche",
+    "description": "Kostenlose Chuseok- und Mittherbstfest-Karten für Familie und Freunde."
+   },
+   "it": {
+    "title": "Cartoline di Chuseok e Metà autunno — Auguri della Luna del raccolto gratis",
+    "description": "Cartoline gratuite per Chuseok e la Festa di Metà autunno da condividere con famiglia e amici."
+   },
+   "ru": {
+    "title": "Открытки на Чхусок и праздник середины осени — бесплатные пожелания",
+    "description": "Бесплатные открытки к Чхусок и празднику середины осени для семьи и друзей."
+   },
+   "tr": {
+    "title": "Chuseok ve Ay Festivali Kartları — Ücretsiz Hasat Ayı Dilekleri",
+    "description": "Aile ve arkadaşlar için ücretsiz Chuseok ve Sonbahar Ortası Festivali kartları."
+   },
+   "ms": {
+    "title": "Kad Chuseok & Pertengahan Musim Luruh — Ucapan Bulan Menuai Percuma",
+    "description": "Kad Chuseok dan Pesta Pertengahan Musim Luruh percuma untuk keluarga dan rakan."
+   },
+   "fil": {
+    "title": "Mga Chuseok at Mid-Autumn Card — Libreng Bati ng Harvest Moon",
+    "description": "Libreng Chuseok at Mid-Autumn festival card para sa pamilya at mga kaibigan."
+   },
+   "bn": {
+    "title": "চুসোক ও মধ্য-শরৎ কার্ড — বিনামূল্যে ফসলের চাঁদের শুভেচ্ছা",
+    "description": "পরিবার ও বন্ধুদের জন্য বিনামূল্যে চুসোক ও মধ্য-শরৎ উৎসবের কার্ড।"
+   },
+   "ar": {
+    "title": "بطاقات تشوسوك ومهرجان منتصف الخريف — تمنيات قمر الحصاد المجانية",
+    "description": "بطاقات مجانية لتشوسوك ومهرجان منتصف الخريف للعائلة والأصدقاء."
    }
   }
  },
@@ -1486,7 +2326,15 @@
    "fr": "Fête des parents",
    "th": "วันพ่อวันแม่",
    "hi": "माता-पिता दिवस",
-   "tw": "父母節"
+   "tw": "父母節",
+   "de": "Elterntag",
+   "it": "Festa dei genitori",
+   "ru": "День родителей",
+   "tr": "Ebeveynler Günü",
+   "ms": "Hari Ibu Bapa",
+   "fil": "Araw ng mga Magulang",
+   "bn": "অভিভাবক দিবস",
+   "ar": "يوم الوالدين"
   },
   "seo": {
    "ko": {
@@ -1536,6 +2384,38 @@
    "tw": {
     "title": "父母節賀卡 · 母親節父親節祝福",
     "description": "送給爸爸媽媽的免費感恩賀卡。"
+   },
+   "de": {
+    "title": "Elterntagskarten — Mutter- & Vatertagsgrüße",
+    "description": "Kostenlose Karten, um Mama und Papa zum Eltern-, Mutter- und Vatertag zu danken."
+   },
+   "it": {
+    "title": "Cartoline per la festa dei genitori — Messaggi per la mamma e il papà",
+    "description": "Cartoline gratuite per ringraziare mamma e papà nella festa dei genitori, della mamma e del papà."
+   },
+   "ru": {
+    "title": "Открытки ко Дню родителей — слова для мамы и папы",
+    "description": "Бесплатные открытки, чтобы поблагодарить маму и папу в День родителей, День матери и День отца."
+   },
+   "tr": {
+    "title": "Ebeveynler Günü Kartları — Anneler ve Babalar Günü Mesajları",
+    "description": "Ebeveynler, Anneler ve Babalar Günü’nde anne ve babaya teşekkür etmek için ücretsiz kartlar."
+   },
+   "ms": {
+    "title": "Kad Hari Ibu Bapa — Mesej Hari Ibu & Hari Bapa",
+    "description": "Kad percuma untuk berterima kasih kepada ibu dan ayah pada Hari Ibu Bapa, Hari Ibu dan Hari Bapa."
+   },
+   "fil": {
+    "title": "Mga Card para sa Araw ng mga Magulang — Mensahe sa Mother's at Father's Day",
+    "description": "Libreng card para pasalamatan sina nanay at tatay sa Araw ng mga Magulang, Mother's Day at Father's Day."
+   },
+   "bn": {
+    "title": "অভিভাবক দিবসের কার্ড — মা ও বাবা দিবসের বার্তা",
+    "description": "অভিভাবক দিবস, মা দিবস ও বাবা দিবসে মা-বাবাকে ধন্যবাদ জানাতে বিনামূল্যে কার্ড।"
+   },
+   "ar": {
+    "title": "بطاقات يوم الوالدين — رسائل عيد الأم وعيد الأب",
+    "description": "بطاقات مجانية لشكر الأم والأب في يوم الوالدين وعيد الأم وعيد الأب."
    }
   }
  },
@@ -1556,7 +2436,15 @@
    "fr": "Journée des enseignants",
    "th": "วันครู",
    "hi": "शिक्षक दिवस",
-   "tw": "教師節"
+   "tw": "教師節",
+   "de": "Lehrertag",
+   "it": "Giornata degli insegnanti",
+   "ru": "День учителя",
+   "tr": "Öğretmenler Günü",
+   "ms": "Hari Guru",
+   "fil": "Araw ng mga Guro",
+   "bn": "শিক্ষক দিবস",
+   "ar": "يوم المعلم"
   },
   "seo": {
    "ko": {
@@ -1606,6 +2494,38 @@
    "tw": {
     "title": "教師節賀卡 · 感謝老師",
     "description": "送給老師的免費感恩賀卡。"
+   },
+   "de": {
+    "title": "Lehrertagskarten — Kostenlose Dankesworte für Lehrer",
+    "description": "Kostenlose Karten, um deinen Lehrerinnen und Lehrern zu danken."
+   },
+   "it": {
+    "title": "Cartoline per gli insegnanti — Messaggi di ringraziamento gratis",
+    "description": "Cartoline gratuite per ringraziare i tuoi insegnanti."
+   },
+   "ru": {
+    "title": "Открытки ко Дню учителя — бесплатные слова благодарности",
+    "description": "Бесплатные открытки, чтобы поблагодарить своих учителей."
+   },
+   "tr": {
+    "title": "Öğretmenler Günü Kartları — Öğretmenlere Ücretsiz Teşekkür Mesajları",
+    "description": "Öğretmenlerinize teşekkür etmek için ücretsiz kartlar."
+   },
+   "ms": {
+    "title": "Kad Hari Guru — Mesej Terima Kasih Percuma untuk Guru",
+    "description": "Kad percuma untuk berterima kasih kepada guru anda."
+   },
+   "fil": {
+    "title": "Mga Card para sa Araw ng mga Guro — Libreng Mensahe ng Pasasalamat",
+    "description": "Libreng card para pasalamatan ang iyong mga guro."
+   },
+   "bn": {
+    "title": "শিক্ষক দিবসের কার্ড — শিক্ষকদের জন্য বিনামূল্যে ধন্যবাদ বার্তা",
+    "description": "শিক্ষকদের ধন্যবাদ জানাতে বিনামূল্যে কার্ড।"
+   },
+   "ar": {
+    "title": "بطاقات يوم المعلم — رسائل شكر مجانية للمعلمين",
+    "description": "بطاقات مجانية لشكر معلميك."
    }
   }
  },
@@ -1626,7 +2546,15 @@
    "fr": "Noël",
    "th": "คริสต์มาส",
    "hi": "क्रिसमस",
-   "tw": "聖誕節"
+   "tw": "聖誕節",
+   "de": "Weihnachten",
+   "it": "Natale",
+   "ru": "Рождество",
+   "tr": "Noel",
+   "ms": "Krismas",
+   "fil": "Pasko",
+   "bn": "বড়দিন",
+   "ar": "عيد الميلاد المجيد"
   },
   "seo": {
    "ko": {
@@ -1676,6 +2604,38 @@
    "tw": {
     "title": "2026聖誕賀卡 · 聖誕快樂圖片",
     "description": "精美的免費2026聖誕賀卡、聖誕快樂圖片和祝福語，一鍵分享給家人朋友。"
+   },
+   "de": {
+    "title": "Weihnachtskarten 2026 — Kostenlose Frohe-Weihnachten-Bilder",
+    "description": "Kostenlose Frohe-Weihnachten-Bilder und Weihnachtskarten 2026 mit herzlichen Wünschen zum Teilen per WhatsApp, Facebook oder SMS."
+   },
+   "it": {
+    "title": "Cartoline di Natale 2026 — Immagini di buon Natale gratis",
+    "description": "Immagini di buon Natale e cartoline natalizie 2026 gratuite, con calorosi auguri da condividere su WhatsApp, Facebook o SMS."
+   },
+   "ru": {
+    "title": "Рождественские открытки 2026 — бесплатные картинки «С Рождеством»",
+    "description": "Бесплатные картинки «С Рождеством» и рождественские открытки 2026 с тёплыми пожеланиями для WhatsApp, Facebook или SMS."
+   },
+   "tr": {
+    "title": "Noel Kartları 2026 — Ücretsiz Mutlu Noeller Görselleri",
+    "description": "WhatsApp, Facebook veya SMS ile paylaşabileceğiniz sıcak dileklerle ücretsiz mutlu Noeller görselleri ve 2026 Noel kartları."
+   },
+   "ms": {
+    "title": "Kad Krismas 2026 — Gambar Selamat Hari Krismas Percuma",
+    "description": "Gambar Selamat Hari Krismas percuma dan kad Krismas 2026 dengan ucapan mesra untuk dikongsi melalui WhatsApp, Facebook atau SMS."
+   },
+   "fil": {
+    "title": "Mga Christmas Card 2026 — Libreng Larawan ng Merry Christmas",
+    "description": "Libreng larawan ng Merry Christmas at Christmas card 2026 na may maiinit na pagbati na maibabahagi sa WhatsApp, Facebook o text."
+   },
+   "bn": {
+    "title": "বড়দিনের কার্ড ২০২৬ — বিনামূল্যে শুভ বড়দিনের ছবি",
+    "description": "WhatsApp, Facebook বা এসএমএসে শেয়ার করার জন্য উষ্ণ শুভেচ্ছাসহ বিনামূল্যে শুভ বড়দিনের ছবি ও ২০২৬ সালের বড়দিনের কার্ড।"
+   },
+   "ar": {
+    "title": "بطاقات عيد الميلاد المجيد 2026 — صور عيد ميلاد مجيد مجانية",
+    "description": "صور عيد ميلاد مجيد مجانية وبطاقات 2026 بتمنيات دافئة للمشاركة عبر WhatsApp أو Facebook أو الرسائل."
    }
   }
  },
@@ -1696,7 +2656,15 @@
    "fr": "Nouvel An",
    "th": "ปีใหม่",
    "hi": "नया साल",
-   "tw": "新年"
+   "tw": "新年",
+   "de": "Neujahr",
+   "it": "Capodanno",
+   "ru": "Новый год",
+   "tr": "Yılbaşı",
+   "ms": "Tahun Baru",
+   "fil": "Bagong Taon",
+   "bn": "নতুন বছর",
+   "ar": "رأس السنة"
   },
   "seo": {
    "ko": {
@@ -1746,6 +2714,38 @@
    "tw": {
     "title": "2027新年賀卡 · 丁未羊年",
     "description": "2027丁未羊年免費新年賀卡與祝福。"
+   },
+   "de": {
+    "title": "Frohes neues Jahr 2027 — Kostenlose Karten & Bilder",
+    "description": "Kostenlose Bilder und Karten zum neuen Jahr 2027 mit Neujahrswünschen für WhatsApp, Facebook oder SMS."
+   },
+   "it": {
+    "title": "Buon anno 2027 — Cartoline e immagini gratis",
+    "description": "Immagini e cartoline gratuite di buon anno 2027 con auguri da inviare su WhatsApp, Facebook o SMS."
+   },
+   "ru": {
+    "title": "С Новым годом 2027 — бесплатные открытки и картинки",
+    "description": "Бесплатные картинки и открытки «С Новым годом 2027» с пожеланиями для WhatsApp, Facebook или SMS."
+   },
+   "tr": {
+    "title": "Mutlu Yıllar 2027 Kartları ve Görselleri — Ücretsiz",
+    "description": "WhatsApp, Facebook veya SMS ile gönderebileceğiniz yeni yıl dilekleriyle ücretsiz Mutlu Yıllar 2027 görselleri ve kartları."
+   },
+   "ms": {
+    "title": "Kad & Gambar Selamat Tahun Baru 2027 — Percuma",
+    "description": "Gambar dan kad Selamat Tahun Baru 2027 percuma dengan ucapan tahun baru untuk dihantar melalui WhatsApp, Facebook atau SMS."
+   },
+   "fil": {
+    "title": "Mga Happy New Year 2027 Card at Larawan — Libre",
+    "description": "Libreng larawan at card ng Happy New Year 2027 na may pagbati para sa WhatsApp, Facebook o text."
+   },
+   "bn": {
+    "title": "শুভ নববর্ষ ২০২৭ কার্ড ও ছবি — বিনামূল্যে",
+    "description": "WhatsApp, Facebook বা এসএমএসে পাঠানোর জন্য নববর্ষের শুভেচ্ছাসহ বিনামূল্যে শুভ নববর্ষ ২০২৭ ছবি ও কার্ড।"
+   },
+   "ar": {
+    "title": "بطاقات وصور سنة سعيدة 2027 — مجانًا",
+    "description": "صور وبطاقات مجانية لسنة سعيدة 2027 مع تمنيات العام الجديد للإرسال عبر WhatsApp أو Facebook أو الرسائل."
    }
   }
  },
@@ -1766,7 +2766,15 @@
    "fr": "Saint-Valentin",
    "th": "วาเลนไทน์",
    "hi": "वैलेंटाइन डे",
-   "tw": "情人節"
+   "tw": "情人節",
+   "de": "Valentinstag",
+   "it": "San Valentino",
+   "ru": "День святого Валентина",
+   "tr": "Sevgililer Günü",
+   "ms": "Hari Valentine",
+   "fil": "Araw ng mga Puso",
+   "bn": "ভ্যালেন্টাইনস ডে",
+   "ar": "عيد الحب"
   },
   "seo": {
    "ko": {
@@ -1816,6 +2824,38 @@
    "tw": {
     "title": "情人節賀卡 · 甜蜜告白",
     "description": "情人節免費甜蜜愛情賀卡。"
+   },
+   "de": {
+    "title": "Valentinstagskarten — Liebevolle Botschaften",
+    "description": "Kostenlose Valentinstagskarten mit liebevollen Botschaften."
+   },
+   "it": {
+    "title": "Cartoline di San Valentino — Dolci messaggi d’amore",
+    "description": "Cartoline di San Valentino gratuite con dolci messaggi d’amore."
+   },
+   "ru": {
+    "title": "Открытки на День святого Валентина — нежные слова любви",
+    "description": "Бесплатные открытки на День святого Валентина с нежными словами любви."
+   },
+   "tr": {
+    "title": "Sevgililer Günü Kartları — Tatlı Aşk Mesajları",
+    "description": "Tatlı aşk mesajlarıyla ücretsiz Sevgililer Günü kartları."
+   },
+   "ms": {
+    "title": "Kad Hari Valentine — Mesej Cinta Manis",
+    "description": "Kad Hari Valentine percuma dengan mesej cinta yang manis."
+   },
+   "fil": {
+    "title": "Mga Valentine's Day Card — Matatamis na Mensahe ng Pag-ibig",
+    "description": "Libreng Valentine's Day card na may matatamis na mensahe ng pag-ibig."
+   },
+   "bn": {
+    "title": "ভ্যালেন্টাইনস ডে কার্ড — মিষ্টি ভালোবাসার বার্তা",
+    "description": "মিষ্টি ভালোবাসার বার্তাসহ বিনামূল্যে ভ্যালেন্টাইনস ডে কার্ড।"
+   },
+   "ar": {
+    "title": "بطاقات عيد الحب — رسائل حب عذبة",
+    "description": "بطاقات عيد الحب مجانية مع رسائل حب عذبة."
    }
   }
  },
@@ -1836,7 +2876,15 @@
    "fr": "Fête des enfants",
    "th": "วันเด็ก",
    "hi": "बाल दिवस",
-   "tw": "兒童節"
+   "tw": "兒童節",
+   "de": "Kindertag",
+   "it": "Giornata dei bambini",
+   "ru": "День защиты детей",
+   "tr": "Çocuk Bayramı",
+   "ms": "Hari Kanak-kanak",
+   "fil": "Araw ng mga Bata",
+   "bn": "শিশু দিবস",
+   "ar": "يوم الطفل"
   },
   "seo": {
    "ko": {
@@ -1886,6 +2934,38 @@
    "tw": {
     "title": "兒童節賀卡 · 送給孩子的祝福",
     "description": "送給孩子和孫輩的免費兒童節賀卡。"
+   },
+   "de": {
+    "title": "Kindertagskarten — Wünsche für Kinder",
+    "description": "Kostenlose Kindertagskarten für deine Kinder und Enkel."
+   },
+   "it": {
+    "title": "Cartoline per la giornata dei bambini — Auguri per i più piccoli",
+    "description": "Cartoline gratuite per la giornata dei bambini, per i tuoi figli e nipoti."
+   },
+   "ru": {
+    "title": "Открытки ко Дню защиты детей — пожелания детям",
+    "description": "Бесплатные открытки ко Дню защиты детей для ваших детей и внуков."
+   },
+   "tr": {
+    "title": "Çocuk Bayramı Kartları — Çocuklara Dilekler",
+    "description": "Çocuklarınız ve torunlarınız için ücretsiz Çocuk Bayramı kartları."
+   },
+   "ms": {
+    "title": "Kad Hari Kanak-kanak — Ucapan untuk Anak-anak",
+    "description": "Kad Hari Kanak-kanak percuma untuk anak dan cucu anda."
+   },
+   "fil": {
+    "title": "Mga Card para sa Araw ng mga Bata — Bati para sa mga Bata",
+    "description": "Libreng Children's Day card para sa iyong mga anak at apo."
+   },
+   "bn": {
+    "title": "শিশু দিবসের কার্ড — শিশুদের জন্য শুভেচ্ছা",
+    "description": "আপনার সন্তান ও নাতি-নাতনিদের জন্য বিনামূল্যে শিশু দিবসের কার্ড।"
+   },
+   "ar": {
+    "title": "بطاقات يوم الطفل — تمنيات للأطفال",
+    "description": "بطاقات يوم الطفل المجانية لأبنائك وأحفادك."
    }
   }
  },
@@ -1907,7 +2987,15 @@
    "fr": "Faire-part de mariage",
    "th": "การ์ดเชิญงานแต่ง",
    "hi": "विवाह निमंत्रण",
-   "tw": "結婚喜帖"
+   "tw": "結婚喜帖",
+   "de": "Hochzeitseinladung",
+   "it": "Invito di nozze",
+   "ru": "Свадебное приглашение",
+   "tr": "Düğün Davetiyesi",
+   "ms": "Jemputan Perkahwinan",
+   "fil": "Imbitasyon sa Kasal",
+   "bn": "বিয়ের আমন্ত্রণ",
+   "ar": "دعوة زفاف"
   },
   "seo": {
    "ko": {
@@ -1957,6 +3045,38 @@
    "tw": {
     "title": "結婚喜帖 · 用自己的照片免費製作",
     "description": "放入自己的照片，免費製作結婚喜帖並立即傳送。"
+   },
+   "de": {
+    "title": "Hochzeitseinladungen — Kostenlos, mit eigenem Foto",
+    "description": "Erstelle kostenlos eine Hochzeitseinladung mit deinem eigenen Foto und verschicke sie sofort."
+   },
+   "it": {
+    "title": "Inviti di nozze — Gratis, con la tua foto",
+    "description": "Crea gratis un invito di nozze con la tua foto e invialo subito."
+   },
+   "ru": {
+    "title": "Свадебные приглашения — бесплатно, с вашим фото",
+    "description": "Бесплатно создайте свадебное приглашение со своим фото и сразу отправьте его."
+   },
+   "tr": {
+    "title": "Düğün Davetiyeleri — Ücretsiz, Kendi Fotoğrafınızla",
+    "description": "Kendi fotoğrafınızla ücretsiz bir düğün davetiyesi hazırlayın ve hemen gönderin."
+   },
+   "ms": {
+    "title": "Jemputan Perkahwinan — Percuma, dengan Foto Sendiri",
+    "description": "Buat jemputan perkahwinan percuma dengan foto anda sendiri dan hantar segera."
+   },
+   "fil": {
+    "title": "Mga Imbitasyon sa Kasal — Libre, may Sarili Mong Litrato",
+    "description": "Gumawa ng libreng imbitasyon sa kasal gamit ang sarili mong litrato at ipadala agad."
+   },
+   "bn": {
+    "title": "বিয়ের আমন্ত্রণপত্র — বিনামূল্যে, নিজের ছবিসহ",
+    "description": "নিজের ছবি দিয়ে বিনামূল্যে বিয়ের আমন্ত্রণপত্র বানান এবং এখনই পাঠান।"
+   },
+   "ar": {
+    "title": "دعوات الزفاف — مجانًا وبصورتك الخاصة",
+    "description": "اصنع دعوة زفاف مجانية بصورتك الخاصة وأرسلها فورًا."
    }
   }
  },
@@ -1978,7 +3098,15 @@
    "fr": "Invitation premier anniversaire",
    "th": "การ์ดเชิญวันเกิดครบ 1 ขวบ",
    "hi": "पहले जन्मदिन का निमंत्रण",
-   "tw": "週歲邀請卡"
+   "tw": "週歲邀請卡",
+   "de": "Einladung zum 1. Geburtstag",
+   "it": "Invito per il primo compleanno",
+   "ru": "Приглашение на первый день рождения",
+   "tr": "1. Yaş Günü Daveti",
+   "ms": "Jemputan Hari Lahir Pertama",
+   "fil": "Imbitasyon sa Unang Kaarawan",
+   "bn": "প্রথম জন্মদিনের আমন্ত্রণ",
+   "ar": "دعوة عيد الميلاد الأول"
   },
   "seo": {
    "ko": {
@@ -2028,6 +3156,38 @@
    "tw": {
     "title": "週歲邀請卡 · 用寶寶照片免費製作",
     "description": "放入寶寶的照片，免費製作週歲邀請卡並立即傳送。"
+   },
+   "de": {
+    "title": "Einladungen zum 1. Geburtstag — Kostenlos, mit Babyfoto",
+    "description": "Erstelle kostenlos eine Einladung zum ersten Geburtstag mit dem Foto deines Babys und verschicke sie sofort."
+   },
+   "it": {
+    "title": "Inviti per il primo compleanno — Gratis, con la foto del bebè",
+    "description": "Crea gratis un invito per il primo compleanno con la foto del tuo bebè e invialo subito."
+   },
+   "ru": {
+    "title": "Приглашения на первый день рождения — бесплатно, с фото малыша",
+    "description": "Бесплатно создайте приглашение на первый день рождения с фото малыша и сразу отправьте его."
+   },
+   "tr": {
+    "title": "1. Yaş Günü Davetiyeleri — Ücretsiz, Bebeğinizin Fotoğrafıyla",
+    "description": "Bebeğinizin fotoğrafıyla ücretsiz bir ilk yaş günü davetiyesi hazırlayın ve hemen gönderin."
+   },
+   "ms": {
+    "title": "Jemputan Hari Lahir Pertama — Percuma, dengan Foto Bayi",
+    "description": "Buat jemputan hari lahir pertama percuma dengan foto bayi anda dan hantar segera."
+   },
+   "fil": {
+    "title": "Mga Imbitasyon sa Unang Kaarawan — Libre, may Litrato ng Sanggol",
+    "description": "Gumawa ng libreng imbitasyon sa unang kaarawan gamit ang litrato ng iyong sanggol at ipadala agad."
+   },
+   "bn": {
+    "title": "প্রথম জন্মদিনের আমন্ত্রণপত্র — বিনামূল্যে, শিশুর ছবিসহ",
+    "description": "আপনার শিশুর ছবি দিয়ে বিনামূল্যে প্রথম জন্মদিনের আমন্ত্রণপত্র বানান এবং এখনই পাঠান।"
+   },
+   "ar": {
+    "title": "دعوات عيد الميلاد الأول — مجانًا وبصورة الطفل",
+    "description": "اصنع دعوة مجانية لعيد الميلاد الأول بصورة طفلك وأرسلها فورًا."
    }
   }
  },
@@ -2049,7 +3209,15 @@
    "fr": "Diwali",
    "th": "ดิวาลี",
    "hi": "दिवाली",
-   "tw": "排燈節"
+   "tw": "排燈節",
+   "de": "Diwali",
+   "it": "Diwali",
+   "ru": "Дивали",
+   "tr": "Diwali",
+   "ms": "Deepavali",
+   "fil": "Diwali",
+   "bn": "দীপাবলি",
+   "ar": "ديوالي"
   },
   "seo": {
    "ko": {
@@ -2099,6 +3267,38 @@
    "tw": {
     "title": "排燈節賀卡 · 免費問候卡",
     "description": "免費排燈節賀卡，無需註冊，立即傳送。"
+   },
+   "de": {
+    "title": "Diwali-Karten — Kostenlose Grüße",
+    "description": "Kostenlose Diwali-Grußkarten zum sofortigen Versenden, ohne Anmeldung."
+   },
+   "it": {
+    "title": "Cartoline di Diwali — Auguri gratis",
+    "description": "Cartoline di auguri per Diwali gratuite da inviare subito, senza registrazione."
+   },
+   "ru": {
+    "title": "Открытки на Дивали — бесплатные поздравления",
+    "description": "Бесплатные открытки на Дивали: отправляйте сразу, без регистрации."
+   },
+   "tr": {
+    "title": "Diwali Kartları — Ücretsiz Tebrikler",
+    "description": "Kayıt gerektirmeden hemen gönderebileceğiniz ücretsiz Diwali tebrik kartları."
+   },
+   "ms": {
+    "title": "Kad Deepavali — Ucapan Percuma",
+    "description": "Kad ucapan Deepavali percuma untuk dihantar segera tanpa perlu mendaftar."
+   },
+   "fil": {
+    "title": "Mga Diwali Card — Libreng Pagbati",
+    "description": "Libreng Diwali greeting card na maipapadala agad, walang kailangang pagpaparehistro."
+   },
+   "bn": {
+    "title": "দীপাবলি কার্ড — বিনামূল্যে শুভেচ্ছা",
+    "description": "নিবন্ধন ছাড়াই এখনই পাঠানোর জন্য বিনামূল্যে দীপাবলির শুভেচ্ছা কার্ড।"
+   },
+   "ar": {
+    "title": "بطاقات ديوالي — تهانٍ مجانية",
+    "description": "بطاقات تهنئة ديوالي مجانية للإرسال فورًا دون تسجيل."
    }
   }
  },
@@ -2120,7 +3320,15 @@
    "fr": "Holi",
    "th": "โฮลี",
    "hi": "होली",
-   "tw": "灑紅節"
+   "tw": "灑紅節",
+   "de": "Holi",
+   "it": "Holi",
+   "ru": "Холи",
+   "tr": "Holi",
+   "ms": "Holi",
+   "fil": "Holi",
+   "bn": "হোলি",
+   "ar": "هولي"
   },
   "seo": {
    "ko": {
@@ -2170,6 +3378,38 @@
    "tw": {
     "title": "灑紅節賀卡 · 免費問候卡",
     "description": "免費灑紅節賀卡，無需註冊，立即傳送。"
+   },
+   "de": {
+    "title": "Holi-Karten — Kostenlose Grüße",
+    "description": "Kostenlose Holi-Grußkarten zum sofortigen Versenden, ohne Anmeldung."
+   },
+   "it": {
+    "title": "Cartoline di Holi — Auguri gratis",
+    "description": "Cartoline di auguri per Holi gratuite da inviare subito, senza registrazione."
+   },
+   "ru": {
+    "title": "Открытки на Холи — бесплатные поздравления",
+    "description": "Бесплатные открытки на Холи: отправляйте сразу, без регистрации."
+   },
+   "tr": {
+    "title": "Holi Kartları — Ücretsiz Tebrikler",
+    "description": "Kayıt gerektirmeden hemen gönderebileceğiniz ücretsiz Holi tebrik kartları."
+   },
+   "ms": {
+    "title": "Kad Holi — Ucapan Percuma",
+    "description": "Kad ucapan Holi percuma untuk dihantar segera tanpa perlu mendaftar."
+   },
+   "fil": {
+    "title": "Mga Holi Card — Libreng Pagbati",
+    "description": "Libreng Holi greeting card na maipapadala agad, walang kailangang pagpaparehistro."
+   },
+   "bn": {
+    "title": "হোলি কার্ড — বিনামূল্যে শুভেচ্ছা",
+    "description": "নিবন্ধন ছাড়াই এখনই পাঠানোর জন্য বিনামূল্যে হোলির শুভেচ্ছা কার্ড।"
+   },
+   "ar": {
+    "title": "بطاقات هولي — تهانٍ مجانية",
+    "description": "بطاقات تهنئة هولي مجانية للإرسال فورًا دون تسجيل."
    }
   }
  },
@@ -2191,7 +3431,15 @@
    "fr": "Raksha Bandhan",
    "th": "รักษาบันธัน",
    "hi": "रक्षाबंधन",
-   "tw": "拉克沙班丹節"
+   "tw": "拉克沙班丹節",
+   "de": "Raksha Bandhan",
+   "it": "Raksha Bandhan",
+   "ru": "Ракша бандхан",
+   "tr": "Raksha Bandhan",
+   "ms": "Raksha Bandhan",
+   "fil": "Raksha Bandhan",
+   "bn": "রাখি বন্ধন",
+   "ar": "راكشا بانداهان"
   },
   "seo": {
    "ko": {
@@ -2241,6 +3489,38 @@
    "tw": {
     "title": "拉克沙班丹節賀卡 · 免費問候卡",
     "description": "免費拉克沙班丹節賀卡，無需註冊，立即傳送。"
+   },
+   "de": {
+    "title": "Raksha-Bandhan-Karten — Kostenlose Grüße",
+    "description": "Kostenlose Raksha-Bandhan-Grußkarten zum sofortigen Versenden, ohne Anmeldung."
+   },
+   "it": {
+    "title": "Cartoline di Raksha Bandhan — Auguri gratis",
+    "description": "Cartoline di auguri per Raksha Bandhan gratuite da inviare subito, senza registrazione."
+   },
+   "ru": {
+    "title": "Открытки на Ракша бандхан — бесплатные поздравления",
+    "description": "Бесплатные открытки на Ракша бандхан: отправляйте сразу, без регистрации."
+   },
+   "tr": {
+    "title": "Raksha Bandhan Kartları — Ücretsiz Tebrikler",
+    "description": "Kayıt gerektirmeden hemen gönderebileceğiniz ücretsiz Raksha Bandhan tebrik kartları."
+   },
+   "ms": {
+    "title": "Kad Raksha Bandhan — Ucapan Percuma",
+    "description": "Kad ucapan Raksha Bandhan percuma untuk dihantar segera tanpa perlu mendaftar."
+   },
+   "fil": {
+    "title": "Mga Raksha Bandhan Card — Libreng Pagbati",
+    "description": "Libreng Raksha Bandhan greeting card na maipapadala agad, walang kailangang pagpaparehistro."
+   },
+   "bn": {
+    "title": "রাখি বন্ধন কার্ড — বিনামূল্যে শুভেচ্ছা",
+    "description": "নিবন্ধন ছাড়াই এখনই পাঠানোর জন্য বিনামূল্যে রাখি বন্ধনের শুভেচ্ছা কার্ড।"
+   },
+   "ar": {
+    "title": "بطاقات راكشا بانداهان — تهانٍ مجانية",
+    "description": "بطاقات تهنئة راكشا بانداهان مجانية للإرسال فورًا دون تسجيل."
    }
   }
  },
@@ -2262,7 +3542,15 @@
    "fr": "Indépendance de l'Inde",
    "th": "วันอิสรภาพอินเดีย",
    "hi": "स्वतंत्रता दिवस",
-   "tw": "印度獨立日"
+   "tw": "印度獨立日",
+   "de": "Unabhängigkeitstag Indiens",
+   "it": "Giorno dell’Indipendenza dell’India",
+   "ru": "День независимости Индии",
+   "tr": "Hindistan Bağımsızlık Günü",
+   "ms": "Hari Kemerdekaan India",
+   "fil": "Araw ng Kalayaan ng India",
+   "bn": "ভারতের স্বাধীনতা দিবস",
+   "ar": "يوم استقلال الهند"
   },
   "seo": {
    "ko": {
@@ -2312,6 +3600,38 @@
    "tw": {
     "title": "印度獨立日賀卡 · 免費問候卡",
     "description": "免費印度獨立日賀卡，無需註冊，立即傳送。"
+   },
+   "de": {
+    "title": "Karten zum Unabhängigkeitstag Indiens — Kostenlose Grüße",
+    "description": "Kostenlose Grußkarten zum Unabhängigkeitstag Indiens zum sofortigen Versenden, ohne Anmeldung."
+   },
+   "it": {
+    "title": "Cartoline per il Giorno dell’Indipendenza dell’India — Auguri gratis",
+    "description": "Cartoline di auguri gratuite per il Giorno dell’Indipendenza dell’India da inviare subito, senza registrazione."
+   },
+   "ru": {
+    "title": "Открытки ко Дню независимости Индии — бесплатные поздравления",
+    "description": "Бесплатные открытки ко Дню независимости Индии: отправляйте сразу, без регистрации."
+   },
+   "tr": {
+    "title": "Hindistan Bağımsızlık Günü Kartları — Ücretsiz Tebrikler",
+    "description": "Kayıt gerektirmeden hemen gönderebileceğiniz ücretsiz Hindistan Bağımsızlık Günü tebrik kartları."
+   },
+   "ms": {
+    "title": "Kad Hari Kemerdekaan India — Ucapan Percuma",
+    "description": "Kad ucapan Hari Kemerdekaan India percuma untuk dihantar segera tanpa perlu mendaftar."
+   },
+   "fil": {
+    "title": "Mga Card para sa Araw ng Kalayaan ng India — Libreng Pagbati",
+    "description": "Libreng greeting card para sa Araw ng Kalayaan ng India na maipapadala agad, walang kailangang pagpaparehistro."
+   },
+   "bn": {
+    "title": "ভারতের স্বাধীনতা দিবসের কার্ড — বিনামূল্যে শুভেচ্ছা",
+    "description": "নিবন্ধন ছাড়াই এখনই পাঠানোর জন্য ভারতের স্বাধীনতা দিবসের বিনামূল্যে শুভেচ্ছা কার্ড।"
+   },
+   "ar": {
+    "title": "بطاقات يوم استقلال الهند — تهانٍ مجانية",
+    "description": "بطاقات تهنئة يوم استقلال الهند مجانية للإرسال فورًا دون تسجيل."
    }
   }
  },
@@ -2333,7 +3653,15 @@
    "fr": "Ganesh Chaturthi",
    "th": "คเณศจตุรถี",
    "hi": "गणेश चतुर्थी",
-   "tw": "象神節"
+   "tw": "象神節",
+   "de": "Ganesh Chaturthi",
+   "it": "Ganesh Chaturthi",
+   "ru": "Ганеш-чатурти",
+   "tr": "Ganesh Chaturthi",
+   "ms": "Ganesh Chaturthi",
+   "fil": "Ganesh Chaturthi",
+   "bn": "গণেশ চতুর্থী",
+   "ar": "غانيش شاتورثي"
   },
   "seo": {
    "ko": {
@@ -2383,6 +3711,38 @@
    "tw": {
     "title": "象神節賀卡 · 免費問候卡",
     "description": "免費象神節賀卡，無需註冊，立即傳送。"
+   },
+   "de": {
+    "title": "Ganesh-Chaturthi-Karten — Kostenlose Grüße",
+    "description": "Kostenlose Ganesh-Chaturthi-Grußkarten zum sofortigen Versenden, ohne Anmeldung."
+   },
+   "it": {
+    "title": "Cartoline di Ganesh Chaturthi — Auguri gratis",
+    "description": "Cartoline di auguri per Ganesh Chaturthi gratuite da inviare subito, senza registrazione."
+   },
+   "ru": {
+    "title": "Открытки на Ганеш-чатурти — бесплатные поздравления",
+    "description": "Бесплатные открытки на Ганеш-чатурти: отправляйте сразу, без регистрации."
+   },
+   "tr": {
+    "title": "Ganesh Chaturthi Kartları — Ücretsiz Tebrikler",
+    "description": "Kayıt gerektirmeden hemen gönderebileceğiniz ücretsiz Ganesh Chaturthi tebrik kartları."
+   },
+   "ms": {
+    "title": "Kad Ganesh Chaturthi — Ucapan Percuma",
+    "description": "Kad ucapan Ganesh Chaturthi percuma untuk dihantar segera tanpa perlu mendaftar."
+   },
+   "fil": {
+    "title": "Mga Ganesh Chaturthi Card — Libreng Pagbati",
+    "description": "Libreng Ganesh Chaturthi greeting card na maipapadala agad, walang kailangang pagpaparehistro."
+   },
+   "bn": {
+    "title": "গণেশ চতুর্থী কার্ড — বিনামূল্যে শুভেচ্ছা",
+    "description": "নিবন্ধন ছাড়াই এখনই পাঠানোর জন্য বিনামূল্যে গণেশ চতুর্থীর শুভেচ্ছা কার্ড।"
+   },
+   "ar": {
+    "title": "بطاقات غانيش شاتورثي — تهانٍ مجانية",
+    "description": "بطاقات تهنئة غانيش شاتورثي مجانية للإرسال فورًا دون تسجيل."
    }
   }
  },
@@ -2404,7 +3764,15 @@
    "fr": "Navratri et Dussehra",
    "th": "นวราตรีและดุสเสห์รา",
    "hi": "नवरात्रि और दशहरा",
-   "tw": "九夜節·十勝節"
+   "tw": "九夜節·十勝節",
+   "de": "Navratri & Dussehra",
+   "it": "Navratri e Dussehra",
+   "ru": "Навратри и Дассера",
+   "tr": "Navratri ve Dussehra",
+   "ms": "Navratri & Dussehra",
+   "fil": "Navratri at Dussehra",
+   "bn": "নবরাত্রি ও দশেরা",
+   "ar": "نافراتري ودوسهرا"
   },
   "seo": {
    "ko": {
@@ -2454,6 +3822,38 @@
    "tw": {
     "title": "九夜節·十勝節賀卡 · 免費問候卡",
     "description": "免費九夜節·十勝節賀卡，無需註冊，立即傳送。"
+   },
+   "de": {
+    "title": "Navratri- & Dussehra-Karten — Kostenlose Grüße",
+    "description": "Kostenlose Navratri- und Dussehra-Grußkarten zum sofortigen Versenden, ohne Anmeldung."
+   },
+   "it": {
+    "title": "Cartoline di Navratri e Dussehra — Auguri gratis",
+    "description": "Cartoline di auguri per Navratri e Dussehra gratuite da inviare subito, senza registrazione."
+   },
+   "ru": {
+    "title": "Открытки на Навратри и Дассеру — бесплатные поздравления",
+    "description": "Бесплатные открытки на Навратри и Дассеру: отправляйте сразу, без регистрации."
+   },
+   "tr": {
+    "title": "Navratri ve Dussehra Kartları — Ücretsiz Tebrikler",
+    "description": "Kayıt gerektirmeden hemen gönderebileceğiniz ücretsiz Navratri ve Dussehra tebrik kartları."
+   },
+   "ms": {
+    "title": "Kad Navratri & Dussehra — Ucapan Percuma",
+    "description": "Kad ucapan Navratri & Dussehra percuma untuk dihantar segera tanpa perlu mendaftar."
+   },
+   "fil": {
+    "title": "Mga Navratri at Dussehra Card — Libreng Pagbati",
+    "description": "Libreng Navratri at Dussehra greeting card na maipapadala agad, walang kailangang pagpaparehistro."
+   },
+   "bn": {
+    "title": "নবরাত্রি ও দশেরা কার্ড — বিনামূল্যে শুভেচ্ছা",
+    "description": "নিবন্ধন ছাড়াই এখনই পাঠানোর জন্য বিনামূল্যে নবরাত্রি ও দশেরার শুভেচ্ছা কার্ড।"
+   },
+   "ar": {
+    "title": "بطاقات نافراتري ودوسهرا — تهانٍ مجانية",
+    "description": "بطاقات تهنئة نافراتري ودوسهرا مجانية للإرسال فورًا دون تسجيل."
    }
   }
  },
@@ -2475,7 +3875,15 @@
    "fr": "Aïd",
    "th": "วันอีด",
    "hi": "ईद",
-   "tw": "開齋節"
+   "tw": "開齋節",
+   "de": "Eid",
+   "it": "Eid",
+   "ru": "Ид",
+   "tr": "Bayram",
+   "ms": "Hari Raya",
+   "fil": "Eid",
+   "bn": "ঈদ",
+   "ar": "العيد"
   },
   "seo": {
    "ko": {
@@ -2525,6 +3933,38 @@
    "tw": {
     "title": "開齋節賀卡 · 免費問候卡",
     "description": "免費開齋節賀卡，無需註冊，立即傳送。"
+   },
+   "de": {
+    "title": "Eid-Karten — Kostenlose Grüße",
+    "description": "Kostenlose Eid-Grußkarten zum sofortigen Versenden, ohne Anmeldung."
+   },
+   "it": {
+    "title": "Cartoline di Eid — Auguri gratis",
+    "description": "Cartoline di auguri per Eid gratuite da inviare subito, senza registrazione."
+   },
+   "ru": {
+    "title": "Открытки на Ид — бесплатные поздравления",
+    "description": "Бесплатные открытки на Ид: отправляйте сразу, без регистрации."
+   },
+   "tr": {
+    "title": "Bayram Kartları — Ücretsiz Tebrikler",
+    "description": "Kayıt gerektirmeden hemen gönderebileceğiniz ücretsiz bayram tebrik kartları."
+   },
+   "ms": {
+    "title": "Kad Hari Raya — Ucapan Percuma",
+    "description": "Kad ucapan Hari Raya percuma untuk dihantar segera tanpa perlu mendaftar."
+   },
+   "fil": {
+    "title": "Mga Eid Card — Libreng Pagbati",
+    "description": "Libreng Eid greeting card na maipapadala agad, walang kailangang pagpaparehistro."
+   },
+   "bn": {
+    "title": "ঈদ কার্ড — বিনামূল্যে শুভেচ্ছা",
+    "description": "নিবন্ধন ছাড়াই এখনই পাঠানোর জন্য বিনামূল্যে ঈদের শুভেচ্ছা কার্ড।"
+   },
+   "ar": {
+    "title": "بطاقات العيد — تهانٍ مجانية",
+    "description": "بطاقات تهنئة العيد مجانية للإرسال فورًا دون تسجيل."
    }
   }
  }

@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Clapperboard, Download, Send } from 'lucide-react';
+import { Clapperboard, Send } from 'lucide-react';
 import { useI18n } from '../i18n/I18nProvider';
 import { CHANNEL_ORDER, canCopyImage, canShareFiles, downloadFile, isIOS, kakaoConfigured, shareCard, type ShareChannel } from '../lib/share';
 import { composeCardFile, renderCardLayers } from '../lib/compose';
@@ -64,7 +64,7 @@ export function ShareSheet({ card, edits }: { card: GreetingCard; edits: CardEdi
       <h2 id="share-title" className="mb-4 text-[24px] font-bold">{t.card.choose}</h2>
       <button type="button" onClick={() => onShare(primary)} disabled={!!busy} data-action={primary}
         className="mb-4 flex w-full min-h-[64px] items-center justify-center gap-3 rounded-2xl bg-free px-4 text-btn font-bold text-white shadow-sm transition-colors hover:bg-free-dark disabled:opacity-60">
-        {primary === 'device' ? <Send size={26} aria-hidden="true" /> : <Download size={26} aria-hidden="true" />}
+        {primary === 'device' ? <Send size={26} aria-hidden="true" /> : <span aria-hidden="true" className="text-[26px] leading-none">📥</span>}
         {busy === primary ? t.share.preparing : primary === 'device' ? t.today.send : t.share.save}
       </button>
       <ul className="grid grid-cols-2 gap-2 sm:gap-3 min-[400px]:grid-cols-3 sm:grid-cols-4 md:grid-cols-2 lg:grid-cols-3" role="list">

@@ -225,5 +225,151 @@
    "zh-HK",
    "zh-Hant"
   ]
+ },
+ "de": {
+  "label": "Deutsch",
+  "ogLocale": "de_DE",
+  "home": [
+   "HelloCard365 — Kostenlose Grußkarten und Guten-Morgen-Bilder",
+   "Kostenlose Grußkarten und Guten-Morgen-Bilder, ohne Anmeldung. Teilen Sie sie per WhatsApp, Facebook und mehr oder erhalten Sie täglich kostenlos einen Gruß."
+  ],
+  "cards": [
+   "Alle Karten — Kostenlose Grußkarten",
+   "Alle kostenlosen Karten: Guten Morgen, Gesundheit, Glück, Danke, viel Glück, Gute Nacht und Geburtstag."
+  ],
+  "cardSuffix": "Senden Sie diese kostenlose Grußkarte mit einem Fingertipp.",
+  "from": "— Herzliche Grüße, {name}",
+  "to": "Liebe/r {name},",
+  "fontSample": "Hallo Aa",
+  "kakaoButton": "Karte ansehen",
+  "region": "DE"
+ },
+ "it": {
+  "label": "Italiano",
+  "ogLocale": "it_IT",
+  "home": [
+   "HelloCard365 — Cartoline di auguri e immagini di buongiorno gratis",
+   "Cartoline di auguri e immagini di buongiorno gratis, senza registrazione. Condividile su WhatsApp, Facebook e altro, oppure ricevi ogni giorno un saluto gratuito."
+  ],
+  "cards": [
+   "Tutte le cartoline — Cartoline gratis",
+   "Tutte le cartoline gratuite: buongiorno, salute, felicità, grazie, buona fortuna, buonanotte e compleanno."
+  ],
+  "cardSuffix": "Invia questa cartolina gratuita con un tocco.",
+  "from": "— Con affetto, {name}",
+  "to": "Caro/a {name},",
+  "fontSample": "Ciao Aa",
+  "kakaoButton": "Vedi la cartolina",
+  "region": "IT"
+ },
+ "ru": {
+  "label": "Русский",
+  "ogLocale": "ru_RU",
+  "home": [
+   "HelloCard365 — бесплатные открытки и картинки «Доброе утро»",
+   "Бесплатные открытки и картинки «Доброе утро» без регистрации. Делитесь в WhatsApp, Telegram, Facebook и других приложениях или получайте поздравления каждый день бесплатно."
+  ],
+  "cards": [
+   "Все открытки — бесплатные открытки",
+   "Все бесплатные открытки: доброе утро, здоровье, счастье, спасибо, удачи, спокойной ночи и день рождения."
+  ],
+  "cardSuffix": "Отправьте эту бесплатную открытку одним касанием.",
+  "from": "— С любовью, {name}",
+  "to": "Дорогой(ая) {name},",
+  "fontSample": "Привет Aa",
+  "kakaoButton": "Смотреть открытку",
+  "region": "RU"
+ },
+ "tr": {
+  "label": "Türkçe",
+  "ogLocale": "tr_TR",
+  "home": [
+   "HelloCard365 — Ücretsiz tebrik kartları ve günaydın görselleri",
+   "Kayıt gerektirmeyen ücretsiz tebrik kartları ve günaydın görselleri. WhatsApp, Facebook ve diğer uygulamalarda paylaşın ya da her gün ücretsiz selam alın."
+  ],
+  "cards": [
+   "Tüm kartlar — Ücretsiz tebrik kartları",
+   "Tüm ücretsiz kartlar: günaydın, sağlık, mutluluk, teşekkür, bol şans, iyi geceler ve doğum günü."
+  ],
+  "cardSuffix": "Bu ücretsiz kartı tek dokunuşla gönderin.",
+  "from": "— Sevgiyle, {name}",
+  "to": "Sevgili {name},",
+  "fontSample": "Merhaba Aa",
+  "kakaoButton": "Kartı gör",
+  "region": "TR"
+ },
+ "ms": {
+  "label": "Bahasa Melayu",
+  "ogLocale": "ms_MY",
+  "home": [
+   "HelloCard365 — Kad ucapan percuma dan gambar selamat pagi",
+   "Kad ucapan percuma dan gambar selamat pagi tanpa pendaftaran. Kongsi di WhatsApp, Facebook dan lain-lain, atau terima ucapan harian percuma."
+  ],
+  "cards": [
+   "Semua kad — Kad ucapan percuma",
+   "Semua kad percuma: selamat pagi, kesihatan, kebahagiaan, terima kasih, semoga berjaya, selamat malam dan hari lahir."
+  ],
+  "cardSuffix": "Hantar kad ucapan percuma ini dengan satu ketikan.",
+  "from": "— Salam sayang, {name}",
+  "to": "Buat {name},",
+  "fontSample": "Hai Aa",
+  "kakaoButton": "Lihat kad",
+  "region": "MY"
+ },
+ "fil": {
+  "label": "Filipino",
+  "ogLocale": "fil_PH",
+  "home": [
+   "HelloCard365 — Libreng greeting card at good morning na larawan",
+   "Libreng greeting card at good morning na larawan, walang sign-up. Ibahagi sa WhatsApp, Facebook at iba pa, o tumanggap ng libreng bati araw-araw."
+  ],
+  "cards": [
+   "Lahat ng card — Libreng greeting card",
+   "Lahat ng libreng card: good morning, kalusugan, saya, salamat, good luck, good night at kaarawan."
+  ],
+  "cardSuffix": "Ipadala ang libreng greeting card na ito sa isang tap.",
+  "from": "— Nagmamahal, {name}",
+  "to": "Mahal na {name},",
+  "fontSample": "Kumusta Aa",
+  "kakaoButton": "Tingnan ang card",
+  "region": "PH",
+  "htmlLang": "fil"
+ },
+ "bn": {
+  "label": "বাংলা",
+  "ogLocale": "bn_BD",
+  "home": [
+   "HelloCard365 — বিনামূল্যে শুভেচ্ছা কার্ড ও সুপ্রভাতের ছবি",
+   "সাইন আপ ছাড়াই বিনামূল্যে শুভেচ্ছা কার্ড ও সুপ্রভাতের ছবি। WhatsApp, Facebook ও অন্যান্য অ্যাপে শেয়ার করুন, অথবা প্রতিদিন বিনামূল্যে শুভেচ্ছা পান।"
+  ],
+  "cards": [
+   "সব কার্ড · বিনামূল্যে শুভেচ্ছা কার্ড",
+   "সব বিনামূল্যের কার্ড: সুপ্রভাত, স্বাস্থ্য, সুখ, ধন্যবাদ, শুভকামনা, শুভ রাত্রি ও জন্মদিন।"
+  ],
+  "cardSuffix": "এই বিনামূল্যের শুভেচ্ছা কার্ডটি এক ট্যাপে পাঠান।",
+  "from": "— ভালোবাসায়, {name}",
+  "to": "প্রিয় {name},",
+  "fontSample": "নমস্কার Aa",
+  "kakaoButton": "কার্ড দেখুন",
+  "region": "BD"
+ },
+ "ar": {
+  "label": "العربية",
+  "ogLocale": "ar_SA",
+  "home": [
+   "HelloCard365 — بطاقات تهنئة مجانية وصور صباح الخير",
+   "بطاقات تهنئة مجانية وصور صباح الخير دون تسجيل. شاركها عبر WhatsApp وFacebook وغيرها، أو احصل على تحية يومية مجانية."
+  ],
+  "cards": [
+   "كل البطاقات — بطاقات تهنئة مجانية",
+   "كل البطاقات المجانية: صباح الخير والصحة والسعادة والشكر وحظًا سعيدًا وتصبح على خير وعيد الميلاد."
+  ],
+  "cardSuffix": "أرسل بطاقة التهنئة المجانية هذه بلمسة واحدة.",
+  "from": "— مع خالص المحبة، {name}",
+  "to": "عزيزي {name}،",
+  "fontSample": "مرحبا Aa",
+  "kakaoButton": "عرض البطاقة",
+  "region": "SA",
+  "dir": "rtl"
  }
 }

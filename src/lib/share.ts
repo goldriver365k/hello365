@@ -27,6 +27,14 @@ export const CHANNEL_ORDER: Record<Lang, ShareChannel[]> = {
   th: ['line', 'device', 'facebook', 'messenger', 'x', 'threads', 'save', 'copyImage', 'whatsapp', 'telegram', 'sms', 'email', 'copy', 'kakao'],
   tw: ['line', 'device', 'save', 'copyImage', 'facebook', 'messenger', 'copy', 'sms', 'email', 'x', 'threads', 'whatsapp', 'telegram', 'kakao'],
   hi: ['whatsapp', 'device', 'facebook', 'save', 'copyImage', 'x', 'telegram', 'messenger', 'threads', 'sms', 'email', 'line', 'copy', 'kakao'],
+  de: ['whatsapp', 'device', 'facebook', 'messenger', 'x', 'threads', 'telegram', 'sms', 'email', 'save', 'copyImage', 'line', 'copy', 'kakao'],
+  it: ['whatsapp', 'device', 'facebook', 'messenger', 'telegram', 'x', 'threads', 'sms', 'email', 'save', 'copyImage', 'line', 'copy', 'kakao'],
+  ru: ['telegram', 'whatsapp', 'device', 'facebook', 'messenger', 'x', 'threads', 'sms', 'email', 'save', 'copyImage', 'line', 'copy', 'kakao'],
+  tr: ['whatsapp', 'device', 'facebook', 'messenger', 'x', 'threads', 'telegram', 'sms', 'email', 'save', 'copyImage', 'line', 'copy', 'kakao'],
+  ms: ['whatsapp', 'device', 'facebook', 'telegram', 'messenger', 'x', 'threads', 'sms', 'email', 'save', 'copyImage', 'line', 'copy', 'kakao'],
+  fil: ['messenger', 'device', 'facebook', 'whatsapp', 'x', 'threads', 'telegram', 'sms', 'email', 'save', 'copyImage', 'line', 'copy', 'kakao'],
+  bn: ['whatsapp', 'device', 'facebook', 'messenger', 'save', 'copyImage', 'telegram', 'x', 'threads', 'sms', 'email', 'line', 'copy', 'kakao'],
+  ar: ['whatsapp', 'device', 'telegram', 'facebook', 'x', 'threads', 'messenger', 'save', 'copyImage', 'sms', 'email', 'line', 'copy', 'kakao'],
 };
 
 const EDIT_KEYS: (keyof CardEdits)[] = ['title', 'body', 'from', 'to'];
