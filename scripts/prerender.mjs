@@ -190,6 +190,8 @@ function page({ lang, rest, title, description, body, jsonLd, extra = '', image 
     `<link rel="canonical" href="${url}" />`,
     ...LANGS.flatMap((l) => hreflangs(l).map((h) => `<link rel="alternate" hreflang="${h}" href="${SITE}/${l}/${rest}" />`)),
     `<link rel="alternate" hreflang="x-default" href="${SITE}/en/${rest}" />`,
+    // RSS auto-discovery on the Korean home page (Naver Search Advisor)
+    lang === 'ko' && rest === '' ? '<link rel="alternate" type="application/rss+xml" title="HelloCard365 매일인사365 RSS" href="https://hellocard365.com/rss.xml" />' : '',
     `<meta property="og:url" content="${url}" />`,
     `<meta property="og:locale" content="${locales[lang].ogLocale}" />`,
     `<meta property="og:description" content="${esc(ogDescription)}" />`,
@@ -336,6 +338,50 @@ writeFileSync(`${dist}sitemap.xml`, `<?xml version="1.0" encoding="UTF-8"?>
 ${LANGS.map((l) => `  <sitemap><loc>${SITE}/sitemap-${l}.xml</loc><lastmod>${today}</lastmod></sitemap>`).join('\n')}
 </sitemapindex>
 `);
+// RSS 2.0 (Korean): the 100 most recently published cards, for Naver Search Advisor and feed readers.
+// Publish date = the day the card's final picture went live (license.note "imported YYYY-MM-DD", which matches
+// the git history of public/cards/), shown in Korean time. Links always use the public domain.
+{
+  const RSS_SITE = 'https://hellocard365.com';
+  const cdata = (v) => `<![CDATA[${String(v).replace(/]]>/g, ']]]]><![CDATA[>')}]]>`;
+  const published = (c) => (c.license?.note ?? '').match(/\d{4}-\d{2}-\d{2}/)?.[0] ?? c.createdAt.slice(0, 10);
+  const DAYS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+  const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+  const rfc822 = (ymd) => { const d = new Date(`${ymd}T00:00:00Z`); return `${DAYS[d.getUTCDay()]}, ${String(d.getUTCDate()).padStart(2, '0')} ${MONTHS[d.getUTCMonth()]} ${d.getUTCFullYear()} 00:00:00 +0900`; };
+  const items = cards.map((c, i) => ({ c, i, date: published(c) })).filter(({ c }) => c.image && c.text.ko)
+    .sort((a, b) => b.date.localeCompare(a.date) || b.i - a.i).slice(0, 100);
+  const item = ({ c, date }) => {
+    const t = c.text.ko, cat = catOf[c.category], seo = cardSeo.ko[c.id];
+    const url = `${RSS_SITE}/ko/card/${c.id}/`, img = `${RSS_SITE}${c.image}`;
+    const size = existsSync(`${dist}${c.image.slice(1)}`) ? readFileSync(`${dist}${c.image.slice(1)}`).length : 0;
+    const html = `<p><img src="${img}" alt="${esc(cardImageAlt(t.title, seo.pic))}" width="1080" height="1080" /></p>`
+      + `<p><strong>${esc(t.title)}</strong></p><p>${esc(t.body)}</p><p>${esc(seo.pic)}</p>`
+      + `<p><a href="${url}">회원가입 없이 무료로 카드 보내기</a></p>`;
+    return `    <item>
+      <title>${xmlEsc(cardSeoTitle(t.title, cat.name.ko, seo.tag))}</title>
+      <link>${url}</link>
+      <guid isPermaLink="true">${url}</guid>
+      <pubDate>${rfc822(date)}</pubDate>
+      <category>${xmlEsc(cat.name.ko)}</category>
+      <description>${cdata(html)}</description>
+      <enclosure url="${img}" length="${size}" type="image/webp" />
+    </item>`;
+  };
+  writeFileSync(`${dist}rss.xml`, `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>${xmlEsc(locales.ko.home[0])}</title>
+    <link>${RSS_SITE}/ko/</link>
+    <description>${xmlEsc(locales.ko.home[1])}</description>
+    <language>ko</language>
+    <lastBuildDate>${rfc822(items[0].date)}</lastBuildDate>
+    <atom:link href="${RSS_SITE}/rss.xml" rel="self" type="application/rss+xml" />
+    <image><url>${RSS_SITE}/icons/icon-192.png</url><title>${xmlEsc(locales.ko.home[0])}</title><link>${RSS_SITE}/ko/</link></image>
+${items.map(item).join('\n')}
+  </channel>
+</rss>
+`);
+}
 writeFileSync(`${dist}robots.txt`, `User-agent: *
 Allow: /
 Disallow: /admin
