@@ -1,4 +1,5 @@
 import { takePendingConsent } from './socialAuth';
+import { linkNewAccount } from './helloLife';
 import { createContext, useContext, useEffect, useState, type ReactNode } from 'react';
 import type { Session, SupabaseClient } from '@supabase/supabase-js';
 import { getSupabase, isSupabaseConfigured, mayHaveSession, whenSupabaseLoaded } from './supabaseConfig';
@@ -69,6 +70,8 @@ export function AuthProvider({ children }: { children: ReactNode }) {
         .maybeSingle(),
     ]);
     setProfile((p as Profile) ?? null);
+    // A brand-new account (email, Google, Kakao, Naver) joins the HelloLife365 member list once.
+    void linkNewAccount(s.user, (p as Profile | null)?.display_name ?? null, (p as Profile | null)?.language ?? 'ko');
     setMembership((m as unknown as Membership) ?? null);
   }
 

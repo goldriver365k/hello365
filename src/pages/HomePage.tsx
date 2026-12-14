@@ -20,6 +20,7 @@ import { useToast } from '../components/Toast';
 import { AdSlot } from '../components/AdSlot';
 import { ChipStrip } from '../components/ChipStrip';
 import { InstallCard } from '../components/InstallCard';
+import { HelloLifeJoin } from '../components/HelloLifeJoin';
 import type { GreetingCard } from '../lib/types';
 
 export function HomePage() {
@@ -129,6 +130,7 @@ export function HomePage() {
       {/* Everything below the hero renders right after it, in small interruptible slices (startTransition), so the
           first screen is never held up by one long task. The placeholder keeps the footer below the fold meanwhile. */}
       {rest ? (<>
+      <HelloLifeJoin />
       <InstallCard />
 
       <section aria-labelledby="cat-title" className={panel}>
