@@ -31,8 +31,8 @@
     "description": "카카오톡으로 바로 보내는 무료 좋은 아침 인사 이미지와 아침 인사말 모음. 매일 새로운 아침 인사카드를 보내 보세요."
    },
    "en": {
-    "title": "Good Morning Images & Cards — Free Morning Wishes",
-    "description": "Free good morning images, cards and messages you can share on WhatsApp, Facebook and Telegram in one tap."
+    "title": "Free Good Morning Cards & Images — Morning Wishes",
+    "description": "Free good morning cards, images and messages you can share on WhatsApp, Facebook and Telegram in one tap. No sign-up."
    },
    "ja": {
     "title": "おはよう画像・朝のあいさつカード（無料）",
@@ -51,16 +51,16 @@
     "description": "Ảnh và lời chào buổi sáng miễn phí, gửi ngay qua Messenger, WhatsApp và nhiều ứng dụng khác chỉ với một chạm."
    },
    "pt": {
-    "title": "Imagens de bom dia grátis — mensagens e cartões",
-    "description": "Lindas imagens de bom dia com mensagens para WhatsApp e Facebook. Cartões de bom dia grátis, novos todos os dias, sem cadastro."
+    "title": "Cartão de bom dia grátis — imagens e mensagens de bom dia",
+    "description": "Cartões de bom dia grátis com lindas imagens e mensagens para mandar no WhatsApp e no Facebook. Novos todos os dias, sem cadastro."
    },
    "id": {
     "title": "Gambar selamat pagi & kartu ucapan gratis",
     "description": "Gambar, kartu, dan ucapan selamat pagi gratis untuk dibagikan lewat WhatsApp, Facebook, dan Telegram."
    },
    "fr": {
-    "title": "Images bonjour gratuites — cartes et messages du matin",
-    "description": "Belles images bonjour, cartes et messages du matin gratuits. Envoyez un bonjour par WhatsApp, Facebook ou Messenger en un geste, sans inscription."
+    "title": "Carte bonjour gratuite — jolies images et messages du matin",
+    "description": "Cartes bonjour gratuites et belles images du matin avec un petit message. Envoyez un bonjour par WhatsApp, Facebook ou Messenger en un geste, sans inscription."
    },
    "th": {
     "title": "รูปสวัสดีตอนเช้าสวยๆ ฟรี · คำอวยพรตอนเช้า",
@@ -499,8 +499,8 @@
     "description": "Kartu terima kasih gratis untuk menyampaikan rasa syukur."
    },
    "fr": {
-    "title": "Images merci et cartes de remerciement gratuites",
-    "description": "Images « merci » et cartes de remerciement gratuites : messages de gratitude à envoyer par WhatsApp, Facebook ou SMS en un geste, sans inscription."
+    "title": "Carte de remerciement gratuite — images merci à envoyer",
+    "description": "Cartes de remerciement gratuites et images « merci » pour dire votre gratitude. À envoyer par WhatsApp, Facebook ou SMS en un geste, sans inscription."
    },
    "th": {
     "title": "รูปขอบคุณ · การ์ดและคำขอบคุณฟรี",
@@ -1583,8 +1583,8 @@
     "description": "从周一到周日，每天都有免费的问候卡。"
    },
    "es": {
-    "title": "Feliz lunes, feliz viernes… imágenes para cada día de la semana",
-    "description": "Imágenes de feliz lunes, martes, miércoles, jueves, feliz viernes y buen fin de semana: tarjetas y frases gratis para WhatsApp."
+    "title": "Saludos para cada día de la semana — feliz lunes a domingo",
+    "description": "Saludos para cada día de la semana: imágenes y tarjetas gratis de feliz lunes, martes, miércoles, jueves, viernes y fin de semana para WhatsApp."
    },
    "vi": {
     "title": "Ảnh chào thứ Hai đến Chủ Nhật · lời chúc mỗi ngày",
@@ -1603,8 +1603,8 @@
     "description": "Images bon lundi, bon mardi, bon mercredi, bon jeudi, bon vendredi et bon week-end : cartes et messages gratuits pour chaque jour."
    },
    "th": {
-    "title": "รูปสวัสดีวันจันทร์ถึงวันอาทิตย์ · คำทักทายประจำวัน",
-    "description": "รูปสวัสดีวันจันทร์ วันอังคาร วันพุธ วันพฤหัสบดี วันศุกร์ วันเสาร์ และวันอาทิตย์ พร้อมคำอวยพร ส่งทาง LINE ได้ฟรี"
+    "title": "จันทร์สดใส · รูปสวัสดีวันจันทร์ถึงวันอาทิตย์",
+    "description": "รูปสวัสดีวันจันทร์สดใส วันอังคาร วันพุธ วันพฤหัสบดี วันศุกร์ วันเสาร์ และวันอาทิตย์ พร้อมคำอวยพร ส่งทาง LINE ได้ฟรี"
    },
    "hi": {
     "title": "हफ़्ते के हर दिन की शुभकामनाएँ",
@@ -1930,8 +1930,8 @@
     "description": "Kartu gratis untuk mendoakan kesembuhan keluarga dan teman."
    },
    "fr": {
-    "title": "Cartes de prompt rétablissement gratuites",
-    "description": "Cartes gratuites pour souhaiter un bon rétablissement."
+    "title": "Jolie carte bon rétablissement gratuite — vœux de prompt rétablissement",
+    "description": "Jolies cartes de bon rétablissement gratuites avec des messages doux pour souhaiter une prompte guérison. À envoyer par WhatsApp, Facebook ou SMS en un geste, sans inscription."
    },
    "th": {
     "title": "การ์ดขอให้หายป่วยไวๆ",
