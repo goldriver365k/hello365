@@ -29,6 +29,7 @@ export const ms: Messages = {
     notFound: 'Kad tidak ditemui.',
     placeholderNote: 'Imej reka bentuk sementara. Ia akan diganti dengan karya akhir.',
     similar: 'Lagi kad seperti ini',
+    about: '{pic}. Hantarkan kepada keluarga, rakan atau kenalan apabila anda ingin mengirim ucapan. Percuma tanpa daftar: kongsi terus melalui WhatsApp atau aplikasi mesej lain, atau simpan sebagai gambar. Anda juga boleh memilih ucapan lain untuk gambar yang sama.',
   },
   edit: {
     title: 'Tajuk', body: 'Mesej', suggestions: 'Mesej cadangan', to: 'Nama penerima (pilihan)', from: 'Nama anda (pilihan)',

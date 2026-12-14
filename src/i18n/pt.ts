@@ -30,6 +30,7 @@ export const pt: Messages = {
     notFound: 'Cartão não encontrado.',
     placeholderNote: 'Imagem provisória. Será substituída pela arte final.',
     similar: 'Cartões parecidos',
+    about: '{pic}. Envie para a família, amigos ou para quem você quer alegrar o dia. É grátis e sem cadastro: compartilhe direto no WhatsApp ou em outro app de mensagens, ou salve como imagem. Você também pode escolher outra mensagem para a mesma imagem.',
   },
   edit: {
     title: 'Título', body: 'Mensagem', suggestions: 'Mensagens sugeridas', to: 'Nome de quem recebe (opcional)', from: 'Seu nome (opcional)',

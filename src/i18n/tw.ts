@@ -30,6 +30,7 @@ export const tw: Messages = {
     notFound: '找不到這張卡片。',
     placeholderNote: '這是臨時設計圖片，之後會換成正式圖片。',
     similar: '相似的卡片',
+    about: '{pic}。想向家人、朋友或熟人表達問候時，可以傳送這張卡片。免費使用，不必註冊，可直接用 LINE 傳送，或儲存成圖片。同一張圖還有其他問候語可以選擇。',
   },
   edit: {
     title: '標題', body: '內容', suggestions: '推薦語句', to: '收件人名字（選填）', from: '你的名字（選填）',

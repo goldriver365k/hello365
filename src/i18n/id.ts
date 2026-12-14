@@ -30,6 +30,7 @@ export const id: Messages = {
     notFound: 'Kartu tidak ditemukan.',
     placeholderNote: 'Gambar sementara. Akan diganti dengan gambar resmi.',
     similar: 'Kartu serupa',
+    about: '{pic}. Kirimkan kepada keluarga, teman, atau kenalan saat ingin menyampaikan salam. Gratis tanpa daftar: bagikan langsung lewat WhatsApp atau aplikasi pesan lain, atau simpan sebagai gambar. Anda juga bisa memilih ucapan lain untuk gambar yang sama.',
   },
   edit: {
     title: 'Judul', body: 'Pesan', suggestions: 'Saran pesan', to: 'Nama penerima (opsional)', from: 'Nama kamu (opsional)',

@@ -130,10 +130,12 @@ test('card pictures are real images with a description in the page language (sta
   expect(html).toContain('alt="Bonjour ! — Carte « Bonjour » avec café et une fenêtre"');
   expect(html).toContain('"@type":"ImageObject"');
   expect(html).toContain('href="/fr/card/good-morning-002/"'); // related cards
+  expect(html).toContain('<p class="card-about">Carte « Bonjour » avec café et une fenêtre. Envoyez-la'); // visible picture description + how to send
   await page.goto('/fr/card/good-morning-001/');
   const img = page.getByTestId('card-img').first();
   await expect(img).toHaveAttribute('alt', /café et une fenêtre/);
   await expect(img).toHaveAttribute('src', /\/cards\/photo-gm-coffee(-540)?\.webp$/);
+  await expect(page.getByTestId('card-about')).toContainText('avec café et une fenêtre. Envoyez-la');
   await page.goto('/pt/good-morning/');
   await expect(page.getByTestId('card-img').first()).toHaveAttribute('alt', /Cartão de “Bom dia” com/);
 });

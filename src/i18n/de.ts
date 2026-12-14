@@ -29,6 +29,7 @@ export const de: Messages = {
     notFound: 'Karte nicht gefunden.',
     placeholderNote: 'Vorläufiges Bild. Es wird durch das endgültige Motiv ersetzt.',
     similar: 'Ähnliche Karten',
+    about: '{pic}. Schicken Sie sie an Familie, Freunde oder Bekannte, denen Sie eine Freude machen möchten. Kostenlos und ohne Anmeldung: direkt per WhatsApp oder einem anderen Messenger teilen oder als Bild speichern. Für dasselbe Bild können Sie auch einen anderen Text wählen.',
   },
   edit: {
     title: 'Titel', body: 'Nachricht', suggestions: 'Textvorschläge', to: 'Name des Empfängers (optional)', from: 'Ihr Name (optional)',

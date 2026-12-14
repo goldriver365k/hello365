@@ -30,6 +30,7 @@ export const es: Messages = {
     notFound: 'No se encontró la tarjeta.',
     placeholderNote: 'Imagen de diseño temporal. Se reemplazará por la ilustración final.',
     similar: 'Tarjetas parecidas',
+    about: '{pic}. Envíala a tu familia, amigos o a quien quieras alegrarle el día. Es gratis y sin registro: compártela directamente por WhatsApp u otra app de mensajes, o guárdala como imagen. También puedes elegir otro mensaje para la misma imagen.',
   },
   edit: {
     title: 'Título', body: 'Mensaje', suggestions: 'Mensajes sugeridos', to: 'Nombre del destinatario (opcional)', from: 'Tu nombre (opcional)',

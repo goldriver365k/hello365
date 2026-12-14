@@ -29,6 +29,7 @@ export const tr: Messages = {
     notFound: 'Kart bulunamadı.',
     placeholderNote: 'Geçici tasarım görseli. Son görselle değiştirilecek.',
     similar: 'Buna benzer kartlar',
+    about: '{pic}. Ailenize, arkadaşlarınıza ya da tanıdıklarınıza selam göndermek istediğinizde paylaşın. Ücretsiz ve üyelik gerektirmez: doğrudan WhatsApp veya başka bir mesajlaşma uygulamasıyla gönderin ya da resim olarak kaydedin. Aynı resim için başka bir mesaj da seçebilirsiniz.',
   },
   edit: {
     title: 'Başlık', body: 'Mesaj', suggestions: 'Önerilen mesajlar', to: 'Alıcının adı (isteğe bağlı)', from: 'Adınız (isteğe bağlı)',

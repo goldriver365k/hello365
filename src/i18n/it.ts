@@ -29,6 +29,7 @@ export const it: Messages = {
     notFound: 'Cartolina non trovata.',
     placeholderNote: 'Immagine provvisoria. Verrà sostituita dall’illustrazione definitiva.',
     similar: 'Altre cartoline simili',
+    about: '{pic}. Inviala a familiari, amici o conoscenti a cui vuoi fare un pensiero. È gratis e senza registrazione: condividila subito su WhatsApp o un’altra app di messaggi, oppure salvala come immagine. Puoi anche scegliere un altro messaggio per la stessa immagine.',
   },
   edit: {
     title: 'Titolo', body: 'Messaggio', suggestions: 'Messaggi suggeriti', to: 'Nome del destinatario (facoltativo)', from: 'Il tuo nome (facoltativo)',

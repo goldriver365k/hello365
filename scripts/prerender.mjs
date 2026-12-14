@@ -260,12 +260,26 @@ for (const lang of LANGS) {
       : `<p><strong>${esc(t.title)}</strong> ${esc(t.body)}</p>`;
     const crumbs = `<nav aria-label="breadcrumb"><a href="/${lang}/">HelloCard365</a> › <a href="/${lang}/${cat.id}/">${esc(cat.name[lang])}</a></nav>`;
     const siblings = cards.filter((x) => x.image && x.image === c.image && x.id !== c.id);
-    const same = siblings.length ? `<section>${h2(ui[lang].pick.title)}${cardList(lang, siblings)}</section>` : '';
+    const about = `<p class="card-about">${esc(ui[lang].card.about.replace('{pic}', seo.pic))}</p>`;
+    // Like the app's message picker: other cards with this picture (links), then other messages of the type that fit it.
+    const shownIds = new Set([c.id, ...siblings.map((x) => x.id), ...related.map((x) => x.id)]);
+    const seen = new Set([c, ...siblings, ...related].map((x) => `${x.text[lang].title}\n${x.text[lang].body}`));
+    const pool = cards.filter((x) => x.category === c.category);
+    const start = Math.max(0, pool.findIndex((x) => x.id > c.id));
+    const extra = [];
+    for (const x of [...pool.slice(start), ...pool.slice(0, start)]) {
+      const k = `${x.text[lang].title}\n${x.text[lang].body}`;
+      if (shownIds.has(x.id) || seen.has(k) || siblings.length + extra.length >= 6) continue;
+      seen.add(k); extra.push(x);
+    }
+    const msgs = extra.map((x) => `<li>${esc(x.text[lang].title)} — ${esc(x.text[lang].body)}</li>`).join('');
+    const same = siblings.length || extra.length
+      ? `<section>${h2(ui[lang].pick.title)}${siblings.length ? cardList(lang, siblings) : ''}${msgs ? `<ul>${msgs}</ul>` : ''}</section>` : '';
     const more = related.length ? `<section><h2>${esc(cat.seo[lang].title)}</h2>${cardList(lang, related)}<p><a href="/${lang}/${cat.id}/">${esc(cat.name[lang])}</a></p></section>` : '';
     urls.push(page({
       lang, rest: `card/${c.id}/`, title: cardSeoTitle(t.title, cat.name[lang], seo.tag),
       description: `${t.body} ${locales[lang].cardSuffix}`,
-      body: crumbs + figure + same + more,
+      body: crumbs + figure + about + same + more,
       jsonLd: { '@context': 'https://schema.org', '@graph': [
         { '@type': 'CreativeWork', '@id': `${url}#card`, name: t.title, text: t.body, inLanguage: locales[lang].htmlLang ?? lang, isAccessibleForFree: true, url,
           genre: cat.name[lang], ...(imgUrl ? { image: { '@id': `${url}#image` } } : {}) },

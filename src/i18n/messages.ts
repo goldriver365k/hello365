@@ -41,6 +41,7 @@ const ko = {
     notFound: '카드를 찾을 수 없습니다.',
     placeholderNote: '임시 디자인 이미지입니다. 정식 이미지로 교체될 예정입니다.',
     similar: '같은 종류의 다른 카드',
+    about: '{pic}입니다. 가족·친구·지인에게 안부와 마음을 전하고 싶을 때 보내 보세요. 회원가입 없이 무료로 카카오톡·문자 같은 메신저로 바로 보내거나 이미지로 저장할 수 있어요. 아래에서 같은 그림의 다른 인사말도 고를 수 있습니다.',
   },
   edit: {
     title: '제목',
@@ -310,6 +311,7 @@ const en: Messages = {
     notFound: 'Card not found.',
     placeholderNote: 'Temporary design image. It will be replaced with final artwork.',
     similar: 'More cards like this',
+    about: '{pic}. Send it to family, friends or anyone you want to brighten the day for. It is free with no sign-up: share it straight to WhatsApp or any messenger, or save it as an image. You can also pick another message for the same picture.',
   },
   edit: {
     title: 'Title', body: 'Message', suggestions: 'Suggested messages', to: 'Recipient name (optional)', from: 'Your name (optional)',

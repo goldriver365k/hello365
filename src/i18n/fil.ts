@@ -29,6 +29,7 @@ export const fil: Messages = {
     notFound: 'Hindi makita ang card.',
     placeholderNote: 'Pansamantalang larawan ng disenyo. Papalitan ito ng pinal na likhang-sining.',
     similar: 'Iba pang katulad na card',
+    about: '{pic}. Ipadala ito sa pamilya, kaibigan o kakilala kapag gusto mong mangumusta. Libre at walang sign-up: i-share agad sa Messenger o ibang messaging app, o i-save bilang larawan. Puwede ka ring pumili ng ibang mensahe para sa parehong larawan.',
   },
   edit: {
     title: 'Pamagat', body: 'Mensahe', suggestions: 'Mga iminumungkahing mensahe', to: 'Pangalan ng tatanggap (opsyonal)', from: 'Pangalan mo (opsyonal)',

@@ -30,6 +30,7 @@ export const fr: Messages = {
     notFound: 'Carte introuvable.',
     placeholderNote: 'Image provisoire. Elle sera remplacée par l’illustration finale.',
     similar: 'Cartes similaires',
+    about: '{pic}. Envoyez-la à votre famille, à vos amis ou à toute personne à qui vous voulez faire plaisir. C’est gratuit et sans inscription : partagez-la directement sur WhatsApp ou une autre messagerie, ou enregistrez-la en image. Vous pouvez aussi choisir un autre message pour la même image.',
   },
   edit: {
     title: 'Titre', body: 'Message', suggestions: 'Messages suggérés', to: 'Nom du destinataire (facultatif)', from: 'Votre nom (facultatif)',

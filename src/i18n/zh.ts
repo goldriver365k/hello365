@@ -30,6 +30,7 @@ export const zh: Messages = {
     notFound: '找不到这张卡片。',
     placeholderNote: '这是临时设计图片，之后会换成正式图片。',
     similar: '相似的卡片',
+    about: '{pic}。想向家人、朋友或熟人表达问候时，可以发送这张卡片。免费使用，无需注册，可保存为图片或复制链接，再通过常用的聊天软件发送。同一张图还有其他问候语可以选择。',
   },
   edit: {
     title: '标题', body: '内容', suggestions: '推荐语句', to: '收件人名字（可选）', from: '你的名字（可选）',

@@ -30,6 +30,7 @@ export const vi: Messages = {
     notFound: 'Không tìm thấy thiệp.',
     placeholderNote: 'Ảnh thiết kế tạm thời. Sẽ được thay bằng ảnh chính thức.',
     similar: 'Thiệp tương tự',
+    about: '{pic}. Hãy gửi cho gia đình, bạn bè hay người quen khi bạn muốn gửi lời hỏi thăm. Miễn phí, không cần đăng ký: gửi ngay qua Messenger hoặc ứng dụng nhắn tin khác, hay lưu thành ảnh. Bạn cũng có thể chọn lời chúc khác cho cùng bức tranh.',
   },
   edit: {
     title: 'Tiêu đề', body: 'Lời nhắn', suggestions: 'Lời nhắn gợi ý', to: 'Tên người nhận (không bắt buộc)', from: 'Tên của bạn (không bắt buộc)',
