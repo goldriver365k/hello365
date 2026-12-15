@@ -9,7 +9,19 @@ const GA_ID = import.meta.env.VITE_GA_MEASUREMENT_ID as string | undefined;
 const GTM_ID = (import.meta.env.VITE_GTM_ID as string | undefined) ?? 'GTM-KCWWVKF8';
 export const CONSENT_KEY = 'hc365.analytics-consent';
 type Gtag = (...args: unknown[]) => void;
-declare global { interface Window { dataLayer?: unknown[]; gtag?: Gtag } }
+/** 네이버 애널리틱스 서비스 ID (공개되는 값). 방문 통계 동의(granted) 후에만 불러옵니다. */
+const NAVER_WA = '203509d73c10de0';
+declare global { interface Window { dataLayer?: unknown[]; gtag?: Gtag; wcs?: { trans?: unknown }; wcs_add?: Record<string, string>; wcs_do?: () => void } }
+let naverPath: string | null = null;
+function loadNaver() {
+  window.wcs_add = window.wcs_add || {};
+  window.wcs_add['wa'] = NAVER_WA;
+  const s = document.createElement('script');
+  s.async = true;
+  s.src = 'https://wcs.pstatic.net/wcslog.js';
+  s.onload = () => { naverPath = location.pathname; if (window.wcs && window.wcs_do) window.wcs_do(); };
+  document.head.appendChild(s);
+}
 
 let loaded = false;
 export const analyticsAvailable = !!GA_ID || !!GTM_ID;
@@ -32,6 +44,7 @@ function addScript(src: string) {
 export function initAnalytics() {
   if (loaded || !analyticsAvailable || analyticsConsent() !== 'granted') return;
   loaded = true;
+  loadNaver();
   window.dataLayer = window.dataLayer || [];
   window.gtag = function gtag() { window.dataLayer!.push(arguments); } as Gtag;
   window.gtag('js', new Date());
@@ -57,4 +70,6 @@ export function track(event: string, params: Record<string, string | number | un
 }
 export function trackPage(path: string, lang: string) {
   track('page_view', { page_path: path, lang });
+  // 단일 페이지 앱: 화면이 바뀔 때마다 네이버 애널리틱스에도 페이지뷰를 보냅니다(처음 한 번은 스크립트 로드 때 이미 집계).
+  if (naverPath !== null && naverPath !== location.pathname && window.wcs && window.wcs_do) { naverPath = location.pathname; window.wcs_do(); }
 }
