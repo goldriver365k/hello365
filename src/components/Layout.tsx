@@ -31,15 +31,31 @@ const HL_BACK: Record<string, string> = {
 
 function HomeBar() {
   const { lang } = useI18n();
+  const label = HL_BACK[lang] ?? HL_BACK.en;
   return (
-    <div className="bg-[#0e3b2f] px-4">
-      <div className="mx-auto max-w-6xl">
-        <a href="https://hellolife365.com" className="inline-flex min-h-[44px] items-center gap-2 text-base font-bold text-white hover:underline focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-2 focus-visible:outline-[#f2c14e]">
-          <span aria-hidden="true">🏠</span>
-          <span>HelloLife365</span>
-          <span className="font-medium opacity-90">{HL_BACK[lang] ?? HL_BACK.en}</span>
-        </a>
-      </div>
+    <div className="hl-bar">
+      <a href="https://hellolife365.com" aria-label={`HelloLife365 ${label}`}>
+        <span className="hl-txt">
+          <span className="hl-t">
+            <span aria-hidden="true">🏠</span>
+            <b>HelloLife365</b>
+            <span className="hl-sub">{label}</span>
+          </span>
+          <span className="hl-run" aria-hidden="true">
+            <svg className="hl-rab" viewBox="0 0 56 56" width="44" height="44" focusable="false">
+              <ellipse cx="20" cy="14" rx="5" ry="12" fill="#fff" stroke="#18483F" strokeWidth="2.5" />
+              <ellipse cx="36" cy="14" rx="5" ry="12" fill="#fff" stroke="#18483F" strokeWidth="2.5" />
+              <ellipse cx="20" cy="15" rx="2" ry="7" fill="#FFB7C3" />
+              <ellipse cx="36" cy="15" rx="2" ry="7" fill="#FFB7C3" />
+              <circle cx="28" cy="35" r="17" fill="#fff" stroke="#18483F" strokeWidth="2.5" />
+              <circle cx="22" cy="33" r="2.2" fill="#18483F" />
+              <circle cx="34" cy="33" r="2.2" fill="#18483F" />
+              <path d="M25 40q3 3 6 0" fill="none" stroke="#18483F" strokeWidth="2.2" strokeLinecap="round" />
+              <path d="M14 46q14 8 28 0" fill="none" stroke="#F2B100" strokeWidth="5" strokeLinecap="round" />
+            </svg>
+          </span>
+        </span>
+      </a>
     </div>
   );
 }
