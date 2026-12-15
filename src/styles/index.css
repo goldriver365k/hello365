@@ -132,3 +132,9 @@
 @media (max-width:480px){.hl-bar a{font-size:18px;min-height:56px}.hl-txt{padding-right:48px}}
 @media (prefers-reduced-motion:reduce){.hl-t{animation:none;clip-path:none}.hl-run{animation:none;left:calc(100% - 38px)}.hl-rab{animation:none}}
 html[dir=rtl] .hl-t{animation:none;clip-path:none}html[dir=rtl] .hl-run{animation:none;left:auto;right:-6px}html[dir=rtl] .hl-txt{padding-right:0;padding-left:54px}
+
+/* 상단 로고: 파나플렉스 라이트박스 + 은은한 자체 발광 (HelloLife365 계열 공통 스타일) */
+.hl-sign{margin:4px 0;padding:2px 14px;border-radius:10px;background:radial-gradient(ellipse at 50% 35%,#fff 0%,#fffdf4 60%,#fbefc9 100%);box-shadow:0 0 0 2px #c9ced2,0 0 0 4px #5b6166,0 0 6px 1px rgb(255 205 80 / .35),0 0 14px 3px rgb(255 190 60 / .18),inset 0 0 12px rgb(255 255 255 / .95);animation:hl-sign 3.2s ease-in-out infinite}
+@keyframes hl-sign{50%{box-shadow:0 0 0 2px #c9ced2,0 0 0 4px #5b6166,0 0 8px 2px rgb(255 205 80 / .45),0 0 18px 4px rgb(255 190 60 / .24),inset 0 0 12px rgb(255 255 255 / .95)}}
+@media (prefers-reduced-motion:reduce){.hl-sign{animation:none}}
+@media (max-width:480px){.hl-sign{padding:2px 6px;margin:4px 3px}.hl-sign img{height:30px;width:auto}.hl-sign .font-logo{font-size:18px}}
