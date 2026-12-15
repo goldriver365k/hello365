@@ -23,7 +23,7 @@ test('sitemap and robots', async ({ request }) => {
     expect(sm).not.toContain('/admin');
     expect(sm).toContain('hreflang="x-default"');
   }
-  expect(pages).toBe(10760); // (7 pages + 36 categories + 495 cards) × 20 languages
+  expect(pages).toBe(11200); // (7 pages + 38 categories + 515 cards) × 20 languages
   expect(images).toBeGreaterThan(5940); // every card page's picture, plus the pictures on greeting-type pages
   const robots = await (await request.get('/robots.txt')).text();
   expect(robots).toContain('Disallow: /admin');
@@ -58,7 +58,7 @@ test('every card page is linked from a list page; language sites link to each ot
   expect(cats).toContain('href="/tw/good-morning/"');
   expect(cats).toMatch(/<h2>/);
   const all = await (await request.get('/en/cards/')).text();
-  expect((all.match(/href="\/en\/card\//g) ?? []).length).toBe(495);
+  expect((all.match(/href="\/en\/card\//g) ?? []).length).toBe(515);
   expect(all).toContain('"@type":"CollectionPage"');
   const home = await (await request.get('/ko/')).text();
   expect(home).toContain('content="c701609638d9ccb6c1dbd5546d565c1f0bb50a4a"');
@@ -130,10 +130,29 @@ test('card pictures are real images with a description in the page language (sta
   expect(html).toContain('alt="Bonjour ! — Carte « Bonjour » avec café et une fenêtre"');
   expect(html).toContain('"@type":"ImageObject"');
   expect(html).toContain('href="/fr/card/good-morning-002/"'); // related cards
+  expect(html).toContain('<p class="card-about">Carte « Bonjour » avec café et une fenêtre. Envoyez-la'); // visible picture description + how to send
   await page.goto('/fr/card/good-morning-001/');
   const img = page.getByTestId('card-img').first();
   await expect(img).toHaveAttribute('alt', /café et une fenêtre/);
   await expect(img).toHaveAttribute('src', /\/cards\/photo-gm-coffee(-540)?\.webp$/);
+  await expect(page.getByTestId('card-about')).toContainText('avec café et une fenêtre. Envoyez-la');
   await page.goto('/pt/good-morning/');
   await expect(page.getByTestId('card-img').first()).toHaveAttribute('alt', /Cartão de “Bom dia” com/);
+});
+
+test('Korean RSS feed for Naver: 100 newest cards with picture, date and the public domain', async ({ request }) => {
+  const res = await request.get('/rss.xml');
+  expect(res.status()).toBe(200);
+  const xml = await res.text();
+  expect(xml.startsWith('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"')).toBe(true);
+  expect(xml).toContain('<language>ko</language>');
+  expect((xml.match(/<item>/g) ?? []).length).toBe(100);
+  const links = [...xml.matchAll(/<link>([^<]+)<\/link>/g)].map((m) => m[1]);
+  expect(links.every((l) => l.startsWith('https://hellocard365.com/'))).toBe(true);
+  expect(xml).toMatch(/<guid isPermaLink="true">https:\/\/hellocard365\.com\/ko\/card\/[\w-]+\/<\/guid>/);
+  expect(xml).toMatch(/<pubDate>\w{3}, \d{2} \w{3} \d{4} 00:00:00 \+0900<\/pubDate>/);
+  expect(xml).toMatch(/<enclosure url="https:\/\/hellocard365\.com\/cards\/[\w-]+\.webp" length="\d+" type="image\/webp" \/>/);
+  expect(xml).toContain('<![CDATA[<p><img src="https://hellocard365.com/cards/');
+  const home = await (await request.get('/ko/')).text();
+  expect(home).toContain('<link rel="alternate" type="application/rss+xml" title="HelloCard365 매일인사365 RSS" href="https://hellocard365.com/rss.xml" />');
 });

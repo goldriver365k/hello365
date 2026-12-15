@@ -61,6 +61,7 @@ export function CardPage() {
             <h1 className="min-w-0 text-[24px] font-bold leading-[1.3] tracking-[-0.02em] sm:text-[28px] [overflow-wrap:anywhere] [word-break:keep-all]">{text.title}</h1>
             {cat && <Link to={path(`${cat.id}/`)} className="inline-flex min-h-touch min-w-touch items-center justify-center rounded-full border border-sun-light bg-white px-4 text-[18px] font-semibold text-sun-deep transition-colors duration-150 hover:border-sun">{cat.name[lang]}</Link>}
           </div>
+          {card.text[lang].pic && <p data-testid="card-about" className="mt-3 text-[18px] leading-[1.6] text-ink/80">{t.card.about.replace('{pic}', card.text[lang].pic!)}</p>}
           {cat?.invite && <div className="mt-4"><PhotoPicker edits={edits} onChange={setEdits} prominent /></div>}
           <div className="mt-4"><TextAdjust card={card} edits={edits} onChange={setEdits} /></div>
           <div className="mt-4"><GreetingPicker card={card} edits={edits} onChange={setEdits} onCustom={() => { setEditing(true); setTimeout(() => document.getElementById('card-editor')?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 50); }} /></div>

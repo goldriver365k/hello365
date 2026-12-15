@@ -236,6 +236,13 @@
   [headers.values]
     Cache-Control = "no-cache"
 
+# Korean RSS feed (Naver Search Advisor): a real file in dist, served as RSS, never redirected.
+[[headers]]
+  for = "/rss.xml"
+  [headers.values]
+    Content-Type = "application/rss+xml; charset=utf-8"
+    Cache-Control = "public, max-age=3600"
+
 [[headers]]
   for = "/manifest.webmanifest"
   [headers.values]

@@ -571,6 +571,8 @@ const THEMES = {
   'ganesh-chaturthi': ['golden', 'flowers', 'sunrise', 'golden'],
   navratri: ['golden', 'night', 'flowers', 'sunrise'],
   eid: ['night', 'golden', 'night', 'simple'],
+  sankranti: ['sunrise', 'golden', 'night', 'flowers'],
+  'republic-day': ['sunrise', 'flowers', 'sea', 'night'],
 };
 const PALETTES = {
   sunrise: [['#FFB36B', '#FFDCA8', '#FF7E5F'], ['#F9D976', '#F39F86', '#E9A23B'], ['#FFC3A0', '#FFAFBD', '#FF8C6B']],
@@ -769,11 +771,39 @@ const ADDED9 = {
     ["이드 인사", "당신과 가족에게 따뜻한 이드 인사를 전합니다.", "Eid Greetings", "Warm Eid wishes to you and your family."],
   ],
 };
-const INDIA_FESTIVALS = Object.keys(ADDED9);
+
+// ── 2026-12-14 인도 마카르 상크란티·퐁갈·로리 + 공화국의 날 카드 ──
+const ADDED10 = {
+  "sankranti": [
+    ["행복한 마카르 상크란티", "하늘 높이 나는 연처럼 꿈도 높이 날아오르길 바랍니다.", "Happy Makar Sankranti", "May your dreams soar as high as the kites today."],
+    ["행복한 퐁갈", "퐁갈 냄비가 넘치듯 집 안 가득 기쁨이 넘치길 바랍니다.", "Happy Pongal", "May your home overflow with joy, just like the Pongal pot."],
+    ["행복한 로리", "모닥불의 온기가 집 안에 기쁨과 풍요를 가져다주길 바랍니다.", "Happy Lohri", "May the warmth of the bonfire bring joy and plenty to your home."],
+    ["달콤한 틸굴 인사", "달콤하게 먹고 달콤하게 말하며 달콤한 한 해 보내세요.", "Til-Gul Sweet Wishes", "Eat sweet, speak sweet, and have a sweet year ahead."],
+    ["행복의 수확", "이번 수확철이 달콤함과 풍요를 가져다주길 바랍니다.", "A Harvest of Happiness", "May this harvest season bring you sweetness and plenty."],
+    ["퐁갈 인사", "풍성한 수확과 행복한 가정을 기원합니다.", "Pongal Greetings", "Wishing you a bountiful harvest and a happy home."],
+    ["연 날리러 가요", "재미와 웃음이 가득한 알록달록한 우타라얀 보내세요.", "Let's Fly Kites", "Have a colourful Uttarayan full of fun and laughter."],
+    ["수확에 감사하며", "우리를 먹여 살리는 농부와 소들에게 감사를 전합니다.", "Thankful for the Harvest", "With thanks to the farmers and cattle who feed us all."],
+    ["달콤한 상크란티 인사", "해가 새 여정을 시작하듯 건강과 성공이 함께하길 바랍니다.", "Sweet Sankranti Wishes", "As the sun begins its new journey, may health and success be yours."],
+    ["로리의 밤", "모닥불 곁에 모여 좋은 날들을 함께 맞이해요.", "Lohri Night", "Gather around the fire and welcome good times together."],
+  ],
+  "republic-day": [
+    ["행복한 공화국의 날", "삼색기가 언제나 높이, 자랑스럽게 휘날리길 바랍니다.", "Happy Republic Day", "May our tricolour always fly high and proud."],
+    ["공화국의 날을 축하합니다", "당신과 가족에게 기쁜 공화국의 날이 되길 바랍니다.", "Warm Republic Day Wishes", "Wishing you and your family a joyful Republic Day."],
+    ["공화국의 날을 함께 축하해요", "나라를 아끼는 마음으로 함께 기쁘게 축하해요.", "Celebrate the Republic", "Let's celebrate the spirit of our nation with joy."],
+    ["자랑스러운 인도", "자부심과 기쁨을 담아 공화국의 날 인사를 보냅니다.", "Proud to Be Indian", "Sending you Republic Day greetings full of pride and joy."],
+    ["주황, 하양, 초록", "용기와 평화, 성장이 날마다 함께하길 바랍니다.", "Saffron, White and Green", "Courage, peace and growth for every day ahead."],
+    ["영웅들을 기억하며", "공화국을 세운 모든 분께 감사의 마음을 전합니다.", "Remembering Our Heroes", "With gratitude to everyone who built our republic."],
+    ["다양함 속의 하나", "여러 언어, 여러 색깔, 하나의 인도.", "Unity in Diversity", "Many languages, many colours, one India."],
+    ["평화와 자유", "평화와 화합이 나라와 당신의 집에 가득하길 바랍니다.", "Peace and Freedom", "May peace and harmony fill our country and your home."],
+    ["자이 힌드", "당신과 사랑하는 사람들에게 행복한 공화국의 날 되세요.", "Jai Hind", "Happy Republic Day to you and your loved ones."],
+    ["밝은 미래", "나라와 당신의 삶이 해마다 더 밝게 빛나길 바랍니다.", "A Bright Future", "May our nation and your life grow brighter every year."],
+  ],
+};
+const INDIA_FESTIVALS = [...Object.keys(ADDED9), ...Object.keys(ADDED10)];
 
 const FRAME_CATEGORIES = new Set(['wedding', 'first-birthday', 'birthday', 'thanks', 'celebrate']);
 
-const groups = [['M', M], ['EXTRA', EXTRA], ['ADDED', ADDED], ['ADDED2', ADDED2], ['ADDED3', ADDED3], ['ADDED4', ADDED4], ['ADDED5', ADDED5], ['ADDED6', ADDED6], ['ADDED7', ADDED7], ['ADDED8', ADDED8], ['ADDED9', ADDED9]];
+const groups = [['M', M], ['EXTRA', EXTRA], ['ADDED', ADDED], ['ADDED2', ADDED2], ['ADDED3', ADDED3], ['ADDED4', ADDED4], ['ADDED5', ADDED5], ['ADDED6', ADDED6], ['ADDED7', ADDED7], ['ADDED8', ADDED8], ['ADDED9', ADDED9], ['ADDED10', ADDED10]];
 for (const [group, data] of groups) for (const [category, list] of Object.entries(data)) {
   list.forEach((m) => {
     n++;

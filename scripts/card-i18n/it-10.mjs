@@ -1,0 +1,23 @@
+// Italiano — India: Makar Sankranti/Pongal/Lohri and Republic Day cards (card id → [title, body])
+export default {
+  'sankranti-001': ["Buon Makar Sankranti", "Che i tuoi sogni volino oggi in alto come gli aquiloni."],
+  'sankranti-002': ["Buon Pongal", "Che la tua casa trabocchi di gioia, come la pentola del Pongal."],
+  'sankranti-003': ["Buon Lohri", "Che il calore del falò porti gioia e abbondanza nella tua casa."],
+  'sankranti-004': ["Dolci auguri di til-gul", "Mangia dolce, parla dolce e passa un anno dolce."],
+  'sankranti-005': ["Un raccolto di felicità", "Che questa stagione del raccolto ti porti dolcezza e abbondanza."],
+  'sankranti-006': ["Auguri di Pongal", "Ti auguro un raccolto abbondante e una casa felice."],
+  'sankranti-007': ["Facciamo volare gli aquiloni", "Buon Uttarayan colorato, pieno di divertimento e risate."],
+  'sankranti-008': ["Grazie per il raccolto", "Con gratitudine ai contadini e al bestiame che ci nutrono."],
+  'sankranti-009': ["Dolci auguri di Sankranti", "Mentre il sole inizia il suo nuovo viaggio, ti auguro salute e successo."],
+  'sankranti-010': ["Notte di Lohri", "Riuniamoci intorno al fuoco per accogliere i bei tempi."],
+  'republic-day-001': ["Buona Festa della Repubblica", "Che il tricolore sventoli sempre alto e fiero."],
+  'republic-day-002': ["Auguri per la Festa della Repubblica", "Auguro a te e alla tua famiglia una gioiosa Festa della Repubblica."],
+  'republic-day-003': ["Celebriamo la Repubblica", "Festeggiamo con gioia lo spirito della nazione."],
+  'republic-day-004': ["Orgoglio indiano", "Ti mando auguri per la Festa della Repubblica pieni di orgoglio e gioia."],
+  'republic-day-005': ["Zafferano, bianco e verde", "Coraggio, pace e crescita per ogni giorno che verrà."],
+  'republic-day-006': ["In ricordo dei nostri eroi", "Con gratitudine a tutti coloro che hanno costruito la repubblica."],
+  'republic-day-007': ["Unità nella diversità", "Tante lingue, tanti colori, una sola India."],
+  'republic-day-008': ["Pace e libertà", "Che pace e armonia riempiano il paese e la tua casa."],
+  'republic-day-009': ["Jai Hind", "Buona Festa della Repubblica a te e ai tuoi cari."],
+  'republic-day-010': ["Un futuro luminoso", "Che la nazione e la tua vita brillino di più ogni anno."],
+};

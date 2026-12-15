@@ -16,6 +16,7 @@ bench|벤치|a bench|ベンチ|长椅|un banco|ghế dài|um banco|bangku|un ban
 bicycles|자전거|bicycles|自転車|自行车|bicicletas|xe đạp|bicicletas|sepeda|vélos|จักรยาน|साइकिलें|腳踏車|Fahrräder|biciclette|велосипеды|bisikletler|basikal|mga bisikleta|সাইকেল|دراجات
 birds|새|birds|鳥|小鸟|pájaros|chim|pássaros|burung|oiseaux|นก|पक्षी|小鳥|Vögel|uccelli|птицы|kuşlar|burung|mga ibon|পাখি|طيور
 blackboard|칠판|a blackboard|黒板|黑板|una pizarra|bảng đen|um quadro-negro|papan tulis|un tableau noir|กระดานดำ|ब्लैकबोर्ड|黑板|eine Tafel|una lavagna|школьная доска|bir kara tahta|sebuah papan hitam|isang pisara|একটি ব্ল্যাকবোর্ড|سبورة
+bonfire|모닥불|a bonfire|かがり火|篝火|una hoguera|đống lửa|uma fogueira|api unggun|un feu de joie|กองไฟ|अलाव|篝火|ein Feuer|un falò|костёр|bir şenlik ateşi|unggun api|isang siga|আগুনের কুণ্ড|نار احتفالية
 books|책|books|本|书本|libros|sách|livros|buku|livres|หนังสือ|किताबें|書本|Bücher|libri|книги|kitaplar|buku|mga aklat|বই|كتب
 bouquet|꽃다발|a bouquet|花束|花束|un ramo de flores|bó hoa|um buquê|buket bunga|un bouquet|ช่อดอกไม้|गुलदस्ता|花束|ein Blumenstrauß|un mazzo di fiori|букет|bir buket|sejambak bunga|isang bouquet|একটি ফুলের তোড়া|باقة ورد
 breakfast|아침 식사|breakfast|朝食|早餐|desayuno|bữa sáng|café da manhã|sarapan|petit-déjeuner|อาหารเช้า|नाश्ता|早餐|Frühstück|colazione|завтрак|kahvaltı|sarapan|almusal|সকালের নাস্তা|فطور
@@ -47,6 +48,7 @@ confetti|색종이 조각|confetti|紙吹雪|彩纸|confeti|hoa giấy|confete|k
 cookies|쿠키|cookies|クッキー|饼干|galletas|bánh quy|biscoitos|kue kering|biscuits|คุกกี้|कुकीज़|餅乾|Kekse|biscotti|печенье|kurabiyeler|biskut|mga cookie|কুকি|بسكويت
 cosmos|코스모스|cosmos flowers|コスモス|波斯菊|flores de cosmos|hoa cánh bướm|flores cosmos|bunga kosmos|cosmos en fleurs|ดอกคอสมอส|कॉसमॉस फूल|波斯菊|Kosmeen|fiori di cosmea|цветы космеи|kozmos çiçekleri|bunga kosmos|mga bulaklak ng cosmos|কসমস ফুল|أزهار الكوزموس
 cottage|오두막|a cottage|小さな家|小屋|una casita|ngôi nhà nhỏ|um chalé|pondok|un cottage|กระท่อม|झोपड़ी|小屋|ein Häuschen|una casetta|домик|bir kulübe|sebuah pondok|isang munting bahay|একটি কুটির|كوخ
+cows|꾸민 소|decorated cows|飾られた牛|装饰的牛|vacas adornadas|bò được trang trí|vacas enfeitadas|sapi berhias|vaches décorées|วัวประดับ|सजी हुई गायें|裝飾的牛|geschmückte Kühe|mucche decorate|наряженные коровы|süslenmiş inekler|lembu berhias|mga pinalamutiang baka|সাজানো গরু|أبقار مزيّنة
 cranes|두루미|cranes|鶴|仙鹤|grullas|chim hạc|grous|burung bangau|grues|นกกระเรียน|सारस|仙鶴|Kraniche|gru|журавли|turnalar|burung bangau|mga tagak|সারস|طيور الكركي
 crescent-moon|초승달|a crescent moon|三日月|新月|una luna creciente|trăng lưỡi liềm|uma lua crescente|bulan sabit|un croissant de lune|พระจันทร์เสี้ยว|अर्धचंद्र|新月|eine Mondsichel|una luna crescente|месяц|bir hilal|bulan sabit|isang gasuklay na buwan|একটি অর্ধচন্দ্র|هلال
 crib|아기 침대|a crib|ベビーベッド|婴儿床|una cuna|nôi em bé|um berço|boks bayi|un berceau|เปลเด็ก|पालना|嬰兒床|ein Kinderbett|una culla|детская кроватка|bir beşik|sebuah katil bayi|isang kuna|একটি শিশুর দোলনা|سرير أطفال
@@ -57,6 +59,7 @@ dates|대추야자|dates|デーツ|椰枣|dátiles|chà là|tâmaras|kurma|datte
 desert|사막|a desert|砂漠|沙漠|un desierto|sa mạc|um deserto|gurun|un désert|ทะเลทราย|रेगिस्तान|沙漠|eine Wüste|un deserto|пустыня|bir çöl|sebuah gurun|isang disyerto|একটি মরুভূমি|صحراء
 diyas|디야 등잔|diya oil lamps|ディヤのランプ|迪亚油灯|lámparas diya|đèn dầu diya|lamparinas diya|lampu minyak diya|lampes à huile diya|ตะเกียงดิยา|दीये|迪亞油燈|Diya-Öllampen|lampade a olio diya|масляные лампы дия|diya yağ lambaları|pelita minyak diya|mga diya na ilawan|দিয়া প্রদীপ|مصابيح ديا الزيتية
 door|문|a door|扉|门|una puerta|cánh cửa|uma porta|pintu|une porte|ประตู|दरवाज़ा|門|eine Tür|una porta|дверь|bir kapı|sebuah pintu|isang pinto|একটি দরজা|باب
+doves|비둘기|doves|ハト|鸽子|palomas|chim bồ câu|pombas|burung merpati|colombes|นกพิราบ|कबूतर|鴿子|Tauben|colombe|голуби|güvercinler|burung merpati|mga kalapati|কবুতর|حمام
 eagle|독수리|an eagle|ワシ|雄鹰|un águila|đại bàng|uma águia|elang|un aigle|นกอินทรี|बाज़|雄鷹|ein Adler|un’aquila|орёл|bir kartal|seekor helang|isang agila|একটি ঈগল|نسر
 evening|저녁 풍경|an evening view|夕暮れ|傍晚|un atardecer|cảnh chiều tà|um entardecer|suasana senja|un soir|ยามเย็น|शाम का दृश्य|傍晚|ein Abendpanorama|una vista serale|вечерний пейзаж|bir akşam manzarası|pemandangan petang|isang tanawin sa gabi|একটি সন্ধ্যার দৃশ্য|منظر مسائي
 feast|명절 음식|a festive meal|ごちそう|盛宴|un banquete|bữa tiệc|um banquete|hidangan pesta|un festin|อาหารเทศกาล|दावत|盛宴|ein festliches Essen|un pasto di festa|праздничный стол|bir şölen yemeği|jamuan perayaan|isang handaan|একটি উৎসবের ভোজ|وليمة احتفالية
@@ -93,6 +96,7 @@ hot-air-balloons|열기구|hot-air balloons|熱気球|热气球|globos aerostát
 hot-chocolate|핫초코|hot chocolate|ホットチョコレート|热可可|chocolate caliente|sô-cô-la nóng|chocolate quente|cokelat panas|chocolat chaud|โกโก้ร้อน|हॉट चॉकलेट|熱可可|heiße Schokolade|cioccolata calda|горячий шоколад|sıcak çikolata|coklat panas|mainit na tsokolate|গরম চকলেট|شوكولاتة ساخنة
 hydrangeas|수국|hydrangeas|紫陽花|绣球花|hortensias|hoa cẩm tú cầu|hortênsias|bunga hortensia|hortensias|ดอกไฮเดรนเยีย|हाइड्रेंजिया|繡球花|Hortensien|ortensie|гортензии|ortancalar|bunga hydrangea|mga hydrangea|হাইড্রেনজিয়া|الهيدرانجيا
 ice-cream|아이스크림|ice cream|アイスクリーム|冰淇淋|helado|kem|sorvete|es krim|glaces|ไอศกรีม|आइसक्रीम|冰淇淋|Eiscreme|gelato|мороженое|dondurma|aiskrim|sorbetes|আইসক্রিম|بوظة
+india-gate|인도 문|India Gate|インド門|印度门|la Puerta de la India|Cổng Ấn Độ|a Porta da Índia|Gerbang India|la porte de l’Inde|ประตูอินเดีย|इंडिया गेट|印度門|India Gate|l’India Gate|Ворота Индии|Hindistan Kapısı|Pintu Gerbang India|ang India Gate|ইন্ডিয়া গেট|بوابة الهند
 indian-flag|인도 국기|the Indian flag|インド国旗|印度国旗|la bandera de la India|quốc kỳ Ấn Độ|a bandeira da Índia|bendera India|le drapeau indien|ธงชาติอินเดีย|भारतीय तिरंगा|印度國旗|die indische Flagge|la bandiera indiana|флаг Индии|Hindistan bayrağı|bendera India|ang bandila ng India|ভারতের পতাকা|العلم الهندي
 kalash|칼라쉬 항아리|a kalash pot|カラシュの壺|圣水壶|un kalash|bình kalash|um kalash|kendi kalash|un kalash|หม้อกาลาศ|कलश|聖水壺|ein Kalash-Gefäß|un vaso kalash|сосуд калаш|bir kalaş küpü|sebuah periuk kalash|isang kalash na palayok|একটি কলস|وعاء كالاش
 kites|연|kites|凧|风筝|cometas|diều|pipas|layang-layang|cerfs-volants|ว่าว|पतंगें|風箏|Drachen|aquiloni|воздушные змеи|uçurtmalar|layang-layang|mga saranggola|ঘুড়ি|طائرات ورقية
@@ -145,6 +149,7 @@ pinwheels|바람개비|pinwheels|風車|风车玩具|molinillos de viento|chong 
 playground|놀이터|a playground|公園の遊具|游乐场|un parque infantil|sân chơi|um parquinho|taman bermain|une aire de jeux|สนามเด็กเล่น|खेल का मैदान|遊樂場|ein Spielplatz|un parco giochi|детская площадка|bir oyun parkı|sebuah taman permainan|isang palaruan|একটি খেলার মাঠ|ملعب أطفال
 plum-blossoms|매화|plum blossoms|梅の花|梅花|flores de ciruelo|hoa mai|flores de ameixeira|bunga plum|fleurs de prunier|ดอกเหมย|बेर के फूल|梅花|Pflaumenblüten|fiori di prugno|цветы сливы|erik çiçekleri|bunga plum|mga bulaklak ng plum|প্লাম ফুল|أزهار البرقوق
 poinsettias|포인세티아|poinsettias|ポインセチア|一品红|flores de Pascua|hoa trạng nguyên|bicos-de-papagaio|bunga natal|poinsettias|ดอกคริสต์มาส|पॉइन्सेटिया|聖誕紅|Weihnachtssterne|stelle di Natale|пуансеттии|Atatürk çiçekleri|bunga poinsettia|mga poinsettia|পয়েন্সেটিয়া|نجمة الميلاد
+pongal-pot|퐁갈 냄비|a Pongal pot|ポンガルの鍋|彭格尔锅|una olla de Pongal|nồi Pongal|uma panela de Pongal|periuk Pongal|un pot de Pongal|หม้อโพงกัล|पोंगल का बर्तन|彭格爾鍋|Pongal-Topf|una pentola di Pongal|горшок понгала|Pongal tenceresi|periuk Ponggal|palayok ng Pongal|পোঙ্গলের হাঁড়ি|قدر البونغال
 prayer-beads|묵주|prayer beads|数珠|念珠|un rosario|chuỗi hạt cầu nguyện|um terço de oração|tasbih|un chapelet|ลูกประคำ|तस्बीह|念珠|Gebetsketten|rosari di preghiera|чётки|tespihler|tasbih|mga rosaryo|জপমালা|مسبحة
 puja-thali|푸자 쟁반|a puja thali|プージャの皿|礼拜托盘|una bandeja puja|khay lễ puja|uma bandeja de puja|nampan puja|un plateau de puja|ถาดบูชา|पूजा की थाली|禮拜托盤|eine Puja-Thali|un thali per la puja|тали для пуджи|bir puja tepsisi|sebuah dulang puja|isang puja thali|একটি পূজার থালা|صينية بوجا
 puppies|강아지|puppies|子犬|小狗|cachorritos|cún con|filhotes de cachorro|anak anjing|chiots|ลูกสุนัข|पिल्ले|小狗|Welpen|cuccioli|щенки|köpek yavruları|anak anjing|mga tuta|কুকুরছানা|جراء
@@ -180,6 +185,7 @@ stars|별|stars|星|星星|estrellas|ngôi sao|estrelas|bintang|étoiles|ดว�
 strawberries|딸기|strawberries|いちご|草莓|fresas|dâu tây|morangos|stroberi|fraises|สตรอว์เบอร์รี|स्ट्रॉबेरी|草莓|Erdbeeren|fragole|клубника|çilekler|strawberi|mga strawberry|স্ট্রবেরি|فراولة
 stream|시냇물|a stream|小川|小溪|un arroyo|dòng suối|um riacho|sungai kecil|un ruisseau|ลำธาร|झरना-धारा|小溪|ein Bach|un ruscello|ручей|bir dere|sebuah anak sungai|isang batis|একটি ঝরনা|جدول
 street|거리|a street|街|街道|una calle|con phố|uma rua|jalan|une rue|ถนน|गली|街道|eine Straße|una strada|улица|bir sokak|sebuah jalan|isang kalye|একটি রাস্তা|شارع
+sugarcane|사탕수수|sugarcane|サトウキビ|甘蔗|caña de azúcar|mía|cana-de-açúcar|tebu|canne à sucre|อ้อย|गन्ना|甘蔗|Zuckerrohr|canna da zucchero|сахарный тростник|şeker kamışı|tebu|tubó|আখ|قصب السكر
 sun|해님|the sun|太陽|太阳|el sol|mặt trời|o sol|matahari|le soleil|ดวงอาทิตย์|सूरज|太陽|die Sonne|il sole|солнце|güneş|matahari|ang araw|সূর্য|الشمس
 sunflowers|해바라기|sunflowers|ひまわり|向日葵|girasoles|hoa hướng dương|girassóis|bunga matahari|tournesols|ดอกทานตะวัน|सूरजमुखी|向日葵|Sonnenblumen|girasoli|подсолнухи|ayçiçekleri|bunga matahari|mga sunflower|সূর্যমুখী|عباد الشمس
 sunlight|햇살|sunlight|日差し|阳光|luz del sol|ánh nắng|luz do sol|sinar matahari|lumière du soleil|แสงแดด|धूप|陽光|Sonnenlicht|luce del sole|солнечный свет|güneş ışığı|cahaya matahari|sikat ng araw|সূর্যের আলো|ضوء الشمس

@@ -7,6 +7,7 @@ import { useHead } from '../lib/head';
 import { supabase } from '../lib/supabase';
 import { track } from '../lib/analytics';
 import { Emoji } from '../components/Emoji';
+import { linkNewAccount } from '../lib/helloLife';
 import { startSocial, useSocialProviders, type SocialProvider } from '../lib/socialAuth';
 
 
@@ -70,6 +71,8 @@ export function LoginPage() {
     }
     if (error) { setState('error'); setErr(error.code === 'weak_password' ? t.auth.pwShort : error.message); return; }
     track('sign_up', { method: 'password' });
+    // The sign-up screen says so: a new account also joins the HelloLife365 member list (name + email).
+    if (data.user) void linkNewAccount(data.user, values.name, lang);
     if (data.session) navigate(path('my/'), { replace: true });
     else setState('sent'); // only if the project still requires email confirmation
   }
@@ -112,6 +115,7 @@ export function LoginPage() {
             </button>
           ))}
           <p className="text-base text-ink/80">{t.auth.socialNote}</p>
+          <p className="text-base text-ink/80" data-testid="hl-note-social">{t.auth.hlNote}</p>
           <p className="flex items-center gap-3 pt-1 text-lg text-ink/70" aria-hidden="true"><span className="h-px flex-1 bg-ink/15" />{t.auth.or}<span className="h-px flex-1 bg-ink/15" /></p>
         </div>
       )}
@@ -166,6 +170,7 @@ export function LoginPage() {
             {state === 'sending' ? t.common.loading : t.auth.signupSubmit}
           </button>
           <p className="text-lg font-semibold text-free">✓ {t.auth.noPayment}</p>
+          <p className="text-lg text-ink/80" data-testid="hl-note">{t.auth.hlNote}</p>
         </form>
       )}
     </div>

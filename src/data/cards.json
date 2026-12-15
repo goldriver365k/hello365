@@ -55223,5 +55223,2245 @@
    "note": "imported 2026-12-05"
   },
   "occasion": "eid"
+ },
+ {
+  "id": "sankranti-001",
+  "category": "sankranti",
+  "art": {
+   "theme": "sunrise",
+   "palette": [
+    "#FFB36B",
+    "#FFDCA8",
+    "#FF7E5F"
+   ],
+   "seed": 3927824
+  },
+  "image": "/cards/sankranti-001.webp",
+  "text": {
+   "ko": {
+    "title": "행복한 마카르 상크란티",
+    "body": "하늘 높이 나는 연처럼 꿈도 높이 날아오르길 바랍니다."
+   },
+   "en": {
+    "title": "Happy Makar Sankranti",
+    "body": "May your dreams soar as high as the kites today."
+   },
+   "ja": {
+    "title": "ハッピー・マカル・サンクランティ",
+    "body": "今日の凧のように、あなたの夢も高く舞い上がりますように。"
+   },
+   "zh": {
+    "title": "摩羯节快乐",
+    "body": "愿您的梦想像今天的风筝一样高高飞翔。"
+   },
+   "es": {
+    "title": "Feliz Makar Sankranti",
+    "body": "Que tus sueños vuelen hoy tan alto como las cometas."
+   },
+   "vi": {
+    "title": "Chúc mừng Makar Sankranti",
+    "body": "Mong ước mơ của bạn bay cao như những cánh diều hôm nay."
+   },
+   "pt": {
+    "title": "Feliz Makar Sankranti",
+    "body": "Que seus sonhos voem hoje tão alto quanto as pipas."
+   },
+   "id": {
+    "title": "Selamat Makar Sankranti",
+    "body": "Semoga impian Anda terbang setinggi layang-layang hari ini."
+   },
+   "fr": {
+    "title": "Joyeux Makar Sankranti",
+    "body": "Que vos rêves s’envolent aujourd’hui aussi haut que les cerfs-volants."
+   },
+   "th": {
+    "title": "สุขสันต์มกรสังกรานติ",
+    "body": "ขอให้ความฝันของคุณลอยสูงเหมือนว่าวในวันนี้"
+   },
+   "hi": {
+    "title": "मकर संक्रांति की शुभकामनाएँ",
+    "body": "आज पतंगों की तरह आपके सपने भी ऊँचे उड़ें।"
+   },
+   "tw": {
+    "title": "摩羯節快樂",
+    "body": "願您的夢想像今天的風箏一樣高高飛翔。"
+   },
+   "de": {
+    "title": "Frohes Makar Sankranti",
+    "body": "Mögen deine Träume heute so hoch fliegen wie die Drachen."
+   },
+   "it": {
+    "title": "Buon Makar Sankranti",
+    "body": "Che i tuoi sogni volino oggi in alto come gli aquiloni."
+   },
+   "ru": {
+    "title": "С Макар-Санкранти",
+    "body": "Пусть ваши мечты взлетят сегодня так же высоко, как воздушные змеи."
+   },
+   "tr": {
+    "title": "Makar Sankranti kutlu olsun",
+    "body": "Hayalleriniz bugün uçurtmalar kadar yükseklere uçsun."
+   },
+   "ms": {
+    "title": "Selamat Makar Sankranti",
+    "body": "Semoga impian anda terbang setinggi wau hari ini."
+   },
+   "fil": {
+    "title": "Maligayang Makar Sankranti",
+    "body": "Nawa'y lumipad nang kasintaas ng mga saranggola ang iyong mga pangarap ngayon."
+   },
+   "bn": {
+    "title": "শুভ মকর সংক্রান্তি",
+    "body": "আজকের ঘুড়ির মতো আপনার স্বপ্নও আকাশে উড়ুক।"
+   },
+   "ar": {
+    "title": "ماكار سانكرانتي سعيد",
+    "body": "لتحلّق أحلامك اليوم عاليًا مثل الطائرات الورقية."
+   }
+  },
+  "layout": {
+   "font": "noto-serif",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": true,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-14"
+  },
+  "occasion": "sankranti"
+ },
+ {
+  "id": "sankranti-002",
+  "category": "sankranti",
+  "art": {
+   "theme": "golden",
+   "palette": [
+    "#2B2116",
+    "#E9A23B",
+    "#FFD27A"
+   ],
+   "seed": 3935743
+  },
+  "image": "/cards/sankranti-002.webp",
+  "text": {
+   "ko": {
+    "title": "행복한 퐁갈",
+    "body": "퐁갈 냄비가 넘치듯 집 안 가득 기쁨이 넘치길 바랍니다."
+   },
+   "en": {
+    "title": "Happy Pongal",
+    "body": "May your home overflow with joy, just like the Pongal pot."
+   },
+   "ja": {
+    "title": "ハッピー・ポンガル",
+    "body": "ポンガルの鍋があふれるように、お家が喜びであふれますように。"
+   },
+   "zh": {
+    "title": "彭格尔节快乐",
+    "body": "愿您的家像满溢的彭格尔锅一样充满喜悦。"
+   },
+   "es": {
+    "title": "Feliz Pongal",
+    "body": "Que tu hogar desborde de alegría, como la olla de Pongal."
+   },
+   "vi": {
+    "title": "Chúc mừng lễ Pongal",
+    "body": "Mong nhà bạn tràn ngập niềm vui như nồi Pongal sôi trào."
+   },
+   "pt": {
+    "title": "Feliz Pongal",
+    "body": "Que seu lar transborde de alegria, como a panela de Pongal."
+   },
+   "id": {
+    "title": "Selamat Pongal",
+    "body": "Semoga rumah Anda melimpah sukacita, seperti periuk Pongal."
+   },
+   "fr": {
+    "title": "Joyeux Pongal",
+    "body": "Que votre foyer déborde de joie, comme le pot de Pongal."
+   },
+   "th": {
+    "title": "สุขสันต์วันโพงกัล",
+    "body": "ขอให้บ้านของคุณเปี่ยมด้วยความสุขเหมือนหม้อโพงกัลที่เดือดล้น"
+   },
+   "hi": {
+    "title": "पोंगल की शुभकामनाएँ",
+    "body": "पोंगल के बर्तन की तरह आपका घर खुशियों से भर जाए।"
+   },
+   "tw": {
+    "title": "彭格爾節快樂",
+    "body": "願您的家像滿溢的彭格爾鍋一樣充滿喜悅。"
+   },
+   "de": {
+    "title": "Frohes Pongal",
+    "body": "Möge dein Zuhause vor Freude überfließen wie der Pongal-Topf."
+   },
+   "it": {
+    "title": "Buon Pongal",
+    "body": "Che la tua casa trabocchi di gioia, come la pentola del Pongal."
+   },
+   "ru": {
+    "title": "С праздником Понгал",
+    "body": "Пусть ваш дом переполняет радость, как горшок понгала."
+   },
+   "tr": {
+    "title": "Pongal kutlu olsun",
+    "body": "Eviniz, taşan Pongal tenceresi gibi neşeyle dolsun."
+   },
+   "ms": {
+    "title": "Selamat Hari Ponggal",
+    "body": "Semoga rumah anda melimpah kegembiraan, seperti periuk Ponggal."
+   },
+   "fil": {
+    "title": "Maligayang Pongal",
+    "body": "Nawa'y mag-umapaw sa saya ang iyong tahanan, gaya ng palayok ng Pongal."
+   },
+   "bn": {
+    "title": "শুভ পোঙ্গল",
+    "body": "পোঙ্গলের হাঁড়ির মতো আপনার ঘর আনন্দে উপচে পড়ুক।"
+   },
+   "ar": {
+    "title": "بونغال سعيد",
+    "body": "ليفِض بيتك بالفرح مثل قدر البونغال."
+   }
+  },
+  "layout": {
+   "font": "nanum-pen",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#FFFFFF",
+   "position": "center",
+   "panel": true
+  },
+  "featured": true,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-14"
+  },
+  "occasion": "sankranti"
+ },
+ {
+  "id": "sankranti-003",
+  "category": "sankranti",
+  "art": {
+   "theme": "night",
+   "palette": [
+    "#0F1E3D",
+    "#24407A",
+    "#F7E27E"
+   ],
+   "seed": 3943662
+  },
+  "image": "/cards/sankranti-003.webp",
+  "text": {
+   "ko": {
+    "title": "행복한 로리",
+    "body": "모닥불의 온기가 집 안에 기쁨과 풍요를 가져다주길 바랍니다."
+   },
+   "en": {
+    "title": "Happy Lohri",
+    "body": "May the warmth of the bonfire bring joy and plenty to your home."
+   },
+   "ja": {
+    "title": "ハッピー・ローリー",
+    "body": "たき火のぬくもりが、お家に喜びと豊かさを運びますように。"
+   },
+   "zh": {
+    "title": "洛里节快乐",
+    "body": "愿篝火的温暖为您的家带来欢乐与富足。"
+   },
+   "es": {
+    "title": "Feliz Lohri",
+    "body": "Que el calor de la hoguera traiga alegría y abundancia a tu hogar."
+   },
+   "vi": {
+    "title": "Chúc mừng lễ Lohri",
+    "body": "Mong hơi ấm của đống lửa mang niềm vui và sung túc đến nhà bạn."
+   },
+   "pt": {
+    "title": "Feliz Lohri",
+    "body": "Que o calor da fogueira traga alegria e fartura ao seu lar."
+   },
+   "id": {
+    "title": "Selamat Lohri",
+    "body": "Semoga hangatnya api unggun membawa sukacita dan kelimpahan ke rumah Anda."
+   },
+   "fr": {
+    "title": "Joyeux Lohri",
+    "body": "Que la chaleur du feu de joie apporte bonheur et abondance à votre foyer."
+   },
+   "th": {
+    "title": "สุขสันต์วันโลห์รี",
+    "body": "ขอให้ความอบอุ่นจากกองไฟนำความสุขและความอุดมสมบูรณ์มาสู่บ้านคุณ"
+   },
+   "hi": {
+    "title": "लोहड़ी की लख-लख बधाइयाँ",
+    "body": "अलाव की गर्माहट आपके घर में खुशियाँ और समृद्धि लाए।"
+   },
+   "tw": {
+    "title": "洛里節快樂",
+    "body": "願篝火的溫暖為您的家帶來歡樂與富足。"
+   },
+   "de": {
+    "title": "Frohes Lohri",
+    "body": "Möge die Wärme des Feuers Freude und Fülle in dein Zuhause bringen."
+   },
+   "it": {
+    "title": "Buon Lohri",
+    "body": "Che il calore del falò porti gioia e abbondanza nella tua casa."
+   },
+   "ru": {
+    "title": "С праздником Лори",
+    "body": "Пусть тепло костра принесёт в ваш дом радость и достаток."
+   },
+   "tr": {
+    "title": "Lohri kutlu olsun",
+    "body": "Şenlik ateşinin sıcaklığı evinize neşe ve bereket getirsin."
+   },
+   "ms": {
+    "title": "Selamat Lohri",
+    "body": "Semoga kehangatan unggun api membawa kegembiraan dan kemewahan ke rumah anda."
+   },
+   "fil": {
+    "title": "Maligayang Lohri",
+    "body": "Nawa'y magdala ng saya at kasaganaan sa iyong tahanan ang init ng siga."
+   },
+   "bn": {
+    "title": "শুভ লোহরি",
+    "body": "আগুনের উষ্ণতা আপনার ঘরে আনন্দ আর প্রাচুর্য আনুক।"
+   },
+   "ar": {
+    "title": "لوهري سعيد",
+    "body": "لتجلب حرارة النار الفرح والخير إلى بيتك."
+   }
+  },
+  "layout": {
+   "font": "noto-sans",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#FFFFFF",
+   "position": "top",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-14"
+  },
+  "occasion": "sankranti"
+ },
+ {
+  "id": "sankranti-004",
+  "category": "sankranti",
+  "art": {
+   "theme": "flowers",
+   "palette": [
+    "#FFE4EC",
+    "#F7A8C0",
+    "#E85D8A"
+   ],
+   "seed": 3951581
+  },
+  "image": "/cards/sankranti-004.webp",
+  "text": {
+   "ko": {
+    "title": "달콤한 틸굴 인사",
+    "body": "달콤하게 먹고 달콤하게 말하며 달콤한 한 해 보내세요."
+   },
+   "en": {
+    "title": "Til-Gul Sweet Wishes",
+    "body": "Eat sweet, speak sweet, and have a sweet year ahead."
+   },
+   "ja": {
+    "title": "甘いティルグルのごあいさつ",
+    "body": "甘いものを食べて、やさしい言葉で、甘い一年を。"
+   },
+   "zh": {
+    "title": "芝麻糖的甜蜜祝福",
+    "body": "吃甜的，说甜的，愿您一整年甜甜蜜蜜。"
+   },
+   "es": {
+    "title": "Dulces deseos de til-gul",
+    "body": "Come dulce, habla dulce y que tengas un año dulce."
+   },
+   "vi": {
+    "title": "Lời chúc ngọt ngào til-gul",
+    "body": "Ăn ngọt, nói ngọt và có một năm thật ngọt ngào."
+   },
+   "pt": {
+    "title": "Doces votos de til-gul",
+    "body": "Coma doce, fale doce e tenha um ano doce."
+   },
+   "id": {
+    "title": "Ucapan Manis Til-Gul",
+    "body": "Makan yang manis, bicara yang manis, dan semoga setahun penuh manis."
+   },
+   "fr": {
+    "title": "Doux vœux de til-gul",
+    "body": "Mangez sucré, parlez doux et passez une douce année."
+   },
+   "th": {
+    "title": "คำอวยพรหวานๆ แบบติลกุฬ",
+    "body": "กินหวาน พูดหวาน และมีปีที่หวานชื่น"
+   },
+   "hi": {
+    "title": "तिल-गुड़ की मिठास",
+    "body": "तिल-गुड़ खाओ, मीठा-मीठा बोलो, और साल भर मीठे रहो।"
+   },
+   "tw": {
+    "title": "芝麻糖的甜蜜祝福",
+    "body": "吃甜的，說甜的，願您一整年甜甜蜜蜜。"
+   },
+   "de": {
+    "title": "Süße Til-Gul-Grüße",
+    "body": "Iss Süßes, sprich Süßes und hab ein süßes Jahr."
+   },
+   "it": {
+    "title": "Dolci auguri di til-gul",
+    "body": "Mangia dolce, parla dolce e passa un anno dolce."
+   },
+   "ru": {
+    "title": "Сладкие пожелания тил-гул",
+    "body": "Ешьте сладкое, говорите ласково, и пусть год будет сладким."
+   },
+   "tr": {
+    "title": "Til-gul tadında dilekler",
+    "body": "Tatlı yiyin, tatlı konuşun ve tatlı bir yıl geçirin."
+   },
+   "ms": {
+    "title": "Ucapan Manis Til-Gul",
+    "body": "Makan yang manis, cakap yang manis, dan semoga setahun penuh manis."
+   },
+   "fil": {
+    "title": "Matamis na Pagbati ng Til-Gul",
+    "body": "Kumain ng matamis, magsalita nang matamis, at magkaroon ng matamis na taon."
+   },
+   "bn": {
+    "title": "তিল-গুড়ের মিষ্টি শুভেচ্ছা",
+    "body": "মিষ্টি খান, মিষ্টি কথা বলুন, আর বছরটা মিষ্টি কাটুক।"
+   },
+   "ar": {
+    "title": "تمنيات حلوة بالسمسم والسكر",
+    "body": "كُل حلوًا، وقل كلامًا حلوًا، ولتكن سنتك حلوة."
+   }
+  },
+  "layout": {
+   "font": "gowun",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-14"
+  },
+  "occasion": "sankranti"
+ },
+ {
+  "id": "sankranti-005",
+  "category": "sankranti",
+  "art": {
+   "theme": "sunrise",
+   "palette": [
+    "#F9D976",
+    "#F39F86",
+    "#E9A23B"
+   ],
+   "seed": 3959500
+  },
+  "image": "/cards/sankranti-005.webp",
+  "text": {
+   "ko": {
+    "title": "행복의 수확",
+    "body": "이번 수확철이 달콤함과 풍요를 가져다주길 바랍니다."
+   },
+   "en": {
+    "title": "A Harvest of Happiness",
+    "body": "May this harvest season bring you sweetness and plenty."
+   },
+   "ja": {
+    "title": "幸せの実り",
+    "body": "この収穫の季節が、甘さと豊かさを届けてくれますように。"
+   },
+   "zh": {
+    "title": "幸福的丰收",
+    "body": "愿这个丰收季节为您带来甜蜜与富足。"
+   },
+   "es": {
+    "title": "Una cosecha de felicidad",
+    "body": "Que esta temporada de cosecha te traiga dulzura y abundancia."
+   },
+   "vi": {
+    "title": "Mùa gặt hạnh phúc",
+    "body": "Mong mùa gặt này mang đến cho bạn ngọt ngào và sung túc."
+   },
+   "pt": {
+    "title": "Uma colheita de felicidade",
+    "body": "Que esta época de colheita traga doçura e fartura para você."
+   },
+   "id": {
+    "title": "Panen Kebahagiaan",
+    "body": "Semoga musim panen ini membawa rasa manis dan kelimpahan."
+   },
+   "fr": {
+    "title": "Une récolte de bonheur",
+    "body": "Que cette saison des récoltes vous apporte douceur et abondance."
+   },
+   "th": {
+    "title": "เก็บเกี่ยวความสุข",
+    "body": "ขอให้ฤดูเก็บเกี่ยวนี้นำความหวานและความอุดมสมบูรณ์มาให้คุณ"
+   },
+   "hi": {
+    "title": "खुशियों की फ़सल",
+    "body": "फ़सल का यह मौसम आपके जीवन में मिठास और समृद्धि लाए।"
+   },
+   "tw": {
+    "title": "幸福的豐收",
+    "body": "願這個豐收季節為您帶來甜蜜與富足。"
+   },
+   "de": {
+    "title": "Eine Ernte voller Glück",
+    "body": "Möge dir diese Erntezeit Süße und Fülle bringen."
+   },
+   "it": {
+    "title": "Un raccolto di felicità",
+    "body": "Che questa stagione del raccolto ti porti dolcezza e abbondanza."
+   },
+   "ru": {
+    "title": "Урожай счастья",
+    "body": "Пусть этот сезон урожая принесёт вам сладость и изобилие."
+   },
+   "tr": {
+    "title": "Mutluluk hasadı",
+    "body": "Bu hasat mevsimi size tatlılık ve bereket getirsin."
+   },
+   "ms": {
+    "title": "Tuaian Kebahagiaan",
+    "body": "Semoga musim menuai ini membawa kemanisan dan kemewahan."
+   },
+   "fil": {
+    "title": "Ani ng Kaligayahan",
+    "body": "Nawa'y magdala sa iyo ang panahon ng anihan ng tamis at kasaganaan."
+   },
+   "bn": {
+    "title": "সুখের ফসল",
+    "body": "ফসলের এই মৌসুম আপনার জীবনে মিষ্টতা আর প্রাচুর্য আনুক।"
+   },
+   "ar": {
+    "title": "حصاد من السعادة",
+    "body": "ليجلب لك موسم الحصاد هذا الحلاوة والخير الوفير."
+   }
+  },
+  "layout": {
+   "font": "jua",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-14"
+  },
+  "occasion": "sankranti"
+ },
+ {
+  "id": "sankranti-006",
+  "category": "sankranti",
+  "art": {
+   "theme": "golden",
+   "palette": [
+    "#2B2116",
+    "#E9A23B",
+    "#FFD27A"
+   ],
+   "seed": 3967419
+  },
+  "image": "/cards/sankranti-006.webp",
+  "text": {
+   "ko": {
+    "title": "퐁갈 인사",
+    "body": "풍성한 수확과 행복한 가정을 기원합니다."
+   },
+   "en": {
+    "title": "Pongal Greetings",
+    "body": "Wishing you a bountiful harvest and a happy home."
+   },
+   "ja": {
+    "title": "ポンガルのごあいさつ",
+    "body": "豊かな実りと、幸せなお家をお祈りします。"
+   },
+   "zh": {
+    "title": "彭格尔节问候",
+    "body": "祝您五谷丰登，家庭幸福。"
+   },
+   "es": {
+    "title": "Saludos de Pongal",
+    "body": "Te deseo una cosecha abundante y un hogar feliz."
+   },
+   "vi": {
+    "title": "Lời chào lễ Pongal",
+    "body": "Chúc bạn mùa màng bội thu và gia đình hạnh phúc."
+   },
+   "pt": {
+    "title": "Saudações de Pongal",
+    "body": "Desejo uma colheita farta e um lar feliz."
+   },
+   "id": {
+    "title": "Salam Pongal",
+    "body": "Semoga panen melimpah dan rumah penuh bahagia."
+   },
+   "fr": {
+    "title": "Vœux de Pongal",
+    "body": "Je vous souhaite une récolte abondante et un foyer heureux."
+   },
+   "th": {
+    "title": "ส่งความสุขวันโพงกัล",
+    "body": "ขอให้ผลผลิตอุดมสมบูรณ์และครอบครัวมีความสุข"
+   },
+   "hi": {
+    "title": "पोंगल की बधाई",
+    "body": "भरपूर फ़सल और खुशहाल घर की कामना।"
+   },
+   "tw": {
+    "title": "彭格爾節問候",
+    "body": "祝您五穀豐收，家庭幸福。"
+   },
+   "de": {
+    "title": "Pongal-Grüße",
+    "body": "Ich wünsche dir eine reiche Ernte und ein glückliches Zuhause."
+   },
+   "it": {
+    "title": "Auguri di Pongal",
+    "body": "Ti auguro un raccolto abbondante e una casa felice."
+   },
+   "ru": {
+    "title": "Поздравления с Понгалом",
+    "body": "Желаю богатого урожая и счастливого дома."
+   },
+   "tr": {
+    "title": "Pongal tebrikleri",
+    "body": "Bereketli bir hasat ve mutlu bir yuva dilerim."
+   },
+   "ms": {
+    "title": "Salam Ponggal",
+    "body": "Semoga hasil tuaian melimpah dan rumah penuh bahagia."
+   },
+   "fil": {
+    "title": "Pagbati sa Pongal",
+    "body": "Hangad ko ang masaganang ani at masayang tahanan."
+   },
+   "bn": {
+    "title": "পোঙ্গলের শুভেচ্ছা",
+    "body": "ভরা ফসল আর সুখী ঘরের কামনা করি।"
+   },
+   "ar": {
+    "title": "تهاني البونغال",
+    "body": "أتمنى لك حصادًا وفيرًا وبيتًا سعيدًا."
+   }
+  },
+  "layout": {
+   "font": "noto-serif",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#FFFFFF",
+   "position": "top",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-14"
+  },
+  "occasion": "sankranti"
+ },
+ {
+  "id": "sankranti-007",
+  "category": "sankranti",
+  "art": {
+   "theme": "night",
+   "palette": [
+    "#0F1E3D",
+    "#24407A",
+    "#F7E27E"
+   ],
+   "seed": 3975338
+  },
+  "image": "/cards/sankranti-007.webp",
+  "text": {
+   "ko": {
+    "title": "연 날리러 가요",
+    "body": "재미와 웃음이 가득한 알록달록한 우타라얀 보내세요."
+   },
+   "en": {
+    "title": "Let's Fly Kites",
+    "body": "Have a colourful Uttarayan full of fun and laughter."
+   },
+   "ja": {
+    "title": "凧を揚げよう",
+    "body": "楽しさと笑いいっぱいの、色とりどりのウッタラヤンを。"
+   },
+   "zh": {
+    "title": "一起放风筝",
+    "body": "祝您度过一个充满欢笑的缤纷北行节。"
+   },
+   "es": {
+    "title": "¡A volar cometas!",
+    "body": "Que tengas un Uttarayan colorido, lleno de diversión y risas."
+   },
+   "vi": {
+    "title": "Cùng thả diều nào",
+    "body": "Chúc bạn một lễ Uttarayan rực rỡ, đầy niềm vui và tiếng cười."
+   },
+   "pt": {
+    "title": "Vamos soltar pipa",
+    "body": "Tenha um Uttarayan colorido, cheio de diversão e risadas."
+   },
+   "id": {
+    "title": "Ayo Main Layangan",
+    "body": "Selamat merayakan Uttarayan yang penuh warna, keceriaan, dan tawa."
+   },
+   "fr": {
+    "title": "Faisons voler des cerfs-volants",
+    "body": "Passez un Uttarayan coloré, plein de jeux et de rires."
+   },
+   "th": {
+    "title": "ไปเล่นว่าวกัน",
+    "body": "ขอให้มีวันอุตตรายันที่สดใส เต็มไปด้วยความสนุกและเสียงหัวเราะ"
+   },
+   "hi": {
+    "title": "चलो पतंग उड़ाएँ",
+    "body": "मस्ती और हँसी से भरी रंग-बिरंगी उत्तरायण मनाएँ।"
+   },
+   "tw": {
+    "title": "一起放風箏",
+    "body": "祝您度過一個充滿歡笑的繽紛北行節。"
+   },
+   "de": {
+    "title": "Lass uns Drachen steigen lassen",
+    "body": "Hab ein buntes Uttarayan voller Spaß und Lachen."
+   },
+   "it": {
+    "title": "Facciamo volare gli aquiloni",
+    "body": "Buon Uttarayan colorato, pieno di divertimento e risate."
+   },
+   "ru": {
+    "title": "Запускаем воздушных змеев",
+    "body": "Яркого Уттараяна, полного веселья и смеха!"
+   },
+   "tr": {
+    "title": "Haydi uçurtma uçuralım",
+    "body": "Eğlence ve kahkaha dolu, rengârenk bir Uttarayan geçirin."
+   },
+   "ms": {
+    "title": "Jom Main Wau",
+    "body": "Selamat menyambut Uttarayan yang penuh warna, keseronokan dan gelak tawa."
+   },
+   "fil": {
+    "title": "Tara, Magpalipad ng Saranggola",
+    "body": "Isang makulay na Uttarayan na puno ng saya at tawanan."
+   },
+   "bn": {
+    "title": "চলো ঘুড়ি ওড়াই",
+    "body": "মজা আর হাসিতে ভরা রঙিন উত্তরায়ণ কাটুক।"
+   },
+   "ar": {
+    "title": "هيا نطيّر الطائرات الورقية",
+    "body": "أتمنى لك أوتارايان ملوّنًا مليئًا بالمرح والضحك."
+   }
+  },
+  "layout": {
+   "font": "nanum-pen",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#FFFFFF",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-14"
+  },
+  "occasion": "sankranti"
+ },
+ {
+  "id": "sankranti-008",
+  "category": "sankranti",
+  "art": {
+   "theme": "flowers",
+   "palette": [
+    "#FFF1D6",
+    "#FFC857",
+    "#F28C8C"
+   ],
+   "seed": 3983257
+  },
+  "image": "/cards/sankranti-008.webp",
+  "text": {
+   "ko": {
+    "title": "수확에 감사하며",
+    "body": "우리를 먹여 살리는 농부와 소들에게 감사를 전합니다."
+   },
+   "en": {
+    "title": "Thankful for the Harvest",
+    "body": "With thanks to the farmers and cattle who feed us all."
+   },
+   "ja": {
+    "title": "実りに感謝して",
+    "body": "私たちを支えてくれる農家の人と牛たちに感謝を込めて。"
+   },
+   "zh": {
+    "title": "感恩丰收",
+    "body": "感谢养育我们的农民和牛儿。"
+   },
+   "es": {
+    "title": "Gracias por la cosecha",
+    "body": "Con gratitud a los agricultores y al ganado que nos alimentan."
+   },
+   "vi": {
+    "title": "Biết ơn mùa màng",
+    "body": "Biết ơn những người nông dân và đàn bò đã nuôi sống chúng ta."
+   },
+   "pt": {
+    "title": "Gratidão pela colheita",
+    "body": "Com gratidão aos agricultores e ao gado que nos alimentam."
+   },
+   "id": {
+    "title": "Bersyukur atas Panen",
+    "body": "Terima kasih kepada para petani dan ternak yang memberi kita makan."
+   },
+   "fr": {
+    "title": "Merci pour la récolte",
+    "body": "Avec gratitude envers les agriculteurs et le bétail qui nous nourrissent."
+   },
+   "th": {
+    "title": "ขอบคุณผลผลิต",
+    "body": "ขอบคุณชาวนาและวัวที่เลี้ยงดูพวกเรา"
+   },
+   "hi": {
+    "title": "फ़सल के लिए धन्यवाद",
+    "body": "हमें अन्न देने वाले किसानों और पशुओं को धन्यवाद।"
+   },
+   "tw": {
+    "title": "感恩豐收",
+    "body": "感謝養育我們的農民和牛兒。"
+   },
+   "de": {
+    "title": "Dankbar für die Ernte",
+    "body": "Mit Dank an die Bauern und Rinder, die uns alle ernähren."
+   },
+   "it": {
+    "title": "Grazie per il raccolto",
+    "body": "Con gratitudine ai contadini e al bestiame che ci nutrono."
+   },
+   "ru": {
+    "title": "Спасибо за урожай",
+    "body": "С благодарностью фермерам и коровам, которые нас кормят."
+   },
+   "tr": {
+    "title": "Hasat için şükran",
+    "body": "Bizi besleyen çiftçilere ve hayvanlara teşekkürler."
+   },
+   "ms": {
+    "title": "Bersyukur atas Tuaian",
+    "body": "Terima kasih kepada petani dan lembu yang memberi kita makan."
+   },
+   "fil": {
+    "title": "Salamat sa Ani",
+    "body": "Salamat sa mga magsasaka at hayop na nagpapakain sa ating lahat."
+   },
+   "bn": {
+    "title": "ফসলের জন্য কৃতজ্ঞতা",
+    "body": "যে কৃষক আর গবাদি পশু আমাদের অন্ন জোগায়, তাদের ধন্যবাদ।"
+   },
+   "ar": {
+    "title": "شكرًا على الحصاد",
+    "body": "مع الشكر للمزارعين والماشية الذين يطعموننا جميعًا."
+   }
+  },
+  "layout": {
+   "font": "noto-sans",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-14"
+  },
+  "occasion": "sankranti"
+ },
+ {
+  "id": "sankranti-009",
+  "category": "sankranti",
+  "art": {
+   "theme": "sunrise",
+   "palette": [
+    "#FFC3A0",
+    "#FFAFBD",
+    "#FF8C6B"
+   ],
+   "seed": 3991176
+  },
+  "image": "/cards/sankranti-009.webp",
+  "text": {
+   "ko": {
+    "title": "달콤한 상크란티 인사",
+    "body": "해가 새 여정을 시작하듯 건강과 성공이 함께하길 바랍니다."
+   },
+   "en": {
+    "title": "Sweet Sankranti Wishes",
+    "body": "As the sun begins its new journey, may health and success be yours."
+   },
+   "ja": {
+    "title": "甘いサンクランティのごあいさつ",
+    "body": "太陽の新しい旅立ちとともに、健康と成功が訪れますように。"
+   },
+   "zh": {
+    "title": "甜蜜的摩羯节祝福",
+    "body": "太阳开启新的旅程，愿健康与成功与您同在。"
+   },
+   "es": {
+    "title": "Dulces deseos de Sankranti",
+    "body": "Ahora que el sol comienza su nuevo viaje, te deseo salud y éxito."
+   },
+   "vi": {
+    "title": "Lời chúc Sankranti ngọt ngào",
+    "body": "Khi mặt trời bắt đầu hành trình mới, chúc bạn sức khỏe và thành công."
+   },
+   "pt": {
+    "title": "Doces votos de Sankranti",
+    "body": "Enquanto o sol começa sua nova jornada, desejo saúde e sucesso."
+   },
+   "id": {
+    "title": "Ucapan Manis Sankranti",
+    "body": "Saat matahari memulai perjalanan barunya, semoga sehat dan sukses menyertai Anda."
+   },
+   "fr": {
+    "title": "Doux vœux de Sankranti",
+    "body": "Alors que le soleil commence son nouveau voyage, je vous souhaite santé et réussite."
+   },
+   "th": {
+    "title": "คำอวยพรสังกรานติแสนหวาน",
+    "body": "เมื่อดวงอาทิตย์เริ่มการเดินทางใหม่ ขอให้คุณมีสุขภาพดีและประสบความสำเร็จ"
+   },
+   "hi": {
+    "title": "संक्रांति की मीठी शुभकामनाएँ",
+    "body": "सूर्य की नई यात्रा के साथ आपको सेहत और सफलता मिले।"
+   },
+   "tw": {
+    "title": "甜蜜的摩羯節祝福",
+    "body": "太陽展開新的旅程，願健康與成功與您同在。"
+   },
+   "de": {
+    "title": "Süße Sankranti-Grüße",
+    "body": "Wenn die Sonne ihre neue Reise beginnt, wünsche ich dir Gesundheit und Erfolg."
+   },
+   "it": {
+    "title": "Dolci auguri di Sankranti",
+    "body": "Mentre il sole inizia il suo nuovo viaggio, ti auguro salute e successo."
+   },
+   "ru": {
+    "title": "Сладкие пожелания на Санкранти",
+    "body": "Солнце начинает новый путь — пусть с вами будут здоровье и успех."
+   },
+   "tr": {
+    "title": "Tatlı Sankranti dilekleri",
+    "body": "Güneş yeni yolculuğuna başlarken sağlık ve başarı sizinle olsun."
+   },
+   "ms": {
+    "title": "Ucapan Manis Sankranti",
+    "body": "Ketika matahari memulakan perjalanan baharu, semoga sihat dan berjaya."
+   },
+   "fil": {
+    "title": "Matamis na Pagbati ng Sankranti",
+    "body": "Sa pagsisimula ng bagong paglalakbay ng araw, nawa'y sumaiyo ang kalusugan at tagumpay."
+   },
+   "bn": {
+    "title": "সংক্রান্তির মিষ্টি শুভেচ্ছা",
+    "body": "সূর্যের নতুন যাত্রার সঙ্গে আপনার সুস্বাস্থ্য ও সাফল্য আসুক।"
+   },
+   "ar": {
+    "title": "تمنيات سانكرانتي الحلوة",
+    "body": "مع بداية رحلة الشمس الجديدة، أتمنى لك الصحة والنجاح."
+   }
+  },
+  "layout": {
+   "font": "gowun",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "top",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-14"
+  },
+  "occasion": "sankranti"
+ },
+ {
+  "id": "sankranti-010",
+  "category": "sankranti",
+  "art": {
+   "theme": "golden",
+   "palette": [
+    "#2B2116",
+    "#E9A23B",
+    "#FFD27A"
+   ],
+   "seed": 3999095
+  },
+  "image": "/cards/sankranti-010.webp",
+  "text": {
+   "ko": {
+    "title": "로리의 밤",
+    "body": "모닥불 곁에 모여 좋은 날들을 함께 맞이해요."
+   },
+   "en": {
+    "title": "Lohri Night",
+    "body": "Gather around the fire and welcome good times together."
+   },
+   "ja": {
+    "title": "ローリーの夜",
+    "body": "火を囲んで集まり、いい日々を一緒に迎えましょう。"
+   },
+   "zh": {
+    "title": "洛里节之夜",
+    "body": "围着篝火相聚，一起迎接美好时光。"
+   },
+   "es": {
+    "title": "Noche de Lohri",
+    "body": "Reunámonos junto al fuego para dar la bienvenida a los buenos tiempos."
+   },
+   "vi": {
+    "title": "Đêm Lohri",
+    "body": "Cùng quây quần bên lửa và chào đón những ngày tốt đẹp."
+   },
+   "pt": {
+    "title": "Noite de Lohri",
+    "body": "Vamos nos reunir ao redor da fogueira para receber bons tempos."
+   },
+   "id": {
+    "title": "Malam Lohri",
+    "body": "Mari berkumpul di sekitar api dan menyambut hari-hari baik."
+   },
+   "fr": {
+    "title": "Nuit de Lohri",
+    "body": "Réunissons-nous autour du feu pour accueillir les beaux jours."
+   },
+   "th": {
+    "title": "ค่ำคืนโลห์รี",
+    "body": "มารวมตัวรอบกองไฟและต้อนรับวันดีๆ ด้วยกัน"
+   },
+   "hi": {
+    "title": "लोहड़ी की रात",
+    "body": "अलाव के चारों ओर मिलकर अच्छे दिनों का स्वागत करें।"
+   },
+   "tw": {
+    "title": "洛里節之夜",
+    "body": "圍著篝火相聚，一起迎接美好時光。"
+   },
+   "de": {
+    "title": "Lohri-Nacht",
+    "body": "Lass uns am Feuer zusammenkommen und gute Zeiten begrüßen."
+   },
+   "it": {
+    "title": "Notte di Lohri",
+    "body": "Riuniamoci intorno al fuoco per accogliere i bei tempi."
+   },
+   "ru": {
+    "title": "Ночь Лори",
+    "body": "Соберёмся у огня и встретим добрые времена."
+   },
+   "tr": {
+    "title": "Lohri gecesi",
+    "body": "Ateşin etrafında toplanıp güzel günleri birlikte karşılayalım."
+   },
+   "ms": {
+    "title": "Malam Lohri",
+    "body": "Mari berkumpul di sekeliling api dan sambut hari-hari baik."
+   },
+   "fil": {
+    "title": "Gabi ng Lohri",
+    "body": "Magtipon tayo sa paligid ng apoy at salubungin ang magagandang araw."
+   },
+   "bn": {
+    "title": "লোহরির রাত",
+    "body": "আগুন ঘিরে একসঙ্গে বসে সুদিনকে স্বাগত জানাই।"
+   },
+   "ar": {
+    "title": "ليلة لوهري",
+    "body": "لنجتمع حول النار ونستقبل الأيام الطيبة معًا."
+   }
+  },
+  "layout": {
+   "font": "jua",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#FFFFFF",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-14"
+  },
+  "occasion": "sankranti"
+ },
+ {
+  "id": "republic-day-001",
+  "category": "republic-day",
+  "art": {
+   "theme": "sunrise",
+   "palette": [
+    "#FFB36B",
+    "#FFDCA8",
+    "#FF7E5F"
+   ],
+   "seed": 4007014
+  },
+  "image": "/cards/republic-day-001.webp",
+  "text": {
+   "ko": {
+    "title": "행복한 공화국의 날",
+    "body": "삼색기가 언제나 높이, 자랑스럽게 휘날리길 바랍니다."
+   },
+   "en": {
+    "title": "Happy Republic Day",
+    "body": "May our tricolour always fly high and proud."
+   },
+   "ja": {
+    "title": "共和国記念日おめでとう",
+    "body": "三色旗がいつまでも高く誇らしくはためきますように。"
+   },
+   "zh": {
+    "title": "共和国日快乐",
+    "body": "愿三色旗永远高高飘扬，充满自豪。"
+   },
+   "es": {
+    "title": "Feliz Día de la República",
+    "body": "Que la bandera tricolor ondee siempre alta y orgullosa."
+   },
+   "vi": {
+    "title": "Chúc mừng Ngày Cộng hòa",
+    "body": "Mong lá cờ ba màu luôn tung bay cao và kiêu hãnh."
+   },
+   "pt": {
+    "title": "Feliz Dia da República",
+    "body": "Que a bandeira tricolor tremule sempre alta e orgulhosa."
+   },
+   "id": {
+    "title": "Selamat Hari Republik",
+    "body": "Semoga bendera tiga warna selalu berkibar tinggi dan bangga."
+   },
+   "fr": {
+    "title": "Joyeuse fête de la République",
+    "body": "Que le drapeau tricolore flotte toujours haut et fier."
+   },
+   "th": {
+    "title": "สุขสันต์วันสาธารณรัฐ",
+    "body": "ขอให้ธงสามสีโบกสะบัดสูงอย่างภาคภูมิตลอดไป"
+   },
+   "hi": {
+    "title": "गणतंत्र दिवस की शुभकामनाएँ",
+    "body": "हमारा तिरंगा सदा ऊँचा और शान से लहराता रहे।"
+   },
+   "tw": {
+    "title": "共和國日快樂",
+    "body": "願三色旗永遠高高飄揚，充滿驕傲。"
+   },
+   "de": {
+    "title": "Frohen Tag der Republik",
+    "body": "Möge die Trikolore immer hoch und stolz wehen."
+   },
+   "it": {
+    "title": "Buona Festa della Repubblica",
+    "body": "Che il tricolore sventoli sempre alto e fiero."
+   },
+   "ru": {
+    "title": "С Днём Республики",
+    "body": "Пусть трёхцветный флаг всегда гордо развевается высоко."
+   },
+   "tr": {
+    "title": "Cumhuriyet Günü kutlu olsun",
+    "body": "Üç renkli bayrak hep yükseklerde, gururla dalgalansın."
+   },
+   "ms": {
+    "title": "Selamat Hari Republik",
+    "body": "Semoga bendera tiga warna sentiasa berkibar tinggi dan megah."
+   },
+   "fil": {
+    "title": "Maligayang Araw ng Republika",
+    "body": "Nawa'y laging iwagayway nang mataas at buong pagmamalaki ang tatlong-kulay na watawat."
+   },
+   "bn": {
+    "title": "শুভ প্রজাতন্ত্র দিবস",
+    "body": "আমাদের তেরঙা সবসময় উঁচুতে গর্বের সঙ্গে উড়ুক।"
+   },
+   "ar": {
+    "title": "يوم جمهورية سعيد",
+    "body": "ليبقَ العلم ثلاثي الألوان خفّاقًا عاليًا بكل فخر."
+   }
+  },
+  "layout": {
+   "font": "noto-serif",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "top",
+   "panel": true
+  },
+  "featured": true,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-14"
+  },
+  "occasion": "republic-day"
+ },
+ {
+  "id": "republic-day-002",
+  "category": "republic-day",
+  "art": {
+   "theme": "flowers",
+   "palette": [
+    "#FFF1D6",
+    "#FFC857",
+    "#F28C8C"
+   ],
+   "seed": 4014933
+  },
+  "image": "/cards/republic-day-002.webp",
+  "text": {
+   "ko": {
+    "title": "공화국의 날을 축하합니다",
+    "body": "당신과 가족에게 기쁜 공화국의 날이 되길 바랍니다."
+   },
+   "en": {
+    "title": "Warm Republic Day Wishes",
+    "body": "Wishing you and your family a joyful Republic Day."
+   },
+   "ja": {
+    "title": "共和国記念日のお祝い",
+    "body": "あなたとご家族に、喜びあふれる共和国記念日を。"
+   },
+   "zh": {
+    "title": "共和国日的温馨祝福",
+    "body": "祝您和家人度过一个欢乐的共和国日。"
+   },
+   "es": {
+    "title": "Saludos del Día de la República",
+    "body": "Te deseo a ti y a tu familia un alegre Día de la República."
+   },
+   "vi": {
+    "title": "Lời chúc Ngày Cộng hòa",
+    "body": "Chúc bạn và gia đình một Ngày Cộng hòa thật vui."
+   },
+   "pt": {
+    "title": "Votos do Dia da República",
+    "body": "Desejo a você e à sua família um alegre Dia da República."
+   },
+   "id": {
+    "title": "Salam Hari Republik",
+    "body": "Semoga Anda dan keluarga merayakan Hari Republik dengan gembira."
+   },
+   "fr": {
+    "title": "Vœux de la fête de la République",
+    "body": "Je vous souhaite, à vous et à votre famille, une joyeuse fête de la République."
+   },
+   "th": {
+    "title": "ส่งความสุขวันสาธารณรัฐ",
+    "body": "ขอให้คุณและครอบครัวมีความสุขในวันสาธารณรัฐ"
+   },
+   "hi": {
+    "title": "गणतंत्र दिवस की हार्दिक बधाई",
+    "body": "आपको और आपके परिवार को गणतंत्र दिवस की ढेरों खुशियाँ।"
+   },
+   "tw": {
+    "title": "共和國日的溫馨祝福",
+    "body": "祝您和家人度過一個歡樂的共和國日。"
+   },
+   "de": {
+    "title": "Herzliche Grüße zum Tag der Republik",
+    "body": "Ich wünsche dir und deiner Familie einen fröhlichen Tag der Republik."
+   },
+   "it": {
+    "title": "Auguri per la Festa della Repubblica",
+    "body": "Auguro a te e alla tua famiglia una gioiosa Festa della Repubblica."
+   },
+   "ru": {
+    "title": "Тёплые поздравления с Днём Республики",
+    "body": "Желаю вам и вашей семье радостного Дня Республики."
+   },
+   "tr": {
+    "title": "Cumhuriyet Günü tebrikleri",
+    "body": "Size ve ailenize neşeli bir Cumhuriyet Günü dilerim."
+   },
+   "ms": {
+    "title": "Salam Hari Republik",
+    "body": "Semoga anda sekeluarga menyambut Hari Republik dengan gembira."
+   },
+   "fil": {
+    "title": "Pagbati sa Araw ng Republika",
+    "body": "Isang masayang Araw ng Republika para sa iyo at sa iyong pamilya."
+   },
+   "bn": {
+    "title": "প্রজাতন্ত্র দিবসের শুভেচ্ছা",
+    "body": "আপনাকে ও আপনার পরিবারকে আনন্দময় প্রজাতন্ত্র দিবসের শুভেচ্ছা।"
+   },
+   "ar": {
+    "title": "تهاني يوم الجمهورية",
+    "body": "أتمنى لك ولعائلتك يوم جمهورية مليئًا بالفرح."
+   }
+  },
+  "layout": {
+   "font": "nanum-pen",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": true,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-14"
+  },
+  "occasion": "republic-day"
+ },
+ {
+  "id": "republic-day-003",
+  "category": "republic-day",
+  "art": {
+   "theme": "sea",
+   "palette": [
+    "#D8F1FF",
+    "#7FC8F8",
+    "#2E86C1"
+   ],
+   "seed": 4022852
+  },
+  "image": "/cards/republic-day-003.webp",
+  "text": {
+   "ko": {
+    "title": "공화국의 날을 함께 축하해요",
+    "body": "나라를 아끼는 마음으로 함께 기쁘게 축하해요."
+   },
+   "en": {
+    "title": "Celebrate the Republic",
+    "body": "Let's celebrate the spirit of our nation with joy."
+   },
+   "ja": {
+    "title": "共和国をお祝いしよう",
+    "body": "国を思う気持ちを、みんなで楽しくお祝いしましょう。"
+   },
+   "zh": {
+    "title": "欢庆共和国日",
+    "body": "让我们满怀喜悦，一起庆祝这个节日。"
+   },
+   "es": {
+    "title": "Celebremos la República",
+    "body": "Celebremos con alegría el espíritu de la nación."
+   },
+   "vi": {
+    "title": "Cùng mừng Ngày Cộng hòa",
+    "body": "Hãy cùng vui mừng chào đón tinh thần của đất nước."
+   },
+   "pt": {
+    "title": "Vamos celebrar a República",
+    "body": "Vamos celebrar com alegria o espírito da nação."
+   },
+   "id": {
+    "title": "Mari Rayakan Republik",
+    "body": "Mari rayakan semangat bangsa dengan penuh suka cita."
+   },
+   "fr": {
+    "title": "Célébrons la République",
+    "body": "Célébrons avec joie l’esprit de la nation."
+   },
+   "th": {
+    "title": "ร่วมฉลองวันสาธารณรัฐ",
+    "body": "มาร่วมฉลองจิตวิญญาณของชาติด้วยความยินดีกันเถอะ"
+   },
+   "hi": {
+    "title": "गणतंत्र का उत्सव",
+    "body": "आइए, देश की भावना को खुशी से मनाएँ।"
+   },
+   "tw": {
+    "title": "歡慶共和國日",
+    "body": "讓我們滿懷喜悅，一起慶祝這個節日。"
+   },
+   "de": {
+    "title": "Feiern wir die Republik",
+    "body": "Lass uns den Geist der Nation mit Freude feiern."
+   },
+   "it": {
+    "title": "Celebriamo la Repubblica",
+    "body": "Festeggiamo con gioia lo spirito della nazione."
+   },
+   "ru": {
+    "title": "Празднуем День Республики",
+    "body": "Давайте с радостью отметим этот праздник."
+   },
+   "tr": {
+    "title": "Cumhuriyeti kutlayalım",
+    "body": "Ülkenin ruhunu sevinçle kutlayalım."
+   },
+   "ms": {
+    "title": "Mari Raikan Republik",
+    "body": "Mari raikan semangat negara dengan penuh gembira."
+   },
+   "fil": {
+    "title": "Ipagdiwang ang Republika",
+    "body": "Sama-sama nating ipagdiwang nang masaya ang diwa ng bansa."
+   },
+   "bn": {
+    "title": "প্রজাতন্ত্রের উৎসব",
+    "body": "আসুন, আনন্দের সঙ্গে দেশের চেতনাকে উদযাপন করি।"
+   },
+   "ar": {
+    "title": "لنحتفل بالجمهورية",
+    "body": "لنحتفل بروح الوطن بكل فرح."
+   }
+  },
+  "layout": {
+   "font": "noto-sans",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-14"
+  },
+  "occasion": "republic-day"
+ },
+ {
+  "id": "republic-day-004",
+  "category": "republic-day",
+  "art": {
+   "theme": "night",
+   "palette": [
+    "#1B1035",
+    "#3E2A78",
+    "#FFD27A"
+   ],
+   "seed": 4030771
+  },
+  "image": "/cards/republic-day-004.webp",
+  "text": {
+   "ko": {
+    "title": "자랑스러운 인도",
+    "body": "자부심과 기쁨을 담아 공화국의 날 인사를 보냅니다."
+   },
+   "en": {
+    "title": "Proud to Be Indian",
+    "body": "Sending you Republic Day greetings full of pride and joy."
+   },
+   "ja": {
+    "title": "誇り高きインド",
+    "body": "誇りと喜びを込めて、共和国記念日のごあいさつを送ります。"
+   },
+   "zh": {
+    "title": "为印度骄傲",
+    "body": "送上满怀自豪与喜悦的共和国日祝福。"
+   },
+   "es": {
+    "title": "Orgullo indio",
+    "body": "Te envío saludos del Día de la República llenos de orgullo y alegría."
+   },
+   "vi": {
+    "title": "Tự hào Ấn Độ",
+    "body": "Gửi bạn lời chúc Ngày Cộng hòa đầy tự hào và niềm vui."
+   },
+   "pt": {
+    "title": "Orgulho da Índia",
+    "body": "Envio saudações do Dia da República cheias de orgulho e alegria."
+   },
+   "id": {
+    "title": "Bangga dengan India",
+    "body": "Salam Hari Republik penuh kebanggaan dan kegembiraan untuk Anda."
+   },
+   "fr": {
+    "title": "Fierté indienne",
+    "body": "Je vous envoie mes vœux de fête de la République, pleins de fierté et de joie."
+   },
+   "th": {
+    "title": "ภูมิใจในอินเดีย",
+    "body": "ส่งคำอวยพรวันสาธารณรัฐที่เต็มไปด้วยความภาคภูมิใจและความสุข"
+   },
+   "hi": {
+    "title": "गर्व है भारतीय होने पर",
+    "body": "गर्व और खुशी से भरी गणतंत्र दिवस की शुभकामनाएँ।"
+   },
+   "tw": {
+    "title": "為印度驕傲",
+    "body": "送上滿懷自豪與喜悅的共和國日祝福。"
+   },
+   "de": {
+    "title": "Stolz auf Indien",
+    "body": "Grüße zum Tag der Republik voller Stolz und Freude."
+   },
+   "it": {
+    "title": "Orgoglio indiano",
+    "body": "Ti mando auguri per la Festa della Repubblica pieni di orgoglio e gioia."
+   },
+   "ru": {
+    "title": "Гордость за Индию",
+    "body": "Поздравляю с Днём Республики — с гордостью и радостью."
+   },
+   "tr": {
+    "title": "Hindistan ile gurur",
+    "body": "Gurur ve sevinç dolu Cumhuriyet Günü tebriklerimi gönderiyorum."
+   },
+   "ms": {
+    "title": "Bangga dengan India",
+    "body": "Salam Hari Republik yang penuh kebanggaan dan kegembiraan untuk anda."
+   },
+   "fil": {
+    "title": "Ipinagmamalaki ang India",
+    "body": "Pagbati sa Araw ng Republika na puno ng pagmamalaki at saya."
+   },
+   "bn": {
+    "title": "ভারতের গর্ব",
+    "body": "গর্ব আর আনন্দে ভরা প্রজাতন্ত্র দিবসের শুভেচ্ছা পাঠালাম।"
+   },
+   "ar": {
+    "title": "فخر بالهند",
+    "body": "أرسل إليك تهاني يوم الجمهورية مليئة بالفخر والفرح."
+   }
+  },
+  "layout": {
+   "font": "gowun",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#FFFFFF",
+   "position": "top",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-14"
+  },
+  "occasion": "republic-day"
+ },
+ {
+  "id": "republic-day-005",
+  "category": "republic-day",
+  "art": {
+   "theme": "sunrise",
+   "palette": [
+    "#F9D976",
+    "#F39F86",
+    "#E9A23B"
+   ],
+   "seed": 4038690
+  },
+  "image": "/cards/republic-day-005.webp",
+  "text": {
+   "ko": {
+    "title": "주황, 하양, 초록",
+    "body": "용기와 평화, 성장이 날마다 함께하길 바랍니다."
+   },
+   "en": {
+    "title": "Saffron, White and Green",
+    "body": "Courage, peace and growth for every day ahead."
+   },
+   "ja": {
+    "title": "サフラン、白、緑",
+    "body": "勇気と平和と成長が、毎日あなたと共にありますように。"
+   },
+   "zh": {
+    "title": "橙、白、绿",
+    "body": "愿勇气、和平与成长伴您每一天。"
+   },
+   "es": {
+    "title": "Azafrán, blanco y verde",
+    "body": "Valor, paz y crecimiento para cada día que viene."
+   },
+   "vi": {
+    "title": "Cam, trắng và xanh lá",
+    "body": "Chúc bạn can đảm, bình an và phát triển mỗi ngày."
+   },
+   "pt": {
+    "title": "Açafrão, branco e verde",
+    "body": "Coragem, paz e crescimento para todos os dias que virão."
+   },
+   "id": {
+    "title": "Jingga, Putih, dan Hijau",
+    "body": "Keberanian, kedamaian, dan kemajuan untuk setiap hari."
+   },
+   "fr": {
+    "title": "Safran, blanc et vert",
+    "body": "Courage, paix et croissance pour chaque jour à venir."
+   },
+   "th": {
+    "title": "ส้ม ขาว และเขียว",
+    "body": "ขอให้มีความกล้าหาญ สันติ และความก้าวหน้าทุกวัน"
+   },
+   "hi": {
+    "title": "केसरिया, सफ़ेद और हरा",
+    "body": "हर दिन साहस, शांति और प्रगति आपके साथ रहे।"
+   },
+   "tw": {
+    "title": "橙、白、綠",
+    "body": "願勇氣、和平與成長伴您每一天。"
+   },
+   "de": {
+    "title": "Safran, Weiß und Grün",
+    "body": "Mut, Frieden und Wachstum für jeden kommenden Tag."
+   },
+   "it": {
+    "title": "Zafferano, bianco e verde",
+    "body": "Coraggio, pace e crescita per ogni giorno che verrà."
+   },
+   "ru": {
+    "title": "Шафран, белый и зелёный",
+    "body": "Смелости, мира и роста — каждый день."
+   },
+   "tr": {
+    "title": "Safran, beyaz ve yeşil",
+    "body": "Önümüzdeki her gün için cesaret, barış ve gelişim."
+   },
+   "ms": {
+    "title": "Jingga, Putih dan Hijau",
+    "body": "Keberanian, keamanan dan kemajuan untuk setiap hari."
+   },
+   "fil": {
+    "title": "Saffron, Puti at Berde",
+    "body": "Tapang, kapayapaan at pag-unlad sa bawat araw."
+   },
+   "bn": {
+    "title": "গেরুয়া, সাদা আর সবুজ",
+    "body": "প্রতিটি দিন হোক সাহস, শান্তি আর অগ্রগতিতে ভরা।"
+   },
+   "ar": {
+    "title": "زعفراني وأبيض وأخضر",
+    "body": "شجاعة وسلام ونماء في كل يوم قادم."
+   }
+  },
+  "layout": {
+   "font": "jua",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-14"
+  },
+  "occasion": "republic-day"
+ },
+ {
+  "id": "republic-day-006",
+  "category": "republic-day",
+  "art": {
+   "theme": "flowers",
+   "palette": [
+    "#EEE6FF",
+    "#B79CFF",
+    "#F6A6C9"
+   ],
+   "seed": 4046609
+  },
+  "image": "/cards/republic-day-006.webp",
+  "text": {
+   "ko": {
+    "title": "영웅들을 기억하며",
+    "body": "공화국을 세운 모든 분께 감사의 마음을 전합니다."
+   },
+   "en": {
+    "title": "Remembering Our Heroes",
+    "body": "With gratitude to everyone who built our republic."
+   },
+   "ja": {
+    "title": "英雄たちを思って",
+    "body": "共和国を築いたすべての人に感謝を込めて。"
+   },
+   "zh": {
+    "title": "缅怀英雄",
+    "body": "感谢每一位建设共和国的人。"
+   },
+   "es": {
+    "title": "Recordando a nuestros héroes",
+    "body": "Con gratitud a todos los que construyeron la república."
+   },
+   "vi": {
+    "title": "Tưởng nhớ những người anh hùng",
+    "body": "Biết ơn tất cả những người đã xây dựng nền cộng hòa."
+   },
+   "pt": {
+    "title": "Lembrando nossos heróis",
+    "body": "Com gratidão a todos que construíram a república."
+   },
+   "id": {
+    "title": "Mengenang Para Pahlawan",
+    "body": "Terima kasih untuk semua yang membangun republik ini."
+   },
+   "fr": {
+    "title": "En mémoire de nos héros",
+    "body": "Avec gratitude envers tous ceux qui ont bâti la république."
+   },
+   "th": {
+    "title": "รำลึกถึงวีรบุรุษ",
+    "body": "ขอบคุณทุกคนที่ร่วมสร้างสาธารณรัฐ"
+   },
+   "hi": {
+    "title": "वीरों को नमन",
+    "body": "हमारे गणतंत्र को बनाने वाले हर व्यक्ति को धन्यवाद।"
+   },
+   "tw": {
+    "title": "緬懷英雄",
+    "body": "感謝每一位建設共和國的人。"
+   },
+   "de": {
+    "title": "Im Gedenken an unsere Helden",
+    "body": "Mit Dank an alle, die die Republik aufgebaut haben."
+   },
+   "it": {
+    "title": "In ricordo dei nostri eroi",
+    "body": "Con gratitudine a tutti coloro che hanno costruito la repubblica."
+   },
+   "ru": {
+    "title": "Память о героях",
+    "body": "С благодарностью всем, кто строил республику."
+   },
+   "tr": {
+    "title": "Kahramanları anarak",
+    "body": "Cumhuriyeti kuran herkese şükranla."
+   },
+   "ms": {
+    "title": "Mengenang Para Wira",
+    "body": "Terima kasih kepada semua yang membina republik ini."
+   },
+   "fil": {
+    "title": "Inaalala ang Ating mga Bayani",
+    "body": "Salamat sa lahat ng nagtayo ng republika."
+   },
+   "bn": {
+    "title": "বীরদের স্মরণে",
+    "body": "যাঁরা আমাদের প্রজাতন্ত্র গড়েছেন, তাঁদের সবাইকে কৃতজ্ঞতা।"
+   },
+   "ar": {
+    "title": "تذكّرًا للأبطال",
+    "body": "مع الامتنان لكل من بنى الجمهورية."
+   }
+  },
+  "layout": {
+   "font": "noto-serif",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-14"
+  },
+  "occasion": "republic-day"
+ },
+ {
+  "id": "republic-day-007",
+  "category": "republic-day",
+  "art": {
+   "theme": "sea",
+   "palette": [
+    "#D8F1FF",
+    "#7FC8F8",
+    "#2E86C1"
+   ],
+   "seed": 4054528
+  },
+  "image": "/cards/republic-day-007.webp",
+  "text": {
+   "ko": {
+    "title": "다양함 속의 하나",
+    "body": "여러 언어, 여러 색깔, 하나의 인도."
+   },
+   "en": {
+    "title": "Unity in Diversity",
+    "body": "Many languages, many colours, one India."
+   },
+   "ja": {
+    "title": "多様性の中の統一",
+    "body": "たくさんの言葉、たくさんの色、ひとつのインド。"
+   },
+   "zh": {
+    "title": "多元中的统一",
+    "body": "多种语言，多种色彩，一个印度。"
+   },
+   "es": {
+    "title": "Unidad en la diversidad",
+    "body": "Muchas lenguas, muchos colores, una sola India."
+   },
+   "vi": {
+    "title": "Thống nhất trong đa dạng",
+    "body": "Nhiều ngôn ngữ, nhiều sắc màu, một Ấn Độ."
+   },
+   "pt": {
+    "title": "Unidade na diversidade",
+    "body": "Muitas línguas, muitas cores, uma só Índia."
+   },
+   "id": {
+    "title": "Bersatu dalam Keberagaman",
+    "body": "Banyak bahasa, banyak warna, satu India."
+   },
+   "fr": {
+    "title": "L’unité dans la diversité",
+    "body": "Beaucoup de langues, beaucoup de couleurs, une seule Inde."
+   },
+   "th": {
+    "title": "เอกภาพในความหลากหลาย",
+    "body": "หลายภาษา หลายสีสัน หนึ่งอินเดีย"
+   },
+   "hi": {
+    "title": "अनेकता में एकता",
+    "body": "अनेक भाषाएँ, अनेक रंग, एक भारत।"
+   },
+   "tw": {
+    "title": "多元中的團結",
+    "body": "多種語言，多種色彩，一個印度。"
+   },
+   "de": {
+    "title": "Einheit in Vielfalt",
+    "body": "Viele Sprachen, viele Farben, ein Indien."
+   },
+   "it": {
+    "title": "Unità nella diversità",
+    "body": "Tante lingue, tanti colori, una sola India."
+   },
+   "ru": {
+    "title": "Единство в многообразии",
+    "body": "Много языков, много красок — одна Индия."
+   },
+   "tr": {
+    "title": "Çeşitlilikte birlik",
+    "body": "Birçok dil, birçok renk, tek bir Hindistan."
+   },
+   "ms": {
+    "title": "Perpaduan dalam Kepelbagaian",
+    "body": "Banyak bahasa, banyak warna, satu India."
+   },
+   "fil": {
+    "title": "Pagkakaisa sa Pagkakaiba-iba",
+    "body": "Maraming wika, maraming kulay, iisang India."
+   },
+   "bn": {
+    "title": "বৈচিত্র্যের মাঝে ঐক্য",
+    "body": "অনেক ভাষা, অনেক রং, এক ভারত।"
+   },
+   "ar": {
+    "title": "الوحدة في التنوع",
+    "body": "لغات كثيرة، وألوان كثيرة، وهند واحدة."
+   }
+  },
+  "layout": {
+   "font": "nanum-pen",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "top",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-14"
+  },
+  "occasion": "republic-day"
+ },
+ {
+  "id": "republic-day-008",
+  "category": "republic-day",
+  "art": {
+   "theme": "night",
+   "palette": [
+    "#1B1035",
+    "#3E2A78",
+    "#FFD27A"
+   ],
+   "seed": 4062447
+  },
+  "image": "/cards/republic-day-008.webp",
+  "text": {
+   "ko": {
+    "title": "평화와 자유",
+    "body": "평화와 화합이 나라와 당신의 집에 가득하길 바랍니다."
+   },
+   "en": {
+    "title": "Peace and Freedom",
+    "body": "May peace and harmony fill our country and your home."
+   },
+   "ja": {
+    "title": "平和と自由",
+    "body": "国にもあなたのお家にも、平和と調和が満ちますように。"
+   },
+   "zh": {
+    "title": "和平与自由",
+    "body": "愿和平与和谐充满国家，也充满您的家。"
+   },
+   "es": {
+    "title": "Paz y libertad",
+    "body": "Que la paz y la armonía llenen el país y tu hogar."
+   },
+   "vi": {
+    "title": "Hòa bình và tự do",
+    "body": "Mong hòa bình và hòa hợp tràn đầy đất nước và ngôi nhà bạn."
+   },
+   "pt": {
+    "title": "Paz e liberdade",
+    "body": "Que a paz e a harmonia encham o país e o seu lar."
+   },
+   "id": {
+    "title": "Damai dan Merdeka",
+    "body": "Semoga kedamaian dan kerukunan memenuhi negeri dan rumah Anda."
+   },
+   "fr": {
+    "title": "Paix et liberté",
+    "body": "Que la paix et l’harmonie remplissent le pays et votre foyer."
+   },
+   "th": {
+    "title": "สันติภาพและเสรีภาพ",
+    "body": "ขอให้สันติและความสามัคคีเต็มเปี่ยมทั้งในประเทศและในบ้านของคุณ"
+   },
+   "hi": {
+    "title": "शांति और स्वतंत्रता",
+    "body": "देश में और आपके घर में शांति और सद्भाव बना रहे।"
+   },
+   "tw": {
+    "title": "和平與自由",
+    "body": "願和平與和諧充滿國家，也充滿您的家。"
+   },
+   "de": {
+    "title": "Frieden und Freiheit",
+    "body": "Mögen Frieden und Harmonie das Land und dein Zuhause erfüllen."
+   },
+   "it": {
+    "title": "Pace e libertà",
+    "body": "Che pace e armonia riempiano il paese e la tua casa."
+   },
+   "ru": {
+    "title": "Мир и свобода",
+    "body": "Пусть мир и согласие наполнят страну и ваш дом."
+   },
+   "tr": {
+    "title": "Barış ve özgürlük",
+    "body": "Barış ve uyum ülkeyi ve evinizi doldursun."
+   },
+   "ms": {
+    "title": "Damai dan Merdeka",
+    "body": "Semoga kedamaian dan keharmonian memenuhi negara dan rumah anda."
+   },
+   "fil": {
+    "title": "Kapayapaan at Kalayaan",
+    "body": "Nawa'y mapuno ng kapayapaan at pagkakasundo ang bansa at ang iyong tahanan."
+   },
+   "bn": {
+    "title": "শান্তি ও স্বাধীনতা",
+    "body": "দেশে আর আপনার ঘরে শান্তি ও সম্প্রীতি থাকুক।"
+   },
+   "ar": {
+    "title": "السلام والحرية",
+    "body": "ليملأ السلام والوئام البلاد وبيتك."
+   }
+  },
+  "layout": {
+   "font": "noto-sans",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#FFFFFF",
+   "position": "bottom",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-14"
+  },
+  "occasion": "republic-day"
+ },
+ {
+  "id": "republic-day-009",
+  "category": "republic-day",
+  "art": {
+   "theme": "sunrise",
+   "palette": [
+    "#FFC3A0",
+    "#FFAFBD",
+    "#FF8C6B"
+   ],
+   "seed": 4070366
+  },
+  "image": "/cards/republic-day-009.webp",
+  "text": {
+   "ko": {
+    "title": "자이 힌드",
+    "body": "당신과 사랑하는 사람들에게 행복한 공화국의 날 되세요."
+   },
+   "en": {
+    "title": "Jai Hind",
+    "body": "Happy Republic Day to you and your loved ones."
+   },
+   "ja": {
+    "title": "ジャイ・ヒンド",
+    "body": "あなたと大切な人たちに、すてきな共和国記念日を。"
+   },
+   "zh": {
+    "title": "印度万岁",
+    "body": "祝您和您所爱的人共和国日快乐。"
+   },
+   "es": {
+    "title": "Jai Hind",
+    "body": "Feliz Día de la República para ti y tus seres queridos."
+   },
+   "vi": {
+    "title": "Jai Hind",
+    "body": "Chúc bạn và người thân một Ngày Cộng hòa hạnh phúc."
+   },
+   "pt": {
+    "title": "Jai Hind",
+    "body": "Feliz Dia da República para você e quem você ama."
+   },
+   "id": {
+    "title": "Jai Hind",
+    "body": "Selamat Hari Republik untuk Anda dan orang-orang tersayang."
+   },
+   "fr": {
+    "title": "Jai Hind",
+    "body": "Joyeuse fête de la République à vous et à vos proches."
+   },
+   "th": {
+    "title": "ชัย ฮินด์",
+    "body": "สุขสันต์วันสาธารณรัฐแด่คุณและคนที่คุณรัก"
+   },
+   "hi": {
+    "title": "जय हिंद",
+    "body": "आपको और आपके अपनों को गणतंत्र दिवस मुबारक।"
+   },
+   "tw": {
+    "title": "印度萬歲",
+    "body": "祝您和您所愛的人共和國日快樂。"
+   },
+   "de": {
+    "title": "Jai Hind",
+    "body": "Einen schönen Tag der Republik für dich und deine Lieben."
+   },
+   "it": {
+    "title": "Jai Hind",
+    "body": "Buona Festa della Repubblica a te e ai tuoi cari."
+   },
+   "ru": {
+    "title": "Джай Хинд",
+    "body": "С Днём Республики вас и ваших близких!"
+   },
+   "tr": {
+    "title": "Jai Hind",
+    "body": "Size ve sevdiklerinize mutlu bir Cumhuriyet Günü."
+   },
+   "ms": {
+    "title": "Jai Hind",
+    "body": "Selamat Hari Republik untuk anda dan orang tersayang."
+   },
+   "fil": {
+    "title": "Jai Hind",
+    "body": "Maligayang Araw ng Republika sa iyo at sa iyong mga mahal sa buhay."
+   },
+   "bn": {
+    "title": "জয় হিন্দ",
+    "body": "আপনাকে ও আপনার প্রিয়জনদের প্রজাতন্ত্র দিবসের শুভেচ্ছা।"
+   },
+   "ar": {
+    "title": "جاي هند",
+    "body": "يوم جمهورية سعيد لك ولأحبائك."
+   }
+  },
+  "layout": {
+   "font": "gowun",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "center",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-14"
+  },
+  "occasion": "republic-day"
+ },
+ {
+  "id": "republic-day-010",
+  "category": "republic-day",
+  "art": {
+   "theme": "flowers",
+   "palette": [
+    "#FFE4EC",
+    "#F7A8C0",
+    "#E85D8A"
+   ],
+   "seed": 4078285
+  },
+  "image": "/cards/republic-day-010.webp",
+  "text": {
+   "ko": {
+    "title": "밝은 미래",
+    "body": "나라와 당신의 삶이 해마다 더 밝게 빛나길 바랍니다."
+   },
+   "en": {
+    "title": "A Bright Future",
+    "body": "May our nation and your life grow brighter every year."
+   },
+   "ja": {
+    "title": "明るい未来",
+    "body": "国もあなたの人生も、年ごとにもっと輝きますように。"
+   },
+   "zh": {
+    "title": "光明的未来",
+    "body": "愿国家和您的生活一年比一年更加光明。"
+   },
+   "es": {
+    "title": "Un futuro brillante",
+    "body": "Que la nación y tu vida brillen más cada año."
+   },
+   "vi": {
+    "title": "Tương lai tươi sáng",
+    "body": "Mong đất nước và cuộc sống của bạn mỗi năm một rạng rỡ hơn."
+   },
+   "pt": {
+    "title": "Um futuro brilhante",
+    "body": "Que a nação e a sua vida brilhem mais a cada ano."
+   },
+   "id": {
+    "title": "Masa Depan yang Cerah",
+    "body": "Semoga bangsa dan hidup Anda makin cerah setiap tahun."
+   },
+   "fr": {
+    "title": "Un avenir radieux",
+    "body": "Que la nation et votre vie brillent un peu plus chaque année."
+   },
+   "th": {
+    "title": "อนาคตที่สดใส",
+    "body": "ขอให้ประเทศและชีวิตของคุณสดใสยิ่งขึ้นทุกปี"
+   },
+   "hi": {
+    "title": "उज्ज्वल भविष्य",
+    "body": "हमारा देश और आपका जीवन हर साल और उज्ज्वल हो।"
+   },
+   "tw": {
+    "title": "光明的未來",
+    "body": "願國家和您的生活一年比一年更加光明。"
+   },
+   "de": {
+    "title": "Eine helle Zukunft",
+    "body": "Mögen das Land und dein Leben jedes Jahr heller strahlen."
+   },
+   "it": {
+    "title": "Un futuro luminoso",
+    "body": "Che la nazione e la tua vita brillino di più ogni anno."
+   },
+   "ru": {
+    "title": "Светлое будущее",
+    "body": "Пусть страна и ваша жизнь становятся светлее с каждым годом."
+   },
+   "tr": {
+    "title": "Parlak bir gelecek",
+    "body": "Ülke ve hayatınız her yıl daha da parlasın."
+   },
+   "ms": {
+    "title": "Masa Depan yang Cerah",
+    "body": "Semoga negara dan hidup anda semakin cerah setiap tahun."
+   },
+   "fil": {
+    "title": "Maliwanag na Kinabukasan",
+    "body": "Nawa'y lalong lumiwanag ang bansa at ang iyong buhay bawat taon."
+   },
+   "bn": {
+    "title": "উজ্জ্বল ভবিষ্যৎ",
+    "body": "দেশ আর আপনার জীবন প্রতি বছর আরও উজ্জ্বল হোক।"
+   },
+   "ar": {
+    "title": "مستقبل مشرق",
+    "body": "ليزدد الوطن وحياتك إشراقًا عامًا بعد عام."
+   }
+  },
+  "layout": {
+   "font": "jua",
+   "titleSize": 84,
+   "bodySize": 50,
+   "color": "#3A2A14",
+   "position": "top",
+   "panel": true
+  },
+  "featured": false,
+  "createdAt": "2026-12-02",
+  "license": {
+   "status": "final",
+   "source": "Canva AI (Magic Media)",
+   "note": "imported 2026-12-14"
+  },
+  "occasion": "republic-day"
  }
 ]

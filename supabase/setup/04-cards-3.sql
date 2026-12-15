@@ -1,5 +1,64 @@
--- HelloCard365 setup 4: card data part 3 of 9 (safe to run again)
+-- HelloCard365 setup 4: card data part 3 of 10 (safe to run again)
 begin;
+insert into public.card_translations (card_id, language, title, body) values ('weekday-006', 'es', 'Sábado de descanso', 'Disfruta un fin de semana relajado.')
+  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
+insert into public.card_translations (card_id, language, title, body) values ('weekday-006', 'vi', 'Thứ Bảy thư thái', 'Chúc bạn cuối tuần thật thư giãn.')
+  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
+insert into public.card_translations (card_id, language, title, body) values ('weekday-006', 'pt', 'Sábado de descanso', 'Aproveite um fim de semana relaxante.')
+  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
+insert into public.card_translations (card_id, language, title, body) values ('weekday-006', 'id', 'Sabtu santai', 'Nikmati akhir pekan yang santai.')
+  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
+insert into public.card_translations (card_id, language, title, body) values ('weekday-006', 'fr', 'Samedi détente', 'Profitez d’un week-end reposant.')
+  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
+insert into public.card_translations (card_id, language, title, body) values ('weekday-006', 'th', 'วันเสาร์สบายๆ', 'ขอให้วันหยุดผ่อนคลาย')
+  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
+insert into public.card_translations (card_id, language, title, body) values ('weekday-006', 'hi', 'आरामदायक शनिवार', 'सुकून भरे वीकेंड का आनंद लें।')
+  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
+insert into public.card_translations (card_id, language, title, body) values ('weekday-006', 'tw', '悠閒的週六', '祝你週末輕鬆愉快。')
+  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
+insert into public.card_translations (card_id, language, title, body) values ('weekday-006', 'de', 'Entspannter Samstag', 'Genieße ein erholsames Wochenende.')
+  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
+insert into public.card_translations (card_id, language, title, body) values ('weekday-006', 'it', 'Sabato rilassante', 'Goditi un weekend di relax.')
+  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
+insert into public.card_translations (card_id, language, title, body) values ('weekday-006', 'ru', 'Спокойная суббота', 'Наслаждайтесь расслабляющими выходными.')
+  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
+insert into public.card_translations (card_id, language, title, body) values ('weekday-006', 'tr', 'Rahat bir cumartesi', 'Dinlendirici bir hafta sonunun tadını çıkar.')
+  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
+insert into public.card_translations (card_id, language, title, body) values ('weekday-006', 'ms', 'Sabtu yang santai', 'Nikmati hujung minggu yang santai.')
+  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
+insert into public.card_translations (card_id, language, title, body) values ('weekday-006', 'fil', 'Nakakarelaks na Sabado', 'Mag-enjoy sa nakakarelaks na weekend.')
+  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
+insert into public.card_translations (card_id, language, title, body) values ('weekday-006', 'bn', 'আরামের শনিবার', 'আরামদায়ক সপ্তাহান্ত উপভোগ করুন।')
+  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
+insert into public.card_translations (card_id, language, title, body) values ('weekday-006', 'ar', 'سبت هادئ', 'استمتع بعطلة نهاية أسبوع مريحة.')
+  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
+insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
+  values ('weekday-006', 'background', null, '/cards/theme-wd-saturday.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-04 via Canva; commercial use per Canva Content License / AI terms')
+  on conflict (card_id, kind, language) do nothing;
+insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('weekday-007', 'weekday', '{"theme":"nature","palette":["#CDEFD8","#7CC49A","#3E8E63"],"seed":768143}'::jsonb, '{"font":"nanum-pen","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, 0, null)
+  on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
+insert into public.card_translations (card_id, language, title, body) values ('weekday-007', 'ko', '행복한 일요일', '충전하는 일요일 되세요.')
+  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
+insert into public.card_translations (card_id, language, title, body) values ('weekday-007', 'en', 'Happy Sunday', 'Recharge and enjoy your Sunday.')
+  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
+insert into public.card_translations (card_id, language, title, body) values ('weekday-007', 'ja', '幸せな日曜日', 'たっぷり充電できる日曜日を。')
+  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
+insert into public.card_translations (card_id, language, title, body) values ('weekday-007', 'zh', '幸福的周日', '好好充电，享受周日。')
+  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
+insert into public.card_translations (card_id, language, title, body) values ('weekday-007', 'es', 'Feliz domingo', 'Recarga energía y disfruta tu domingo.')
+  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
+insert into public.card_translations (card_id, language, title, body) values ('weekday-007', 'vi', 'Chủ Nhật hạnh phúc', 'Nạp lại năng lượng và tận hưởng Chủ Nhật nhé.')
+  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
+insert into public.card_translations (card_id, language, title, body) values ('weekday-007', 'pt', 'Feliz domingo', 'Recarregue as energias e aproveite o domingo.')
+  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
+insert into public.card_translations (card_id, language, title, body) values ('weekday-007', 'id', 'Minggu bahagia', 'Isi ulang tenaga dan nikmati hari Minggu.')
+  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
+insert into public.card_translations (card_id, language, title, body) values ('weekday-007', 'fr', 'Joyeux dimanche', 'Rechargez vos batteries et profitez de votre dimanche.')
+  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
+insert into public.card_translations (card_id, language, title, body) values ('weekday-007', 'th', 'วันอาทิตย์แสนสุข', 'ชาร์จพลังและสนุกกับวันอาทิตย์')
+  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
+insert into public.card_translations (card_id, language, title, body) values ('weekday-007', 'hi', 'शुभ रविवार', 'आराम करें और रविवार का मज़ा लें।')
+  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('weekday-007', 'tw', '幸福的週日', '好好充電，享受週日。')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('weekday-007', 'de', 'Schönen Sonntag', 'Tank Kraft und genieße deinen Sonntag.')
@@ -2578,61 +2637,5 @@ insert into public.card_translations (card_id, language, title, body) values ('w
 insert into public.card_translations (card_id, language, title, body) values ('weekday-014', 'ms', 'Ahad yang damai', 'Berehat dengan baik dan bersedia untuk minggu baharu.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 insert into public.card_translations (card_id, language, title, body) values ('weekday-014', 'fil', 'Payapang Linggo', 'Magpahinga nang mabuti at maghanda para sa bagong linggo.')
-  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
-insert into public.card_translations (card_id, language, title, body) values ('weekday-014', 'bn', 'শান্ত রবিবার', 'ভালো বিশ্রাম নাও আর নতুন সপ্তাহের জন্য প্রস্তুত হও।')
-  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
-insert into public.card_translations (card_id, language, title, body) values ('weekday-014', 'ar', 'أحد هادئ', 'استرح جيدًا واستعد لأسبوع جديد.')
-  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
-insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('weekday-014', 'background', null, '/cards/theme-wd-hammock.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-04 via Canva; commercial use per Canva Content License / AI terms')
-  on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('good-day-006', 'good-day', '{"theme":"sunrise","palette":["#FFC3A0","#FFAFBD","#FF8C6B"],"seed":1227445}'::jsonb, '{"font":"noto-sans","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
-  on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
-insert into public.card_translations (card_id, language, title, body) values ('good-day-006', 'ko', '반가운 하루', '좋은 일이 가득한 하루 되세요.')
-  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
-insert into public.card_translations (card_id, language, title, body) values ('good-day-006', 'en', 'A Pleasant Day', 'May your day be full of good things.')
-  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
-insert into public.card_translations (card_id, language, title, body) values ('good-day-006', 'ja', 'うれしい一日', 'いいことでいっぱいの一日を。')
-  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
-insert into public.card_translations (card_id, language, title, body) values ('good-day-006', 'zh', '愉快的一天', '愿你今天好事多多。')
-  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
-insert into public.card_translations (card_id, language, title, body) values ('good-day-006', 'es', 'Un día agradable', 'Que tu día esté lleno de cosas buenas.')
-  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
-insert into public.card_translations (card_id, language, title, body) values ('good-day-006', 'vi', 'Một ngày dễ chịu', 'Chúc ngày của bạn đầy ắp điều tốt đẹp.')
-  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
-insert into public.card_translations (card_id, language, title, body) values ('good-day-006', 'pt', 'Um dia agradável', 'Que seu dia seja cheio de coisas boas.')
-  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
-insert into public.card_translations (card_id, language, title, body) values ('good-day-006', 'id', 'Hari yang menyenangkan', 'Semoga harimu penuh hal baik.')
-  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
-insert into public.card_translations (card_id, language, title, body) values ('good-day-006', 'fr', 'Une agréable journée', 'Que votre journée soit remplie de bonnes choses.')
-  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
-insert into public.card_translations (card_id, language, title, body) values ('good-day-006', 'th', 'วันที่น่ายินดี', 'ขอให้วันนี้มีแต่เรื่องดีๆ')
-  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
-insert into public.card_translations (card_id, language, title, body) values ('good-day-006', 'hi', 'सुहाना दिन', 'आपका दिन अच्छी बातों से भरा रहे।')
-  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
-insert into public.card_translations (card_id, language, title, body) values ('good-day-006', 'tw', '愉快的一天', '願你今天好事多多。')
-  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
-insert into public.card_translations (card_id, language, title, body) values ('good-day-006', 'de', 'Ein angenehmer Tag', 'Dein Tag soll voller guter Dinge sein.')
-  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
-insert into public.card_translations (card_id, language, title, body) values ('good-day-006', 'it', 'Una giornata piacevole', 'Che la tua giornata sia piena di cose belle.')
-  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
-insert into public.card_translations (card_id, language, title, body) values ('good-day-006', 'ru', 'Приятный день', 'Пусть день будет полон хорошего.')
-  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
-insert into public.card_translations (card_id, language, title, body) values ('good-day-006', 'tr', 'Güzel bir gün', 'Günün güzel şeylerle dolsun.')
-  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
-insert into public.card_translations (card_id, language, title, body) values ('good-day-006', 'ms', 'Hari yang menyenangkan', 'Semoga hari anda penuh perkara baik.')
-  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
-insert into public.card_translations (card_id, language, title, body) values ('good-day-006', 'fil', 'Isang kaaya-ayang araw', 'Nawa''y puno ng magagandang bagay ang araw mo.')
-  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
-insert into public.card_translations (card_id, language, title, body) values ('good-day-006', 'bn', 'একটি মনোরম দিন', 'তোমার দিন ভালো কিছুতে ভরা হোক।')
-  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
-insert into public.card_translations (card_id, language, title, body) values ('good-day-006', 'ar', 'يوم لطيف', 'ليكن يومك مليئًا بالأشياء الجميلة.')
-  on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
-insert into public.card_assets (card_id, kind, language, storage_path, width, height, format, license_status, license_source, license_note)
-  values ('good-day-006', 'background', null, '/cards/theme-gd2-butterflies.webp', 1080, 1080, 'webp', 'final', 'Canva AI image generation (Magic Media), generated in the HelloCard365 owner''s Canva account', 'Generated 2026-12-04 via Canva; commercial use per Canva Content License / AI terms')
-  on conflict (card_id, kind, language) do nothing;
-insert into public.greeting_cards (id, category_id, art, layout, featured, weekday, occasion) values ('good-day-007', 'good-day', '{"theme":"flowers","palette":["#FFE4EC","#F7A8C0","#E85D8A"],"seed":1235364}'::jsonb, '{"font":"gowun","titleSize":84,"bodySize":50,"color":"#3A2A14","position":"center","panel":true}'::jsonb, false, null, null)
-  on conflict (id) do update set category_id = excluded.category_id, art = excluded.art, layout = excluded.layout, featured = excluded.featured, weekday = excluded.weekday, occasion = excluded.occasion, updated_at = now();
-insert into public.card_translations (card_id, language, title, body) values ('good-day-007', 'ko', '웃는 하루', '오늘은 많이 웃는 날이 되길 바라요.')
   on conflict (card_id, language) do update set title = excluded.title, body = excluded.body;
 commit;

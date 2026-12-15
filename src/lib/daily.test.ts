@@ -64,10 +64,15 @@ describe('India festivals', () => {
     expect(currentOccasion(on('2027-03-08'), 'IN')).toBe('eid');
     expect(currentOccasion(on('2027-10-01'), 'IN')).toBe('navratri'); // nine nights before Dussehra 2027-10-09
     expect(currentOccasion(on('2026-12-20'), 'IN')).toBe('christmas');
+    expect(currentOccasion(on('2027-01-13'), 'IN')).toBe('sankranti'); // Lohri
+    expect(currentOccasion(on('2027-01-17'), 'IN')).toBe('sankranti'); // last day of Pongal
+    expect(currentOccasion(on('2027-01-25'), 'IN')).toBe('republic-day');
+    expect(currentOccasion(on('2027-01-25'))).toBeNull();
   });
   it('features the next festival three weeks ahead', () => {
     expect(featuredOccasions(on('2027-03-01'), 'IN')).toEqual(['holi', 'eid']);
     expect(featuredOccasions(on('2027-03-01'))).toEqual([]);
+    expect(featuredOccasions(on('2027-01-06'), 'IN')).toEqual(['sankranti', 'republic-day']);
   });
   it('lists festivals two months ahead on other sites', () => {
     expect(categoryInSeason('diwali', on('2026-12-05'))).toBe(false);

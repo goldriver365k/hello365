@@ -1,0 +1,23 @@
+// Türkçe — India: Makar Sankranti/Pongal/Lohri and Republic Day cards (card id → [title, body])
+export default {
+  'sankranti-001': ["Makar Sankranti kutlu olsun", "Hayalleriniz bugün uçurtmalar kadar yükseklere uçsun."],
+  'sankranti-002': ["Pongal kutlu olsun", "Eviniz, taşan Pongal tenceresi gibi neşeyle dolsun."],
+  'sankranti-003': ["Lohri kutlu olsun", "Şenlik ateşinin sıcaklığı evinize neşe ve bereket getirsin."],
+  'sankranti-004': ["Til-gul tadında dilekler", "Tatlı yiyin, tatlı konuşun ve tatlı bir yıl geçirin."],
+  'sankranti-005': ["Mutluluk hasadı", "Bu hasat mevsimi size tatlılık ve bereket getirsin."],
+  'sankranti-006': ["Pongal tebrikleri", "Bereketli bir hasat ve mutlu bir yuva dilerim."],
+  'sankranti-007': ["Haydi uçurtma uçuralım", "Eğlence ve kahkaha dolu, rengârenk bir Uttarayan geçirin."],
+  'sankranti-008': ["Hasat için şükran", "Bizi besleyen çiftçilere ve hayvanlara teşekkürler."],
+  'sankranti-009': ["Tatlı Sankranti dilekleri", "Güneş yeni yolculuğuna başlarken sağlık ve başarı sizinle olsun."],
+  'sankranti-010': ["Lohri gecesi", "Ateşin etrafında toplanıp güzel günleri birlikte karşılayalım."],
+  'republic-day-001': ["Cumhuriyet Günü kutlu olsun", "Üç renkli bayrak hep yükseklerde, gururla dalgalansın."],
+  'republic-day-002': ["Cumhuriyet Günü tebrikleri", "Size ve ailenize neşeli bir Cumhuriyet Günü dilerim."],
+  'republic-day-003': ["Cumhuriyeti kutlayalım", "Ülkenin ruhunu sevinçle kutlayalım."],
+  'republic-day-004': ["Hindistan ile gurur", "Gurur ve sevinç dolu Cumhuriyet Günü tebriklerimi gönderiyorum."],
+  'republic-day-005': ["Safran, beyaz ve yeşil", "Önümüzdeki her gün için cesaret, barış ve gelişim."],
+  'republic-day-006': ["Kahramanları anarak", "Cumhuriyeti kuran herkese şükranla."],
+  'republic-day-007': ["Çeşitlilikte birlik", "Birçok dil, birçok renk, tek bir Hindistan."],
+  'republic-day-008': ["Barış ve özgürlük", "Barış ve uyum ülkeyi ve evinizi doldursun."],
+  'republic-day-009': ["Jai Hind", "Size ve sevdiklerinize mutlu bir Cumhuriyet Günü."],
+  'republic-day-010': ["Parlak bir gelecek", "Ülke ve hayatınız her yıl daha da parlasın."],
+};

@@ -1,0 +1,23 @@
+// Tiếng Việt — India: Makar Sankranti/Pongal/Lohri and Republic Day cards (card id → [title, body])
+export default {
+  'sankranti-001': ["Chúc mừng Makar Sankranti", "Mong ước mơ của bạn bay cao như những cánh diều hôm nay."],
+  'sankranti-002': ["Chúc mừng lễ Pongal", "Mong nhà bạn tràn ngập niềm vui như nồi Pongal sôi trào."],
+  'sankranti-003': ["Chúc mừng lễ Lohri", "Mong hơi ấm của đống lửa mang niềm vui và sung túc đến nhà bạn."],
+  'sankranti-004': ["Lời chúc ngọt ngào til-gul", "Ăn ngọt, nói ngọt và có một năm thật ngọt ngào."],
+  'sankranti-005': ["Mùa gặt hạnh phúc", "Mong mùa gặt này mang đến cho bạn ngọt ngào và sung túc."],
+  'sankranti-006': ["Lời chào lễ Pongal", "Chúc bạn mùa màng bội thu và gia đình hạnh phúc."],
+  'sankranti-007': ["Cùng thả diều nào", "Chúc bạn một lễ Uttarayan rực rỡ, đầy niềm vui và tiếng cười."],
+  'sankranti-008': ["Biết ơn mùa màng", "Biết ơn những người nông dân và đàn bò đã nuôi sống chúng ta."],
+  'sankranti-009': ["Lời chúc Sankranti ngọt ngào", "Khi mặt trời bắt đầu hành trình mới, chúc bạn sức khỏe và thành công."],
+  'sankranti-010': ["Đêm Lohri", "Cùng quây quần bên lửa và chào đón những ngày tốt đẹp."],
+  'republic-day-001': ["Chúc mừng Ngày Cộng hòa", "Mong lá cờ ba màu luôn tung bay cao và kiêu hãnh."],
+  'republic-day-002': ["Lời chúc Ngày Cộng hòa", "Chúc bạn và gia đình một Ngày Cộng hòa thật vui."],
+  'republic-day-003': ["Cùng mừng Ngày Cộng hòa", "Hãy cùng vui mừng chào đón tinh thần của đất nước."],
+  'republic-day-004': ["Tự hào Ấn Độ", "Gửi bạn lời chúc Ngày Cộng hòa đầy tự hào và niềm vui."],
+  'republic-day-005': ["Cam, trắng và xanh lá", "Chúc bạn can đảm, bình an và phát triển mỗi ngày."],
+  'republic-day-006': ["Tưởng nhớ những người anh hùng", "Biết ơn tất cả những người đã xây dựng nền cộng hòa."],
+  'republic-day-007': ["Thống nhất trong đa dạng", "Nhiều ngôn ngữ, nhiều sắc màu, một Ấn Độ."],
+  'republic-day-008': ["Hòa bình và tự do", "Mong hòa bình và hòa hợp tràn đầy đất nước và ngôi nhà bạn."],
+  'republic-day-009': ["Jai Hind", "Chúc bạn và người thân một Ngày Cộng hòa hạnh phúc."],
+  'republic-day-010': ["Tương lai tươi sáng", "Mong đất nước và cuộc sống của bạn mỗi năm một rạng rỡ hơn."],
+};

@@ -33,15 +33,17 @@ const INDIA_FESTIVALS: Record<string, Record<number, string>> = {
   navratri: { 2026: '10-20', 2027: '10-09', 2028: '09-27', 2029: '10-16', 2030: '10-06' },
   diwali: { 2026: '11-08', 2027: '10-29', 2028: '10-17', 2029: '11-05', 2030: '10-26' },
 };
-export const INDIA_FESTIVAL_IDS = ['diwali', 'holi', 'raksha-bandhan', 'india-independence', 'ganesh-chaturthi', 'navratri', 'eid'];
+export const INDIA_FESTIVAL_IDS = ['diwali', 'holi', 'raksha-bandhan', 'india-independence', 'ganesh-chaturthi', 'navratri', 'eid', 'sankranti', 'republic-day'];
 /** Days before a festival from which it becomes today's card (Navratri: its nine nights). */
 const LEAD: Record<string, number> = { navratri: 10 };
+/** Days after the main day it stays today's card (Sankranti: Lohri on the 13th, Pongal through the 16th/17th). */
+const TAIL: Record<string, number> = { sankranti: 3 };
 
 /** India festival coming up within ~10 days (or just passed), for the Indian site's today card. */
 function indiaOccasion(d: Date): GreetingCard['occasion'] | null {
   let best: string | null = null, bestDays = Infinity;
   for (const id of INDIA_FESTIVAL_IDS) {
-    const days = daysToEvent(id, d, LEAD[id] ?? 7, 1);
+    const days = daysToEvent(id, d, LEAD[id] ?? 7, TAIL[id] ?? 1);
     if (days !== null && Math.abs(days) < bestDays) { best = id; bestDays = Math.abs(days); } // the nearest one when two overlap
   }
   return best as GreetingCard['occasion'] | null;
@@ -127,6 +129,9 @@ function eventDate(id: string, y: number): string | undefined {
   if (INDIA_FESTIVALS[id]) return INDIA_FESTIVALS[id][y];
   switch (id) {
     case 'india-independence': return '08-15';
+    // Makar Sankranti is on 14 January (some years the 15th); Pongal runs 14–17 Jan, Lohri is the 13th.
+    case 'sankranti': return '01-14';
+    case 'republic-day': return '01-26';
     case 'lunar-new-year': return LUNAR_NEW_YEAR[y];
     case 'chuseok': return CHUSEOK[y];
     case 'valentines': return '02-14';
