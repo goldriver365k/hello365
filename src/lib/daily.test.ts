@@ -80,3 +80,17 @@ describe('India festivals', () => {
     expect(categoryInSeason('holi', on('2027-02-01'))).toBe(true);
   });
 });
+
+describe('category order in the New Year season', async () => {
+  const { vi } = await import('vitest');
+  it('New Year comes before Christmas on Dec 31', async () => {
+    vi.useFakeTimers(); vi.setSystemTime(new Date(2026, 11, 31, 10));
+    vi.resetModules();
+    const { listedCategories } = await import('../data/categories');
+    const ids = listedCategories('ko').map((c) => c.id);
+    vi.useRealTimers();
+    expect(ids.indexOf('new-year')).toBeGreaterThanOrEqual(0);
+    if (ids.includes('christmas')) expect(ids.indexOf('new-year')).toBeLessThan(ids.indexOf('christmas'));
+    expect(ids[ids.length - 1]).toBe(ids.includes('christmas') ? 'christmas' : ids[ids.length - 1]);
+  });
+});

@@ -7,6 +7,7 @@ import { CARDS, PRIMARY_CARDS, cardById } from '../data/cards';
 import { CATEGORIES, isListedFor, listedCategories, regionOf } from '../data/categories';
 import { featuredOccasions, seasonalCards, todaysCard, weekdayCards } from '../lib/daily';
 import { useHead } from '../lib/head';
+import { homeMeta, isNewYearSeason } from '../lib/seasonSeo';
 import { useAuth } from '../lib/auth';
 import { useFavorites } from '../lib/favorites';
 import { usePopularCardIds } from '../lib/popular';
@@ -32,9 +33,10 @@ export function HomePage() {
   const today = useMemo(() => todaysCard(PRIMARY_CARDS, new Date(), offset, regionOf(lang)), [offset, lang]);
   const text = today.text[lang];
 
+  const [homeTitle, homeDesc] = homeMeta(lang, LOCALES[lang].home as [string, string], CATEGORIES.find((c) => c.id === 'new-year')?.seo[lang]);
   useHead({
-    title: LOCALES[lang].home[0],
-    description: LOCALES[lang].home[1],
+    title: homeTitle,
+    description: homeDesc,
     lang, path: `/${lang}/`,
   });
 
@@ -56,8 +58,11 @@ export function HomePage() {
     ? occ.map((c) => ({ id: `season-${c.id}`, title: c.name[lang], emoji: c.emoji, cards: take(CARDS.filter((card) => card.category === c.id), 12), seeAll: path(`${c.id}/`) }))
     : [{ id: 'season', title: t.popular.season, emoji: 'leaf', cards: take(seasonalCards(CARDS, new Date(), 24), 12) }];
   const isListed = isListedFor(lang);
-  const newest = take(CARDS.filter(isListed).sort((a, b) => b.createdAt.localeCompare(a.createdAt)), 12);
-  const popular = take([...byIds(popularIds).filter(isListed), ...CARDS.filter((c) => c.featured && isListed(c)), ...weekdayCards(CARDS), ...CARDS.filter(isListed)], 8);
+  // New Year season: Christmas cards go to the back of the home lists.
+  const xmas = (c: GreetingCard) => c.category === 'christmas' || c.occasion === 'christmas';
+  const demote = (list: GreetingCard[]) => (isNewYearSeason() ? [...list.filter((c) => !xmas(c)), ...list.filter(xmas)] : list);
+  const newest = take(demote(CARDS.filter(isListed).sort((a, b) => b.createdAt.localeCompare(a.createdAt))), 12);
+  const popular = take(demote([...byIds(popularIds).filter(isListed), ...CARDS.filter((c) => c.featured && isListed(c)), ...weekdayCards(CARDS), ...CARDS.filter(isListed)]), 8);
 
   async function onSave() {
     const r = await shareCard('save', today, lang, {});

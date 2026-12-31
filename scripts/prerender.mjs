@@ -38,6 +38,10 @@ const preloads = (lang, rest) => [...langChunks[lang], routeChunk(rest)].filter(
 // work (they save the choice exactly like the app does, and the app then keeps the bar closed).
 const adsConfigured = /^ca-pub-\d{10,20}$/.test(process.env.VITE_ADSENSE_CLIENT || '');
 const { messagesFor } = await import('../src/i18n/messages.ts');
+const { homeMeta, isNewYearSeason } = await import('../src/lib/seasonSeo.ts');
+// New Year season (Dec 26 – Jan 15 at build time): New Year cards first, Christmas last, home search text about New Year cards.
+const NEW_YEAR = isNewYearSeason(new Date());
+const seasonOrder = (list) => (NEW_YEAR ? [...list.filter((c) => c.id === 'new-year'), ...list.filter((c) => c.id !== 'new-year' && c.id !== 'christmas'), ...list.filter((c) => c.id === 'christmas')] : list);
 const ui = {};
 for (const l of LANGS) ui[l] = l === 'ko' || l === 'en' ? messagesFor(l) : (await import(`../src/i18n/${l}.ts`))[l];
 const cookieText = Object.fromEntries(LANGS.map((l) => [l, ui[l].cookie]));
@@ -160,7 +164,7 @@ function relatedCards(card, n = 6) {
   return [...same.slice(i), ...same.slice(0, i)].slice(0, n);
 }
 function catNav(lang) {
-  return `<nav><ul>${categories.map((c) => `<li><a href="/${lang}/${c.id}/">${esc(c.name[lang])}</a></li>`).join('')}</ul></nav>`;
+  return `<nav><ul>${seasonOrder(categories).map((c) => `<li><a href="/${lang}/${c.id}/">${esc(c.name[lang])}</a></li>`).join('')}</ul></nav>`;
 }
 
 // url -> short hash of what search engines read on that page (IndexNow sends only pages whose hash changed).
@@ -225,11 +229,15 @@ for (const lang of LANGS) {
     url: `${SITE}/${lang}/`, inLanguage: locales[lang].htmlLang ?? lang, publisher: { '@id': `${SITE}/#org` },
     potentialAction: { '@type': 'SearchAction', target: { '@type': 'EntryPoint', urlTemplate: `${SITE}/${lang}/cards/?q={search_term_string}` }, 'query-input': 'required name=search_term_string' } }] };
   for (const [rest, meta] of Object.entries(STATIC)) {
-    const [title, description] = meta[lang] ?? meta.en; // legal pages: English until translated
+    const [title, description] = rest === '' ? homeMeta(lang, meta[lang], categories.find((c) => c.id === 'new-year')?.seo[lang]) : meta[lang] ?? meta.en; // legal pages: English until translated
     const t = ui[lang];
     let body = h2(t.categories.title) + catNav(lang);
     let jsonLd = null;
-    if (rest === '') { body += h2(t.popular.featured) + cardList(lang, uniqueByImage(cards.filter((c) => c.featured))); jsonLd = homeLd; }
+    if (rest === '') {
+      if (NEW_YEAR) { const ny = categories.find((c) => c.id === 'new-year'); body = h2(ny.seo[lang].title) + cardList(lang, cards.filter((c) => c.category === 'new-year')) + body; }
+      body += h2(t.popular.featured) + cardList(lang, uniqueByImage(cards.filter((c) => c.featured && !(NEW_YEAR && (c.category === 'christmas' || c.occasion === 'christmas')))));
+      jsonLd = homeLd;
+    }
     if (rest === 'cards/') {
       // every card page is linked here (cards that share a picture differ in their message)
       body += h2(`${t.nav.all} · ${t.categories.count.replace('{n}', cards.length)}`) + cardList(lang, cards);

@@ -1,7 +1,7 @@
 import raw from './categories.json';
 import locales from './locales.json';
 import type { Category, Lang } from '../lib/types';
-import { categoryInSeason, daysToEvent } from '../lib/daily';
+import { categoryInSeason, daysToEvent, featuredOccasions } from '../lib/daily';
 
 /** Initial categories (src/data/categories.json). Admin JSON import/export uses the same shape. */
 export const CATEGORIES = (raw as Category[]).sort((a, b) => a.order - b.order);
@@ -24,7 +24,11 @@ export function listedCategories(lang: Lang): Category[] {
     .map((c) => ({ c, days: daysToEvent(c.id, today, 366, 7) ?? 999 }))
     .sort((a, b) => a.days - b.days)
     .map((x) => x.c);
-  const rest = CATEGORIES.filter((c) => !own.includes(c) && categoryInSeason(c.id, today));
+  // Events: the ones featured now (e.g. New Year) first, ones whose day has just passed (e.g. Christmas on Dec 27) last.
+  const featured = featuredOccasions(today, region);
+  const rank = (c: Category) => c.order < 20 ? 0 : featured.includes(c.id) ? 1 : (daysToEvent(c.id, today) ?? 0) < 0 ? 3 : 2;
+  const rest = CATEGORIES.filter((c) => !own.includes(c) && categoryInSeason(c.id, today))
+    .map((c, i) => ({ c, i })).sort((a, b) => rank(a.c) - rank(b.c) || (featured.indexOf(a.c.id) - featured.indexOf(b.c.id)) || a.i - b.i).map((x) => x.c);
   const at = rest.findIndex((c) => c.order >= 20); // first event category (Lunar New Year onward)
   const list = own.length ? [...rest.slice(0, at < 0 ? rest.length : at), ...own, ...rest.slice(at < 0 ? rest.length : at)] : rest;
   cache.set(region, list);
