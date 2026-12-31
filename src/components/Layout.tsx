@@ -38,7 +38,7 @@ function HomeBar() {
         <span className="hl-txt">
           <span className="hl-t">
             <span aria-hidden="true">🏠</span>
-            <b>HelloLife365</b>
+            <b>HelloLife365</b>{' '}
             <span className="hl-sub">{label}</span>
           </span>
           <span className="hl-run" aria-hidden="true">

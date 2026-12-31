@@ -129,7 +129,7 @@
 @keyframes hl-go{to{left:calc(100% - 44px + 6px)}}
 @keyframes hl-hop{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-7px) rotate(6deg)}}
 @keyframes hl-idle{0%,80%,100%{transform:translateY(0)}88%{transform:translateY(-9px)}94%{transform:translateY(0)}}
-@media (max-width:480px){.hl-bar a{font-size:18px;min-height:56px}.hl-txt{padding-right:48px}}
+@media (max-width:480px){.hl-bar a{font-size:18px;min-height:56px}.hl-txt{padding-right:48px;max-width:100%}.hl-t{white-space:normal;flex-wrap:wrap;justify-content:center;column-gap:6px;row-gap:0;text-align:center}}
 @media (prefers-reduced-motion:reduce){.hl-t{animation:none;clip-path:none}.hl-run{animation:none;left:calc(100% - 38px)}.hl-rab{animation:none}}
 html[dir=rtl] .hl-t{animation:none;clip-path:none}html[dir=rtl] .hl-run{animation:none;left:auto;right:-6px}html[dir=rtl] .hl-txt{padding-right:0;padding-left:54px}
 
