@@ -93,7 +93,6 @@ export function HomePage() {
             <h1 id="hero-title" className="text-[26px] font-bold leading-[1.15] tracking-[-0.03em] sm:text-[40px] lg:text-[50px]">{t.home.heroTitle}</h1>
             <p className="hidden max-w-[34rem] text-[18px] leading-[1.6] text-[#5A4A33] md:block">{t.today.lead}</p>
           </div>
-          <HelloLifeJoin />
         </div>
         <div key={today.id} className={`mx-auto w-full min-w-0 max-w-[min(100%,40vh)] md:max-w-[560px] md:justify-self-end ${offset > 0 ? 'motion-safe:animate-rise' : ''}`}>
           <h2 id="today-title" className="sr-only md:not-sr-only md:mb-2 md:block md:text-[22px] md:font-bold md:text-sun-deep">{t.today.title}</h2>
@@ -171,6 +170,9 @@ export function HomePage() {
       </section>
 
       <AdSlot slot="home_mid" />
+
+      {/* Free sign-up (HelloLife365 member list) at the very bottom of the home page. */}
+      <div className={panel}><HelloLifeJoin /></div>
       </>) : <div aria-hidden="true" className="min-h-[150vh]" />}
     </div>
   );
